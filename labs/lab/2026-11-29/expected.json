@@ -1,0 +1,18 @@
+{
+  "title": "Lab, Step 1 (part 6): memorising versus learning",
+  "post": "lab/2026-11-29",
+  "command": ["run.py"],
+  "timeout_minutes": 15,
+  "gates": [
+    {"metric": "val_loss_full", "op": "<=", "value": 1.95, "label": "full-data val loss after 2,000 steps"},
+    {"metric": "gap_full", "op": "<=", "value": 0.3, "label": "val minus train loss, full data"},
+    {"metric": "gap_small", "op": ">=", "value": 0.5, "label": "val minus train loss, 64K characters"},
+    {"metric": "small_early_stop_gain", "op": ">=", "value": 0.02, "label": "val loss saved by stopping at the best checkpoint (64K run)"},
+    {"metric": "wd_gain", "op": ">=", "value": 0.0, "label": "weight decay 1.0 does not hurt val loss on 64K characters"},
+    {"metric": "memorised_train_tiny", "op": ">=", "value": 0.9, "label": "share of 32-character continuations reproduced exactly from training text (4K run)"},
+    {"metric": "memorised_val_tiny", "op": "<=", "value": 0.05, "label": "same probe on held-out text (4K run)"}
+  ],
+  "experiments": [
+    {"name": "seed_2", "args": ["--seed", "2"], "label": "same lab, seed 2 (how much do the numbers move?)"}
+  ]
+}

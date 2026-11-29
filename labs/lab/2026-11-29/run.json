@@ -1,0 +1,225 @@
+{
+ "lab": "labs/lab/2026-11-29",
+ "ran_at": "2026-11-29T03:44:33+00:00",
+ "seconds": 288.3,
+ "passed": true,
+ "gates": [
+  {
+   "metric": "val_loss_full",
+   "op": "<=",
+   "value": 1.95,
+   "label": "full-data val loss after 2,000 steps",
+   "observed": 1.8925,
+   "passed": true
+  },
+  {
+   "metric": "gap_full",
+   "op": "<=",
+   "value": 0.3,
+   "label": "val minus train loss, full data",
+   "observed": 0.1613,
+   "passed": true
+  },
+  {
+   "metric": "gap_small",
+   "op": ">=",
+   "value": 0.5,
+   "label": "val minus train loss, 64K characters",
+   "observed": 0.8957,
+   "passed": true
+  },
+  {
+   "metric": "small_early_stop_gain",
+   "op": ">=",
+   "value": 0.02,
+   "label": "val loss saved by stopping at the best checkpoint (64K run)",
+   "observed": 0.0567,
+   "passed": true
+  },
+  {
+   "metric": "wd_gain",
+   "op": ">=",
+   "value": 0.0,
+   "label": "weight decay 1.0 does not hurt val loss on 64K characters",
+   "observed": 0.0581,
+   "passed": true
+  },
+  {
+   "metric": "memorised_train_tiny",
+   "op": ">=",
+   "value": 0.9,
+   "label": "share of 32-character continuations reproduced exactly from training text (4K run)",
+   "observed": 1.0,
+   "passed": true
+  },
+  {
+   "metric": "memorised_val_tiny",
+   "op": "<=",
+   "value": 0.05,
+   "label": "same probe on held-out text (4K run)",
+   "observed": 0.0,
+   "passed": true
+  }
+ ],
+ "metrics": {
+  "val_loss_full": 1.8925,
+  "val_loss_small": 2.3179,
+  "val_loss_small_drop": 2.3839,
+  "val_loss_small_wd": 2.2598,
+  "gap_full": 0.1613,
+  "gap_small": 0.8957,
+  "gap_small_drop": 0.6065,
+  "dropout_gain": -0.066,
+  "wd_gain": 0.0581,
+  "small_best_step": 1250,
+  "small_early_stop_gain": 0.0567,
+  "memorised_train_small": 0.0,
+  "memorised_val_small": 0.0,
+  "memorised_train_full": 0.0,
+  "memorised_train_small_drop": 0.0,
+  "gap_tiny": 6.1531,
+  "val_loss_tiny": 6.2665,
+  "train_loss_tiny": 0.1134,
+  "memorised_train_tiny": 1.0,
+  "memorised_val_tiny": 0.0,
+  "characc_train_tiny": 1.0,
+  "characc_val_tiny": 0.0691,
+  "characc_train_small": 0.113,
+  "characc_val_small": 0.0828,
+  "characc_train_full": 0.0953,
+  "characc_val_full": 0.0917,
+  "small_epochs": 23.4
+ },
+ "config": {
+  "n_layer": 4,
+  "n_head": 4,
+  "n_embd": 128,
+  "block_size": 64,
+  "batch": 12,
+  "iters": 2000,
+  "lr": 0.001,
+  "warmup": 100,
+  "clip": 1.0,
+  "small_chars": 65536,
+  "eval_every": 250,
+  "eval_iters": 50,
+  "probe": 200,
+  "seed": 1337,
+  "threads": 4
+ },
+ "curve": [
+  [
+   250,
+   2.3394,
+   2.5849,
+   2.6076,
+   2.4317,
+   2.9854
+  ],
+  [
+   500,
+   2.058,
+   2.4466,
+   2.5256,
+   2.2756,
+   3.6952
+  ],
+  [
+   750,
+   1.8618,
+   2.3693,
+   2.457,
+   2.1293,
+   4.8096
+  ],
+  [
+   1000,
+   1.7149,
+   2.327,
+   2.4407,
+   2.0545,
+   5.509
+  ],
+  [
+   1250,
+   1.6135,
+   2.2612,
+   2.3959,
+   1.9655,
+   5.7121
+  ],
+  [
+   1500,
+   1.5214,
+   2.2849,
+   2.3931,
+   1.9266,
+   6.0221
+  ],
+  [
+   1750,
+   1.4579,
+   2.3024,
+   2.3795,
+   1.9098,
+   6.1909
+  ],
+  [
+   2000,
+   1.4222,
+   2.3179,
+   2.3839,
+   1.8925,
+   6.2665
+  ]
+ ],
+ "experiments": [
+  {
+   "name": "seed_2",
+   "label": "same lab, seed 2 (how much do the numbers move?)",
+   "args": [
+    "--seed",
+    "2"
+   ],
+   "exit_code": 0,
+   "seconds": 281.3,
+   "metrics": {
+    "val_loss_full": 1.877,
+    "val_loss_small": 2.3099,
+    "val_loss_small_drop": 2.3593,
+    "val_loss_small_wd": 2.2704,
+    "gap_full": 0.1833,
+    "gap_small": 0.885,
+    "gap_small_drop": 0.5922,
+    "dropout_gain": -0.0494,
+    "wd_gain": 0.0395,
+    "small_best_step": 1500,
+    "small_early_stop_gain": 0.0519,
+    "memorised_train_small": 0.0,
+    "memorised_val_small": 0.0,
+    "memorised_train_full": 0.0,
+    "memorised_train_small_drop": 0.0,
+    "gap_tiny": 6.1247,
+    "val_loss_tiny": 6.2384,
+    "train_loss_tiny": 0.1137,
+    "memorised_train_tiny": 1.0,
+    "memorised_val_tiny": 0.0,
+    "characc_train_tiny": 1.0,
+    "characc_val_tiny": 0.0689,
+    "characc_train_small": 0.1139,
+    "characc_val_small": 0.0823,
+    "characc_train_full": 0.1002,
+    "characc_val_full": 0.0962,
+    "small_epochs": 23.4
+   }
+  }
+ ],
+ "environment": {
+  "python": "3.11.18",
+  "torch": "2.14.1+cpu",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "threads": 4,
+  "cpu_count": 4,
+  "runner_python": "3.11.18"
+ }
+}

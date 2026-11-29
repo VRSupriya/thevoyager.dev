@@ -1,0 +1,38 @@
+full        train 1.731 val 1.893 gap +0.161 | best val 1.893 at step 2000 | 32-char continuation exact: train prefixes 0.0%, val prefixes 0.0% | 51s
+small       train 1.422 val 2.318 gap +0.896 | best val 2.261 at step 1250 | 32-char continuation exact: train prefixes 0.0%, val prefixes 0.0% | 53s
+small+drop  train 1.777 val 2.384 gap +0.607 | best val 2.380 at step 1750 | 32-char continuation exact: train prefixes 0.0%, val prefixes 0.0% | 75s
+small+wd    train 1.541 val 2.260 gap +0.719 | best val 2.247 at step 1250 | 32-char continuation exact: train prefixes 0.0%, val prefixes 0.0% | 53s
+tiny        train 0.113 val 6.266 gap +6.153 | best val 2.985 at step 250 | 32-char continuation exact: train prefixes 100.0%, val prefixes 0.0% | 53s
+{
+ "val_loss_full": 1.8925,
+ "val_loss_small": 2.3179,
+ "val_loss_small_drop": 2.3839,
+ "val_loss_small_wd": 2.2598,
+ "gap_full": 0.1613,
+ "gap_small": 0.8957,
+ "gap_small_drop": 0.6065,
+ "dropout_gain": -0.066,
+ "wd_gain": 0.0581,
+ "small_best_step": 1250,
+ "small_early_stop_gain": 0.0567,
+ "memorised_train_small": 0.0,
+ "memorised_val_small": 0.0,
+ "memorised_train_full": 0.0,
+ "memorised_train_small_drop": 0.0,
+ "gap_tiny": 6.1531,
+ "val_loss_tiny": 6.2665,
+ "train_loss_tiny": 0.1134,
+ "memorised_train_tiny": 1.0,
+ "memorised_val_tiny": 0.0,
+ "characc_train_tiny": 1.0,
+ "characc_val_tiny": 0.0691,
+ "characc_train_small": 0.113,
+ "characc_val_small": 0.0828,
+ "characc_train_full": 0.0953,
+ "characc_val_full": 0.0917,
+ "small_epochs": 23.4
+}
+
+--- stderr ---
+/root/.cache/voyager-labs/cb4c768c4b63fc20/lib/python3.11/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))

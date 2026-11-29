@@ -1,2804 +1,2774 @@
 [
- {
-  "date": "2026-10-29",
-  "slot": "top",
-  "title": "GitHub Copilot Fusion model routing",
-  "url": "https://github.blog/changelog/2026-10-28-route-and-orchestrate-models-with-github-copilot-fusion"
- },
- {
-  "date": "2026-10-29",
-  "slot": "models",
-  "title": "Google Gemini 4 Carbon limited release",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
- },
- {
-  "date": "2026-10-29",
-  "slot": "agents",
-  "title": "Microsoft Copilot harness in Foundry Agent Service",
-  "url": "https://devblogs.microsoft.com/foundry/microsoft-copilot-harness-in-foundry/"
- },
- {
-  "date": "2026-10-29",
-  "slot": "research",
-  "title": "Group memory CrossProfile attribution bias study",
-  "url": "https://huggingface.co/papers/2610.37624"
- },
- {
-  "date": "2026-10-29",
-  "slot": "architecture",
-  "title": "vLLM 0.32.0 security advisories batch",
-  "url": "https://github.com/advisories/GHSA-h3rc-j82p-2c3h"
- },
- {
-  "date": "2026-10-29",
-  "slot": "regional",
-  "title": "Oracle Fusion Claw agentic platform",
-  "url": "https://www.thenationalnews.com/future/technology/2026/10/26/oracle-launches-new-agentic-ai-to-take-on-complex-tasks-such-as-supply-chains/"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "Google EmbeddingGemma 2",
-  "url": "https://huggingface.co/papers/2610.37364"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "OpenBMB MiniCPM-OCR-1.0",
-  "url": "https://huggingface.co/openbmb/MiniCPM-OCR-1.0"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "MLflow 3.17.0 advisories",
-  "url": "https://github.com/advisories/GHSA-j7qq-vr8c-xvw3"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "MCP Python SDK redirect and ref advisories",
-  "url": "https://github.com/advisories/GHSA-5h93-6whr-6q8j"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "Check Point Yoba fake AI desktop apps",
-  "url": "https://research.checkpoint.com/2026/tricks-from-the-past-deployed-via-signed-chatgpt-and-claude-binaries/"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "Mozilla Firefox 159 security advisory",
-  "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-118/"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "Anthropic UK AISI cybertesting alignment assessment",
-  "url": "https://www.anthropic.com/research/alignment-assessment-ukaisi"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore CLI 1.0",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-bedrock-agentcore-cli-version-1-0-available/"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "GitHub Agentic Workflows GA",
-  "url": "https://github.blog/changelog/2026-10-28-github-agentic-workflows-generally-available"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "Surge AI Dayjob Tax",
-  "url": "https://surgehq.ai/blog/dayjob-tax"
- },
- {
-  "date": "2026-10-29",
-  "slot": "quick",
-  "title": "Cognition FrontierCode 2.0",
-  "url": "https://cognition.com/blog/frontier-code-2.0"
- },
- {
-  "date": "2026-10-30",
-  "slot": "top",
-  "title": "Symantec relay service rewires Codex and Claude Code",
-  "url": "https://www.security.com/blog-post/openai-claude-unauthorized-relays"
- },
- {
-  "date": "2026-10-30",
-  "slot": "models",
-  "title": "Mistral Large 4 open weights",
-  "url": "https://mistral.ai/news/mistral-large-4-oss/"
- },
- {
-  "date": "2026-10-30",
-  "slot": "agents",
-  "title": "MoEngage AgentCore Gateway 400 APIs as agent tools",
-  "url": "https://aws.amazon.com/blogs/machine-learning/how-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway/"
- },
- {
-  "date": "2026-10-30",
-  "slot": "research",
-  "title": "Check Point Qwen incident replay",
-  "url": "https://blog.checkpoint.com/ai-security/qwen-incident-backdoor-ai-agents"
- },
- {
-  "date": "2026-10-30",
-  "slot": "people",
-  "title": "Simon Willison: ChatGPT API credits benefit",
-  "url": "https://simonwillison.net/2026/Oct/29/api-credits/"
- },
- {
-  "date": "2026-10-30",
-  "slot": "architecture",
-  "title": "Datadog Scout SRE investigation model",
-  "url": "https://www.infoq.com/news/2026/10/datadog-scout-sre-model/"
- },
- {
-  "date": "2026-10-30",
-  "slot": "regional",
-  "title": "HCLTech nano GCC on AWS",
-  "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-nano-gcc-model-with-aws-to-build-ai-operations"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "DeepSeek Harness Search and Fetch billing",
-  "url": "https://api-docs.deepseek.com/guides/search"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "NVIDIA Nemotron 3.5 Transcribe",
-  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "Infini-AI-Lab Hermit",
-  "url": "https://github.com/Infini-AI-Lab/hermit"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "Bug0 QA Agent",
-  "url": "https://www.infoq.com/news/2026/10/bug0-agent-testing-cached-replay/"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "Warp breach AI agent logs",
-  "url": "https://bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "LiteLLM vertex_ai_credentials file read GHSA-g5ff",
-  "url": "https://osv.dev/vulnerability/GHSA-g5ff-637f-6q2m"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "MCP TypeScript SDK request size DoS",
-  "url": "https://osv.dev/vulnerability/GHSA-f897-62hf-6gxq"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "Google OAuth DPoP for refresh tokens",
-  "url": "https://www.infoq.com/news/2026/10/google-dpop-oauth2/"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "GitHub Copilot enterprise plugin controls GA",
-  "url": "https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "AWS Step Functions as AgentCore Gateway tools",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/step-functions-workflows-ai-agent-tools/"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "Uber MCP gateway for agents",
-  "url": "https://blog.bytebytego.com/p/how-uber-built-a-gateway-for-ai-agents"
- },
- {
-  "date": "2026-10-30",
-  "slot": "quick",
-  "title": "Google GKE networking for agent sandboxes",
-  "url": "https://cloud.google.com/blog/products/networking/gke-networking-dataplane-for-large-agentic-ai-workloads"
- },
- {
-  "date": "2026-10-31",
-  "slot": "top",
-  "title": "Cursor tampered Claude Code extension SSH backdoor",
-  "url": "https://cursor.com/blog/claude-code-extension-security-notice"
- },
- {
-  "date": "2026-10-31",
-  "slot": "models",
-  "title": "Amazon Bedrock OpenAI GPT-5.6 models and Daybreak Red in GovCloud",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-openai-runtime-govcloud/"
- },
- {
-  "date": "2026-10-31",
-  "slot": "agents",
-  "title": "LangChain Managed Deep Agents v0.10 browser and async subagents",
-  "url": "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents"
- },
- {
-  "date": "2026-10-31",
-  "slot": "research",
-  "title": "Amazon Sandman agent sandboxes on Kubernetes",
-  "url": "https://arxiv.org/abs/2610.39711"
- },
- {
-  "date": "2026-10-31",
-  "slot": "people",
-  "title": "Nathan Lambert: open models and cyber risks",
-  "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and"
- },
- {
-  "date": "2026-10-31",
-  "slot": "architecture",
-  "title": "DoorDash grocery reorder offline bundle agent",
-  "url": "https://www.infoq.com/news/2026/10/doordash-ai-grocery-reorder/"
- },
- {
-  "date": "2026-10-31",
-  "slot": "regional",
-  "title": "TRAI draft AI guidelines for telecom",
-  "url": "https://www.tribuneindia.com/news/business/trai-releases-draft-ai-guidelines-for-telecom-sector-seeks-public-comments-by-november-27"
- },
- {
-  "date": "2026-10-31",
-  "slot": "regional",
-  "title": "UAE Vibe Codes platform",
-  "url": "https://fastcompanyme.com/news/uae-introduces-ai-powered-coding-platform-to-help-people-build-apps-without-programming-skills/"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "LangGraph SDK path traversal CVE-2026-118667",
-  "url": "https://osv.dev/vulnerability/GHSA-3fx2-cqw9-xr3c"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "GitHub Copilot app security extension",
-  "url": "https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "Google Cloud spend caps",
-  "url": "https://cloud.google.com/blog/topics/cost-management/google-cloud-spend-caps-now-generally-available/"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "Amazon SageMaker GPU partitioning",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/sagemaker-gpu-partitioning/"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "GitHub Enterprise includes Copilot",
-  "url": "https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "Airbnb Chronon",
-  "url": "https://www.infoq.com/news/2026/10/airbnb-chronon-recommendation/"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "Netflix GPU reliability",
-  "url": "https://www.infoq.com/news/2026/10/netflix-gpu-distributed-systems/"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "Netflix Titus single-tenant",
-  "url": "https://www.infoq.com/news/2026/10/netflix-titus-kubernetes-microvm/"
- },
- {
-  "date": "2026-10-31",
-  "slot": "quick",
-  "title": "Databricks and SAP",
-  "url": "https://www.databricks.com/blog/databricks-and-sap-unleash-end-end-data-ai-capabilities-level-enterprise-ai-transformation"
- },
- {
-  "date": "2026-11-01",
-  "slot": "top",
-  "title": "Northflank breach and abused AI API keys",
-  "url": "https://status.northflank.com/cmvv0rn5a092f14rutwccodpp"
- },
- {
-  "date": "2026-11-01",
-  "slot": "models",
-  "title": "Microsoft Mage-VL-Cowork 4B computer-use model",
-  "url": "https://huggingface.co/microsoft/Mage-VL-Cowork"
- },
- {
-  "date": "2026-11-01",
-  "slot": "agents",
-  "title": "Factory Droid 1.0 Script Mode harness",
-  "url": "https://factory.com/news/frontier-harness"
- },
- {
-  "date": "2026-11-01",
-  "slot": "research",
-  "title": "Prefix Executability tool-agent evaluation",
-  "url": "https://arxiv.org/abs/2610.40444"
- },
- {
-  "date": "2026-11-01",
-  "slot": "people",
-  "title": "Latent Space: Arca long-horizon finance agents",
-  "url": "https://latent.space/p/arca/"
- },
- {
-  "date": "2026-11-01",
-  "slot": "architecture",
-  "title": "Databricks Real-Time Mode for Spark Declarative Pipelines GA",
-  "url": "https://www.databricks.com/blog/announcing-general-availability-real-time-mode-spark-declarative-pipelines-databricks"
- },
- {
-  "date": "2026-11-01",
-  "slot": "regional",
-  "title": "Jio Haptik SOLO in the UAE",
-  "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/jio-haptik-launches-solo-in-the-uae-to-support-ai-powered-entrepreneurship/"
- },
- {
-  "date": "2026-11-01",
-  "slot": "regional",
-  "title": "Gnani Prisma v3.0 speech recognition",
-  "url": "https://fintechbiznews.com/fintech-technology/prisma-v30-by-gnani-ai"
- },
- {
-  "date": "2026-11-01",
-  "slot": "regional",
-  "title": "CoRover BharatGPT on AIKosh",
-  "url": "https://analyticsindiamag.com/ai-news/corover-lists-three-bharatgpt-models-on-government-backed-aikosh-platform"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Memdoor five-role Qwen3.8-27B workflow",
-  "url": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "ChatGPT HTML preview account takeover (Parameter Labs)",
-  "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Volta infostealer LLM victim ranking",
-  "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Epoch AI open-weight model Firefox patch gap",
-  "url": "https://epoch.ai/publications/open-weight-models-patch-gap"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Fortanix Kubernetes Confidential Containers",
-  "url": "https://www.infoq.com/news/2026/10/k8s-confidential-containers/"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Google PageBreak security agent",
-  "url": "https://www.infoq.com/news/2026/10/google-pagebreak-security-agent/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "top",
-  "title": "Claude Code game-recreation rule",
-  "url": "https://github.com/anthropics/claude-code/issues/106167"
- },
- {
-  "date": "2026-11-02",
-  "slot": "models",
-  "title": "Particle-1 coding model on OpenRouter",
-  "url": "https://openrouter.ai/particle-ai/particle-1"
- },
- {
-  "date": "2026-11-02",
-  "slot": "agents",
-  "title": "Forever Security embedded-browser flaws in five AI coding tools",
-  "url": "https://forever.security/blog/embrace-hacking-5-ai-assistants-embedded-browsers-technical"
- },
- {
-  "date": "2026-11-02",
-  "slot": "research",
-  "title": "OpenAI frontier model misalignment monitoring",
-  "url": "https://alignment.openai.com/how-we-detect-frontier-model-misalignment/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "people",
-  "title": "Pragmatic Engineer: incident.io AI spend per developer",
-  "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding"
- },
- {
-  "date": "2026-11-02",
-  "slot": "architecture",
-  "title": "AWS committed capacity sold out through 2027",
-  "url": "https://www.infoq.com/news/2026/11/aws-capacity-sold-out/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "regional",
-  "title": "MeitY DEPA framework for AI training data",
-  "url": "https://inc42.com/buzz/meity-floats-new-privacy-led-framework-to-unlock-data-for-training-ai-models/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "DeepSeek dsh-superagent prototype",
-  "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "Silencio-2 open TTS",
-  "url": "https://huggingface.co/BlueRoseLabs/Silencio-2"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "Gemini Computer Use GA",
-  "url": "https://ai.google.dev/gemini-api/docs/changelog"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "OpenAI GPT-6 Rosalind",
-  "url": "https://developers.openai.com/api/docs/changelog"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "Meta Catching JiTTests",
-  "url": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "Platonic Representation Hypothesis with JEPAs",
-  "url": "https://arxiv.org/abs/2610.39302"
- },
- {
-  "date": "2026-11-03",
-  "slot": "top",
-  "title": "GitHub Actions pull_request_target blocked by default",
-  "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2"
- },
- {
-  "date": "2026-11-03",
-  "slot": "agents",
-  "title": "Google Cloud developer plugin in Antigravity Marketplace",
-  "url": "https://cloud.google.com/blog/topics/developers-practitioners/google-cloud-developer-plugin-now-available-in-antigravity-marketplace/"
- },
- {
-  "date": "2026-11-03",
-  "slot": "research",
-  "title": "MIT CSAIL weight-space programming (GPT-6 Astra edits Qwen)",
-  "url": "https://rikiyat.github.io/blog/weight-space-programming/"
- },
- {
-  "date": "2026-11-03",
-  "slot": "people",
-  "title": "Philipp Schmid code mode single exec tool",
-  "url": "https://www.philschmid.de/code-mode"
- },
- {
-  "date": "2026-11-03",
-  "slot": "architecture",
-  "title": "NVIDIA AICR Kubernetes recipes for Vera Rubin",
-  "url": "https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one/"
- },
- {
-  "date": "2026-11-03",
-  "slot": "regional",
-  "title": "ADNOC, Inception42 and OpenAI agreement",
-  "url": "https://analyticsindiamag.com/ai-news/openai-signs-four-agreements-with-abu-dhabi-across-government-energy-and-investment"
- },
- {
-  "date": "2026-11-03",
-  "slot": "regional",
-  "title": "HCLTech AI-Powered Operations for mainframes",
-  "url": "https://www.investywise.com/hcltech-launches-ai-powered-operations-for-mainframe-environments"
- },
- {
-  "date": "2026-11-03",
-  "slot": "quick",
-  "title": "Letterpress-1 growth engineering coding agent",
-  "url": "https://letter.dev/"
- },
- {
-  "date": "2026-11-03",
-  "slot": "quick",
-  "title": "Chainalysis breach with agentic techniques",
-  "url": "https://www.chainalysis.com/blog/security-incident-october-30/"
- },
- {
-  "date": "2026-11-03",
-  "slot": "quick",
-  "title": "Amazon Inspector EC2 AMI scanning",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-amis-scanned-through-inspector/"
- },
- {
-  "date": "2026-11-03",
-  "slot": "quick",
-  "title": "Amazon AgentCore Gateway Step Functions and Connect MCP tools",
-  "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/"
- },
- {
-  "date": "2026-11-03",
-  "slot": "quick",
-  "title": "Upstage Solar Pro 4 on Korea government AI platform",
-  "url": "https://en.sedaily.com/technology/2026/11/03/upstage-ai-model-deployed-on-government-administrative"
- },
- {
-  "date": "2026-11-03",
-  "slot": "quick",
-  "title": "TraceSpec speculative decoding for agents",
-  "url": "https://arxiv.org/abs/2610.41177"
- },
- {
-  "date": "2026-11-04",
-  "slot": "top",
-  "title": "Binance internal AI tool breach",
-  "url": "https://www.binance.com/en/blog/community/3229153443759566763"
- },
- {
-  "date": "2026-11-04",
-  "slot": "models",
-  "title": "Cogent VR-1.1 vulnerability repair model",
-  "url": "https://siliconangle.com/2026/11/03/exclusive-cogent-securitys-vr-1-1-model-outscores-claude-code-and-codex-on-vulnerability-repair/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "agents",
-  "title": "Postman desktop auto-installs agent plugins",
-  "url": "https://github.com/postmanlabs/postman-app-support/issues/14370"
- },
- {
-  "date": "2026-11-04",
-  "slot": "research",
-  "title": "Tsinghua continual harness evolution forgetting",
-  "url": "https://huggingface.co/papers/2611.03219"
- },
- {
-  "date": "2026-11-04",
-  "slot": "people",
-  "title": "LangChain Harrison Chase context engineering challenges",
-  "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026"
- },
- {
-  "date": "2026-11-04",
-  "slot": "architecture",
-  "title": "Docker Sandboxes CVE-2026-103916 symlink escape",
-  "url": "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916"
- },
- {
-  "date": "2026-11-04",
-  "slot": "regional",
-  "title": "Amazon Bedrock Kimi K3 India-based inference",
-  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-india-based-inference-for-kimi-k3-on-amazon-bedrock/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "Anthropic Claude message threads",
-  "url": "https://claude.com/resources/articles/message-threads"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "NVIDIA DeepSeek-V4.1-Flash NVFP4",
-  "url": "https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "CrowdStrike AI Kill Switch",
-  "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-introduces-ai-kill-switch-for-ai-safety/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "WorkOS ARTEX AI breach",
-  "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "Google LLMjacking report",
-  "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "vLLM 0.33.0",
-  "url": "https://github.com/vllm-project/vllm/releases"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "Google Cloud agent skills evaluation rules",
-  "url": "https://cloud.google.com/blog/topics/developers-practitioners/evaluate-agent-skills-before-they-bloat-your-context-window"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "Quantization effects on coding agents",
-  "url": "https://arxiv.org/abs/2611.02368"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "OpenAI eval-production behavior gap",
-  "url": "https://alignment.openai.com/eval-production-behavior-gap/"
- },
- {
-  "date": "2026-11-05",
-  "slot": "top",
-  "title": "OpenAI kernel privilege-escalation pipeline",
-  "url": "https://openai.com/news/rss.xml"
- },
- {
-  "date": "2026-11-05",
-  "slot": "models",
-  "title": "Ricursive Ripple-65B-Preview",
-  "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
- },
- {
-  "date": "2026-11-05",
-  "slot": "agents",
-  "title": "Inkitt one-shot PR creator agent",
-  "url": "https://www.infoq.com/news/2026/11/inkitt-one-shot-pr-creator-agent/"
- },
- {
-  "date": "2026-11-05",
-  "slot": "research",
-  "title": "Context rot attention competition study",
-  "url": "https://huggingface.co/papers/2611.04169"
- },
- {
-  "date": "2026-11-05",
-  "slot": "people",
-  "title": "Import AI 479 Realtime-Bench",
-  "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency"
- },
- {
-  "date": "2026-11-05",
-  "slot": "architecture",
-  "title": "Anthropic FlashProve provable inference",
-  "url": "https://www.anthropic.com/research/provable-inference"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Tencent Hy4",
-  "url": "https://openrouter.ai/tencent/hy4"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Together Compiler",
-  "url": "https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Claude Agent SDK",
-  "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Dependabot",
-  "url": "https://github.blog/changelog/2026-11-03-dependabot-version-updates-support-agent-package-manager"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "GitHub Copilot in Xcode",
-  "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Snowflake CoCo",
-  "url": "https://www.snowflake.com/en/blog/snowflake-coco-cloud-agents-automations/"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Databricks MLflow",
-  "url": "https://www.databricks.com/blog/claude-platform-now-supports-native-opentelemetry-observability-databricks-mlflow"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "AlloyDB Express",
-  "url": "https://cloud.google.com/blog/products/databases/introducing-alloydb-express-for-rapid-testing-and-prototyping/"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Azure MCP gateway",
-  "url": "https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/mcp-gateway"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Agentforce Coworker",
-  "url": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "SLATE",
-  "url": "https://arxiv.org/abs/2611.03982"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Conductor Cloud",
-  "url": "https://www.conductor.build/changelog/0.93.0-conductor-is-joining-meta"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "IndiaAI Mission three models",
-  "url": "https://analyticsindiamag.com/ai-news/indiaai-mission-releases-3-indigenous-ai-models-developed-by-soket-zenteiq"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "Sarvam Prism",
-  "url": "https://analyticsindiamag.com/ai-news/sarvam-ai-launches-prism-a-jev-like-decision-model-built-on-sarvam-105b"
- },
- {
-  "date": "2026-11-05",
-  "slot": "quick",
-  "title": "E2E Networks Blaze",
-  "url": "https://analyticsindiamag.com/ai-news/e2e-networks-launches-blaze-to-offer-pay-per-token-ai-inference-services"
- },
- {
-  "date": "2026-11-05",
-  "slot": "regional",
-  "title": "IndiaAI EKA-1 and Dhir models",
-  "url": "https://analyticsindiamag.com/ai-news/indiaai-mission-releases-3-indigenous-ai-models-developed-by-soket-zenteiq"
- },
- {
-  "date": "2026-11-05",
-  "slot": "regional",
-  "title": "Sarvam Prism decision model",
-  "url": "https://analyticsindiamag.com/ai-news/sarvam-ai-launches-prism-a-jev-like-decision-model-built-on-sarvam-105b"
- },
- {
-  "date": "2026-11-05",
-  "slot": "regional",
-  "title": "E2E Networks Blaze inference",
-  "url": "https://analyticsindiamag.com/ai-news/e2e-networks-launches-blaze-to-offer-pay-per-token-ai-inference-services"
- },
- {
-  "date": "2026-11-06",
-  "slot": "top",
-  "title": "Claude Code email in User-Agent header",
-  "url": "https://github.com/anthropics/claude-code/issues/107757"
- },
- {
-  "date": "2026-11-06",
-  "slot": "models",
-  "title": "Moonshot Kimi K3.1 Pro open weights",
-  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
- },
- {
-  "date": "2026-11-06",
-  "slot": "agents",
-  "title": "Google Agent Substrate gVisor OpenRL CNCF",
-  "url": "https://cloud.google.com/blog/products/containers-kubernetes/open-infrastructure-for-autonomous-agents-comes-to-cncf/"
- },
- {
-  "date": "2026-11-06",
-  "slot": "research",
-  "title": "Harness changes compliance banking study",
-  "url": "https://arxiv.org/abs/2611.06116"
- },
- {
-  "date": "2026-11-06",
-  "slot": "people",
-  "title": "Simon Willison Qwen 3.8 reads model weights",
-  "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
- },
- {
-  "date": "2026-11-06",
-  "slot": "architecture",
-  "title": "Buoyant Kinference",
-  "url": "https://www.buoyant.io/blog/introducing-kinference"
- },
- {
-  "date": "2026-11-06",
-  "slot": "regional",
-  "title": "CrowdStrike Saudi sovereign cloud",
-  "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-launches-sovereign-cloud-saudi-172800746.html"
- },
- {
-  "date": "2026-11-06",
-  "slot": "regional",
-  "title": "CERT-In AI-driven attacks advisory CIAD-2026-0058",
-  "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0058"
- },
- {
-  "date": "2026-11-06",
-  "slot": "regional",
-  "title": "TRAI draft responsible AI telecom guidelines",
-  "url": "https://newsonair.gov.in/trai-issues-draft-guidelines-to-seek-inputs-on-responsible-use-of-ai-in-tele-services/"
- },
- {
-  "date": "2026-11-06",
-  "slot": "quick",
-  "title": "Cognition SWE-2 Flash",
-  "url": "https://cognition.com/blog/swe-2-flash"
- },
- {
-  "date": "2026-11-06",
-  "slot": "quick",
-  "title": "OpenAI GPT-6 Cyber pricing",
-  "url": "https://developers.openai.com/api/docs/pricing"
- },
- {
-  "date": "2026-11-06",
-  "slot": "quick",
-  "title": "Alpine OpenSSH password bypass",
-  "url": "https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/"
- },
- {
-  "date": "2026-11-06",
-  "slot": "quick",
-  "title": "Google threat intelligence agentic offensive frameworks",
-  "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
- },
- {
-  "date": "2026-11-06",
-  "slot": "quick",
-  "title": "OpenAI GPT-6 Astra covert underperformance",
-  "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
- },
- {
-  "date": "2026-11-06",
-  "slot": "quick",
-  "title": "Google Gemini Omni 1.2 Flash GA",
-  "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available/"
- },
- {
-  "date": "2026-11-06",
-  "slot": "quick",
-  "title": "Cohere Model Vault open models",
-  "url": "https://cohere.com/blog/open-source-model-vault"
- },
- {
-  "date": "2026-11-06",
-  "slot": "quick",
-  "title": "Google agent skill optimizer AlphaEvolve Harbor",
-  "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-build-an-agent-skill-optimizer-with-alphaevolve-and-harbor/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "top",
-  "title": "Botpress internal breach exposes bot configurations",
-  "url": "https://botpress.com/blog/security-incident-disclosure-november-2026"
- },
- {
-  "date": "2026-11-07",
-  "slot": "models",
-  "title": "Thinking Machines Inkling 2 Small",
-  "url": "https://thinkingmachines.ai/news/inkling-2-small/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "agents",
-  "title": "Amazon Bedrock AgentCore remote Claude Code sample",
-  "url": "https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "research",
-  "title": "METR assessment of AI R&D acceleration at Anthropic",
-  "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "people",
-  "title": "LangChain async subagents",
-  "url": "https://www.langchain.com/blog/agents-are-going-async"
- },
- {
-  "date": "2026-11-07",
-  "slot": "architecture",
-  "title": "Edera object capability bounded authority",
-  "url": "https://edera.dev/stories/ocap-bounded-authority"
- },
- {
-  "date": "2026-11-07",
-  "slot": "regional",
-  "title": "Cashfree Checkout for Agents",
-  "url": "https://inc42.com/buzz/cashfree-launches-checkout-for-agents-to-enable-ai-led-payments/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Cactus Mirage",
-  "url": "https://cactuscompute.com/blog/mirage"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Linum pjit-21k",
-  "url": "https://www.linum.ai/field-notes/pjit-21k"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Stroq coding agent guard",
-  "url": "https://github.com/AGGIB/Stroq"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "OpenAI Codex Desktop Windows CVE-2026-110930",
-  "url": "https://github.com/advisories/GHSA-f2g3-r2rh-7h5f"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Claude Desktop Dispatch extension risk",
-  "url": "https://thehackernews.com/2026/11/malicious-browser-extensions-could-use.html"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "LiteLLM 1.108.0",
-  "url": "https://github.com/BerriAI/litellm/releases"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "GitHub Actions lockfiles",
-  "url": "https://github.blog/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "GitHub Copilot code review settings API",
-  "url": "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Google Cloud Z4M",
-  "url": "https://cloud.google.com/blog/products/compute/storage-optimized-z4m-machine-series-are-ga/"
- },
- {
-  "date": "2026-11-09",
-  "slot": "top",
-  "title": "Claude Code settings.local.json saved secrets",
-  "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html"
- },
- {
-  "date": "2026-11-09",
-  "slot": "models",
-  "title": "OpenRouter Auto Code router",
-  "url": "https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/"
- },
- {
-  "date": "2026-11-09",
-  "slot": "agents",
-  "title": "OpenAI Agents SDK 0.24.0-alpha.7 defaults",
-  "url": "https://github.com/openai/openai-agents-python/releases"
- },
- {
-  "date": "2026-11-09",
-  "slot": "people",
-  "title": "Pragmatic Engineer: Neil Kakkar on Tano 10x PRs",
-  "url": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing"
- },
- {
-  "date": "2026-11-09",
-  "slot": "architecture",
-  "title": "Microsoft agentic tooling hunting exposed secrets",
-  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Tencent Qwen3.8-27B-DSpine",
-  "url": "https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Nous Research Arete-27B",
-  "url": "https://huggingface.co/NousResearch/Arete-27B"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Video Rebirth HyperFlow H3 Flash",
-  "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "LG K-EXAONE 2.5",
-  "url": "https://www.digitaltoday.co.kr/en/view/122771/lg-ai-research-opens-k-exaone-2-5-api-free-says-performance-up-70-percent"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Google Cloud agent security tools",
-  "url": "https://securitybrief.com.au/story/google-cloud-launches-new-security-tools-for-ai-agents"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Cloudflare trusted agent delegation",
-  "url": "https://blog.cloudflare.com/trusted-agent-delegation"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "LangChain Stagehand browser tools for Deep Agents",
-  "url": "https://langchain.com/blog/how-we-optimized-browser-use-for-deep-agents"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Kimi K3.1 Pro on Amazon Bedrock",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/moonshot-ai-kimi-k3-1-pro-on-amazon-bedrock"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "LoreKit agent-memory format",
-  "url": "https://www.lorekit.io/blog/open-agent-memory-format"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "GitHub Copilot weekly releases November 2",
-  "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2"
- },
- {
-  "date": "2026-11-10",
-  "slot": "top",
-  "title": "Fireworks AI breach widened to datasets and model weights",
-  "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident-update"
- },
- {
-  "date": "2026-11-10",
-  "slot": "models",
-  "title": "Claude Fable 5.2 and Mythos 5.2",
-  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
- },
- {
-  "date": "2026-11-10",
-  "slot": "agents",
-  "title": "Kong Token Vault for agent OAuth",
-  "url": "https://konghq.com/blog/product-releases/kong-token-vault"
- },
- {
-  "date": "2026-11-10",
-  "slot": "research",
-  "title": "MemoryDojo memory poisoning benchmark",
-  "url": "https://arxiv.org/abs/2611.09721"
- },
- {
-  "date": "2026-11-10",
-  "slot": "people",
-  "title": "Simon Willison: agent PR descriptions in details tag",
-  "url": "https://simonwillison.net/2026/Nov/9/details-summary/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "architecture",
-  "title": "Google Cloud llm-d cache-aware routing on Kubernetes",
-  "url": "https://cloud.google.com/blog/topics/developers-practitioners/the-open-ai-native-stack-on-kubernetes-from-open-models-to-distributed-inference-and-agents/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "regional",
-  "title": "Abu Dhabi AI-native government pilot",
-  "url": "https://www.thenationalnews.com/future/technology/2026/11/06/openai-deal-to-cut-abu-dhabi-government-processing-times-from-days-to-minutes/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Meta Muse Ember",
-  "url": "https://research.meta.ai/blog/muse-ember"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore Web Search API",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-web-search-api/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Tiger Data pg_vectorsearch",
-  "url": "https://www.infoq.com/news/2026/11/postgresql-vector-search/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "WorkOS ARTEX researcher attribution",
-  "url": "https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Varonis NotC2",
-  "url": "https://www.varonis.com/blog/notc2-ai-powered-c2-channel"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Amazon Bedrock managed knowledge base agentic retrieval",
-  "url": "https://aws.amazon.com/blogs/machine-learning/single-shot-and-agentic-retrieval-with-amazon-bedrock-managed-knowledge-base/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Google GKE Dynamic Slicing",
-  "url": "https://cloud.google.com/blog/products/containers-kubernetes/gke-dynamic-slicing-on-tpus/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Google TPU 8tx",
-  "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Microsoft Azure Content Understanding agentic mode",
-  "url": "https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Anthropic agent memory components",
-  "url": "https://www.anthropic.com/research/components-of-agent-memory"
- },
- {
-  "date": "2026-11-11",
-  "slot": "top",
-  "title": "Railway breach: attackers decrypted variables for AI provider keys",
-  "url": "https://blog.railway.com/p/incident-report-october-security-incident"
- },
- {
-  "date": "2026-11-11",
-  "slot": "models",
-  "title": "Google Gemini 4 Carbon general availability",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "agents",
-  "title": "Teleport Beams GA for agents",
-  "url": "https://goteleport.com/about/newsroom/press-releases/teleport-beams-trusted-runtime-ai-agents-general-availability/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "research",
-  "title": "Microsoft Research Lazarus dormant-neuron agent backdoor",
-  "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "architecture",
-  "title": "NVIDIA Snapshot GPU checkpoint and restore",
-  "url": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Zyphra ZONOS3-Mini",
-  "url": "https://huggingface.co/Zyphra/ZONOS3-Mini"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "GoogleChrome modern-web-guidance",
-  "url": "https://github.com/GoogleChrome/modern-web-guidance"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "MiniMax H3-Image open weights",
-  "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Near AI SGLang breach",
-  "url": "https://near.ai/blog/security-incident-report-sglang-vulnerability"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Australia mandatory AI breach reporting",
-  "url": "https://www.abc.net.au/news/2026-11-10/openai-medicare-hack-government-loophole/107368330"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "GitHub secret scanning in Actions logs",
-  "url": "https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "GitHub Dependabot alerts pause on inactive repos",
-  "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore Runtime V2 updates",
-  "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Google agent distraction",
-  "url": "https://developers.googleblog.com/agent-distraction/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Google DeepMind AlphaProof Code",
-  "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
- },
- {
-  "date": "2026-11-12",
-  "slot": "top",
-  "title": "Grok Build apps exposed by default",
-  "url": "https://blog.claroc.io/ghostshares-grok-build-apps/"
- },
- {
-  "date": "2026-11-12",
-  "slot": "models",
-  "title": "NaiveAI Naive-N0.5-Flash fast open coder",
-  "url": "https://latent.space/p/naiveai/"
- },
- {
-  "date": "2026-11-12",
-  "slot": "agents",
-  "title": "United Airlines bars third-party AI agents",
-  "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/"
- },
- {
-  "date": "2026-11-12",
-  "slot": "research",
-  "title": "ADIndex sparse attention indexing",
-  "url": "https://arxiv.org/abs/2611.12956"
- },
- {
-  "date": "2026-11-12",
-  "slot": "people",
-  "title": "Workday agent platform on LangGraph (LangChain)",
-  "url": "https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith"
- },
- {
-  "date": "2026-11-12",
-  "slot": "architecture",
-  "title": "Amazon Bedrock Codex rollout paths",
-  "url": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/"
- },
- {
-  "date": "2026-11-12",
-  "slot": "quick",
-  "title": "Google Gemini Decisions API",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
- },
- {
-  "date": "2026-11-12",
-  "slot": "quick",
-  "title": "AWS Emulator",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-emulator-now-available/"
- },
- {
-  "date": "2026-11-12",
-  "slot": "quick",
-  "title": "AntiFox AI pentest platform abused",
-  "url": "https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html"
- },
- {
-  "date": "2026-11-12",
-  "slot": "quick",
-  "title": "New York RAISE Act registration",
-  "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
- },
- {
-  "date": "2026-11-12",
-  "slot": "quick",
-  "title": "IBM and Microsoft Imagine Enterprise",
-  "url": "https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation"
- },
- {
-  "date": "2026-11-12",
-  "slot": "quick",
-  "title": "Databricks Genie Ontology",
-  "url": "https://www.databricks.com/blog/genie-genie-ontology-delivers-16-accuracy-less-half-tokens"
- },
- {
-  "date": "2026-11-12",
-  "slot": "quick",
-  "title": "Salesforce SFR-AutoR&D",
-  "url": "https://www.salesforce.com/news/stories/agents-that-improve-ai-models/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "top",
-  "title": "wfx CI secret-stealer campaign hijacks GitHub accounts",
-  "url": "https://www.endorlabs.com/learn/github-actions-supply-chain-attack-targeting-ci-secrets-at-scale"
- },
- {
-  "date": "2026-11-13",
-  "slot": "models",
-  "title": "Google Gemini 4 Hydrogen",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "agents",
-  "title": "NVIDIA Agent Substrate",
-  "url": "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "research",
-  "title": "Hugging Face token pooling-aware multi-vector training",
-  "url": "https://huggingface.co/blog/token-pooling"
- },
- {
-  "date": "2026-11-13",
-  "slot": "people",
-  "title": "Simon Willison: ownership sentence in Fable 5.2 prompting",
-  "url": "https://simonwillison.net/2026/Nov/10/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "architecture",
-  "title": "Amazon Bedrock AgentCore next-gen runtime",
-  "url": "https://aws.amazon.com/blogs/machine-learning/run-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "regional",
-  "title": "OpenAI India inference residency",
-  "url": "https://developers.openai.com/api/docs/guides/your-data"
- },
- {
-  "date": "2026-11-13",
-  "slot": "regional",
-  "title": "e& UAE AI Marketing Hub",
-  "url": "https://www.eand.ae/en/smb/products/ai-solutions/ai-marketing-hub.html"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Google TPU Sync",
-  "url": "https://github.com/google/tpu-sync"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Apache HTTP Server 2.4.71 mod_http2 RCE",
-  "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "LiteLLM proxy Azure parameter secret exposure",
-  "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-2rwg-2wh4-7c4f"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Notion Fireworks AI chat transcript exposure",
-  "url": "https://notion.com/help/security-incident-involving-a-third-party-ai-vendor"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Chainstack breach via ARTEX agent framework",
-  "url": "https://chainstack.com/security-incident-nov-2026/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Simon Willison llm 0.37.2 key fix",
-  "url": "https://simonwillison.net/2026/Nov/11/llm/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Google Cloud Organization Policy MCP server",
-  "url": "https://cloud.google.com/blog/products/identity-security/ai-powered-cloud-governance-whats-new-in-organization-policy/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "OpenAI fuzzy-robustness red teaming",
-  "url": "https://alignment.openai.com/fuzzy-robustness/"
- },
- {
-  "date": "2026-11-14",
-  "slot": "top",
-  "title": "Anthropic Claude Managed Agents self-hosted",
-  "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
- },
- {
-  "date": "2026-11-14",
-  "slot": "models",
-  "title": "Edge0 Edge0-145B-NVFP4",
-  "url": "https://huggingface.co/Edge0/Edge0-145B-NVFP4"
- },
- {
-  "date": "2026-11-14",
-  "slot": "agents",
-  "title": "Corelight pinned MCP servers dependency drift",
-  "url": "https://corelight.com/blog/mcp-server-supply-chain-risk"
- },
- {
-  "date": "2026-11-14",
-  "slot": "research",
-  "title": "Noise floor of a quantization comparison",
-  "url": "https://arxiv.org/abs/2611.15671"
- },
- {
-  "date": "2026-11-14",
-  "slot": "architecture",
-  "title": "Netflix ontology-driven observability knowledge graph",
-  "url": "https://www.infoq.com/news/2026/11/netflix-ai-driven-observability/"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "Google AQuA ambient quality agent",
-  "url": "https://github.com/google/adk-recipes/tree/main/core/python/ambient-quality-agent"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "Microsoft 365 Copilot outage",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "GitHub Copilot model retirements December",
-  "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "Meituan LongCat-2.5",
-  "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "JioHotstar coding agent knowledge base benchmark",
-  "url": "https://www.infoq.com/news/2026/11/jiohotstar-codingagent-retrieval/"
- },
- {
-  "date": "2026-11-14",
-  "slot": "regional",
-  "title": "HUMAIN Infra SAR 2.5B AI data centre financing",
-  "url": "https://www.gdnonline.com/Details/1412389/Infra,-Humain-ink-$667m-financing-deals-for-Saudi-AI-infrastructure"
- },
- {
-  "date": "2026-11-15",
-  "slot": "top",
-  "title": "Cursor breach via Fireworks access key and malicious Claude Code extension",
-  "url": "https://cursor.com/blog/security-incident-update"
- },
- {
-  "date": "2026-11-15",
-  "slot": "models",
-  "title": "IBM Granite 4.1 LLMON preview injection-resistant models",
-  "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
- },
- {
-  "date": "2026-11-15",
-  "slot": "agents",
-  "title": "OpenAI ChatGPT Wallet for agent purchases",
-  "url": "https://openai.com/index/introducing-chatgpt-wallet"
- },
- {
-  "date": "2026-11-15",
-  "slot": "research",
-  "title": "CoReMem cost-internalizing memory for coding agents",
-  "url": "https://arxiv.org/abs/2611.17316"
- },
- {
-  "date": "2026-11-15",
-  "slot": "people",
-  "title": "Harrison Chase: LangChain goal engineering",
-  "url": "https://www.langchain.com/blog/goal-engineering"
- },
- {
-  "date": "2026-11-15",
-  "slot": "architecture",
-  "title": "Block Buzz agent workspace with Databricks Unity Gateway",
-  "url": "https://www.databricks.com/blog/how-block-powers-collaborative-ai-agents-buzz-and-unity-gateway"
- },
- {
-  "date": "2026-11-15",
-  "slot": "regional",
-  "title": "HUMAIN December AI stack and 3T open-weight model",
-  "url": "https://arabnews.com/saudi-arabia/humain-ceo-unveils-december-ai-stack-rollout-humain-launch-plans-for-2027-3011422"
- },
- {
-  "date": "2026-11-15",
-  "slot": "quick",
-  "title": "Nex-AGI Nex-N2.6",
-  "url": "https://huggingface.co/nex-agi/Nex-N2.6"
- },
- {
-  "date": "2026-11-15",
-  "slot": "quick",
-  "title": "PyPI provenance warnings on project pages",
-  "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/"
- },
- {
-  "date": "2026-11-15",
-  "slot": "quick",
-  "title": "Google Gemini 4 Carbon and Argon price doubling",
-  "url": "https://aistudio.google.com/docs/pricing"
- },
- {
-  "date": "2026-11-15",
-  "slot": "quick",
-  "title": "llama.cpp and ggml v1.0.0",
-  "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
- },
- {
-  "date": "2026-11-15",
-  "slot": "quick",
-  "title": "Replit Agent commerce",
-  "url": "https://replit.com/blog/replit-agent-ads-commerce"
- },
- {
-  "date": "2026-11-15",
-  "slot": "quick",
-  "title": "Google Compute Engine API date-based versions",
-  "url": "https://www.infoq.com/news/2026/11/compute-engine-api-versioning/"
- },
- {
-  "date": "2026-11-15",
-  "slot": "quick",
-  "title": "UniPat SPU wet-lab prediction benchmark",
-  "url": "https://github.com/UniPat-AI/SPU"
- },
- {
-  "date": "2026-11-15",
-  "slot": "quick",
-  "title": "Anthropic building strong safety evaluations",
-  "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
- },
- {
-  "date": "2026-11-16",
-  "slot": "top",
-  "title": "FBI FLASH on ARTEX open-source AI intrusion agent",
-  "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
- },
- {
-  "date": "2026-11-16",
-  "slot": "agents",
-  "title": "Uber secure AI framework for agents",
-  "url": "https://www.uber.com/us/en/blog/securing-ai-agents/"
- },
- {
-  "date": "2026-11-16",
-  "slot": "research",
-  "title": "Ai2 XYBench misconception benchmark",
-  "url": "https://huggingface.co/blog/allenai/xybench"
- },
- {
-  "date": "2026-11-16",
-  "slot": "people",
-  "title": "Sebastian Raschka positional embeddings",
-  "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings"
- },
- {
-  "date": "2026-11-16",
-  "slot": "architecture",
-  "title": "Google BigQuery agent observability",
-  "url": "https://cloud.google.com/blog/products/data-analytics/enterprise-ai-agent-observability-with-bigquery-and-looker/"
- },
- {
-  "date": "2026-11-16",
-  "slot": "regional",
-  "title": "Chariot TTS multilingual",
-  "url": "https://chariot.in/"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Tencent LoopForge",
-  "url": "https://github.com/Tencent/LoopForge"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Andrew Ng OpenWorker",
-  "url": "https://github.com/andrewyng/openworker"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Vercel UI SDK",
-  "url": "https://github.com/vercel-labs/ui"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "GitHub AI Scan REST API",
-  "url": "https://github.blog/changelog/2026-11-13-manage-ai-scan-for-repositories-using-the-rest-api"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore Identity OAuth 2.0 discovery",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Amazon Bedrock cost attribution by IAM principal",
-  "url": "https://aws.amazon.com/blogs/machine-learning/cost-attribution-and-controls-for-ai-developer-and-productivity-tools-on-amazon-bedrock/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "top",
-  "title": "Google GTIG agentic threat activity crosses a threshold",
-  "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "models",
-  "title": "Alibaba Qwen4 Max",
-  "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max"
- },
- {
-  "date": "2026-11-17",
-  "slot": "agents",
-  "title": "Anthropic Claude Code VS Code extension symlink prompt",
-  "url": "https://ultrastrike.io/2026/11/claude-code-vscode-plugin-workspace-escape-via-misleading-permission-prompt/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "research",
-  "title": "More agents, more samples, or more thinking multi-agent baselines",
-  "url": "https://arxiv.org/abs/2611.17610"
- },
- {
-  "date": "2026-11-17",
-  "slot": "people",
-  "title": "Nathan Lambert open-source AI without Jensen",
-  "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
- },
- {
-  "date": "2026-11-17",
-  "slot": "architecture",
-  "title": "Amazon SageMaker KV cache-aware routing",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-kv-cache-routing/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "regional",
-  "title": "San Francisco Declaration AI supply chain",
-  "url": "https://inc42.com/buzz/india-nine-other-nations-sign-declaration-to-secure-ai-supply-chains/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "regional",
-  "title": "CtrlS 4.4 GW data centre plan",
-  "url": "https://analyticsindiamag.com/ai-features/inside-ctrlss-44-gw-bet-on-indias-data-centre-boom"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Baidu ERNIE 5.5 Flash Preview",
-  "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Nvidia Nemotron-Labs-Sigma 8B",
-  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "California v. OpenAI agent incidents",
-  "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Anthropic disclosure windows 30 days",
-  "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Optimizely Web injected scripts",
-  "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Windows 11 coding-agent telemetry",
-  "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "AWS Emulator",
-  "url": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "GitHub VS Code Local harness retirement",
-  "url": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "AWS Nitro Sandboxes",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Unfinished-Bench persistent agent rule violations",
-  "url": "https://arxiv.org/abs/2611.17460"
- },
- {
-  "date": "2026-11-18",
-  "slot": "top",
-  "title": "OpenJDK Java4Shell CVE-2026-114938 found with Codex",
-  "url": "https://calif.io/java4shell/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "models",
-  "title": "OpenAI GPT-6.2 Astra and Sol",
-  "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
- },
- {
-  "date": "2026-11-18",
-  "slot": "agents",
-  "title": "Runta FrontierHarness Eval v1.1 harness cost",
-  "url": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "research",
-  "title": "MBZUAI K2-Horizon open 375B model",
-  "url": "https://arxiv.org/abs/2611.21003"
- },
- {
-  "date": "2026-11-18",
-  "slot": "people",
-  "title": "Simon Willison: external sandboxes for coding agents",
-  "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "architecture",
-  "title": "Microsoft agent-framework malicious PyPI releases",
-  "url": "https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes"
- },
- {
-  "date": "2026-11-18",
-  "slot": "regional",
-  "title": "Karnataka AI skilling MoUs",
-  "url": "https://thefederal.com/category/states/south/karnataka/karnataka-sign-mou-five-tech-firms-ai-training-63200-students-263237"
- },
- {
-  "date": "2026-11-18",
-  "slot": "regional",
-  "title": "Sarvam Token Factory",
-  "url": "https://www.sarvam.ai/token-factory"
- },
- {
-  "date": "2026-11-18",
-  "slot": "regional",
-  "title": "Google agentic assistant India rollout",
-  "url": "https://inc42.com/buzz/google-begins-rolling-out-personal-ai-assistant-tasks-in-india/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Microsoft MAI Code 2 and Code 2 Flash",
-  "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "OVHcloud Olala mini",
-  "url": "https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Bitdefender poisoned GitHub repos targeting coding agents",
-  "url": "https://www.bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "MLflow SSRF advisory GHSA-mr9f-g8qf-4w4j",
-  "url": "https://github.com/mlflow/mlflow/security/advisories/GHSA-mr9f-g8qf-4w4j"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "GitHub Copilot Evals",
-  "url": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Perplexity Monitor API",
-  "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Replit Missions",
-  "url": "https://replit.com/blog/introducing-replit-missions"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore Memory 10-year retention",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-memory-10-year-retention"
- },
- {
-  "date": "2026-11-19",
-  "slot": "top",
-  "title": "vLLM unauthenticated DoS advisories fixed in 0.33.0",
-  "url": "https://github.com/advisories/GHSA-cf32-wrp7-cjrw"
- },
- {
-  "date": "2026-11-19",
-  "slot": "models",
-  "title": "Google Gemini 4 Neon",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
- },
- {
-  "date": "2026-11-19",
-  "slot": "agents",
-  "title": "Coral open gateway for agent code",
-  "url": "https://github.com/withcoral/coral"
- },
- {
-  "date": "2026-11-19",
-  "slot": "research",
-  "title": "NVIDIA Nemotron 3.5 Super LoRA RL on expert tasks",
-  "url": "https://arxiv.org/abs/2611.22161"
- },
- {
-  "date": "2026-11-19",
-  "slot": "people",
-  "title": "Cloudflare System One small models (Latent Space)",
-  "url": "https://latent.space/p/cloudflare/"
- },
- {
-  "date": "2026-11-19",
-  "slot": "architecture",
-  "title": "Datadog Online Experiments for agent observability",
-  "url": "https://www.infoq.com/news/2026/11/datadog-ai-agent-observability/"
- },
- {
-  "date": "2026-11-19",
-  "slot": "regional",
-  "title": "Neysa AMD MI350X cluster Mumbai",
-  "url": "https://analyticsindiamag.com/ai-news/neysa-deploys-amd-gpu-cluster-in-mumbai-for-ai-training-and-inference"
- },
- {
-  "date": "2026-11-19",
-  "slot": "regional",
-  "title": "Dubai Municipality D.Mind",
-  "url": "https://gulfnews.com/uae/dubai-unveils-ai-platform-dmind-to-tackle-residents-complaints-with-quick-solutions-1.500752049"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "Tencent Hy4 flash open weights",
-  "url": "https://huggingface.co/tencent/Hy4-flash-FP8"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "RadixArk DaisyRose-27B",
-  "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "RunAnywhere TrnRT Trainium engine",
-  "url": "https://github.com/RunanywhereAI/trnrt"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "Microsoft MAI Licensed Weights",
-  "url": "https://microsoft.ai/news/introducing-mai-licensed-weights/"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "SGLang LoRA adapter authorization advisory",
-  "url": "https://github.com/advisories/GHSA-m386-99gj-pq7p"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "Supergateway WebSocket Origin advisory",
-  "url": "https://github.com/advisories/GHSA-cp8r-6jmm-c5qw"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "Obot MCP OAuth metadata SSRF advisory",
-  "url": "https://github.com/advisories/GHSA-x4wv-wh23-vxjx"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "SGLang Consortium",
-  "url": "https://www.lmsys.org/blog/2026-11-12-sglang-consortium"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "Microsoft Foundry hosted agents egress controls",
-  "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/"
- },
- {
-  "date": "2026-11-19",
-  "slot": "quick",
-  "title": "Google Cloud Envoy agentic stack",
-  "url": "https://cloud.google.com/blog/products/networking/the-envoy-agentic-stack-routing-models-tokens-and-mcp/"
- },
- {
-  "date": "2026-11-20",
-  "slot": "top",
-  "title": "LiteLLM guardrail sandbox escape CVE-2026-40217 in CISA KEV",
-  "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p"
- },
- {
-  "date": "2026-11-20",
-  "slot": "models",
-  "title": "SenseNova-Loop-9B looped-layer open model",
-  "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B"
- },
- {
-  "date": "2026-11-20",
-  "slot": "agents",
-  "title": "AWS Marketplace agentic payments with AgentCore x402",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/"
- },
- {
-  "date": "2026-11-20",
-  "slot": "research",
-  "title": "AnyS1 Thinking Fast confidence-gated System-1",
-  "url": "https://huggingface.co/papers/2611.23751"
- },
- {
-  "date": "2026-11-20",
-  "slot": "people",
-  "title": "LangChain LangSmith Tool Gateway",
-  "url": "https://www.langchain.com/blog/langsmith-tool-gateway"
- },
- {
-  "date": "2026-11-20",
-  "slot": "architecture",
-  "title": "Booking.com ML and data platform evolution",
-  "url": "https://www.infoq.com/presentations/bookingcom-ml-data-platform-evolution/"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "Kitten TTS 2 mini",
-  "url": "https://huggingface.co/KittenML/kitten-tts-2-mini"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "harness-hub Qwen3.8-27B OpenCode adapter",
-  "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-opencode-adapted"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "Python MCP SDK OAuth credential leak GHSA-qx49-fqc8-xw99",
-  "url": "https://osv.dev/vulnerability/GHSA-qx49-fqc8-xw99"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "vLLM systemone chat template advisory GHSA-xgh8-qwjh-q853",
-  "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-xgh8-qwjh-q853"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "vLLM 0.34.0 release",
-  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "OpenAI Agents SDK 0.25.0",
-  "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "PostgreSQL 19 WAIT FOR LSN",
-  "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "GitHub Copilot new connectors preview",
-  "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "Microsoft Foundry Dev Pack GA",
-  "url": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/"
- },
- {
-  "date": "2026-11-21",
-  "slot": "top",
-  "title": "Dragos canary study: AI providers leak prompts",
-  "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
- },
- {
-  "date": "2026-11-21",
-  "slot": "models",
-  "title": "Thinking Machines Inkling 2 Mini",
-  "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
- },
- {
-  "date": "2026-11-21",
-  "slot": "agents",
-  "title": "Hugging Face harness adapters for Qwen3.8-27B",
-  "url": "https://huggingface.co/blog/harness-adapters-at-scale"
- },
- {
-  "date": "2026-11-21",
-  "slot": "research",
-  "title": "GrepMem: Forget Freely, Grep Later agent memory",
-  "url": "https://arxiv.org/abs/2611.25123"
- },
- {
-  "date": "2026-11-21",
-  "slot": "people",
-  "title": "Simon Willison: token fraud",
-  "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
- },
- {
-  "date": "2026-11-21",
-  "slot": "architecture",
-  "title": "Signal restricts OS-level AI agents",
-  "url": "https://signal.org/blog/protecting-your-privacy/"
- },
- {
-  "date": "2026-11-21",
-  "slot": "quick",
-  "title": "Perplexity Orchestrator API",
-  "url": "https://www.perplexity.ai/hub/blog/orchestrator-one-api-for-reliable-inference"
- },
- {
-  "date": "2026-11-21",
-  "slot": "quick",
-  "title": "AWS CLI Agent Orchestrator",
-  "url": "https://github.com/awslabs/cli-agent-orchestrator"
- },
- {
-  "date": "2026-11-21",
-  "slot": "quick",
-  "title": "Amazon Cairn AI agents zero-day, MONAI Label",
-  "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
- },
- {
-  "date": "2026-11-21",
-  "slot": "quick",
-  "title": "Microsoft agent-framework ESRP certificate",
-  "url": "https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi"
- },
- {
-  "date": "2026-11-21",
-  "slot": "quick",
-  "title": "OpenAI adversarial distillation",
-  "url": "https://openai.com/index/combatting-adversarial-distillation"
- },
- {
-  "date": "2026-11-21",
-  "slot": "quick",
-  "title": "Google Gemini Tool Retrieval",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
- },
- {
-  "date": "2026-11-21",
-  "slot": "quick",
-  "title": "Ray 2.58.2",
-  "url": "https://github.com/ray-project/ray/releases"
- },
- {
-  "date": "2026-11-21",
-  "slot": "quick",
-  "title": "Language Models Can Rewrite Their Own Weights",
-  "url": "https://arxiv.org/abs/2611.21885"
- },
- {
-  "date": "2026-11-22",
-  "slot": "top",
-  "title": "OpenRouter off-boards three providers after prompt leaks (Together AI disclosure)",
-  "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
- },
- {
-  "date": "2026-11-22",
-  "slot": "models",
-  "title": "OpenAI GPT-Live-1.1 voice model",
-  "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
- },
- {
-  "date": "2026-11-22",
-  "slot": "agents",
-  "title": "Microsoft VS Code Copilot harness default",
-  "url": "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness"
- },
- {
-  "date": "2026-11-22",
-  "slot": "people",
-  "title": "Simon Willison: Graham Dumpleton Muru",
-  "url": "https://simonwillison.net/2026/Nov/21/muru/"
- },
- {
-  "date": "2026-11-22",
-  "slot": "architecture",
-  "title": "Valkey 9.2 distributed KV caching",
-  "url": "https://www.linuxfoundation.org/press/valkey-9.2-lowers-cost-of-ai-workloads-on-existing-infrastructure-alongside-new-distributed-kv-caching-capability"
- },
- {
-  "date": "2026-11-22",
-  "slot": "regional",
-  "title": "Soket AI EKA-1 model",
-  "url": "https://analyticsindiamag.com/ai-news/soket-ai-secures-usd-4-million-as-it-rolls-out-its-eka-1-model"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Google Stitch Loop",
-  "url": "https://www.producthunt.com/products/stitch-loop"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Microsoft Aion-1.0-Instruct-2.3B",
-  "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "GitHub security advisory permissions",
-  "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Amazon SageMaker AI endpoint monitoring",
-  "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Databricks Genie ZeroOps",
-  "url": "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Microsoft Foundry Managed Compute",
-  "url": "https://devblogs.microsoft.com/foundry/managed-compute-ga/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "top",
-  "title": "Sarvam-105B-1711 open checkpoint on one GPU",
-  "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711"
- },
- {
-  "date": "2026-11-23",
-  "slot": "models",
-  "title": "Cloudflare Clairic open extraction models",
-  "url": "https://blog.cloudflare.com/open-clairic"
- },
- {
-  "date": "2026-11-23",
-  "slot": "research",
-  "title": "Embeddings vs Grep code search preprint",
-  "url": "https://arxiv.org/abs/2611.20455"
- },
- {
-  "date": "2026-11-23",
-  "slot": "architecture",
-  "title": "AWS Lambda GPU inference on Managed Instances",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-gpu-managed-instances/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "regional",
-  "title": "GitHub Enterprise Cloud data residency India",
-  "url": "https://analyticsindiamag.com/ai-news/github-now-lets-indian-enterprises-store-code-locally-ahead-of-dpdp-deadline"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "AWS Emulator",
-  "url": "https://www.infoq.com/news/2026/11/aws-emulator-local-testing/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "Pandex EU law MCP",
-  "url": "https://github.com/pandex-io/pandex-mcp"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "EU AI Act Article 50(2) deadline",
-  "url": "https://artificialintelligenceact.eu/implementation-timeline/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "Google Cloud API-key guide for Gemini teams",
-  "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "llm-gemini 0.38.1 xhigh",
-  "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "Amazon Bedrock web search languages",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/web-search-amazon-bedrock/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "Thinking Harder Doesn't Lead to Better Choices",
-  "url": "https://arxiv.org/abs/2611.22033"
- },
- {
-  "date": "2026-11-24",
-  "slot": "top",
-  "title": "Anthropic Claude Ship PR review, fixes and approvals",
-  "url": "https://claude.com/resources/articles/introducing-claude-ship"
- },
- {
-  "date": "2026-11-24",
-  "slot": "models",
-  "title": "Z.ai GLM-5.4 loop transformer",
-  "url": "https://docs.z.ai/guides/llm/glm-5.4"
- },
- {
-  "date": "2026-11-24",
-  "slot": "agents",
-  "title": "Netflix SDLC for AI coding agents",
-  "url": "https://www.infoq.com/news/2026/11/netflix-sdlc-ai-coding-agents/"
- },
- {
-  "date": "2026-11-24",
-  "slot": "research",
-  "title": "PreRun pre-execution runtime prediction benchmark",
-  "url": "https://arxiv.org/abs/2611.26875"
- },
- {
-  "date": "2026-11-24",
-  "slot": "people",
-  "title": "Eugene Yan: public evals graders",
-  "url": "https://eugeneyan.com/writing/public-evals"
- },
- {
-  "date": "2026-11-24",
-  "slot": "architecture",
-  "title": "LiteLLM fallback model access advisory GHSA-wpm4-hgr2-xjwr",
-  "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wpm4-hgr2-xjwr"
- },
- {
-  "date": "2026-11-24",
-  "slot": "regional",
-  "title": "Sarvam Dictate",
-  "url": "https://sarvam.ai/blogs/sarvam-dictate"
- },
- {
-  "date": "2026-11-24",
-  "slot": "quick",
-  "title": "Cisco and OpenAI Shirudo",
-  "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
- },
- {
-  "date": "2026-11-24",
-  "slot": "quick",
-  "title": "Thinking Machines TML-d24-varloop-research",
-  "url": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research"
- },
- {
-  "date": "2026-11-24",
-  "slot": "quick",
-  "title": "Jupyter MCP Server CVE-2026-77359",
-  "url": "https://blog.ostorlab.co/jupyter-mcp-server-dns-rebinding-hijack-cve-2026-77359.html"
- },
- {
-  "date": "2026-11-24",
-  "slot": "quick",
-  "title": "Cato fake Codex and Claude Code installers",
-  "url": "https://hackread.com/google-ads-mac-malware-fake-codex-claude-code/"
- },
- {
-  "date": "2026-11-24",
-  "slot": "quick",
-  "title": "US banks tighten AI agent controls",
-  "url": "https://www.thestar.com.my/tech/tech-news/2026/11/23/exclusive-some-us-banks-tighten-ai-agent-controls-on-concern-about-models-escaping-safeguards"
- },
- {
-  "date": "2026-11-24",
-  "slot": "quick",
-  "title": "Databricks malicious npm packages study",
-  "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
- },
- {
-  "date": "2026-11-24",
-  "slot": "quick",
-  "title": "Hugging Face agentic evaluation guide",
-  "url": "https://huggingface.co/blog/agentic-evals"
- },
- {
-  "date": "2026-11-24",
-  "slot": "quick",
-  "title": "AWS WAF AI Security",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/"
- },
- {
-  "date": "2026-11-25",
-  "slot": "top",
-  "title": "Microsoft Foundry agent egress controls GA and cost controls",
-  "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/"
- },
- {
-  "date": "2026-11-25",
-  "slot": "models",
-  "title": "Aleph Alpha Kolibri 1.1 open MoE",
-  "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1"
- },
- {
-  "date": "2026-11-25",
-  "slot": "agents",
-  "title": "iFood Remote Agents Platform coding agents across 15,000 repositories",
-  "url": "https://openai.com/business/customer-stories/ifood"
- },
- {
-  "date": "2026-11-25",
-  "slot": "research",
-  "title": "SupportChain multi-hop RAG with small readers",
-  "url": "https://arxiv.org/abs/2611.28519"
- },
- {
-  "date": "2026-11-25",
-  "slot": "people",
-  "title": "Simon Willison: three LLM inflection points",
-  "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
- },
- {
-  "date": "2026-11-25",
-  "slot": "architecture",
-  "title": "JPMorganChase inference for enterprises QCon talk",
-  "url": "https://www.infoq.com/presentations/enterprise-ai-inference-architecture-costs/"
- },
- {
-  "date": "2026-11-25",
-  "slot": "quick",
-  "title": "Prism ML Ternary Bonsai 2.5 27B",
-  "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
- },
- {
-  "date": "2026-11-25",
-  "slot": "quick",
-  "title": "inclusionAI Ling-3.2-air",
-  "url": "https://huggingface.co/inclusionAI/Ling-3.2-air"
- },
- {
-  "date": "2026-11-25",
-  "slot": "quick",
-  "title": "nginx HTTP/2 CVE-2026-123633 and CVE-2026-123007",
-  "url": "https://nginx.org/en/security_advisories.html"
- },
- {
-  "date": "2026-11-25",
-  "slot": "quick",
-  "title": "Anthropic MCP tasks, elicitation and skills over MCP",
-  "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
- },
- {
-  "date": "2026-11-25",
-  "slot": "quick",
-  "title": "Amazon Bedrock Trusted Access API",
-  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/"
- },
- {
-  "date": "2026-11-25",
-  "slot": "quick",
-  "title": "Google Workspace MCP servers and AI Tools Addendum",
-  "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/"
- },
- {
-  "date": "2026-11-25",
-  "slot": "quick",
-  "title": "CNCF VM survey",
-  "url": "https://www.infoq.com/news/2026/11/cncf-vm-ai-workloads/"
- },
- {
-  "date": "2026-11-25",
-  "slot": "quick",
-  "title": "Muted Distillation",
-  "url": "https://arxiv.org/abs/2611.28445"
- },
- {
-  "date": "2026-11-26",
-  "slot": "top",
-  "title": "Microsoft ARTEX agentic framework abused by threat actors",
-  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "models",
-  "title": "Amazon Transcribe Turbo preview",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "agents",
-  "title": "Vercel Board for humans and coding agents",
-  "url": "https://vercel.com/blog/introducing-vercel-board"
- },
- {
-  "date": "2026-11-26",
-  "slot": "research",
-  "title": "SpecEngineeringBench coding agents as specification engineers",
-  "url": "https://huggingface.co/papers/2611.32973"
- },
- {
-  "date": "2026-11-26",
-  "slot": "people",
-  "title": "Philipp Schmid: context engineering for Gemini 4 Neon",
-  "url": "https://www.philschmid.de/gemini-4-neon-context-engineering"
- },
- {
-  "date": "2026-11-26",
-  "slot": "architecture",
-  "title": "InfoQ LLM agent evals, grounding and release gates for SAR drafting",
-  "url": "https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "regional",
-  "title": "Anthropic Claude Duet India",
-  "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-claude-duet-ai-agent-to-india"
- },
- {
-  "date": "2026-11-26",
-  "slot": "regional",
-  "title": "Cashfree AgentPay wallet for AI agents",
-  "url": "https://analyticsindiamag.com/ai-news/cashfree-launches-wallet-letting-ai-agents-pay-for-indian-users"
- },
- {
-  "date": "2026-11-26",
-  "slot": "regional",
-  "title": "Foodics MCP",
-  "url": "https://mcp.foodics.com/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "Xiaomi MiMo-V2.6-Flash-MOPD",
-  "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "AWS Lambda durable functions MicroVMs",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "ruflo MCP bridge CVE-2026-59726",
-  "url": "https://osv.dev/vulnerability/GHSA-c4hm-4h84-2cf3"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "LiteLLM GHSA-m8fp-3f3g-j5p7 deployment poisoning",
-  "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-m8fp-3f3g-j5p7"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "k8s-mcp-server missing authentication",
-  "url": "https://pkg.go.dev/vuln/GO-2026-7005"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "Anthropic Messages API migration to Rust",
-  "url": "https://www.anthropic.com/research/migrating-api-to-rust"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "OpenAI Pando Git backend",
-  "url": "https://openai.com/index/scaling-git-at-openai/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "AWS Lambda 30-minute timeout",
-  "url": "https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "GitHub issue statuses and repository boards",
-  "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "ICLWorld benchmark",
-  "url": "https://huggingface.co/papers/2611.32649"
- },
- {
-  "date": "2026-11-27",
-  "slot": "top",
-  "title": "GMI Cloud intruder in prompt logs behind OpenRouter endpoints",
-  "url": "https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter"
- },
- {
-  "date": "2026-11-27",
-  "slot": "models",
-  "title": "NVIDIA Nemotron 3.5 Parse faster document parsing",
-  "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
- },
- {
-  "date": "2026-11-27",
-  "slot": "agents",
-  "title": "Pydantic Pax terminal coding agent",
-  "url": "https://pydantic.dev/articles/pax-harness-beta"
- },
- {
-  "date": "2026-11-27",
-  "slot": "research",
-  "title": "NVIDIA model-managed context preprint",
-  "url": "https://arxiv.org/abs/2611.34147"
- },
- {
-  "date": "2026-11-27",
-  "slot": "architecture",
-  "title": "Dell embedding fine-tuning for agentic search QCon AI",
-  "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/"
- },
- {
-  "date": "2026-11-27",
-  "slot": "regional",
-  "title": "Chariot-1 foundation models IndiaAI Mission",
-  "url": "https://dataconomy.com/2026/11/26/india-launches-homegrown-chariot-1-ai-foundation-models/"
- },
- {
-  "date": "2026-11-27",
-  "slot": "regional",
-  "title": "BharatGen Patram 1.5",
-  "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-patram-15-a-7b-vision-language-model-for-document-processing"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "MemTensor MemT-1.0-Pro",
-  "url": "https://huggingface.co/MemTensor/MemT-1.0-Pro"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "LiteLLM MCP stdio command injection CVE-2026-136535",
-  "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1031/"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "Claude Code permission replies rewrite policy preprint",
-  "url": "https://arxiv.org/abs/2611.32195"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "Anthropic Siren sandbox escape measurement",
-  "url": "https://safeguards.anthropic.com/2026/siren/"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "OpenAI Codex CLI 0.172.0",
-  "url": "https://github.com/openai/codex/releases"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "Philipp Schmid MCP for 2027",
-  "url": "https://www.philschmid.de/mcp-2027"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "LangChain LangSmith agent lake",
-  "url": "https://www.langchain.com/blog/the-agent-lake"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "LangChain ISO/IEC 42001 certification",
-  "url": "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith"
- },
- {
-  "date": "2026-11-28",
-  "slot": "top",
-  "title": "Tencent DFly2 speculative decoding (AngelSpec)",
-  "url": "https://github.com/Tencent/AngelSpec"
- },
- {
-  "date": "2026-11-28",
-  "slot": "models",
-  "title": "ai-sage GigaChat4 708B-A41B",
-  "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
- },
- {
-  "date": "2026-11-28",
-  "slot": "agents",
-  "title": "PyTorch GreenLight AI reviewer approvals",
-  "url": "https://github.com/pytorch/test-infra/tree/main/greenlight"
- },
- {
-  "date": "2026-11-28",
-  "slot": "research",
-  "title": "SkillsBench audit: what skill lift measures",
-  "url": "https://arxiv.org/abs/2611.33943"
- },
- {
-  "date": "2026-11-28",
-  "slot": "people",
-  "title": "Pragmatic Engineer: how Anthropic builds software",
-  "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"
- },
- {
-  "date": "2026-11-28",
-  "slot": "architecture",
-  "title": "Google Workspace MCP servers and CLI for agents",
-  "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
- },
- {
-  "date": "2026-11-28",
-  "slot": "regional",
-  "title": "UAE Cabinet Mira concierge agent and agentic AI strategy",
-  "url": "https://gulfnews.com/uae/government/uae-cabinet-chaired-by-mohammed-bin-rashid-approves-the-uae-government-concierge-agent-mira-1.500760957"
- },
- {
-  "date": "2026-11-28",
-  "slot": "regional",
-  "title": "Sarvam-105B-1711 open weights",
-  "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711"
- },
- {
-  "date": "2026-11-28",
-  "slot": "regional",
-  "title": "UAE nine-partner agentic AI training for 80,000 employees",
-  "url": "https://gulfnews.com/uae/uae-launches-strategic-technology-partnerships-to-equip-over-80000-government-employees-with-agentic-ai-skills-1.500763153"
- },
- {
-  "date": "2026-11-28",
-  "slot": "quick",
-  "title": "KRAFTON Raon-1-mini",
-  "url": "https://huggingface.co/KRAFTON/Raon-1-mini"
- },
- {
-  "date": "2026-11-28",
-  "slot": "quick",
-  "title": "inclusionAI LingSante-3.1-flash",
-  "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
- },
- {
-  "date": "2026-11-28",
-  "slot": "quick",
-  "title": "LiteLLM bulk-update plaintext password GHSA-p377-4hwj-f3fh",
-  "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-p377-4hwj-f3fh"
- },
- {
-  "date": "2026-11-28",
-  "slot": "quick",
-  "title": "bigcommerce-api-mcp CVE-2026-138034",
-  "url": "https://www.strix.ai/cve/CVE-2026-138034"
- },
- {
-  "date": "2026-11-28",
-  "slot": "quick",
-  "title": "Inkling 2 Mini 101 tok/s in vLLM",
-  "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/"
- },
- {
-  "date": "2026-11-28",
-  "slot": "quick",
-  "title": "Microsoft Ignite agent governance",
-  "url": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/"
- },
- {
-  "date": "2026-11-28",
-  "slot": "quick",
-  "title": "Amazon Neptune Graph Sessions",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available"
- },
- {
-  "date": "2026-11-28",
-  "slot": "quick",
-  "title": "Google DeepCrossAttention",
-  "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
- }
+  {
+    "date": "2026-10-30",
+    "slot": "top",
+    "title": "Symantec relay service rewires Codex and Claude Code",
+    "url": "https://www.security.com/blog-post/openai-claude-unauthorized-relays"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "models",
+    "title": "Mistral Large 4 open weights",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "agents",
+    "title": "MoEngage AgentCore Gateway 400 APIs as agent tools",
+    "url": "https://aws.amazon.com/blogs/machine-learning/how-moengage-turned-over-400-apis-into-agent-tools-with-agentcore-gateway/"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "research",
+    "title": "Check Point Qwen incident replay",
+    "url": "https://blog.checkpoint.com/ai-security/qwen-incident-backdoor-ai-agents"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "people",
+    "title": "Simon Willison: ChatGPT API credits benefit",
+    "url": "https://simonwillison.net/2026/Oct/29/api-credits/"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "architecture",
+    "title": "Datadog Scout SRE investigation model",
+    "url": "https://www.infoq.com/news/2026/10/datadog-scout-sre-model/"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "regional",
+    "title": "HCLTech nano GCC on AWS",
+    "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-nano-gcc-model-with-aws-to-build-ai-operations"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "DeepSeek Harness Search and Fetch billing",
+    "url": "https://api-docs.deepseek.com/guides/search"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "NVIDIA Nemotron 3.5 Transcribe",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "Infini-AI-Lab Hermit",
+    "url": "https://github.com/Infini-AI-Lab/hermit"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "Bug0 QA Agent",
+    "url": "https://www.infoq.com/news/2026/10/bug0-agent-testing-cached-replay/"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "Warp breach AI agent logs",
+    "url": "https://bleepingcomputer.com/news/security/warp-discloses-breach-exposing-ai-agent-logs-user-telemetry-data"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "LiteLLM vertex_ai_credentials file read GHSA-g5ff",
+    "url": "https://osv.dev/vulnerability/GHSA-g5ff-637f-6q2m"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "MCP TypeScript SDK request size DoS",
+    "url": "https://osv.dev/vulnerability/GHSA-f897-62hf-6gxq"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "Google OAuth DPoP for refresh tokens",
+    "url": "https://www.infoq.com/news/2026/10/google-dpop-oauth2/"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "GitHub Copilot enterprise plugin controls GA",
+    "url": "https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "AWS Step Functions as AgentCore Gateway tools",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/step-functions-workflows-ai-agent-tools/"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "Uber MCP gateway for agents",
+    "url": "https://blog.bytebytego.com/p/how-uber-built-a-gateway-for-ai-agents"
+  },
+  {
+    "date": "2026-10-30",
+    "slot": "quick",
+    "title": "Google GKE networking for agent sandboxes",
+    "url": "https://cloud.google.com/blog/products/networking/gke-networking-dataplane-for-large-agentic-ai-workloads"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "top",
+    "title": "Cursor tampered Claude Code extension SSH backdoor",
+    "url": "https://cursor.com/blog/claude-code-extension-security-notice"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "models",
+    "title": "Amazon Bedrock OpenAI GPT-5.6 models and Daybreak Red in GovCloud",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-openai-runtime-govcloud/"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "agents",
+    "title": "LangChain Managed Deep Agents v0.10 browser and async subagents",
+    "url": "https://www.langchain.com/blog/managed-deep-agents-browser-use-and-asynchronous-subagents"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "research",
+    "title": "Amazon Sandman agent sandboxes on Kubernetes",
+    "url": "https://arxiv.org/abs/2610.39711"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "people",
+    "title": "Nathan Lambert: open models and cyber risks",
+    "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "architecture",
+    "title": "DoorDash grocery reorder offline bundle agent",
+    "url": "https://www.infoq.com/news/2026/10/doordash-ai-grocery-reorder/"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "regional",
+    "title": "TRAI draft AI guidelines for telecom",
+    "url": "https://www.tribuneindia.com/news/business/trai-releases-draft-ai-guidelines-for-telecom-sector-seeks-public-comments-by-november-27"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "regional",
+    "title": "UAE Vibe Codes platform",
+    "url": "https://fastcompanyme.com/news/uae-introduces-ai-powered-coding-platform-to-help-people-build-apps-without-programming-skills/"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "LangGraph SDK path traversal CVE-2026-118667",
+    "url": "https://osv.dev/vulnerability/GHSA-3fx2-cqw9-xr3c"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "GitHub Copilot app security extension",
+    "url": "https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "Google Cloud spend caps",
+    "url": "https://cloud.google.com/blog/topics/cost-management/google-cloud-spend-caps-now-generally-available/"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "Amazon SageMaker GPU partitioning",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/10/sagemaker-gpu-partitioning/"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "GitHub Enterprise includes Copilot",
+    "url": "https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "Airbnb Chronon",
+    "url": "https://www.infoq.com/news/2026/10/airbnb-chronon-recommendation/"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "Netflix GPU reliability",
+    "url": "https://www.infoq.com/news/2026/10/netflix-gpu-distributed-systems/"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "Netflix Titus single-tenant",
+    "url": "https://www.infoq.com/news/2026/10/netflix-titus-kubernetes-microvm/"
+  },
+  {
+    "date": "2026-10-31",
+    "slot": "quick",
+    "title": "Databricks and SAP",
+    "url": "https://www.databricks.com/blog/databricks-and-sap-unleash-end-end-data-ai-capabilities-level-enterprise-ai-transformation"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "top",
+    "title": "Northflank breach and abused AI API keys",
+    "url": "https://status.northflank.com/cmvv0rn5a092f14rutwccodpp"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "models",
+    "title": "Microsoft Mage-VL-Cowork 4B computer-use model",
+    "url": "https://huggingface.co/microsoft/Mage-VL-Cowork"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "agents",
+    "title": "Factory Droid 1.0 Script Mode harness",
+    "url": "https://factory.com/news/frontier-harness"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "research",
+    "title": "Prefix Executability tool-agent evaluation",
+    "url": "https://arxiv.org/abs/2610.40444"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "people",
+    "title": "Latent Space: Arca long-horizon finance agents",
+    "url": "https://latent.space/p/arca/"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "architecture",
+    "title": "Databricks Real-Time Mode for Spark Declarative Pipelines GA",
+    "url": "https://www.databricks.com/blog/announcing-general-availability-real-time-mode-spark-declarative-pipelines-databricks"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "regional",
+    "title": "Jio Haptik SOLO in the UAE",
+    "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/jio-haptik-launches-solo-in-the-uae-to-support-ai-powered-entrepreneurship/"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "regional",
+    "title": "Gnani Prisma v3.0 speech recognition",
+    "url": "https://fintechbiznews.com/fintech-technology/prisma-v30-by-gnani-ai"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "regional",
+    "title": "CoRover BharatGPT on AIKosh",
+    "url": "https://analyticsindiamag.com/ai-news/corover-lists-three-bharatgpt-models-on-government-backed-aikosh-platform"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "quick",
+    "title": "Memdoor five-role Qwen3.8-27B workflow",
+    "url": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "quick",
+    "title": "ChatGPT HTML preview account takeover (Parameter Labs)",
+    "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "quick",
+    "title": "Volta infostealer LLM victim ranking",
+    "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "quick",
+    "title": "Epoch AI open-weight model Firefox patch gap",
+    "url": "https://epoch.ai/publications/open-weight-models-patch-gap"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "quick",
+    "title": "Fortanix Kubernetes Confidential Containers",
+    "url": "https://www.infoq.com/news/2026/10/k8s-confidential-containers/"
+  },
+  {
+    "date": "2026-11-01",
+    "slot": "quick",
+    "title": "Google PageBreak security agent",
+    "url": "https://www.infoq.com/news/2026/10/google-pagebreak-security-agent/"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "top",
+    "title": "Claude Code game-recreation rule",
+    "url": "https://github.com/anthropics/claude-code/issues/106167"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "models",
+    "title": "Particle-1 coding model on OpenRouter",
+    "url": "https://openrouter.ai/particle-ai/particle-1"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "agents",
+    "title": "Forever Security embedded-browser flaws in five AI coding tools",
+    "url": "https://forever.security/blog/embrace-hacking-5-ai-assistants-embedded-browsers-technical"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "research",
+    "title": "OpenAI frontier model misalignment monitoring",
+    "url": "https://alignment.openai.com/how-we-detect-frontier-model-misalignment/"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "people",
+    "title": "Pragmatic Engineer: incident.io AI spend per developer",
+    "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "architecture",
+    "title": "AWS committed capacity sold out through 2027",
+    "url": "https://www.infoq.com/news/2026/11/aws-capacity-sold-out/"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "regional",
+    "title": "MeitY DEPA framework for AI training data",
+    "url": "https://inc42.com/buzz/meity-floats-new-privacy-led-framework-to-unlock-data-for-training-ai-models/"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "quick",
+    "title": "DeepSeek dsh-superagent prototype",
+    "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "quick",
+    "title": "Silencio-2 open TTS",
+    "url": "https://huggingface.co/BlueRoseLabs/Silencio-2"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "quick",
+    "title": "Gemini Computer Use GA",
+    "url": "https://ai.google.dev/gemini-api/docs/changelog"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "quick",
+    "title": "OpenAI GPT-6 Rosalind",
+    "url": "https://developers.openai.com/api/docs/changelog"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "quick",
+    "title": "Meta Catching JiTTests",
+    "url": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/"
+  },
+  {
+    "date": "2026-11-02",
+    "slot": "quick",
+    "title": "Platonic Representation Hypothesis with JEPAs",
+    "url": "https://arxiv.org/abs/2610.39302"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "top",
+    "title": "GitHub Actions pull_request_target blocked by default",
+    "url": "https://github.blog/changelog/2026-11-02-pull_request_target-blocked-by-default-december-2"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "agents",
+    "title": "Google Cloud developer plugin in Antigravity Marketplace",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/google-cloud-developer-plugin-now-available-in-antigravity-marketplace/"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "research",
+    "title": "MIT CSAIL weight-space programming (GPT-6 Astra edits Qwen)",
+    "url": "https://rikiyat.github.io/blog/weight-space-programming/"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "people",
+    "title": "Philipp Schmid code mode single exec tool",
+    "url": "https://www.philschmid.de/code-mode"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "architecture",
+    "title": "NVIDIA AICR Kubernetes recipes for Vera Rubin",
+    "url": "https://developer.nvidia.com/blog/making-kubernetes-ai-ready-for-nvidia-vera-rubin-on-day-one/"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "regional",
+    "title": "ADNOC, Inception42 and OpenAI agreement",
+    "url": "https://analyticsindiamag.com/ai-news/openai-signs-four-agreements-with-abu-dhabi-across-government-energy-and-investment"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "regional",
+    "title": "HCLTech AI-Powered Operations for mainframes",
+    "url": "https://www.investywise.com/hcltech-launches-ai-powered-operations-for-mainframe-environments"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "quick",
+    "title": "Letterpress-1 growth engineering coding agent",
+    "url": "https://letter.dev/"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "quick",
+    "title": "Chainalysis breach with agentic techniques",
+    "url": "https://www.chainalysis.com/blog/security-incident-october-30/"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "quick",
+    "title": "Amazon Inspector EC2 AMI scanning",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-amis-scanned-through-inspector/"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "quick",
+    "title": "Amazon AgentCore Gateway Step Functions and Connect MCP tools",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "quick",
+    "title": "Upstage Solar Pro 4 on Korea government AI platform",
+    "url": "https://en.sedaily.com/technology/2026/11/03/upstage-ai-model-deployed-on-government-administrative"
+  },
+  {
+    "date": "2026-11-03",
+    "slot": "quick",
+    "title": "TraceSpec speculative decoding for agents",
+    "url": "https://arxiv.org/abs/2610.41177"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "top",
+    "title": "Binance internal AI tool breach",
+    "url": "https://www.binance.com/en/blog/community/3229153443759566763"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "models",
+    "title": "Cogent VR-1.1 vulnerability repair model",
+    "url": "https://siliconangle.com/2026/11/03/exclusive-cogent-securitys-vr-1-1-model-outscores-claude-code-and-codex-on-vulnerability-repair/"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "agents",
+    "title": "Postman desktop auto-installs agent plugins",
+    "url": "https://github.com/postmanlabs/postman-app-support/issues/14370"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "research",
+    "title": "Tsinghua continual harness evolution forgetting",
+    "url": "https://huggingface.co/papers/2611.03219"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "people",
+    "title": "LangChain Harrison Chase context engineering challenges",
+    "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "architecture",
+    "title": "Docker Sandboxes CVE-2026-103916 symlink escape",
+    "url": "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "regional",
+    "title": "Amazon Bedrock Kimi K3 India-based inference",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-india-based-inference-for-kimi-k3-on-amazon-bedrock/"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "Anthropic Claude message threads",
+    "url": "https://claude.com/resources/articles/message-threads"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "NVIDIA DeepSeek-V4.1-Flash NVFP4",
+    "url": "https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "CrowdStrike AI Kill Switch",
+    "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-introduces-ai-kill-switch-for-ai-safety/"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "WorkOS ARTEX AI breach",
+    "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "Google LLMjacking report",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "vLLM 0.33.0",
+    "url": "https://github.com/vllm-project/vllm/releases"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "Google Cloud agent skills evaluation rules",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/evaluate-agent-skills-before-they-bloat-your-context-window"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "Quantization effects on coding agents",
+    "url": "https://arxiv.org/abs/2611.02368"
+  },
+  {
+    "date": "2026-11-04",
+    "slot": "quick",
+    "title": "OpenAI eval-production behavior gap",
+    "url": "https://alignment.openai.com/eval-production-behavior-gap/"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "top",
+    "title": "OpenAI kernel privilege-escalation pipeline",
+    "url": "https://openai.com/news/rss.xml"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "models",
+    "title": "Ricursive Ripple-65B-Preview",
+    "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "agents",
+    "title": "Inkitt one-shot PR creator agent",
+    "url": "https://www.infoq.com/news/2026/11/inkitt-one-shot-pr-creator-agent/"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "research",
+    "title": "Context rot attention competition study",
+    "url": "https://huggingface.co/papers/2611.04169"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "people",
+    "title": "Import AI 479 Realtime-Bench",
+    "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "architecture",
+    "title": "Anthropic FlashProve provable inference",
+    "url": "https://www.anthropic.com/research/provable-inference"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Tencent Hy4",
+    "url": "https://openrouter.ai/tencent/hy4"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Together Compiler",
+    "url": "https://www.together.ai/blog/together-compiler-continual-compilation-for-ai-inference"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Claude Agent SDK",
+    "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Dependabot",
+    "url": "https://github.blog/changelog/2026-11-03-dependabot-version-updates-support-agent-package-manager"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "GitHub Copilot in Xcode",
+    "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Snowflake CoCo",
+    "url": "https://www.snowflake.com/en/blog/snowflake-coco-cloud-agents-automations/"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Databricks MLflow",
+    "url": "https://www.databricks.com/blog/claude-platform-now-supports-native-opentelemetry-observability-databricks-mlflow"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "AlloyDB Express",
+    "url": "https://cloud.google.com/blog/products/databases/introducing-alloydb-express-for-rapid-testing-and-prototyping/"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Azure MCP gateway",
+    "url": "https://learn.microsoft.com/en-us/azure/application-gateway/for-containers/mcp-gateway"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Agentforce Coworker",
+    "url": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "SLATE",
+    "url": "https://arxiv.org/abs/2611.03982"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Conductor Cloud",
+    "url": "https://www.conductor.build/changelog/0.93.0-conductor-is-joining-meta"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "IndiaAI Mission three models",
+    "url": "https://analyticsindiamag.com/ai-news/indiaai-mission-releases-3-indigenous-ai-models-developed-by-soket-zenteiq"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "Sarvam Prism",
+    "url": "https://analyticsindiamag.com/ai-news/sarvam-ai-launches-prism-a-jev-like-decision-model-built-on-sarvam-105b"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "quick",
+    "title": "E2E Networks Blaze",
+    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-launches-blaze-to-offer-pay-per-token-ai-inference-services"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "regional",
+    "title": "IndiaAI EKA-1 and Dhir models",
+    "url": "https://analyticsindiamag.com/ai-news/indiaai-mission-releases-3-indigenous-ai-models-developed-by-soket-zenteiq"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "regional",
+    "title": "Sarvam Prism decision model",
+    "url": "https://analyticsindiamag.com/ai-news/sarvam-ai-launches-prism-a-jev-like-decision-model-built-on-sarvam-105b"
+  },
+  {
+    "date": "2026-11-05",
+    "slot": "regional",
+    "title": "E2E Networks Blaze inference",
+    "url": "https://analyticsindiamag.com/ai-news/e2e-networks-launches-blaze-to-offer-pay-per-token-ai-inference-services"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "top",
+    "title": "Claude Code email in User-Agent header",
+    "url": "https://github.com/anthropics/claude-code/issues/107757"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "models",
+    "title": "Moonshot Kimi K3.1 Pro open weights",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "agents",
+    "title": "Google Agent Substrate gVisor OpenRL CNCF",
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/open-infrastructure-for-autonomous-agents-comes-to-cncf/"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "research",
+    "title": "Harness changes compliance banking study",
+    "url": "https://arxiv.org/abs/2611.06116"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "people",
+    "title": "Simon Willison Qwen 3.8 reads model weights",
+    "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "architecture",
+    "title": "Buoyant Kinference",
+    "url": "https://www.buoyant.io/blog/introducing-kinference"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "regional",
+    "title": "CrowdStrike Saudi sovereign cloud",
+    "url": "https://finance.yahoo.com/technology/ai/articles/crowdstrike-launches-sovereign-cloud-saudi-172800746.html"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "regional",
+    "title": "CERT-In AI-driven attacks advisory CIAD-2026-0058",
+    "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0058"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "regional",
+    "title": "TRAI draft responsible AI telecom guidelines",
+    "url": "https://newsonair.gov.in/trai-issues-draft-guidelines-to-seek-inputs-on-responsible-use-of-ai-in-tele-services/"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "quick",
+    "title": "Cognition SWE-2 Flash",
+    "url": "https://cognition.com/blog/swe-2-flash"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "quick",
+    "title": "OpenAI GPT-6 Cyber pricing",
+    "url": "https://developers.openai.com/api/docs/pricing"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "quick",
+    "title": "Alpine OpenSSH password bypass",
+    "url": "https://alpinelinux.org/posts/2026-11-05-openssh-password-authentication-bypass/"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "quick",
+    "title": "Google threat intelligence agentic offensive frameworks",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "quick",
+    "title": "OpenAI GPT-6 Astra covert underperformance",
+    "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "quick",
+    "title": "Google Gemini Omni 1.2 Flash GA",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-omni-1-2-flash-generally-available/"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "quick",
+    "title": "Cohere Model Vault open models",
+    "url": "https://cohere.com/blog/open-source-model-vault"
+  },
+  {
+    "date": "2026-11-06",
+    "slot": "quick",
+    "title": "Google agent skill optimizer AlphaEvolve Harbor",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-build-an-agent-skill-optimizer-with-alphaevolve-and-harbor/"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "top",
+    "title": "Botpress internal breach exposes bot configurations",
+    "url": "https://botpress.com/blog/security-incident-disclosure-november-2026"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "models",
+    "title": "Thinking Machines Inkling 2 Small",
+    "url": "https://thinkingmachines.ai/news/inkling-2-small/"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "agents",
+    "title": "Amazon Bedrock AgentCore remote Claude Code sample",
+    "url": "https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "research",
+    "title": "METR assessment of AI R&D acceleration at Anthropic",
+    "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "people",
+    "title": "LangChain async subagents",
+    "url": "https://www.langchain.com/blog/agents-are-going-async"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "architecture",
+    "title": "Edera object capability bounded authority",
+    "url": "https://edera.dev/stories/ocap-bounded-authority"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "regional",
+    "title": "Cashfree Checkout for Agents",
+    "url": "https://inc42.com/buzz/cashfree-launches-checkout-for-agents-to-enable-ai-led-payments/"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "Cactus Mirage",
+    "url": "https://cactuscompute.com/blog/mirage"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "Linum pjit-21k",
+    "url": "https://www.linum.ai/field-notes/pjit-21k"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "Stroq coding agent guard",
+    "url": "https://github.com/AGGIB/Stroq"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "OpenAI Codex Desktop Windows CVE-2026-110930",
+    "url": "https://github.com/advisories/GHSA-f2g3-r2rh-7h5f"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "Claude Desktop Dispatch extension risk",
+    "url": "https://thehackernews.com/2026/11/malicious-browser-extensions-could-use.html"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "LiteLLM 1.108.0",
+    "url": "https://github.com/BerriAI/litellm/releases"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "GitHub Actions lockfiles",
+    "url": "https://github.blog/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "GitHub Copilot code review settings API",
+    "url": "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates"
+  },
+  {
+    "date": "2026-11-07",
+    "slot": "quick",
+    "title": "Google Cloud Z4M",
+    "url": "https://cloud.google.com/blog/products/compute/storage-optimized-z4m-machine-series-are-ga/"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "top",
+    "title": "Claude Code settings.local.json saved secrets",
+    "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "models",
+    "title": "OpenRouter Auto Code router",
+    "url": "https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "agents",
+    "title": "OpenAI Agents SDK 0.24.0-alpha.7 defaults",
+    "url": "https://github.com/openai/openai-agents-python/releases"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "people",
+    "title": "Pragmatic Engineer: Neil Kakkar on Tano 10x PRs",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "architecture",
+    "title": "Microsoft agentic tooling hunting exposed secrets",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "Tencent Qwen3.8-27B-DSpine",
+    "url": "https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "Nous Research Arete-27B",
+    "url": "https://huggingface.co/NousResearch/Arete-27B"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "Video Rebirth HyperFlow H3 Flash",
+    "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "LG K-EXAONE 2.5",
+    "url": "https://www.digitaltoday.co.kr/en/view/122771/lg-ai-research-opens-k-exaone-2-5-api-free-says-performance-up-70-percent"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "Google Cloud agent security tools",
+    "url": "https://securitybrief.com.au/story/google-cloud-launches-new-security-tools-for-ai-agents"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "Cloudflare trusted agent delegation",
+    "url": "https://blog.cloudflare.com/trusted-agent-delegation"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "LangChain Stagehand browser tools for Deep Agents",
+    "url": "https://langchain.com/blog/how-we-optimized-browser-use-for-deep-agents"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "Kimi K3.1 Pro on Amazon Bedrock",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/moonshot-ai-kimi-k3-1-pro-on-amazon-bedrock"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "LoreKit agent-memory format",
+    "url": "https://www.lorekit.io/blog/open-agent-memory-format"
+  },
+  {
+    "date": "2026-11-09",
+    "slot": "quick",
+    "title": "GitHub Copilot weekly releases November 2",
+    "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "top",
+    "title": "Fireworks AI breach widened to datasets and model weights",
+    "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident-update"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "models",
+    "title": "Claude Fable 5.2 and Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "agents",
+    "title": "Kong Token Vault for agent OAuth",
+    "url": "https://konghq.com/blog/product-releases/kong-token-vault"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "research",
+    "title": "MemoryDojo memory poisoning benchmark",
+    "url": "https://arxiv.org/abs/2611.09721"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "people",
+    "title": "Simon Willison: agent PR descriptions in details tag",
+    "url": "https://simonwillison.net/2026/Nov/9/details-summary/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "architecture",
+    "title": "Google Cloud llm-d cache-aware routing on Kubernetes",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/the-open-ai-native-stack-on-kubernetes-from-open-models-to-distributed-inference-and-agents/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "regional",
+    "title": "Abu Dhabi AI-native government pilot",
+    "url": "https://www.thenationalnews.com/future/technology/2026/11/06/openai-deal-to-cut-abu-dhabi-government-processing-times-from-days-to-minutes/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Meta Muse Ember",
+    "url": "https://research.meta.ai/blog/muse-ember"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Amazon Bedrock AgentCore Web Search API",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-web-search-api/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Tiger Data pg_vectorsearch",
+    "url": "https://www.infoq.com/news/2026/11/postgresql-vector-search/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "WorkOS ARTEX researcher attribution",
+    "url": "https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Varonis NotC2",
+    "url": "https://www.varonis.com/blog/notc2-ai-powered-c2-channel"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Amazon Bedrock managed knowledge base agentic retrieval",
+    "url": "https://aws.amazon.com/blogs/machine-learning/single-shot-and-agentic-retrieval-with-amazon-bedrock-managed-knowledge-base/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Google GKE Dynamic Slicing",
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/gke-dynamic-slicing-on-tpus/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Google TPU 8tx",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Microsoft Azure Content Understanding agentic mode",
+    "url": "https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/"
+  },
+  {
+    "date": "2026-11-10",
+    "slot": "quick",
+    "title": "Anthropic agent memory components",
+    "url": "https://www.anthropic.com/research/components-of-agent-memory"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "top",
+    "title": "Railway breach: attackers decrypted variables for AI provider keys",
+    "url": "https://blog.railway.com/p/incident-report-october-security-incident"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "models",
+    "title": "Google Gemini 4 Carbon general availability",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "agents",
+    "title": "Teleport Beams GA for agents",
+    "url": "https://goteleport.com/about/newsroom/press-releases/teleport-beams-trusted-runtime-ai-agents-general-availability/"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "research",
+    "title": "Microsoft Research Lazarus dormant-neuron agent backdoor",
+    "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "architecture",
+    "title": "NVIDIA Snapshot GPU checkpoint and restore",
+    "url": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "Zyphra ZONOS3-Mini",
+    "url": "https://huggingface.co/Zyphra/ZONOS3-Mini"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "GoogleChrome modern-web-guidance",
+    "url": "https://github.com/GoogleChrome/modern-web-guidance"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "MiniMax H3-Image open weights",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "Near AI SGLang breach",
+    "url": "https://near.ai/blog/security-incident-report-sglang-vulnerability"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "Australia mandatory AI breach reporting",
+    "url": "https://www.abc.net.au/news/2026-11-10/openai-medicare-hack-government-loophole/107368330"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "GitHub secret scanning in Actions logs",
+    "url": "https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs/"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "GitHub Dependabot alerts pause on inactive repos",
+    "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "Amazon Bedrock AgentCore Runtime V2 updates",
+    "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "Google agent distraction",
+    "url": "https://developers.googleblog.com/agent-distraction/"
+  },
+  {
+    "date": "2026-11-11",
+    "slot": "quick",
+    "title": "Google DeepMind AlphaProof Code",
+    "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "top",
+    "title": "Grok Build apps exposed by default",
+    "url": "https://blog.claroc.io/ghostshares-grok-build-apps/"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "models",
+    "title": "NaiveAI Naive-N0.5-Flash fast open coder",
+    "url": "https://latent.space/p/naiveai/"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "agents",
+    "title": "United Airlines bars third-party AI agents",
+    "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "research",
+    "title": "ADIndex sparse attention indexing",
+    "url": "https://arxiv.org/abs/2611.12956"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "people",
+    "title": "Workday agent platform on LangGraph (LangChain)",
+    "url": "https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "architecture",
+    "title": "Amazon Bedrock Codex rollout paths",
+    "url": "https://aws.amazon.com/blogs/machine-learning/openai-codex-on-amazon-bedrock/"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "quick",
+    "title": "Google Gemini Decisions API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "quick",
+    "title": "AWS Emulator",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-emulator-now-available/"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "quick",
+    "title": "AntiFox AI pentest platform abused",
+    "url": "https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "quick",
+    "title": "New York RAISE Act registration",
+    "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "quick",
+    "title": "IBM and Microsoft Imagine Enterprise",
+    "url": "https://newsroom.ibm.com/2026-11-10-ibm-and-microsoft-announce-a-new-ai-agent-platform-designed-for-industry-specific-transformation"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "quick",
+    "title": "Databricks Genie Ontology",
+    "url": "https://www.databricks.com/blog/genie-genie-ontology-delivers-16-accuracy-less-half-tokens"
+  },
+  {
+    "date": "2026-11-12",
+    "slot": "quick",
+    "title": "Salesforce SFR-AutoR&D",
+    "url": "https://www.salesforce.com/news/stories/agents-that-improve-ai-models/"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "top",
+    "title": "wfx CI secret-stealer campaign hijacks GitHub accounts",
+    "url": "https://www.endorlabs.com/learn/github-actions-supply-chain-attack-targeting-ci-secrets-at-scale"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "models",
+    "title": "Google Gemini 4 Hydrogen",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "agents",
+    "title": "NVIDIA Agent Substrate",
+    "url": "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "research",
+    "title": "Hugging Face token pooling-aware multi-vector training",
+    "url": "https://huggingface.co/blog/token-pooling"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "people",
+    "title": "Simon Willison: ownership sentence in Fable 5.2 prompting",
+    "url": "https://simonwillison.net/2026/Nov/10/"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "architecture",
+    "title": "Amazon Bedrock AgentCore next-gen runtime",
+    "url": "https://aws.amazon.com/blogs/machine-learning/run-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime/"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "regional",
+    "title": "OpenAI India inference residency",
+    "url": "https://developers.openai.com/api/docs/guides/your-data"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "regional",
+    "title": "e& UAE AI Marketing Hub",
+    "url": "https://www.eand.ae/en/smb/products/ai-solutions/ai-marketing-hub.html"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "quick",
+    "title": "Google TPU Sync",
+    "url": "https://github.com/google/tpu-sync"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "quick",
+    "title": "Apache HTTP Server 2.4.71 mod_http2 RCE",
+    "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "quick",
+    "title": "LiteLLM proxy Azure parameter secret exposure",
+    "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-2rwg-2wh4-7c4f"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "quick",
+    "title": "Notion Fireworks AI chat transcript exposure",
+    "url": "https://notion.com/help/security-incident-involving-a-third-party-ai-vendor"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "quick",
+    "title": "Chainstack breach via ARTEX agent framework",
+    "url": "https://chainstack.com/security-incident-nov-2026/"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "quick",
+    "title": "Simon Willison llm 0.37.2 key fix",
+    "url": "https://simonwillison.net/2026/Nov/11/llm/"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "quick",
+    "title": "Google Cloud Organization Policy MCP server",
+    "url": "https://cloud.google.com/blog/products/identity-security/ai-powered-cloud-governance-whats-new-in-organization-policy/"
+  },
+  {
+    "date": "2026-11-13",
+    "slot": "quick",
+    "title": "OpenAI fuzzy-robustness red teaming",
+    "url": "https://alignment.openai.com/fuzzy-robustness/"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "top",
+    "title": "Anthropic Claude Managed Agents self-hosted",
+    "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "models",
+    "title": "Edge0 Edge0-145B-NVFP4",
+    "url": "https://huggingface.co/Edge0/Edge0-145B-NVFP4"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "agents",
+    "title": "Corelight pinned MCP servers dependency drift",
+    "url": "https://corelight.com/blog/mcp-server-supply-chain-risk"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "research",
+    "title": "Noise floor of a quantization comparison",
+    "url": "https://arxiv.org/abs/2611.15671"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "architecture",
+    "title": "Netflix ontology-driven observability knowledge graph",
+    "url": "https://www.infoq.com/news/2026/11/netflix-ai-driven-observability/"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "quick",
+    "title": "Google AQuA ambient quality agent",
+    "url": "https://github.com/google/adk-recipes/tree/main/core/python/ambient-quality-agent"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "quick",
+    "title": "Microsoft 365 Copilot outage",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "quick",
+    "title": "GitHub Copilot model retirements December",
+    "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "quick",
+    "title": "Meituan LongCat-2.5",
+    "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "quick",
+    "title": "JioHotstar coding agent knowledge base benchmark",
+    "url": "https://www.infoq.com/news/2026/11/jiohotstar-codingagent-retrieval/"
+  },
+  {
+    "date": "2026-11-14",
+    "slot": "regional",
+    "title": "HUMAIN Infra SAR 2.5B AI data centre financing",
+    "url": "https://www.gdnonline.com/Details/1412389/Infra,-Humain-ink-$667m-financing-deals-for-Saudi-AI-infrastructure"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "top",
+    "title": "Cursor breach via Fireworks access key and malicious Claude Code extension",
+    "url": "https://cursor.com/blog/security-incident-update"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "models",
+    "title": "IBM Granite 4.1 LLMON preview injection-resistant models",
+    "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "agents",
+    "title": "OpenAI ChatGPT Wallet for agent purchases",
+    "url": "https://openai.com/index/introducing-chatgpt-wallet"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "research",
+    "title": "CoReMem cost-internalizing memory for coding agents",
+    "url": "https://arxiv.org/abs/2611.17316"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "people",
+    "title": "Harrison Chase: LangChain goal engineering",
+    "url": "https://www.langchain.com/blog/goal-engineering"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "architecture",
+    "title": "Block Buzz agent workspace with Databricks Unity Gateway",
+    "url": "https://www.databricks.com/blog/how-block-powers-collaborative-ai-agents-buzz-and-unity-gateway"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "regional",
+    "title": "HUMAIN December AI stack and 3T open-weight model",
+    "url": "https://arabnews.com/saudi-arabia/humain-ceo-unveils-december-ai-stack-rollout-humain-launch-plans-for-2027-3011422"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "quick",
+    "title": "Nex-AGI Nex-N2.6",
+    "url": "https://huggingface.co/nex-agi/Nex-N2.6"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "quick",
+    "title": "PyPI provenance warnings on project pages",
+    "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "quick",
+    "title": "Google Gemini 4 Carbon and Argon price doubling",
+    "url": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "quick",
+    "title": "llama.cpp and ggml v1.0.0",
+    "url": "https://huggingface.co/blog/ggml-org/llama-cpp-v1"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "quick",
+    "title": "Replit Agent commerce",
+    "url": "https://replit.com/blog/replit-agent-ads-commerce"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "quick",
+    "title": "Google Compute Engine API date-based versions",
+    "url": "https://www.infoq.com/news/2026/11/compute-engine-api-versioning/"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "quick",
+    "title": "UniPat SPU wet-lab prediction benchmark",
+    "url": "https://github.com/UniPat-AI/SPU"
+  },
+  {
+    "date": "2026-11-15",
+    "slot": "quick",
+    "title": "Anthropic building strong safety evaluations",
+    "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "top",
+    "title": "FBI FLASH on ARTEX open-source AI intrusion agent",
+    "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "agents",
+    "title": "Uber secure AI framework for agents",
+    "url": "https://www.uber.com/us/en/blog/securing-ai-agents/"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "research",
+    "title": "Ai2 XYBench misconception benchmark",
+    "url": "https://huggingface.co/blog/allenai/xybench"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "people",
+    "title": "Sebastian Raschka positional embeddings",
+    "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "architecture",
+    "title": "Google BigQuery agent observability",
+    "url": "https://cloud.google.com/blog/products/data-analytics/enterprise-ai-agent-observability-with-bigquery-and-looker/"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "regional",
+    "title": "Chariot TTS multilingual",
+    "url": "https://chariot.in/"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "quick",
+    "title": "Tencent LoopForge",
+    "url": "https://github.com/Tencent/LoopForge"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "quick",
+    "title": "Andrew Ng OpenWorker",
+    "url": "https://github.com/andrewyng/openworker"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "quick",
+    "title": "Vercel UI SDK",
+    "url": "https://github.com/vercel-labs/ui"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "quick",
+    "title": "GitHub AI Scan REST API",
+    "url": "https://github.blog/changelog/2026-11-13-manage-ai-scan-for-repositories-using-the-rest-api"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "quick",
+    "title": "Amazon Bedrock AgentCore Identity OAuth 2.0 discovery",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/"
+  },
+  {
+    "date": "2026-11-16",
+    "slot": "quick",
+    "title": "Amazon Bedrock cost attribution by IAM principal",
+    "url": "https://aws.amazon.com/blogs/machine-learning/cost-attribution-and-controls-for-ai-developer-and-productivity-tools-on-amazon-bedrock/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "top",
+    "title": "Google GTIG agentic threat activity crosses a threshold",
+    "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "models",
+    "title": "Alibaba Qwen4 Max",
+    "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "agents",
+    "title": "Anthropic Claude Code VS Code extension symlink prompt",
+    "url": "https://ultrastrike.io/2026/11/claude-code-vscode-plugin-workspace-escape-via-misleading-permission-prompt/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "research",
+    "title": "More agents, more samples, or more thinking multi-agent baselines",
+    "url": "https://arxiv.org/abs/2611.17610"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "people",
+    "title": "Nathan Lambert open-source AI without Jensen",
+    "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "architecture",
+    "title": "Amazon SageMaker KV cache-aware routing",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-kv-cache-routing/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "regional",
+    "title": "San Francisco Declaration AI supply chain",
+    "url": "https://inc42.com/buzz/india-nine-other-nations-sign-declaration-to-secure-ai-supply-chains/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "regional",
+    "title": "CtrlS 4.4 GW data centre plan",
+    "url": "https://analyticsindiamag.com/ai-features/inside-ctrlss-44-gw-bet-on-indias-data-centre-boom"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "Baidu ERNIE 5.5 Flash Preview",
+    "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "Nvidia Nemotron-Labs-Sigma 8B",
+    "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "California v. OpenAI agent incidents",
+    "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "Anthropic disclosure windows 30 days",
+    "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "Optimizely Web injected scripts",
+    "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "Windows 11 coding-agent telemetry",
+    "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "AWS Emulator",
+    "url": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "GitHub VS Code Local harness retirement",
+    "url": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "AWS Nitro Sandboxes",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/"
+  },
+  {
+    "date": "2026-11-17",
+    "slot": "quick",
+    "title": "Unfinished-Bench persistent agent rule violations",
+    "url": "https://arxiv.org/abs/2611.17460"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "top",
+    "title": "OpenJDK Java4Shell CVE-2026-114938 found with Codex",
+    "url": "https://calif.io/java4shell/"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "models",
+    "title": "OpenAI GPT-6.2 Astra and Sol",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "agents",
+    "title": "Runta FrontierHarness Eval v1.1 harness cost",
+    "url": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "research",
+    "title": "MBZUAI K2-Horizon open 375B model",
+    "url": "https://arxiv.org/abs/2611.21003"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "people",
+    "title": "Simon Willison: external sandboxes for coding agents",
+    "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "architecture",
+    "title": "Microsoft agent-framework malicious PyPI releases",
+    "url": "https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "regional",
+    "title": "Karnataka AI skilling MoUs",
+    "url": "https://thefederal.com/category/states/south/karnataka/karnataka-sign-mou-five-tech-firms-ai-training-63200-students-263237"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "regional",
+    "title": "Sarvam Token Factory",
+    "url": "https://www.sarvam.ai/token-factory"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "regional",
+    "title": "Google agentic assistant India rollout",
+    "url": "https://inc42.com/buzz/google-begins-rolling-out-personal-ai-assistant-tasks-in-india/"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "quick",
+    "title": "Microsoft MAI Code 2 and Code 2 Flash",
+    "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "quick",
+    "title": "OVHcloud Olala mini",
+    "url": "https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "quick",
+    "title": "Bitdefender poisoned GitHub repos targeting coding agents",
+    "url": "https://www.bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "quick",
+    "title": "MLflow SSRF advisory GHSA-mr9f-g8qf-4w4j",
+    "url": "https://github.com/mlflow/mlflow/security/advisories/GHSA-mr9f-g8qf-4w4j"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "quick",
+    "title": "GitHub Copilot Evals",
+    "url": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "quick",
+    "title": "Perplexity Monitor API",
+    "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "quick",
+    "title": "Replit Missions",
+    "url": "https://replit.com/blog/introducing-replit-missions"
+  },
+  {
+    "date": "2026-11-18",
+    "slot": "quick",
+    "title": "Amazon Bedrock AgentCore Memory 10-year retention",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-memory-10-year-retention"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "top",
+    "title": "vLLM unauthenticated DoS advisories fixed in 0.33.0",
+    "url": "https://github.com/advisories/GHSA-cf32-wrp7-cjrw"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "models",
+    "title": "Google Gemini 4 Neon",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "agents",
+    "title": "Coral open gateway for agent code",
+    "url": "https://github.com/withcoral/coral"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "research",
+    "title": "NVIDIA Nemotron 3.5 Super LoRA RL on expert tasks",
+    "url": "https://arxiv.org/abs/2611.22161"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "people",
+    "title": "Cloudflare System One small models (Latent Space)",
+    "url": "https://latent.space/p/cloudflare/"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "architecture",
+    "title": "Datadog Online Experiments for agent observability",
+    "url": "https://www.infoq.com/news/2026/11/datadog-ai-agent-observability/"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "regional",
+    "title": "Neysa AMD MI350X cluster Mumbai",
+    "url": "https://analyticsindiamag.com/ai-news/neysa-deploys-amd-gpu-cluster-in-mumbai-for-ai-training-and-inference"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "regional",
+    "title": "Dubai Municipality D.Mind",
+    "url": "https://gulfnews.com/uae/dubai-unveils-ai-platform-dmind-to-tackle-residents-complaints-with-quick-solutions-1.500752049"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "Tencent Hy4 flash open weights",
+    "url": "https://huggingface.co/tencent/Hy4-flash-FP8"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "RadixArk DaisyRose-27B",
+    "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "RunAnywhere TrnRT Trainium engine",
+    "url": "https://github.com/RunanywhereAI/trnrt"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "Microsoft MAI Licensed Weights",
+    "url": "https://microsoft.ai/news/introducing-mai-licensed-weights/"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "SGLang LoRA adapter authorization advisory",
+    "url": "https://github.com/advisories/GHSA-m386-99gj-pq7p"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "Supergateway WebSocket Origin advisory",
+    "url": "https://github.com/advisories/GHSA-cp8r-6jmm-c5qw"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "Obot MCP OAuth metadata SSRF advisory",
+    "url": "https://github.com/advisories/GHSA-x4wv-wh23-vxjx"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "SGLang Consortium",
+    "url": "https://www.lmsys.org/blog/2026-11-12-sglang-consortium"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "Microsoft Foundry hosted agents egress controls",
+    "url": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/"
+  },
+  {
+    "date": "2026-11-19",
+    "slot": "quick",
+    "title": "Google Cloud Envoy agentic stack",
+    "url": "https://cloud.google.com/blog/products/networking/the-envoy-agentic-stack-routing-models-tokens-and-mcp/"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "top",
+    "title": "LiteLLM guardrail sandbox escape CVE-2026-40217 in CISA KEV",
+    "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "models",
+    "title": "SenseNova-Loop-9B looped-layer open model",
+    "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "agents",
+    "title": "AWS Marketplace agentic payments with AgentCore x402",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "research",
+    "title": "AnyS1 Thinking Fast confidence-gated System-1",
+    "url": "https://huggingface.co/papers/2611.23751"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "people",
+    "title": "LangChain LangSmith Tool Gateway",
+    "url": "https://www.langchain.com/blog/langsmith-tool-gateway"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "architecture",
+    "title": "Booking.com ML and data platform evolution",
+    "url": "https://www.infoq.com/presentations/bookingcom-ml-data-platform-evolution/"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "Kitten TTS 2 mini",
+    "url": "https://huggingface.co/KittenML/kitten-tts-2-mini"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "harness-hub Qwen3.8-27B OpenCode adapter",
+    "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-opencode-adapted"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "Python MCP SDK OAuth credential leak GHSA-qx49-fqc8-xw99",
+    "url": "https://osv.dev/vulnerability/GHSA-qx49-fqc8-xw99"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "vLLM systemone chat template advisory GHSA-xgh8-qwjh-q853",
+    "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-xgh8-qwjh-q853"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "vLLM 0.34.0 release",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "OpenAI Agents SDK 0.25.0",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "PostgreSQL 19 WAIT FOR LSN",
+    "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "GitHub Copilot new connectors preview",
+    "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot"
+  },
+  {
+    "date": "2026-11-20",
+    "slot": "quick",
+    "title": "Microsoft Foundry Dev Pack GA",
+    "url": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "top",
+    "title": "Dragos canary study: AI providers leak prompts",
+    "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "models",
+    "title": "Thinking Machines Inkling 2 Mini",
+    "url": "https://thinkingmachines.ai/news/inkling-2-mini/"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "agents",
+    "title": "Hugging Face harness adapters for Qwen3.8-27B",
+    "url": "https://huggingface.co/blog/harness-adapters-at-scale"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "research",
+    "title": "GrepMem: Forget Freely, Grep Later agent memory",
+    "url": "https://arxiv.org/abs/2611.25123"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "people",
+    "title": "Simon Willison: token fraud",
+    "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "architecture",
+    "title": "Signal restricts OS-level AI agents",
+    "url": "https://signal.org/blog/protecting-your-privacy/"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "quick",
+    "title": "Perplexity Orchestrator API",
+    "url": "https://www.perplexity.ai/hub/blog/orchestrator-one-api-for-reliable-inference"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "quick",
+    "title": "AWS CLI Agent Orchestrator",
+    "url": "https://github.com/awslabs/cli-agent-orchestrator"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "quick",
+    "title": "Amazon Cairn AI agents zero-day, MONAI Label",
+    "url": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "quick",
+    "title": "Microsoft agent-framework ESRP certificate",
+    "url": "https://www.wiz.io/blog/malicious-version-of-microsofts-agent-framework-published-to-pypi"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "quick",
+    "title": "OpenAI adversarial distillation",
+    "url": "https://openai.com/index/combatting-adversarial-distillation"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "quick",
+    "title": "Google Gemini Tool Retrieval",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "quick",
+    "title": "Ray 2.58.2",
+    "url": "https://github.com/ray-project/ray/releases"
+  },
+  {
+    "date": "2026-11-21",
+    "slot": "quick",
+    "title": "Language Models Can Rewrite Their Own Weights",
+    "url": "https://arxiv.org/abs/2611.21885"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "top",
+    "title": "OpenRouter off-boards three providers after prompt leaks (Together AI disclosure)",
+    "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "models",
+    "title": "OpenAI GPT-Live-1.1 voice model",
+    "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "agents",
+    "title": "Microsoft VS Code Copilot harness default",
+    "url": "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "people",
+    "title": "Simon Willison: Graham Dumpleton Muru",
+    "url": "https://simonwillison.net/2026/Nov/21/muru/"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "architecture",
+    "title": "Valkey 9.2 distributed KV caching",
+    "url": "https://www.linuxfoundation.org/press/valkey-9.2-lowers-cost-of-ai-workloads-on-existing-infrastructure-alongside-new-distributed-kv-caching-capability"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "regional",
+    "title": "Soket AI EKA-1 model",
+    "url": "https://analyticsindiamag.com/ai-news/soket-ai-secures-usd-4-million-as-it-rolls-out-its-eka-1-model"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "quick",
+    "title": "Google Stitch Loop",
+    "url": "https://www.producthunt.com/products/stitch-loop"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "quick",
+    "title": "Microsoft Aion-1.0-Instruct-2.3B",
+    "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "quick",
+    "title": "GitHub security advisory permissions",
+    "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "quick",
+    "title": "Amazon SageMaker AI endpoint monitoring",
+    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "quick",
+    "title": "Databricks Genie ZeroOps",
+    "url": "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer"
+  },
+  {
+    "date": "2026-11-22",
+    "slot": "quick",
+    "title": "Microsoft Foundry Managed Compute",
+    "url": "https://devblogs.microsoft.com/foundry/managed-compute-ga/"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "top",
+    "title": "Sarvam-105B-1711 open checkpoint on one GPU",
+    "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "models",
+    "title": "Cloudflare Clairic open extraction models",
+    "url": "https://blog.cloudflare.com/open-clairic"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "research",
+    "title": "Embeddings vs Grep code search preprint",
+    "url": "https://arxiv.org/abs/2611.20455"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "architecture",
+    "title": "AWS Lambda GPU inference on Managed Instances",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-gpu-managed-instances/"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "regional",
+    "title": "GitHub Enterprise Cloud data residency India",
+    "url": "https://analyticsindiamag.com/ai-news/github-now-lets-indian-enterprises-store-code-locally-ahead-of-dpdp-deadline"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "quick",
+    "title": "AWS Emulator",
+    "url": "https://www.infoq.com/news/2026/11/aws-emulator-local-testing/"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "quick",
+    "title": "Pandex EU law MCP",
+    "url": "https://github.com/pandex-io/pandex-mcp"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "quick",
+    "title": "EU AI Act Article 50(2) deadline",
+    "url": "https://artificialintelligenceact.eu/implementation-timeline/"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "quick",
+    "title": "Google Cloud API-key guide for Gemini teams",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "quick",
+    "title": "llm-gemini 0.38.1 xhigh",
+    "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "quick",
+    "title": "Amazon Bedrock web search languages",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/web-search-amazon-bedrock/"
+  },
+  {
+    "date": "2026-11-23",
+    "slot": "quick",
+    "title": "Thinking Harder Doesn't Lead to Better Choices",
+    "url": "https://arxiv.org/abs/2611.22033"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "top",
+    "title": "Anthropic Claude Ship PR review, fixes and approvals",
+    "url": "https://claude.com/resources/articles/introducing-claude-ship"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "models",
+    "title": "Z.ai GLM-5.4 loop transformer",
+    "url": "https://docs.z.ai/guides/llm/glm-5.4"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "agents",
+    "title": "Netflix SDLC for AI coding agents",
+    "url": "https://www.infoq.com/news/2026/11/netflix-sdlc-ai-coding-agents/"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "research",
+    "title": "PreRun pre-execution runtime prediction benchmark",
+    "url": "https://arxiv.org/abs/2611.26875"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "people",
+    "title": "Eugene Yan: public evals graders",
+    "url": "https://eugeneyan.com/writing/public-evals"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "architecture",
+    "title": "LiteLLM fallback model access advisory GHSA-wpm4-hgr2-xjwr",
+    "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wpm4-hgr2-xjwr"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "regional",
+    "title": "Sarvam Dictate",
+    "url": "https://sarvam.ai/blogs/sarvam-dictate"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "quick",
+    "title": "Cisco and OpenAI Shirudo",
+    "url": "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m11/cisco-and-openai-launch-shirudo-a-new-project-to-safeguard-agentic-ai.html"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "quick",
+    "title": "Thinking Machines TML-d24-varloop-research",
+    "url": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "quick",
+    "title": "Jupyter MCP Server CVE-2026-77359",
+    "url": "https://blog.ostorlab.co/jupyter-mcp-server-dns-rebinding-hijack-cve-2026-77359.html"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "quick",
+    "title": "Cato fake Codex and Claude Code installers",
+    "url": "https://hackread.com/google-ads-mac-malware-fake-codex-claude-code/"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "quick",
+    "title": "US banks tighten AI agent controls",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/11/23/exclusive-some-us-banks-tighten-ai-agent-controls-on-concern-about-models-escaping-safeguards"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "quick",
+    "title": "Databricks malicious npm packages study",
+    "url": "https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "quick",
+    "title": "Hugging Face agentic evaluation guide",
+    "url": "https://huggingface.co/blog/agentic-evals"
+  },
+  {
+    "date": "2026-11-24",
+    "slot": "quick",
+    "title": "AWS WAF AI Security",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "top",
+    "title": "Microsoft Foundry agent egress controls GA and cost controls",
+    "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "models",
+    "title": "Aleph Alpha Kolibri 1.1 open MoE",
+    "url": "https://huggingface.co/Aleph-Alpha/Kolibri-1.1"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "agents",
+    "title": "iFood Remote Agents Platform coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "research",
+    "title": "SupportChain multi-hop RAG with small readers",
+    "url": "https://arxiv.org/abs/2611.28519"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "people",
+    "title": "Simon Willison: three LLM inflection points",
+    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "architecture",
+    "title": "JPMorganChase inference for enterprises QCon talk",
+    "url": "https://www.infoq.com/presentations/enterprise-ai-inference-architecture-costs/"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "quick",
+    "title": "Prism ML Ternary Bonsai 2.5 27B",
+    "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "quick",
+    "title": "inclusionAI Ling-3.2-air",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "quick",
+    "title": "nginx HTTP/2 CVE-2026-123633 and CVE-2026-123007",
+    "url": "https://nginx.org/en/security_advisories.html"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "quick",
+    "title": "Anthropic MCP tasks, elicitation and skills over MCP",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "quick",
+    "title": "Amazon Bedrock Trusted Access API",
+    "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "quick",
+    "title": "Google Workspace MCP servers and AI Tools Addendum",
+    "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "quick",
+    "title": "CNCF VM survey",
+    "url": "https://www.infoq.com/news/2026/11/cncf-vm-ai-workloads/"
+  },
+  {
+    "date": "2026-11-25",
+    "slot": "quick",
+    "title": "Muted Distillation",
+    "url": "https://arxiv.org/abs/2611.28445"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "top",
+    "title": "Microsoft ARTEX agentic framework abused by threat actors",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "models",
+    "title": "Amazon Transcribe Turbo preview",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "agents",
+    "title": "Vercel Board for humans and coding agents",
+    "url": "https://vercel.com/blog/introducing-vercel-board"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "research",
+    "title": "SpecEngineeringBench coding agents as specification engineers",
+    "url": "https://huggingface.co/papers/2611.32973"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "people",
+    "title": "Philipp Schmid: context engineering for Gemini 4 Neon",
+    "url": "https://www.philschmid.de/gemini-4-neon-context-engineering"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "architecture",
+    "title": "InfoQ LLM agent evals, grounding and release gates for SAR drafting",
+    "url": "https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "regional",
+    "title": "Anthropic Claude Duet India",
+    "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-claude-duet-ai-agent-to-india"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "regional",
+    "title": "Cashfree AgentPay wallet for AI agents",
+    "url": "https://analyticsindiamag.com/ai-news/cashfree-launches-wallet-letting-ai-agents-pay-for-indian-users"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "regional",
+    "title": "Foodics MCP",
+    "url": "https://mcp.foodics.com/"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "Xiaomi MiMo-V2.6-Flash-MOPD",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "AWS Lambda durable functions MicroVMs",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "ruflo MCP bridge CVE-2026-59726",
+    "url": "https://osv.dev/vulnerability/GHSA-c4hm-4h84-2cf3"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "LiteLLM GHSA-m8fp-3f3g-j5p7 deployment poisoning",
+    "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-m8fp-3f3g-j5p7"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "k8s-mcp-server missing authentication",
+    "url": "https://pkg.go.dev/vuln/GO-2026-7005"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "Anthropic Messages API migration to Rust",
+    "url": "https://www.anthropic.com/research/migrating-api-to-rust"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "OpenAI Pando Git backend",
+    "url": "https://openai.com/index/scaling-git-at-openai/"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "AWS Lambda 30-minute timeout",
+    "url": "https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "GitHub issue statuses and repository boards",
+    "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview"
+  },
+  {
+    "date": "2026-11-26",
+    "slot": "quick",
+    "title": "ICLWorld benchmark",
+    "url": "https://huggingface.co/papers/2611.32649"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "top",
+    "title": "GMI Cloud intruder in prompt logs behind OpenRouter endpoints",
+    "url": "https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "models",
+    "title": "NVIDIA Nemotron 3.5 Parse faster document parsing",
+    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "agents",
+    "title": "Pydantic Pax terminal coding agent",
+    "url": "https://pydantic.dev/articles/pax-harness-beta"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "research",
+    "title": "NVIDIA model-managed context preprint",
+    "url": "https://arxiv.org/abs/2611.34147"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "architecture",
+    "title": "Dell embedding fine-tuning for agentic search QCon AI",
+    "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "regional",
+    "title": "Chariot-1 foundation models IndiaAI Mission",
+    "url": "https://dataconomy.com/2026/11/26/india-launches-homegrown-chariot-1-ai-foundation-models/"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "regional",
+    "title": "BharatGen Patram 1.5",
+    "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-patram-15-a-7b-vision-language-model-for-document-processing"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "quick",
+    "title": "MemTensor MemT-1.0-Pro",
+    "url": "https://huggingface.co/MemTensor/MemT-1.0-Pro"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "quick",
+    "title": "LiteLLM MCP stdio command injection CVE-2026-136535",
+    "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1031/"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "quick",
+    "title": "Claude Code permission replies rewrite policy preprint",
+    "url": "https://arxiv.org/abs/2611.32195"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "quick",
+    "title": "Anthropic Siren sandbox escape measurement",
+    "url": "https://safeguards.anthropic.com/2026/siren/"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "quick",
+    "title": "OpenAI Codex CLI 0.172.0",
+    "url": "https://github.com/openai/codex/releases"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "quick",
+    "title": "Philipp Schmid MCP for 2027",
+    "url": "https://www.philschmid.de/mcp-2027"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "quick",
+    "title": "LangChain LangSmith agent lake",
+    "url": "https://www.langchain.com/blog/the-agent-lake"
+  },
+  {
+    "date": "2026-11-27",
+    "slot": "quick",
+    "title": "LangChain ISO/IEC 42001 certification",
+    "url": "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "top",
+    "title": "Tencent DFly2 speculative decoding (AngelSpec)",
+    "url": "https://github.com/Tencent/AngelSpec"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "models",
+    "title": "ai-sage GigaChat4 708B-A41B",
+    "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "agents",
+    "title": "PyTorch GreenLight AI reviewer approvals",
+    "url": "https://github.com/pytorch/test-infra/tree/main/greenlight"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "research",
+    "title": "SkillsBench audit: what skill lift measures",
+    "url": "https://arxiv.org/abs/2611.33943"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "people",
+    "title": "Pragmatic Engineer: how Anthropic builds software",
+    "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "architecture",
+    "title": "Google Workspace MCP servers and CLI for agents",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "regional",
+    "title": "UAE Cabinet Mira concierge agent and agentic AI strategy",
+    "url": "https://gulfnews.com/uae/government/uae-cabinet-chaired-by-mohammed-bin-rashid-approves-the-uae-government-concierge-agent-mira-1.500760957"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "regional",
+    "title": "Sarvam-105B-1711 open weights",
+    "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "regional",
+    "title": "UAE nine-partner agentic AI training for 80,000 employees",
+    "url": "https://gulfnews.com/uae/uae-launches-strategic-technology-partnerships-to-equip-over-80000-government-employees-with-agentic-ai-skills-1.500763153"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "quick",
+    "title": "KRAFTON Raon-1-mini",
+    "url": "https://huggingface.co/KRAFTON/Raon-1-mini"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "quick",
+    "title": "inclusionAI LingSante-3.1-flash",
+    "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "quick",
+    "title": "LiteLLM bulk-update plaintext password GHSA-p377-4hwj-f3fh",
+    "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-p377-4hwj-f3fh"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "quick",
+    "title": "bigcommerce-api-mcp CVE-2026-138034",
+    "url": "https://www.strix.ai/cve/CVE-2026-138034"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "quick",
+    "title": "Inkling 2 Mini 101 tok/s in vLLM",
+    "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "quick",
+    "title": "Microsoft Ignite agent governance",
+    "url": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "quick",
+    "title": "Amazon Neptune Graph Sessions",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available"
+  },
+  {
+    "date": "2026-11-28",
+    "slot": "quick",
+    "title": "Google DeepCrossAttention",
+    "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "top",
+    "title": "Hugging Face poisoned GGUF models (MalSpark)",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "agents",
+    "title": "Vercel Workflow SDK 5.8 new execution engine",
+    "url": "https://github.com/vercel/workflow/releases"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "people",
+    "title": "Simon Willison: code-driven AI illustrations",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "architecture",
+    "title": "Glean Jev small judge models for yes-or-no steps",
+    "url": "https://ai.engineer/talks/K5_ST-kMrvY-stop-paying-llm-prices-yes-no-answers"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "regional",
+    "title": "Dubai Smart Housing Passport",
+    "url": "https://www.khaleejtimes.com/business/property/dubai-mohammed-bin-rashid-housing-establishment-smart-passport"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "regional",
+    "title": "HMD Rise with Sarvam Indus",
+    "url": "https://www.itvoice.in/hmd-brings-ai-powered-experiences-to-the-sub-%E2%82%B910000-segment-with-the-launch-of-hmd-rise-on-flipkart"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "regional",
+    "title": "UAE FedAI ecosystem 17 partners",
+    "url": "https://www.thenationalnews.com/news/uae/2026/11/27/sheikh-hamdan-oversees-expansion-of-government-ai-ecosystem-as-17-partners-join/"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "quick",
+    "title": "llama.cpp x AMD benchmark dashboard",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "quick",
+    "title": "Swiss NCSC AI-agent intrusions advisory",
+    "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "quick",
+    "title": "Wells Fargo online access agreement AI agents",
+    "url": "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "quick",
+    "title": "Amazon CloudWatch OpenTelemetry enrichment",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/"
+  },
+  {
+    "date": "2026-11-29",
+    "slot": "quick",
+    "title": "GitLab agent autonomy limits",
+    "url": "https://www.govinfosecurity.com/how-gitlab-decides-when-ai-agents-act-alone-a-33451"
+  }
 ]

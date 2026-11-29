@@ -1,0 +1,287 @@
+{
+ "date": "2026-11-29",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "MalSpark / Hugging Face GGUF uploads",
+   "event_date": "2026-11-26",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Researchers at MalSpark scanned Hugging Face on 26 November",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "26 November 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "Two accounts, Mir2k and timdedid, carry a Windows trojan 'ollie' appended after the last tensor; template makes the model print a PowerShell command",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "named ollie hidden at the end of each file",
+     "verdict": "VERIFIED",
+     "fix": "Page attributes the template PowerShell line to the Mir2k armed template; the timdedid campaign hijacks agent tool calls."
+    },
+    {
+     "kind": "other",
+     "claim": "A second campaign hijacks coding-agent tool calls; its second stage wasn't recovered",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "not recovered",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "2,428 downloads of the affected repos as of 27 November",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "2428 ... as of 27 November",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "Antivirus and a look at the last few kilobytes miss the compressed payload",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "Antivirus engines and checks that only look at the last few kilobytes of a file do not see the compressed payload.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "versions not stated (affected runtimes llama.cpp, LM Studio, Ollama)",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "llama.cpp and LM Studio are named in Section 2; Ollama via the 'Ollama mirror named timdedid/qwen3-1.7b-cyber'",
+     "verdict": "VERIFIED",
+     "fix": "Searched whole page for runtime versions: none; the page lists affected model repos only. Caveat: Ollama is named via the mirror and Modelfile advice, not as a runtime that 'reads the templates' in Section 2."
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: no patch; repos still online on 27 November",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "all still online on 27 November",
+     "verdict": "VERIFIED",
+     "fix": "Searched for patch, fix, remediation: only mitigations in Recommendations."
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "severity = \"critical\" (YARA metadata only)",
+     "verdict": "CORRECTED",
+     "fix": "No CVSS or advisory rating, but the YARA rules in the page carry severity metadata ('critical', 'high'). Say 'no advisory severity rating; its YARA rules are tagged critical/high'."
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: the page gives no steps; it says to check endpoints against its indicator table and scan local .gguf files",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "check endpoints against Section 7.2 indicators and scan local .gguf files with gguf-radar",
+     "verdict": "CORRECTED",
+     "fix": "Self-contradictory: 'gives no steps' but then lists two. Say 'gives no full response procedure, only: check endpoints against the Section 7.2 indicators and scan local .gguf files with gguf-radar'. The indicator table body was not visible in the fetched text."
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: --chat-template-file, Ollama Modelfile TEMPLATE, treat suggested commands as untrusted",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+     "quote": "--chat-template-file ... TEMPLATE in an Ollama Modelfile ... treating model-suggested commands as untrusted",
+     "verdict": "VERIFIED",
+     "fix": "Page also recommends passing every model through gguf-radar."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Vercel Workflow",
+   "event_date": "2026-11-24",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "version",
+     "claim": "Vercel released workflow 5.8.0 on 24 November",
+     "url": "https://github.com/vercel/workflow/releases",
+     "quote": "24 Nov 00:20",
+     "verdict": "VERIFIED",
+     "fix": "Page shows no year."
+    },
+    {
+     "kind": "other",
+     "claim": "New runs on Vercel, Local and Postgres Worlds use a new engine supporting speculative execution; 'vastly reduces engine overhead'",
+     "url": "https://github.com/vercel/workflow/releases",
+     "quote": "vastly reduces engine overhead",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "WORKFLOW_SPEC_VERSION=8 opts out; third-party Worlds stay on old engine unless they implement the prerequisites",
+     "url": "https://github.com/vercel/workflow/releases",
+     "quote": "WORKFLOW_SPEC_VERSION=8",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "burst option on experimental_rateLimit(), a token bucket",
+     "url": "https://github.com/vercel/workflow/releases",
+     "quote": "An idle key can admit up to burst calls at once, then refills one per interval",
+     "verdict": "VERIFIED",
+     "fix": "'Token bucket' is the fetch summary's characterisation; default burst is 1."
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Simon Willison",
+   "event_date": "2026-11-28",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Simon Willison argues that frontier text models released in the second half of 2026 draw better when they write code than dedicated image models do",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "quote": "code-driven images feel to me like a better bet",
+     "verdict": "CORRECTED",
+     "fix": "He says the models are 'much better at visual reasoning and creative design than their predecessors' and that code-driven images 'feel to me like a better bet' for diagrams, posters, UI, game assets; he does not claim they draw better than image models across the board. Soften to 'says code-driven images feel like a better bet'."
+    },
+    {
+     "kind": "other",
+     "claim": "Test was Gemini 4 Neon in AI Studio, which doesn't render SVGs so the model couldn't see its mistakes without help",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "quote": "AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.",
+     "verdict": "VERIFIED",
+     "fix": "It is AI Studio that does not render SVGs, not the model; brief wording is ambiguous."
+    },
+    {
+     "kind": "number",
+     "claim": "Poster reads '2026 RECORD 325 BIRDS ALIVE UP FROM 51'; he writes he checked the figures and they are all correct",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "quote": "AI Studio ran Google searches to find those numbers—I've checked and they are all correct.",
+     "verdict": "VERIFIED",
+     "fix": "Poster text is in the image alt text, not the body."
+    },
+    {
+     "kind": "absence",
+     "claim": "What's missing is a render step in the loop",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "quote": "AI Studio doesn't render SVGs",
+     "verdict": "VERIFIED",
+     "fix": "Absent in AI Studio specifically, per the page; the 'misplaced label' example is the text not fitting the pill."
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Glean",
+   "event_date": "2026-11-28",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "In a talk posted on 28 November",
+     "url": "https://ai.engineer/talks/K5_ST-kMrvY-stop-paying-llm-prices-yes-no-answers",
+     "quote": "© 2026 AI Engineer",
+     "verdict": "CORRECTED",
+     "fix": "The talk page shows no posting date. Drop 'posted on 28 November' or cite a source showing the date. Glean's Jev blog shows only 'Last updated Sep 29, 2026'."
+    },
+    {
+     "kind": "attribution",
+     "claim": "Glean's Chinmay Goyal described moving bounded decisions onto a small purpose-built model, Jev",
+     "url": "https://ai.engineer/talks/K5_ST-kMrvY-stop-paying-llm-prices-yes-no-answers",
+     "quote": "Jev ... returns a structured decision over supplied options",
+     "verdict": "CORRECTED",
+     "fix": "Goyal is a Glean Assistant engineer, but the talk page describes Jev as TypeSafe's model; the Glean blog does not say who built it. Say Glean uses Jev, not that Glean built it, and 'a small model', not 'purpose-built by Glean'."
+    },
+    {
+     "kind": "number",
+     "claim": "Citation checking 6.6 s vs 81.3-85.5 s for an LLM judge; Jev changed 1 of 28 verdicts across three runs vs 7 of 28",
+     "url": "https://www.glean.com/blog/jev-zero-shot-classifier",
+     "quote": "Jev: 6.6 s ... Luna, no reasoning: 81.3-85.5 s ... Jev 1 of 28 ... Luna 7 of 28",
+     "verdict": "CORRECTED",
+     "fix": "Correct, but comparator is GPT-5.6 Luna with no reasoning; with xhigh reasoning Luna takes 227-260 s and changed 5 of 28. Glean notes timing is directional and that it did not establish Jev as the more accurate judge. Name the comparator."
+    },
+    {
+     "kind": "number",
+     "claim": "Security first pass recall rose from 31.5% to 90.2%",
+     "url": "https://ai.engineer/talks/K5_ST-kMrvY-stop-paying-llm-prices-yes-no-answers",
+     "quote": "Replacing the first-stage classifier with Jev raised recall from 31.5% to 90.2%.",
+     "verdict": "VERIFIED",
+     "fix": "First-stage recall only; false-positive rate not quantified."
+    },
+    {
+     "kind": "attribution",
+     "claim": "BigGo's write-up adds a fine-tuned LLaMA still beats Jev on raw quality by about 10 points",
+     "url": "https://finance.biggo.com/news/46bc8517393afbfd",
+     "quote": "The fine-tuned LLaMA still beats Jev on raw quality by about 10 points.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "llama.cpp x AMD benchmark dashboard",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "event_date": "2026-11-26",
+   "quote": "Radeon 8060S (gfx1151) and Radeon AI Pro R9700S (gfx1201); run weekly ... public Hugging Face Storage Bucket",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Swiss NCSC on AI-agent intrusions",
+   "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+   "event_date": "2026-11-24",
+   "quote": "no later than 24 hours after release; multi-factor authentication or passkeys; switching to other known attack methods",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Wells Fargo agent terms",
+   "url": "https://www.wellsfargo.com/online-banking/online-access-agreement/",
+   "event_date": "2026-11-24",
+   "quote": "You are responsible for properly and timely revoking any authorization provided to an AI Agent ... You should retain evidence of such revocation and provide such evidence to us, at our request.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "CloudWatch OpenTelemetry enrichment",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
+   "event_date": "2026-11-27",
+   "quote": "resource attributes for the Amazon Resource Name, cloud provider, Region, and account ID",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitLab agent autonomy line",
+   "url": "https://www.govinfosecurity.com/how-gitlab-decides-when-ai-agents-act-alone-a-33451",
+   "event_date": "2026-11-26",
+   "quote": "does not allow autonomous agents in financially significant workflows ... according to Manu Narayan",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Dubai Smart Housing Passport",
+   "url": "https://www.khaleejtimes.com/business/property/dubai-mohammed-bin-rashid-housing-establishment-smart-passport",
+   "event_date": "2026-11-27",
+   "quote": "is developing the passport to include proactive AI-powered services",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "HMD Rise",
+   "url": "https://www.itvoice.in/hmd-brings-ai-powered-experiences-to-the-sub-%E2%82%B910000-segment-with-the-launch-of-hmd-rise-on-flipkart",
+   "event_date": "2026-11-27",
+   "quote": "Day 1 special launch price of Rs. 9,999 post all the offers; Sale starts 2nd December on Flipkart",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "UAE FedAI 17 partners",
+   "url": "https://www.thenationalnews.com/news/uae/2026/11/27/sheikh-hamdan-oversees-expansion-of-government-ai-ecosystem-as-17-partners-join/",
+   "event_date": "2026-11-27",
+   "quote": "17 national and international partners; known as FedAI; partners not named",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

@@ -1076,5 +1076,16 @@
 "small & on-device models": 2,
 "sovereign AI & data residency": 1,
 "voice agents": 2
+},
+"2026-11-29": {
+"AI compute & data centres": 1,
+"agent protocols (MCP/A2A)": 1,
+"coding agents": 5,
+"enterprise agent adoption": 2,
+"inference cost & routing": 2,
+"multi-agent systems": 1,
+"sandboxing": 1,
+"small & on-device models": 1,
+"voice agents": 1
 }
 }

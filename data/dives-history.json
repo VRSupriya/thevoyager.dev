@@ -335,11 +335,18 @@
   "title": "Build: a retrieval lab that breaks quantization, hybrid fusion and filters on purpose, or a graph-retrieval spike",
   "topic_key": "build:retrieval-lab-quantization-rescoring-rrf-fusion-filtered-ivf-graph-spike:vector-hybrid-graph-retrieval"
  },
-{
- "date": "2026-11-29",
- "track": "lab",
- "week": 8,
- "title": "Lab, Step 1 (part 6): a small GPT will memorise anything you starve it with, and validation loss won't warn you in time",
- "topic_key": "lab:step1:part6:data-size-generalisation-gap-dropout-weight-decay-early-stopping-recall-probe"
-}
+ {
+  "date": "2026-11-29",
+  "track": "lab",
+  "week": 8,
+  "title": "Lab, Step 1 (part 6): a small GPT will memorise anything you starve it with, and validation loss won't warn you in time",
+  "topic_key": "lab:step1:part6:data-size-generalisation-gap-dropout-weight-decay-early-stopping-recall-probe"
+ },
+ {
+  "date": "2026-11-30",
+  "track": "models-agentic",
+  "week": 9,
+  "title": "Anthropic's most capable models can now run with zero retention. Your data contract decides what they're allowed to see",
+  "topic_key": "models-agentic:anthropic-enterprise-frontier-safeguards-efs-zero-retention:data-quality-contracts-lineage"
+ }
 ]

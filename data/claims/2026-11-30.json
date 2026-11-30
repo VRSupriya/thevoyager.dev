@@ -1,0 +1,221 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "AWS IAM Credential Broker",
+   "event_date": "2026-11-29",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "AWS announced the IAM Credential Broker on 29 November",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+     "quote": "Posted on: Nov 29, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "public preview in all commercial Regions at no extra cost during the preview",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+     "quote": "Today, AWS announces the public preview of AWS IAM Credential Broker ... all commercial AWS Regions ... at no additional cost during the preview",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "OAuth tokens and API keys through one set of APIs, backed by Okta, Microsoft Entra ID or Auth0",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+     "quote": "provides OAuth access tokens and API keys ... Okta, Microsoft Entra ID, or Auth0",
+     "verdict": "VERIFIED",
+     "fix": "Page gives these as named examples of identity providers."
+    },
+    {
+     "kind": "other",
+     "claim": "supports client-credentials, authorization-code and token-exchange flows",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+     "quote": "machine-to-machine access (client credentials) ... user-delegated access (authorization code) ... on-behalf-of access (token exchange)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Your code gets only short-lived access tokens",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+     "quote": "your code receives only short-lived access tokens",
+     "verdict": "CORRECTED",
+     "fix": "The page says this for OAuth. API keys are also supported by the service and are not described as short-lived. Say 'for OAuth flows your code receives only short-lived access tokens'."
+    },
+    {
+     "kind": "absence",
+     "claim": "post-preview price and GA date are what to watch (not stated)",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+     "quote": "at no additional cost during the preview",
+     "verdict": "VERIFIED",
+     "fix": "Searched whole page for GA, general availability, pricing after preview: none given."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "Perplexity",
+   "event_date": "2026-11-25",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Perplexity launched Time Machine on 25 November",
+     "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+     "quote": "Nov 25, 2026 ... Today we're launching Time Machine for the Perplexity Search API and Context API.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "snapshot_as_of limits Search and Context APIs to stored page copies from on or before a date, up to 365 days back",
+     "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+     "quote": "up to 365 days back today ... Each time Perplexity crawls a page, it saves a copy along with the time it was saved.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "$5 per 1,000 requests for Search and $1 per 1,000 fetched URLs for Context",
+     "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+     "quote": "$5 per 1,000 requests ... $1 per 1,000 URLs fetched",
+     "verdict": "VERIFIED",
+     "fix": "Page says historical requests carry no surcharge."
+    },
+    {
+     "kind": "number",
+     "claim": "untrained model on the live web scored 0.94; held-out reward 0.77 before training, 0.80 after, against 0.79 for the Polymarket score",
+     "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+     "quote": "0.94 live web, untrained; 0.77 with cutoff before training; 0.80 after; Polymarket price 0.79",
+     "verdict": "VERIFIED",
+     "fix": "Scores are the post's reward metric, not accuracy; no sample sizes or variance, so 0.80 vs 0.79 is not shown to be significant."
+    },
+    {
+     "kind": "number",
+     "claim": "98.8% to 99.5% of pages carrying publication dates, against 66.1% to 77.7% for Exa",
+     "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+     "quote": "98.8% to 99.5% ... Exa ... 66.1% to 77.7%",
+     "verdict": "VERIFIED",
+     "fix": "Measures whether a date was present across three 1,000-query sets, not whether the cutoff held."
+    },
+    {
+     "kind": "status",
+     "claim": "promotional post, one model and one setup, limited to pages Perplexity crawled",
+     "url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+     "quote": "Cutoff results depend on what was crawled and when",
+     "verdict": "VERIFIED",
+     "fix": "Page also reports leakage under 0.5% of Time Machine pages per set (automated judge), which the brief omits."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "OmniEVIE-4B",
+   "url": "https://huggingface.co/tencent/OmniEVIE-4B",
+   "event_date": "2026-11-24",
+   "quote": "License: apache-2.0 ... MMEB-V3 All (190) 60.68 (Full) ... <= 9,472 bytes/record (Compressed mode); API createdAt 2026-11-24",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "GigaAM-v4",
+   "url": "https://huggingface.co/ai-sage/GigaAM-v4",
+   "event_date": "2026-11-26",
+   "quote": "License: mit; Average WER 5.99% (GigaAM-v4 RNN-T) vs 16.01% (Whisper large-v3, auto) across nine Russian test sets; API createdAt 2026-11-26",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Antigravity CLI custom agents quota",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "event_date": "2026-11-27",
+   "quote": "This is intentional, not a regression ... draw quota at a higher rate than the default agent; reporter: exactly 4.00x",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Amazon S3 Files outside VPC",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/",
+   "event_date": "2026-11-29",
+   "quote": "Access to your file systems from outside your VPC is off by default ... must be in the same AWS Region",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "AWS Glue Data Catalog lineage",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/",
+   "event_date": "2026-11-29",
+   "quote": "on by default for Amazon SageMaker AI and supported versions of Amazon EMR and AWS Glue",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Gemini 2.5 pro/flash auto-routing",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "event_date": "2026-12-01",
+   "quote": "effective December 1, 2026, API requests to gemini-2.5-pro will automatically route to gemini-3.8-flash ... earliest possible dates on which a model might be retired",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "OpenAI gpt-5 / o3 family shutdown",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2026-12-11",
+   "quote": "Shutdown Dec 11, 2026; notice Jun 11, 2026; replacements gpt-6.1-sol, gpt-6.1-terra, gpt-6-luna",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Vertex gemini-live-2.5-flash-native-audio",
+   "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
+   "event_date": "2026-12-13",
+   "quote": "retirement date December 13, 2026; replacement gemini-3.8-live",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "OpenAI GPT-4o / 4.1 snapshots shutdown",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2027-01-14",
+   "quote": "Shutdown Jan 14, 2027; notice Oct 14, 2026; replacement gpt-6-luna",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Claude Opus 4.5 retirement",
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "event_date": "2027-01-22",
+   "quote": "January 22, 2027 | claude-opus-4-5-20251101 | claude-opus-5-5",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "NandiBERT",
+   "url": "https://huggingface.co/blog/FrontiersMind/introducing-nandibert",
+   "event_date": "2026-11-24",
+   "quote": "Published November 24, 2026 ... Apache 2.0 ... NandiBERT-450M is ahead on all seven tasks and averages 73.2 against 65.9",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Sarvam $150-200M trillion-parameter model",
+   "url": "https://mlq.ai/news/sarvam-says-its-trillion-parameter-ai-model-will-cost-150-200-million/",
+   "event_date": "2026-11-28",
+   "quote": "We are still setting up the GPU cluster to train the model ... $150-200 million",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GITEX Global 2026",
+   "url": "https://www.gitex.com",
+   "event_date": "2026-12-07",
+   "quote": "7-11 DEC 2026; Summit 7 Dec (Sheikh Maktoum Hall, DWTC); Expo 8-11 Dec (Dubai Exhibition Centre); THE WORLD'S LARGEST TECH, AI & STARTUP SHOW",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Anthropic Messages API moved to Rust",
+   "url": "https://www.anthropic.com/engineering/migrating-api-to-rust",
+   "event_date": "2026-11-25",
+   "quote": "Nov 25, 2026 ... public traffic moved to Rust in September 2026",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

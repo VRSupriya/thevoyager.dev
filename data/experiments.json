@@ -327,5 +327,12 @@
   "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
   "hypothesis": "Some GGUF files from unknown uploaders change behaviour when their embedded chat template is overridden with a known-good one; if any do, template hygiene belongs in the model intake checklist.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Leakage gap in dated-question agent evals with snapshot_as_of",
+  "source_url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
+  "hypothesis": "Running a dated-question eval on the live web scores clearly higher than with snapshot_as_of set before each question, because answers leak.",
+  "status": "suggested"
  }
 ]

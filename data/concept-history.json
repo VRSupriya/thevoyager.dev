@@ -1087,5 +1087,19 @@
 "sandboxing": 1,
 "small & on-device models": 1,
 "voice agents": 1
+},
+"2026-11-30": {
+"AI compute & data centres": 2,
+"agentic commerce & payments": 1,
+"coding agents": 8,
+"enterprise agent adoption": 1,
+"guardrails & AI safety": 3,
+"inference optimisation": 1,
+"multi-agent systems": 1,
+"observability & tracing": 1,
+"open-weight models": 3,
+"prompt injection": 2,
+"sovereign AI & data residency": 1,
+"world models & robotics": 1
 }
 }

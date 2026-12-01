@@ -1,0 +1,350 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Docker Sandboxes",
+   "event_date": "2026-11-30",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "8.2 | CVSS 3.1 score, High (Endor Labs' own scoring)",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "I scored this 8.2 High under CVSS 3.1 and 6.9 Medium under CVSS 4.0.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "v0.43.0 | release that introduced the flaw",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "v0.43.0, the release that added the credential consent gate.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "v0.55.0 | fixed release, out on 30 November",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "fixed this one in Docker Sandboxes v0.55.0, released November 30, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "The approval was stored by service name, so the changed kit inherited it with no prompt and no log line about the key",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "Docker remembered the approval by service name instead of by the kit that was reviewed. ... sbx policy log ... says nothing about a credential being injected into it.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Stopgap: not stated in the advisory beyond reviewing credential approvals granted to third-party kits",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "Searched the page for workaround, mitigation, stopgap, until all machines are on v0.55.0. Found: Remove existing bindings for third-party kits; check inject domains and network allow entries on every sbx create, not just the first run; pin kit sources to a fixed commit or keep a reviewed local copy; scope keys to a sandbox (sbx secret set is global by default).",
+     "verdict": "CORRECTED",
+     "fix": "The page states several stopgaps until all machines are on v0.55.0: remove existing bindings for third-party kits, check inject domains and network allow entries on every sbx create, pin kit sources to a fixed commit or a reviewed local copy, and scope keys to a sandbox (sbx secret set is global by default). Also, the source is an Endor Labs blog post, not a Docker advisory."
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated in the advisory",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "If you approved a third-party kit that later changed, rotate the affected provider keys.",
+     "verdict": "CORRECTED",
+     "fix": "The page says: if you approved a third-party kit that later changed, rotate the affected provider keys."
+    },
+    {
+     "kind": "other",
+     "claim": "Affected: Docker Sandboxes, introduced in v0.43.0 (fixed in v0.55.0)",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "Versions before v0.43.0 are marked 'Not affected by this defect.'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Watch: whether Docker publishes its own advisory",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "Page cites only the v0.55.0 release and the product page; no Docker advisory mentioned.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: remove bindings you granted to third-party kits, pin kit sources to a fixed commit, and scope keys with --sandbox",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "Open ~/.config/sbx/credentials.yaml and remove any binding you granted to a third-party kit.",
+     "verdict": "CORRECTED",
+     "fix": "brief now matches the page"
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: rotate the affected provider keys if you approved a kit that later changed",
+     "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes",
+     "quote": "If you approved a third-party kit that later changed, rotate the affected provider keys.",
+     "verdict": "CORRECTED",
+     "fix": "brief now matches the page"
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Ai2 Olmicro",
+   "event_date": "2026-11-30",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "five base models from 275M to 2.7B parameters, context up to 65,536 tokens",
+     "url": "https://huggingface.co/blog/allenai/olmicro",
+     "quote": "All five models support context lengths of up to 64K tokens",
+     "verdict": "VERIFIED",
+     "fix": "Page says 64K; 65,536 is the token count used in the memory comparison, so the same figure."
+    },
+    {
+     "kind": "number",
+     "claim": "About 80% Gated DeltaNet, 20% full attention; 1.55 GiB vs 7.50 GiB context memory at 65,536 tokens",
+     "url": "https://huggingface.co/blog/allenai/olmicro",
+     "quote": "requires just 1.55 gibibytes (GiB) of context memory",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "OlmoBaseEval 56.5 vs 56.7 for SmolLM3 3B; 5.27T vs 11.2T tokens",
+     "url": "https://huggingface.co/blog/allenai/olmicro",
+     "quote": "roughly matching SmolLM3 3B at 56.7",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "The release includes data, code and intermediate checkpoints",
+     "url": "https://huggingface.co/blog/allenai/olmicro",
+     "quote": "intermediate checkpoints, training data and code, and evaluation results",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "Ai2 released Olmicro on 30 November",
+     "url": "https://huggingface.co/blog/allenai/olmicro",
+     "quote": "Published November 30, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Microsoft Foundry",
+   "event_date": "2026-11-30",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "The optimizer is in preview and proposes changes that a developer has to approve",
+     "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+     "quote": "proposes changes for a developer to approve",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "Production insights and multi-turn evaluation and tracing for LangGraph, LangChain and CrewAI agents are generally available",
+     "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+     "quote": "Production insights ... Multi-turn evaluation and tracing for agents built outside Foundry with LangGraph, LangChain, and CrewAI (listed as generally available)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "four-stage loop: define good performance, find shortfalls, optimize, validate before release",
+     "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+     "quote": "establish what good looks like, identify where the agent falls short, optimize, and validate before release",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "needs hosted agents on the Responses protocol and two deployed models per run",
+     "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+     "quote": "supports hosted agents that use the Responses protocol ... needs two models deployed in the Foundry project for each run",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "Microsoft announced the loop (announcement date)",
+     "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+     "quote": "Announced at Ignite; page does not give the event dates. InfoQ article published Nov 30, 2026.",
+     "verdict": "REMOVED",
+     "fix": "Event date not stated; the page only says Ignite. Article date is 2026-11-30."
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Philipp Schmid",
+   "event_date": "2026-12-01",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "four agents finish in roughly half the time of one, but spend about twice the total tokens",
+     "url": "https://www.philschmid.de/what-are-agent-swarms",
+     "quote": "4 agents finish roughly twice as fast as 1, but cost about 2x the total tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Hugging Face replication, four Qwen3-0.6B agents, about $50, accuracy 6.6% to 82.3%, 37.4% fewer tokens",
+     "url": "https://www.philschmid.de/what-are-agent-swarms",
+     "quote": "on 4 Qwen3-0.6B agents for about $50, lifting accuracy from 6.6% to 82.3% while cutting tokens 37.4%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "idle agents sleep on the shared board at zero tokens and wake only when mentioned",
+     "url": "https://www.philschmid.de/what-are-agent-swarms",
+     "quote": "Idle agents sleep on the board for 0 tokens and wake only when mentioned.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "DoorDash",
+   "event_date": "2026-11-30",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "search-provider cost from $7.90 to $0.11 per 1,000 retail queries",
+     "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
+     "quote": "$7.90 to $0.11 per 1,000 retail queries",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "7,988 retail queries; 93.90% vs 93.40%; Gemini Flash and Serper",
+     "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
+     "quote": "93.90% accuracy, compared with 93.40% ... DSG with Gemini Flash and Serper",
+     "verdict": "VERIFIED",
+     "fix": "Page says '7,988 general retail queries'."
+    },
+    {
+     "kind": "number",
+     "claim": "warm-cache hit rate 6.2% to 99.4%; latency 4,570 ms to 1,465 ms",
+     "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
+     "quote": "the hit rate increased from 6.2% to 99.4% ... fell from 4,570 to 1,465 milliseconds",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the saving excludes model inference, and native search did better on FreshQA",
+     "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
+     "quote": "These figures exclude model inference costs. ... native search performed better on FreshQA",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "pg_pinecone",
+   "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/",
+   "event_date": "2026-11-29",
+   "quote": "under the Apache 2.0 license ... a 136 MB index versus 2 GB for pgvector HNSW using half-precision vectors ... Pinecone's own benchmarks",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Agent Gateway for GKE",
+   "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+   "event_date": "2026-12-01",
+   "quote": "governed client access (ingress) and governed agent outbound access ... (egress) are in preview, and ... (east-west) is in gated preview. It requires GKE version 1.37.1-gke.1697000 or later",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "vLLM CVE-2026-139818",
+   "url": "https://api.osv.dev/v1/vulns/CVE-2026-139818",
+   "event_date": "2026-11-30",
+   "quote": "vllm-project vLLM up to 0.34.0 ... manipulation of the argument uuid ... Upgrading to version 0.34.1rc0 is sufficient to resolve this issue.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub OAuth redirect fragments",
+   "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+   "event_date": "2026-11-30",
+   "quote": "Starting February 1, 2027 ... OAuth authorization requests that use a redirect URI containing a URL fragment",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "npm batch approval",
+   "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+   "event_date": "2026-11-30",
+   "quote": "bound to the exact set of packages and versions shown at the time of approval",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "A Visual Guide to Agent Harnesses",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "event_date": "2026-11-30",
+   "quote": "around 600 lines of code ... a bit more than 100K lines of code",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Azure AI Gateway",
+   "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/",
+   "event_date": "2026-11-28",
+   "quote": "generally available as a standalone Azure service ... currently runs in 17 regions ... paid billing begins January 1, 2027 ... $500 per gateway per month for up to 10 million requests ... 10,000 free requests per month",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "KubeRay",
+   "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/",
+   "event_date": "2026-11-30",
+   "quote": "accepted KubeRay as a sandbox project ... an opt-in alpha feature introduced in KubeRay 1.7",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Azure AI Gateway billing deadline",
+   "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/",
+   "event_date": "2026-11-28",
+   "quote": "paid billing begins January 1, 2027",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub OAuth deadline",
+   "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+   "event_date": "2026-11-30",
+   "quote": "Starting February 1, 2027",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Cars24 six specialised models",
+   "url": "https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/",
+   "event_date": "2026-11-30",
+   "quote": "In a backtest of 50,270 personal loans, simulated defaults fell from 3.4% to 2.5% while the approval rate stayed the same. (Page also: 32 offerings; does not say whether the models are available to outside businesses.)",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

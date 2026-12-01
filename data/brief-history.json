@@ -2614,5 +2614,89 @@
   "slot": "quick",
   "title": "Amazon Glue Data Catalog lineage for AI assets",
   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "top",
+  "title": "Docker Sandboxes CVE-2026-136998 credential binding",
+  "url": "https://www.endorlabs.com/learn/cve-2026-136998-docker-sandboxes"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "models",
+  "title": "Ai2 Olmicro small hybrid models",
+  "url": "https://huggingface.co/blog/allenai/olmicro"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "agents",
+  "title": "Microsoft Foundry agent optimizer loop",
+  "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "people",
+  "title": "Philipp Schmid what agent swarms cost",
+  "url": "https://www.philschmid.de/what-are-agent-swarms"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "architecture",
+  "title": "DoorDash decoupled search retrieval",
+  "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "regional",
+  "title": "Cars24 six specialised models",
+  "url": "https://inc42.com/buzz/cars24-eyes-enterprise-ai-revenue-with-launch-of-six-specialised/"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "quick",
+  "title": "Pinecone pg_pinecone Postgres extension",
+  "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "quick",
+  "title": "Google Agent Gateway for GKE",
+  "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "quick",
+  "title": "vLLM CVE-2026-139818 multimodal uuid",
+  "url": "https://api.osv.dev/v1/vulns/CVE-2026-139818"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "quick",
+  "title": "GitHub OAuth redirect URI fragments deprecation",
+  "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "quick",
+  "title": "GitHub npm batch approval staged packages",
+  "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "quick",
+  "title": "Maarten Grootendorst visual guide to agent harnesses",
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "quick",
+  "title": "Microsoft Azure AI Gateway GA",
+  "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "quick",
+  "title": "KubeRay CNCF sandbox",
+  "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/"
  }
 ]

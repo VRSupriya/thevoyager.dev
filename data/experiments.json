@@ -334,5 +334,12 @@
   "source_url": "https://www.perplexity.ai/hub/blog/freeze-the-web-with-perplexity-time-machine",
   "hypothesis": "Running a dated-question eval on the live web scores clearly higher than with snapshot_as_of set before each question, because answers leak.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Foundry agent optimizer on golden questions",
+  "source_url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
+  "hypothesis": "azd ai agent optimize raises pass rate on 50 golden questions by 5+ points without hurting latency.",
+  "status": "suggested"
  }
 ]

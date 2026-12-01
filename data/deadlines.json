@@ -1,26 +1,5 @@
 [
  {
-  "date": "2026-11-30",
-  "what": "Claude Sonnet 4.5 (claude-sonnet-4-5-20250929) retires on the Claude API; replacement claude-sonnet-5-5",
-  "who": "Claude API users on Sonnet 4.5",
-  "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-  "added": "2026-10-26"
- },
- {
-  "date": "2026-11-30",
-  "what": "OpenAI shuts down Evals dashboard and API, v1/prompts API and Agent Builder",
-  "who": "Teams using OpenAI Evals, stored prompts or Agent Builder",
-  "url": "https://developers.openai.com/api/docs/deprecations",
-  "added": "2026-10-26"
- },
- {
-  "date": "2026-11-30",
-  "what": "OpenAI shuts down Agent Builder; migrate to the Agents SDK or ChatGPT Workspace Agents",
-  "who": "Teams with workflows built in Agent Builder",
-  "url": "https://developers.openai.com/api/docs/deprecations",
-  "added": "2026-11-04"
- },
- {
   "date": "2026-12-01",
   "what": "OpenAI removes gpt-image-1-mini, gpt-image-1.5 and chatgpt-image-latest from the API",
   "who": "Image generation API users",
@@ -173,5 +152,19 @@
   "who": "Image API users",
   "url": "https://developers.openai.com/api/docs/deprecations",
   "added": "2026-11-16"
+ },
+ {
+  "date": "2027-01-01",
+  "what": "Azure AI Gateway paid billing starts at $500 per gateway per month for up to 10 million requests",
+  "who": "Teams on the Azure AI Gateway preview",
+  "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/",
+  "added": "2026-12-01"
+ },
+ {
+  "date": "2027-02-01",
+  "what": "GitHub rejects OAuth authorization requests whose redirect URI contains a fragment",
+  "who": "Owners of OAuth and GitHub Apps, MCP servers using GitHub OAuth",
+  "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+  "added": "2026-12-01"
  }
 ]

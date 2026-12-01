@@ -28,7 +28,8 @@
     "kind": "paper",
     "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
     "url": "https://arxiv.org/abs/2611.21003",
-    "why": "from a major lab with code and weights released (MBZUAI IFM; weights, training code and data links on Hugging Face)"
+    "why": "from a major lab with code and weights released (MBZUAI IFM; weights, training code and data links on Hugging Face)",
+    "used": "2026-12-01"
   },
   {
     "date": "2026-11-19",

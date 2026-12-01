@@ -348,5 +348,12 @@
   "week": 9,
   "title": "Anthropic's most capable models can now run with zero retention. Your data contract decides what they're allowed to see",
   "topic_key": "models-agentic:anthropic-enterprise-frontier-safeguards-efs-zero-retention:data-quality-contracts-lineage"
+ },
+ {
+  "date": "2026-12-01",
+  "track": "research",
+  "week": 9,
+  "title": "The team that trained on 10 trillion mostly unverified synthetic tokens still wrote a validator that rejects and never repairs",
+  "topic_key": "research:k2-horizon-process-entry-reject-only-validator-decontamination-data-mix-reversal:data-quality-contracts-lineage"
  }
 ]

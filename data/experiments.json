@@ -341,5 +341,12 @@
   "source_url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/",
   "hypothesis": "azd ai agent optimize raises pass rate on 50 golden questions by 5+ points without hurting latency.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Prompt-cache rebuild share after pauses over 5 minutes",
+  "source_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+  "hypothesis": "More than 10% of input spend on a coding agent is cache rebuilds after pauses over 5 minutes; the 1-hour TTL saves more than its 2x write premium costs.",
+  "status": "suggested"
  }
 ]

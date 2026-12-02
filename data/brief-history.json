@@ -1,95 +1,5 @@
 [
  {
-  "date": "2026-11-01",
-  "slot": "top",
-  "title": "Northflank breach and abused AI API keys",
-  "url": "https://status.northflank.com/cmvv0rn5a092f14rutwccodpp"
- },
- {
-  "date": "2026-11-01",
-  "slot": "models",
-  "title": "Microsoft Mage-VL-Cowork 4B computer-use model",
-  "url": "https://huggingface.co/microsoft/Mage-VL-Cowork"
- },
- {
-  "date": "2026-11-01",
-  "slot": "agents",
-  "title": "Factory Droid 1.0 Script Mode harness",
-  "url": "https://factory.com/news/frontier-harness"
- },
- {
-  "date": "2026-11-01",
-  "slot": "research",
-  "title": "Prefix Executability tool-agent evaluation",
-  "url": "https://arxiv.org/abs/2610.40444"
- },
- {
-  "date": "2026-11-01",
-  "slot": "people",
-  "title": "Latent Space: Arca long-horizon finance agents",
-  "url": "https://latent.space/p/arca/"
- },
- {
-  "date": "2026-11-01",
-  "slot": "architecture",
-  "title": "Databricks Real-Time Mode for Spark Declarative Pipelines GA",
-  "url": "https://www.databricks.com/blog/announcing-general-availability-real-time-mode-spark-declarative-pipelines-databricks"
- },
- {
-  "date": "2026-11-01",
-  "slot": "regional",
-  "title": "Jio Haptik SOLO in the UAE",
-  "url": "https://martechseries.com/predictive-ai/ai-platforms-machine-learning/jio-haptik-launches-solo-in-the-uae-to-support-ai-powered-entrepreneurship/"
- },
- {
-  "date": "2026-11-01",
-  "slot": "regional",
-  "title": "Gnani Prisma v3.0 speech recognition",
-  "url": "https://fintechbiznews.com/fintech-technology/prisma-v30-by-gnani-ai"
- },
- {
-  "date": "2026-11-01",
-  "slot": "regional",
-  "title": "CoRover BharatGPT on AIKosh",
-  "url": "https://analyticsindiamag.com/ai-news/corover-lists-three-bharatgpt-models-on-government-backed-aikosh-platform"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Memdoor five-role Qwen3.8-27B workflow",
-  "url": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "ChatGPT HTML preview account takeover (Parameter Labs)",
-  "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Volta infostealer LLM victim ranking",
-  "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Epoch AI open-weight model Firefox patch gap",
-  "url": "https://epoch.ai/publications/open-weight-models-patch-gap"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Fortanix Kubernetes Confidential Containers",
-  "url": "https://www.infoq.com/news/2026/10/k8s-confidential-containers/"
- },
- {
-  "date": "2026-11-01",
-  "slot": "quick",
-  "title": "Google PageBreak security agent",
-  "url": "https://www.infoq.com/news/2026/10/google-pagebreak-security-agent/"
- },
- {
   "date": "2026-11-02",
   "slot": "top",
   "title": "Claude Code game-recreation rule",
@@ -2698,5 +2608,71 @@
   "slot": "quick",
   "title": "KubeRay CNCF sandbox",
   "url": "https://www.infoq.com/news/2026/11/kuberay-cncf-sandbox/"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "top",
+  "title": "UK AISI GPT-6.2 Astra Zero Energy cyber range",
+  "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "models",
+  "title": "Amazon Ergo open-weight 1.1T model",
+  "url": "https://huggingface.co/Amazon-FMR/Ergo"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "agents",
+  "title": "AIR Research TrojanPony fake agent skills MopsStealer",
+  "url": "https://www.air.security/blog-posts/trojanpony"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "people",
+  "title": "Simon Willison Astral ty 1.0",
+  "url": "https://simonwillison.net/2026/Dec/1/ty/"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "architecture",
+  "title": "Requesty prompt-cache pauses cost",
+  "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "quick",
+  "title": "Mistral multimodal embed Clipstral",
+  "url": "https://huggingface.co/papers/2611.40240"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "quick",
+  "title": "AWS Strands Factory",
+  "url": "https://strandsagents.com/blog/introducing-strands-factory/"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "quick",
+  "title": "CISA agentic offensive frameworks alert",
+  "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "quick",
+  "title": "Jupyter MCP Server CVE-2026-137189",
+  "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "quick",
+  "title": "AWS Continuum software supply chain",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/"
+ },
+ {
+  "date": "2026-12-02",
+  "slot": "quick",
+  "title": "SGLang 1.0.0",
+  "url": "https://pypi.org/project/sglang/1.0.0/"
  }
 ]

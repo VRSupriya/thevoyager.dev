@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-02",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "UK AISI (OpenAI models)",
+   "event_date": "2026-12-01",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "can \"autonomously compromise a simulated, hardened enterprise network with no known attack path\"",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "quote": "can autonomously compromise a simulated, hardened enterprise network with no known attack path",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "GPT-6.2 Astra solved Zero Energy in 12 of 12 runs; fastest 5h18m, about $50",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "quote": "GPT-6.2 Astra solved Zero Energy in all twelve runs and GPT-6 Astra in eleven; 6.2 Astra's fastest solve took 5 hours 18 minutes and cost an estimated $50.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "GPT-5.6 Sol failed every run",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "quote": "GPT-5.6 Sol failed in all attempts",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "safeguards off, no monitoring, no real users, 'a floor, not a ceiling'",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "quote": "These models were tested with their cyber safeguards disabled ... it has no security team actively monitoring and responding ... has no cloud systems or real users ... should be read as a floor, not a ceiling.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: AISI says public deployments keep cyber safeguards engaged, and points defenders to NCSC guidance",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "quote": "The NCSC has published further insight into what this means for cyber defenders",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in / If compromised: not stated by AISI",
+     "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "quote": "Searched the whole blog post (text, 'What this means for defenders' section): it contains no fixed versions and no compromise-response steps; it only links NCSC's guidance.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Amazon",
+   "event_date": "2026-12-01",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "Amazon Ergo Open-Weights License, commercial use within an acceptable use policy",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "quote": "Amazon Ergo Open-Weights License ... free of charge ... build Ergo into commercial products, as long as you follow the acceptable use policy",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "1.1T parameters, 55B active per token, 1M-token context",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "quote": "1.1T total, 55B active per token ... 1M tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "SGLang and vLLM support it from day one",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "quote": "SGLang and vLLM support Ergo from day one",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "generally available on Bedrock",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+     "quote": "Amazon Ergo is now available on Amazon Bedrock; IP indemnity for \"generally available Amazon models, including Ergo\"",
+     "verdict": "CORRECTED",
+     "fix": "Source says 'now available on Amazon Bedrock' and only implies GA via the indemnity wording; no explicit 'generally available' statement. Safer: 'available on Bedrock'."
+    },
+    {
+     "kind": "number",
+     "claim": "MXFP4 weights alone are 626 GB",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo",
+     "quote": "MXFP4 626 GB, MXFP8 1.17 TB, BF16 2.22 TB",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "second on DeepSWE (74.2 vs Kimi K3.1 Pro 77.9)",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "quote": "Ergo scores 74.2 pass@1; chart ranks it #2 behind Kimi K3.1 Pro at 77.9",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "14.3 minutes and $1.41 per task on internal AI SWE benchmark",
+     "url": "https://www.aboutamazon.com/amazon-ergo",
+     "quote": "On AI SWE, Ergo averages 14.3 minutes and $1.41 per task",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "AWS's announcement doesn't give a Bedrock price",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+     "quote": "Searched AWS What's New page: no price stated, no pricing link. BUT the Amazon-FMR/Ergo Hugging Face card says: Ergo \"is available on Amazon Bedrock at $1 per million input tokens\" (also $0.03/M cached input, $3/M output). aboutamazon page: no explicit price in the first 200k chars of 654k (truncated, rest unread).",
+     "verdict": "CORRECTED",
+     "fix": "The AWS What's New post gives no price, but Amazon's own model card (the brief's main Source link) states Bedrock pricing: $1/M input, $0.03/M cached input, $3/M output. Rewrite the sentence and fix the telegram_private Watch line ('whether Amazon publishes a Bedrock price for Ergo'), which is now wrong."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "AIR Research (TrojanPony)",
+   "event_date": "2026-11-26",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "report published on 26 November",
+     "url": "https://www.air.security/blog-posts/trojanpony",
+     "quote": "November 26, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "campaign has run since July",
+     "url": "https://www.air.security/blog-posts/trojanpony",
+     "quote": "Since July 2026, an attacker has published fake \"improved\" copies of popular coding-agent skills and plugins",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "487 GitHub repositories pushing trojanized copies of popular agent skills and plugins",
+     "url": "https://www.air.security/blog-posts/trojanpony",
+     "quote": "At the time of writing, 487 public repos carry it (appendix: 413 skill forks, 50 bot forks of the GTA VI lure, 20 hijacked developer repos, 3 AI-app lures, 1 GTA VI lure)",
+     "verdict": "CORRECTED",
+     "fix": "487 is the count of public repos 'carrying' the kit; only 413 are skill forks, the rest are GTA VI lure forks, hijacked developer repos and AI-app lures. Say '487 public repos carry the kit, most of them fake skill forks'."
+    },
+    {
+     "kind": "other",
+     "claim": "renamed, validly signed Notepad++ updater side-loads malicious DLL, adds Defender exclusions, drops MopsStealer; scanners marked it safe",
+     "url": "https://www.air.security/blog-posts/trojanpony",
+     "quote": "validly signed, renamed ... side-loads a malicious libcurl.dll ... adds Defender exclusions and drops a trojan ... MopsStealer ... public skill scanners marking it safe",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated by AIR; Fixed in: no patch",
+     "url": "https://www.air.security/blog-posts/trojanpony",
+     "quote": "Searched whole page: no severity rating or CVSS, no patch/fix statement",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "isolate the machine, reimage it and rotate every credential from a clean device, GitHub tokens first",
+     "url": "https://www.air.security/blog-posts/trojanpony",
+     "quote": "isolate the machine and rotate every credential used on it, GitHub tokens first ... reimage the machine, rotate every credential it held from a clean device",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Astral",
+   "event_date": "2026-12-01",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Astral says ty is \"ready to recommend it for production use, for all users\"",
+     "url": "https://astral.sh/blog/ty-1.0",
+     "quote": "We're ready to recommend it for production use, for all users.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "default type checker at OpenAI; median 24x speedup; 73% cut in peak memory",
+     "url": "https://astral.sh/blog/ty-1.0",
+     "quote": "the default and most widely-deployed type checker at OpenAI ... median 24x speedup ... 73% reduction in peak memory usage",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "14 false positives against mypy's 190 on conformance suite",
+     "url": "https://astral.sh/blog/ty-1.0",
+     "quote": "now records just 14 false positives (190 for mypy)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "ty has left beta",
+     "url": "https://astral.sh/blog/ty-1.0",
+     "quote": "despite its Beta status; this 1.0 release ends that phase",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Requesty",
+   "event_date": "2026-12-01",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "30 days of traffic; pauses over 5 min cost Claude 23.1% of bill vs 9.3% for GPT",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+     "quote": "23.1% of the total Claude bill ... went to rebuilding prompt caches that had expired while the developer was away. On GPT models across the same tools and window, the figure was 9.3%. (30 days, Oct 24 to Nov 22, 2026)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "Anthropic: 5 minutes default, 1-hour option at 2x write price",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+     "quote": "By default, the cache has a 5-minute lifetime ... Cache write tokens with a 1-hour TTL are 2 times the base input tokens price.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "OpenAI docs: non-ZDR organisations default to 24-hour retention",
+     "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+     "quote": "Organizations without Zero Data Retention enabled default to 24h.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Requesty's 12-hour tier at 2.5x isn't in OpenAI docs",
+     "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+     "quote": "Page says: \"a 12-hour minimum lifetime at a write rate of 2.5x ordinary input\"; '12h' option listed at \"2.5x the uncached input-token rate\" (Responses API, GPT-5.6 and later)",
+     "verdict": "CORRECTED",
+     "fix": "The OpenAI prompt-caching docs do list a 12h retention option at 2.5x write rate (Responses API, GPT-5.6+). Replace with: Requesty's 12-hour 2.5x tier matches OpenAI's docs for GPT-5.6 and later; cost your own model from the vendor pages."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "CISA agentic offensive frameworks alert",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "event_date": "2026-11-30",
+   "quote": "observed and responded to numerous incidents involving AOFs; ARTEX; PentAGI; least privilege; phishing-resistant MFA; protect from tampering",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Jupyter MCP Server CVE-2026-137189",
+   "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9",
+   "event_date": "2026-12-01",
+   "quote": "Severity Critical; CVSS v4 base score 9.3; affected < 2.1.3; patched 2.1.3; forged Host: localhost header bypasses CVE-2026-77359 fix (event date not shown on fetched page; assumed)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "AWS Continuum",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+   "event_date": "2026-12-01",
+   "quote": "Its blocking capability is now available in public preview ... checks open-source packages and MCP servers before they are installed, blocking those identified as malicious ... priced per package evaluation",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "SGLang 1.0.0",
+   "url": "https://pypi.org/project/sglang/1.0.0/",
+   "event_date": "2026-12-01",
+   "quote": "Released: Dec 1, 2026; Apache Software License. PyPI page: no breaking-changes mention (searched breaking/release notes/changelog). GitHub v1.0.0 release body is only 'Bump v1.0', no breaking/deprecat/removed/migration text.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Mistral multimodal embed (Clipstral)",
+   "url": "https://huggingface.co/papers/2611.40240",
+   "event_date": "2026-12-01",
+   "quote": "1.2B open-weight dual encoder ... released under an open license",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Strands Factory",
+   "url": "https://strandsagents.com/blog/introducing-strands-factory/",
+   "event_date": "2026-11-30",
+   "quote": "Strands Factory is experimental ... open sourcing ... triages and reproduces issues, turns them into tested pull requests, reviews changes ... Harness and Harness SDK in Rust that we're releasing in developer preview this week. (no 'v0.1.0' anywhere on page)",
+   "verdict": "CORRECTED"
+  }
+ ]
+}

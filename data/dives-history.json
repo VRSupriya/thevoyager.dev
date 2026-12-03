@@ -362,5 +362,12 @@
     "week": 9,
     "title": "A text-to-SQL assistant for a bank: the answer is only as good as the contract under it",
     "topic_key": "system:text-to-sql-analytics-assistant-banking:data-quality-contracts-lineage"
+  },
+  {
+    "date": "2026-12-03",
+    "track": "interview",
+    "week": 9,
+    "title": "Principal/Staff Architect, ML system design: a regulator asks which rows produced last Tuesday's answer",
+    "topic_key": "interview:ml-llm-system-design:openai:principal-staff-architect:answer-provenance-snapshot-pinning-blocking-quality-gate-openlineage:data-quality-contracts-lineage"
   }
 ]

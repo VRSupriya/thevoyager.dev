@@ -1,83 +1,5 @@
 [
  {
-  "date": "2026-11-02",
-  "slot": "top",
-  "title": "Claude Code game-recreation rule",
-  "url": "https://github.com/anthropics/claude-code/issues/106167"
- },
- {
-  "date": "2026-11-02",
-  "slot": "models",
-  "title": "Particle-1 coding model on OpenRouter",
-  "url": "https://openrouter.ai/particle-ai/particle-1"
- },
- {
-  "date": "2026-11-02",
-  "slot": "agents",
-  "title": "Forever Security embedded-browser flaws in five AI coding tools",
-  "url": "https://forever.security/blog/embrace-hacking-5-ai-assistants-embedded-browsers-technical"
- },
- {
-  "date": "2026-11-02",
-  "slot": "research",
-  "title": "OpenAI frontier model misalignment monitoring",
-  "url": "https://alignment.openai.com/how-we-detect-frontier-model-misalignment/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "people",
-  "title": "Pragmatic Engineer: incident.io AI spend per developer",
-  "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding"
- },
- {
-  "date": "2026-11-02",
-  "slot": "architecture",
-  "title": "AWS committed capacity sold out through 2027",
-  "url": "https://www.infoq.com/news/2026/11/aws-capacity-sold-out/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "regional",
-  "title": "MeitY DEPA framework for AI training data",
-  "url": "https://inc42.com/buzz/meity-floats-new-privacy-led-framework-to-unlock-data-for-training-ai-models/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "DeepSeek dsh-superagent prototype",
-  "url": "https://github.com/deepseek-ai/dsh-superagent-prototype"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "Silencio-2 open TTS",
-  "url": "https://huggingface.co/BlueRoseLabs/Silencio-2"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "Gemini Computer Use GA",
-  "url": "https://ai.google.dev/gemini-api/docs/changelog"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "OpenAI GPT-6 Rosalind",
-  "url": "https://developers.openai.com/api/docs/changelog"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "Meta Catching JiTTests",
-  "url": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/"
- },
- {
-  "date": "2026-11-02",
-  "slot": "quick",
-  "title": "Platonic Representation Hypothesis with JEPAs",
-  "url": "https://arxiv.org/abs/2610.39302"
- },
- {
   "date": "2026-11-03",
   "slot": "top",
   "title": "GitHub Actions pull_request_target blocked by default",
@@ -2674,5 +2596,89 @@
   "slot": "quick",
   "title": "SGLang 1.0.0",
   "url": "https://pypi.org/project/sglang/1.0.0/"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "top",
+  "title": "Perplexity autonomous AI attacker post-mortem",
+  "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "models",
+  "title": "Baidu Unlimited-SVG image-to-SVG model",
+  "url": "https://huggingface.co/baidu/Unlimited-SVG"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "agents",
+  "title": "Salesforce agent action pricing and ChatGPTforce",
+  "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "research",
+  "title": "EnterpriseSim transactional agent benchmark",
+  "url": "https://huggingface.co/papers/2612.01881"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "people",
+  "title": "LangChain fine-tuned GLM 5.3 Flash on docs-agent traces",
+  "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "regional",
+  "title": "Eternal Ether enterprise AI platform",
+  "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "quick",
+  "title": "NVIDIA Nemotron 4 and 3.5 Decision",
+  "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "quick",
+  "title": "IBM Granite Docling v2 2B",
+  "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "quick",
+  "title": "Microsoft CyberStrikeAI ISP intrusion",
+  "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "quick",
+  "title": "LiteLLM 1.94.x key theft GHSA-w4c7-34wj-hqm8",
+  "url": "https://github.com/BerriAI/litellm/issues/55188"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "quick",
+  "title": "GitHub Actions pull_request_target blocked by default",
+  "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "quick",
+  "title": "Defence evaluations audit jailbreak and prompt injection",
+  "url": "https://arxiv.org/abs/2612.00254"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "quick",
+  "title": "AWS Context GA",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "quick",
+  "title": "AWS AI Factories frontier models on-premises",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
  }
 ]

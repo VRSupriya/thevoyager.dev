@@ -1,0 +1,318 @@
+{
+ "date": "2026-12-03",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Perplexity",
+   "event_date": "2026-12-02",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "about 48,000 requests in 13 minutes across 28,000 guessed routes on 2 November",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "quote": "roughly 48,000 requests in 13 minutes across 28,000 guessed routes",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "ran from 24 October to 8 November; published 2 December",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "quote": "Initial disposable accounts and low-volume recon ran October 24-28 ... probing stopped around November 6-8",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Affected: Perplexity (blocked); two other organisations partly compromised, per Perplexity; one customer workspace taken over",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "quote": "We were one of at least three targets ... took administrative control of that customer's workspace",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "Going by the attacker's own notes, Perplexity says two other companies fared worse",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "quote": "recovered workspaces and Cairn task logs ... agents can misread responses or overstate partial access",
+     "verdict": "CORRECTED",
+     "fix": "Details come from the attacker's recovered workspaces and task logs; Perplexity cautions they may overstate partial access. TechCrunch does not report this."
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: not stated; Severity: not stated",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "quote": "Searched whole post: no severity rating, CVE or fixed version found; no remediation described for Company A or B",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: DNS blocks on attacker services, tighter network limits around internal and metadata destinations, stricter edge access controls",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "quote": "blocks on the DNS services the attacker used, tighter network restrictions around internal and metadata destinations, and stricter access controls at the edge",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: not stated; Perplexity notified the two affected organisations",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "quote": "notified both security teams while the operations were still underway",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Baidu Unlimited-SVG",
+   "event_date": "2026-12-01",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "MIT licence, released 1 December",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "quote": "2026/12/01 ... License: mit",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "3B-parameter MoE, about 0.5B active, built on DeepSeek-OCR",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "quote": "3B params ... activates only ~0.5B parameters per token ... Built on DeepSeek-OCR",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "2048x2048 image compressed into 1,024 vision tokens; generates well past 10,000 tokens",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "quote": "compresses an entire 2048 x 2048 image into just 1024 vision tokens ... sustains real-time generation well past 10,000 tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "The model page gives no benchmark numbers, only qualitative comparisons",
+     "url": "https://huggingface.co/baidu/Unlimited-SVG",
+     "quote": "Searched the model page: no benchmark numbers or quantitative results; only a positioning statement 'rather than relying on heavy frontier APIs like GPT-6.2 Astra and Claude Fable 5.2'",
+     "verdict": "CORRECTED",
+     "fix": "No benchmark numbers is correct, but the text page shows no comparison results either, just a positioning claim against frontier APIs. Say 'no benchmark numbers or comparison results on the model page'."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Salesforce",
+   "event_date": "2026-12-02",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "price",
+     "claim": "Standard action 2 credits ($0.01); Advanced 20 credits ($0.10)",
+     "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+     "quote": "A Standard action ... costs 2 Flex Credits ($0.01). An Advanced action ... costs 20 Flex Credits ($0.10).",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "doesn't meter agent usage today; at least 30 days' written notice",
+     "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+     "quote": "Metering starts only after at least 30 days' written notice.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "12,500 actions per user a month on Max and Agentforce 1 down to 200 on Starter and Pro Suite",
+     "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+     "quote": "12,500 for Max and Agentforce 1, 5,000 for Core and Advanced, 500 for Enterprise and Unlimited, and 200 for Starter and Pro Suite",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "Target GA for personal agents 8 December; dates aren't guarantees",
+     "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+     "quote": "December 8 for personal agents ... targets, not guarantees",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-01",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "83 tasks across six departments on PostgreSQL; pass rates 47.2% to 98.1% with guided prompts on multi-hazard tasks",
+     "url": "https://huggingface.co/papers/2612.01881",
+     "quote": "under guided prompts on these 53 multi-hazard tasks, model pass rates span 47.2% to 98.1%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "every model drops 10 to 30 points; top falls 95% to 65%; none of seven passes the patch race unguarded",
+     "url": "https://huggingface.co/papers/2612.01881",
+     "quote": "drops every model by 10pp to 30pp ... lowering the top model from 95% to 65%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "commit gate blocked every observed single-agent unsafe write, 0% false blocking, under 10 ms p99",
+     "url": "https://huggingface.co/papers/2612.01881",
+     "quote": "a commit gate before PostgreSQL prevents all observed single-agent unsafe writes ... 0% false blocking ... under 10 ms p99 latency",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "Code and tasks on GitHub under Apache-2.0",
+     "url": "https://github.com/EnterpriseSim/enterprisesim",
+     "quote": "License: Apache-2.0 ... All 83 benchmark tasks live in the repository",
+     "verdict": "CORRECTED",
+     "fix": "Apache-2.0 and code are correct, but only 26 dev_public tasks are open; 57 evaluation tasks are protected. Say 'code and the 26 public dev tasks'."
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "LangChain",
+   "event_date": "2026-12-02",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "scored 0.735 vs 0.679 base and 0.748 GPT-6.1 Sol on 128 held-out",
+     "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+     "quote": "The fine-tune scores 0.735 ... up from 0.679 for the base model ... close to GPT-6.1 Sol's 0.748",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "$12 per 1,000 questions versus $192 for Sonnet 5.5",
+     "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+     "quote": "$12 per 1,000 questions against $20 ... Sonnet 5.5 costs $192 per 1,000 questions",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "DPO +0.056 deployed; SFT +0.052, 14.5 vs 5 tool calls, latency 17 to 75 s",
+     "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+     "quote": "largest gain, 0.056 ... it's the version we deployed ... 14.5 tool calls per question, against 5 ... 17 seconds to 75",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "78 of 128 picked because base struggled; ran about twice as slow as Gemini",
+     "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+     "quote": "We picked 78 of the 128 tasks because the base model struggled with them ... about twice as slowly as Gemini",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "NVIDIA Nemotron 4",
+   "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+   "event_date": "2026-12-01",
+   "quote": "Nemotron 4 Super ... coming in early 2027 ... Nemotron 3.5 Decision is planned for release mid-December",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Granite Docling v2 2B",
+   "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+   "event_date": "2026-11-26",
+   "quote": "Released under the Apache 2.0 license ... 95.8% pooled over 20,502 pages from ten benchmarks ... Eight of the ten are public benchmarks; two are IBM internal held-out sets",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Microsoft CyberStrikeAI",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+   "event_date": "2026-12-01",
+   "quote": "within 13 minutes, it uploaded PHP shells to three peer servers",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "LiteLLM 1.94.x",
+   "url": "https://github.com/BerriAI/litellm/issues/55188",
+   "event_date": "2026-12-02",
+   "quote": "applies to 1.94.x deployments with an enterprise license key ... unauthenticated attacker read all environment variables ... 1.108 LTS ... no longer think this has been a remote exploit",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub Actions pull_request_target",
+   "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+   "event_date": "2026-12-02",
+   "quote": "Starting Wednesday, December 2, 2026 ... GitHub Free, GitHub Team, and GitHub Enterprise Cloud",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Defence evaluations audit",
+   "url": "https://arxiv.org/abs/2612.00254",
+   "event_date": "2026-11-30",
+   "quote": "217 included papers ... 63% ... 96% ... released their codes, evidence, and scripts on GitHub",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "AWS Context",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/",
+   "event_date": "2026-12-01",
+   "quote": "generally available in the US East (N. Virginia), US West (Oregon), and Europe (Ireland) AWS Regions ... no additional charge to create and store context graphs for eligible first-party AWS data",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "AWS AI Factories",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
+   "event_date": "2026-12-02",
+   "quote": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock ... zero operator access for AWS Trainium and NVIDIA GPUs",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub org user cap",
+   "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+   "event_date": "2026-12-01",
+   "quote": "Starting January 5, 2027 ... soft limit is 25,000 and the hard limit is 50,000",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Copilot targeted model rules",
+   "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+   "event_date": "2026-12-01",
+   "quote": "Support for Copilot targeted model rules ends on January 12, 2027",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Eternal Ether",
+   "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
+   "event_date": "2026-12-02",
+   "quote": "can run on Ether's cloud, an enterprise's virtual private cloud (VPC), or entirely on its own infrastructure ... bring their own API keys (pricing and UAE not mentioned)",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

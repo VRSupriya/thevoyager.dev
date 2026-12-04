@@ -369,5 +369,12 @@
     "week": 9,
     "title": "Principal/Staff Architect, ML system design: a regulator asks which rows produced last Tuesday's answer",
     "topic_key": "interview:ml-llm-system-design:openai:principal-staff-architect:answer-provenance-snapshot-pinning-blocking-quality-gate-openlineage:data-quality-contracts-lineage"
+  },
+  {
+    "date": "2026-12-04",
+    "track": "github",
+    "week": 9,
+    "title": "datacontract-cli grades a contract change by whose data it breaks, and quietly ignores the rules it can't run",
+    "topic_key": "github:datacontract-datacontract-cli-breaking-change-direction-perspective-unrunnable-rules-untrusted-api:data-quality-contracts-lineage"
   }
 ]

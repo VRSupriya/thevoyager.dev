@@ -348,5 +348,12 @@
   "source_url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
   "hypothesis": "More than 10% of input spend on a coding agent is cache rebuilds after pauses over 5 minutes; the 1-hour TTL saves more than its 2x write premium costs.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Retry-based ranking of coding agents on your own failures",
+  "source_url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+  "hypothesis": "Allowing up to 5 attempts with only a pass count changes model ranking on your tasks",
+  "status": "suggested"
  }
 ]

@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-04",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "DoorDash",
+   "event_date": "2026-12-03",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "incident in November; event_date 2026-12-03 as press date",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "quote": "In November, we discovered that unauthorized actors used AI tools to gain access to information about our users.",
+     "verdict": "REMOVED",
+     "fix": "Page gives only 'In November' with no day, year or press date (footer is '© 2026 DoorDash'). 2026-12-03 cannot be confirmed from the source; say 'in November' and cite the date from another source if one exists."
+    },
+    {
+     "kind": "attribution",
+     "claim": "unauthorized actors used automated AI tools to gain access",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "quote": "Our investigation indicates unauthorized actors used automated AI tools to gain access.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "data taken: names, emails, phone numbers, delivery addresses",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "quote": "the vast majority was contact information such as names, email addresses, phone numbers.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "no payment card data, bank details or passwords were accessed",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "quote": "No full bank account information, payment card information or passwords were accessed during this incident.",
+     "verdict": "CORRECTED",
+     "fix": "Source says 'no full bank account information', not all bank details. Write 'no full bank account information, payment card information or passwords'. Also fix the share text ('no payment card data or passwords')."
+    },
+    {
+     "kind": "absence",
+     "claim": "notice doesn't say how attackers got in or which tools",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "quote": "Searched whole page: it says 'We closed the vulnerability' and 'unauthorized actors used automated AI tools to gain access' but describes no vulnerability and names no tools.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "shut down access and patched affected systems",
+     "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
+     "quote": "We shut down the unauthorized access, launched an investigation, and patched the affected systems.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Qwen 4",
+   "event_date": "2026-12-04",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "about 35B main, about 3.8B active, about 20.5B PLE, 1M context",
+     "url": "https://huggingface.co/blog/qwen4",
+     "quote": "~35B main parameters and ~3.8B active parameters per token ... ~20.5B Per-Layer N-gram Embedding (PLE) parameters",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "Apache-2.0",
+     "url": "https://huggingface.co/blog/qwen4",
+     "quote": "licensed under Apache-2.0",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "BF16, FP8 and GGUF builds; day-0 support in transformers, llama.cpp, vLLM, SGLang, MLX",
+     "url": "https://huggingface.co/blog/qwen4",
+     "quote": "day-0 support across transformers, llama.cpp, Llama App, vLLM, SGLang, MLX, Inference Providers, and Inference Endpoints",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "The post gives no benchmark scores",
+     "url": "https://huggingface.co/blog/qwen4",
+     "quote": "Qwen team has published the model benchmarks in the model card. (Blog: benchmark chart is an image, alt text 'Eight Frontier List benchmarks comparing Qwen4-35B-A3B, Qwen3.8-Flash-Next ...'; only text numbers are CyberDefense Bench 4/12, 6/12, 3/12. Model card https://huggingface.co/Qwen/Qwen4-35B-A3B also shows scores only as image score.png.)",
+     "verdict": "CORRECTED",
+     "fix": "Scores are published as a benchmark chart image (blog and model card), with no numbers in the text; the blog says benchmarks are in the model card. Say 'no benchmark scores in the text, only a chart image; text gives only CyberDefense Bench 4/12 base, 6/12 and 3/12 for fine-tuned adapters'. Radar line 'no scores published yet' is wrong."
+    },
+    {
+     "kind": "attribution",
+     "claim": "comparable to larger Qwen 3.8 Flash Next on some tasks",
+     "url": "https://huggingface.co/blog/qwen4",
+     "quote": "it is comparable to the much larger Qwen 3.8 Flash Next, or even better in some tasks",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "GitHub Copilot SDK",
+   "event_date": "2026-12-03",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "generally available on 3 December",
+     "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+     "quote": "Server-to-server authentication for GitHub Copilot is now generally available. (dated December 3, 2026; entered public preview in October)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "short-lived GitHub App installation tokens instead of signed-in user credentials; SDK",
+     "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+     "quote": "services and agents built with the Copilot SDK use short-lived GitHub App installation tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "usage billed to installing org; org policies, budgets, controls still apply",
+     "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+     "quote": "Usage is attributed and billed to the organization where the app is installed ... model policies, budgets, and spending controls continue to apply.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "watch app-attributed usage in AI usage reports",
+     "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+     "quote": "identify app-attributed usage in AI usage CSV reports",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-02",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "over 8,000 workflows, nine models, preregistered, exact scoring",
+     "url": "https://arxiv.org/abs/2612.04274",
+     "quote": "seven preregistered layers with over 8,000 workflows and nine models; Comments: Exact scoring, no LLM judge",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "17.0-point handoff-over-summary result came from empty summaries; sign flipped",
+     "url": "https://huggingface.co/papers/2612.04274",
+     "quote": "In the confirmatory layer, structured handoffs beat summaries by 17.0 points ... Qwen3's summary workers returned bare assignments; with genuine summaries the direction reversed",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "single context cheapest for every model; under a fifth of any parallel design with GPT-6.1",
+     "url": "https://huggingface.co/papers/2612.04274",
+     "quote": "A single agent reading the whole request was the cheapest design for every model ... With GPT-6.1 it cost under a fifth of any parallel design.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "single context 15.3 points lower than best parallel cell on one task set",
+     "url": "https://huggingface.co/papers/2612.04274",
+     "quote": "On the first fresh root set (v6), single-context scored 15.3 points below the best parallel cell; second fresh set (v7) gap 13.9, not distinguishable from zero",
+     "verdict": "CORRECTED",
+     "fix": "Say 'on the first fresh task set (v6); on the second the 13.9-point gap was not distinguishable from zero'."
+    },
+    {
+     "kind": "absence",
+     "claim": "No code is linked from the paper's pages",
+     "url": "https://arxiv.org/html/2612.04274",
+     "quote": "Searched arXiv abstract page, HF paper page, and arXiv HTML (chars 0-200000 of 203838) for code/GitHub/repository. No link, but section 14.6: 'Artifacts are available from the authors on request;' 'not a promised public repository'; conclusion: 'The finite reference and all frozen evidence are available from the authors on request.' Last ~3.8k chars unread.",
+     "verdict": "CORRECTED",
+     "fix": "No public code is linked, but the paper says artifacts and frozen evidence are available from the authors on request, not as a public repository. Also 'The plans are not on a public registry.'"
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Ramp",
+   "event_date": "2026-12-02",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Ramp's CTO and head of applied AI",
+     "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+     "quote": "Rahul Sengottuvelu, CTO of Ramp, and Veeral Patel, ... a founding engineer and the Head of Applied AI there",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "buys tokens from labs and open-source providers; self-hosts embeddings, re-rankers, small LLMs on SGLang or vLLM",
+     "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+     "quote": "For smaller models, it also runs its own inference; for example, for embedding models, re-rankers ... served on SGLang or vLLM",
+     "verdict": "CORRECTED",
+     "fix": "Source names embedding models and re-rankers as examples; 'small LLMs' was not in the extracted text. Say 'smaller models such as embeddings and re-rankers'."
+    },
+    {
+     "kind": "attribution",
+     "claim": "They say flex tiers are 'practically half price' off-peak and Ramp switches automatically",
+     "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+     "quote": "practically half price [at night and weekends, in the article's own narration] ... Veeral said the flex tier performs about the same as the standard tier around half the time, so Ramp 'switches to it automatically.'",
+     "verdict": "CORRECTED",
+     "fix": "'Practically half price' is the newsletter's wording about night and weekends, not a quoted guest claim. The guests' claim: flex performs about the same as standard about half the time off-peak, and Ramp switches automatically."
+    },
+    {
+     "kind": "other",
+     "claim": "has largely stopped fine-tuning",
+     "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+     "quote": "used to fine-tune models, but has stopped this ... fine-tunes rarely, only for high-volume use cases",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "DigitalOcean",
+   "event_date": "2026-12-03",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "MicroVMs GA, per InfoQ",
+     "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/",
+     "quote": "DigitalOcean MicroVMs, now generally available (Dec 03, 2026)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Firecracker VM, own kernel",
+     "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/",
+     "quote": "each session runs with its own kernel; built on Firecracker",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "idle ones pause with state preserved; milliseconds per DigitalOcean; paused no compute charges",
+     "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/",
+     "quote": "automatically paused and its state preserved ... both pausing and resuming take just milliseconds ... Paused MicroVMs do not incur compute charges.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "API keys pass through the network path",
+     "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/",
+     "quote": "passing API keys directly through the network path rather than exposing them to the virtual machine",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "article doesn't give other prices or quotas",
+     "url": "https://www.infoq.com/news/2026/12/digitalocean-microvms/",
+     "quote": "Checked whole article: no running-VM pricing, quotas, limits, regions, idle timeout.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "MiniMax M4",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "event_date": "2026-12-03",
+   "quote": "2.74T total parameters, 66B active parameters per token ... 1M-token context window ... We will release the weights soon. (no licence stated; page has no date; OpenRouter $0.80/$3.10 per M tokens is from https://openrouter.ai/minimax/minimax-m4, not the repo page, and OpenRouter says 'plus 1 more' price)",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Prelude 9B",
+   "url": "https://openeurollm.eu/blog/prelude-announcement",
+   "event_date": "2026-12-03",
+   "quote": "Apache 2.0 ... about 10 trillion tokens ... extended to 256k tokens ... base model, not instruction-tuned; 'first official model from the OpenEuroLLM consortium'. Page gives no date (event_date unconfirmed).",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Ai2 Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "event_date": "2026-12-03",
+   "quote": "We're releasing Molmo 3 4B and 8B along with the data used to train them, and the training code. Published December 3, 2026.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "NSA post-quantum guidance",
+   "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "event_date": "2026-12-02",
+   "quote": "NSA advisory 2 Dec: PQC efforts need to accelerate 'immediately'. Article has no group of US tech firms urging migration 'as soon as possible'; urging comes from a joint NSA/ONCD/CISA statement.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Databricks Try Again",
+   "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
+   "event_date": "2026-12-03",
+   "quote": "the agent is given up to five total attempts ... We tell the agent how many checks passed, but not which ones failed or why. GPT-6 Sol 'ultimately overtakes Sonnet'. Fix: 'up to 5 attempts (4 retries)', not 'up to 5 retries'; also fix private Experiment line.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Copilot code review dependency scans",
+   "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+   "event_date": "2026-12-03",
+   "quote": "Both scans are in public preview ... Both scans are off by default ... Low-severity advisories aren't reported. (licence check uses a built-in set of commonly allowed licences, not the enterprise's policy)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "AlloyDB ScaNN auto compression",
+   "url": "https://cloud.google.com/blog/products/databases/alloydb-scann-index-automatic-vector-compression/",
+   "event_date": "2026-12-04",
+   "quote": "50M x 1,536(dimension) x 4bytes ≈ 286GB ... 50M x 256(dimension) x 1byte ≈ 11.92GB (assumes PCA reduces 1536 to 256)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "MedGemma 2",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "event_date": "2026-12-03",
+   "quote": "Built on Gemma 4 ... 26B MoE ... Activating only 4B of its 26B parameters per token ... E4B ... not intended to directly inform clinical diagnosis",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Tech Mahindra Gemini Enterprise",
+   "url": "https://analyticsindiamag.com/ai-news/tech-mahindra-to-deploy-gemini-enterprise-across-50000-employees",
+   "event_date": "2026-12-03",
+   "quote": "50,000 employees ... 'Client Zero' approach ... did not disclose the customers involved, the value of these engagements, or a rollout timeline",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

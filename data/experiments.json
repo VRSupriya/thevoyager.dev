@@ -355,5 +355,12 @@
   "source_url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard",
   "hypothesis": "Allowing up to 5 attempts with only a pass count changes model ranking on your tasks",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Honeytoken strings in agent sandboxes",
+  "source_url": "https://www.anthropic.com/research/honeytokens",
+  "hypothesis": "Three random decoy strings planted in a sandbox trip on most escape attempts with no false positives on in-scope sessions.",
+  "status": "suggested"
  }
 ]

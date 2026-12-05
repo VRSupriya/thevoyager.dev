@@ -44,5 +44,12 @@
     "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
     "url": "https://arxiv.org/abs/2611.34776",
     "why": "Major lab with code and weights released (Tencent AngelSpec); changes how long-context serving is built"
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "paper",
+    "title": "TMin: post-training terminal agents with academic compute",
+    "url": "https://arxiv.org/abs/2612.04874",
+    "why": "Changes how agents are trained (4 GPUs, Apache 2.0 code, data and models) and reports a reward-hacking finding."
   }
 ]

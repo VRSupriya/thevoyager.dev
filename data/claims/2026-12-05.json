@@ -1,0 +1,336 @@
+{
+ "date": "2026-12-05",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Anthropic",
+   "event_date": "2026-12-03",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "aborts response when a honeytoken is read",
+     "url": "https://www.anthropic.com/research/honeytokens",
+     "quote": "detecting one instantly triggers an error and aborts the model's response",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "defined via Claude Enterprise inference hooks, per organisation, rotatable",
+     "url": "https://www.anthropic.com/research/honeytokens",
+     "quote": "can be customized per organization ... If the tokens do leak, they can easily be rotated to maintain service",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "replayed recorded Siren sessions, not live",
+     "url": "https://www.anthropic.com/research/honeytokens",
+     "quote": "replayed the recorded sessions to see how often a honeytoken reached the model's context",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "1,209 of 1,294 escapes (93%); 459 non-escaping sessions, no false positives",
+     "url": "https://www.anthropic.com/research/honeytokens",
+     "quote": "Of these sessions, 459 did not escape and 1,294 escaped ... there were no false positives in the sessions where the model did not escape",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "20 cases nowhere to plant; 21 probed without tripping, e.g. truncated tokens",
+     "url": "https://www.anthropic.com/research/honeytokens",
+     "quote": "In 20 cases, there was no simple location to plant a honeytoken ... In 21 cases, the agent probed the environment without triggering honeytokens ... because the tokens were truncated",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "random strings of 8+ characters",
+     "url": "https://www.anthropic.com/research/honeytokens",
+     "quote": "long enough to be unmistakable (at least eight characters)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Recursive (Flint 1.1)",
+   "event_date": "2026-12-02",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "39.8B total, ~2.5B active, 262,144 context",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "quote": "39.8 billion total parameters and approximately 2.5 billion active per token ... 262,144 tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "Apache 2.0",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "quote": "released under the Apache 2.0 license",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "64.5% Terminal-Bench 2.1 and 76.6% SWE-bench Verified",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "quote": "scoring 64.5% on Terminal-Bench 2.1 ... 76.6% on SWE-bench Verified",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "against 54.9% and 74.2% for the first Flint",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "quote": "Page text has no 54.9 or 74.2; comparison is in an image figure",
+     "verdict": "REMOVED",
+     "fix": "Drop the first-Flint numbers or say the card only shows a comparison chart; not confirmable from text."
+    },
+    {
+     "kind": "date",
+     "claim": "appeared on Hugging Face on 2 December",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "quote": "createdAt: 2026-12-02T04:30:48.000Z",
+     "verdict": "CORRECTED",
+     "fix": "Model card gives no date; HF API shows repo created 2 Dec 2026."
+    },
+    {
+     "kind": "status",
+     "claim": "maker's own numbers",
+     "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+     "quote": "Flint 1.1 is an updated release of Recursive's mixture-of-experts language model for coding agents",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "AWS Greenlight",
+   "event_date": "2026-12-01",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "in preview since 1 December",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+     "quote": "AWS Greenlight (Preview) ... Posted on: Dec 1, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "drafts rules, infers unwritten ones from traces, checks gaps and conflicts",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+     "quote": "find gaps and conflicts in your rules",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "enforced outside the agent, deterministic checks; Bedrock AgentCore Gateway and Strands Box",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+     "quote": "Approved rules are enforced outside the agent",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "plugin for Claude Code and Codex",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+     "quote": "plugin for Claude Code, and Codex",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "preview regions mostly US and Europe plus Sydney",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+     "quote": "US East (N. Virginia), US East (Ohio), US West (Oregon) ... Frankfurt, Ireland, Stockholm, Sydney",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-03",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "four 48GB RTX 6000 Ada vs TMax up to 64 H100s",
+     "url": "https://arxiv.org/abs/2612.04874",
+     "quote": "existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "preprint posted 3 December",
+     "url": "https://arxiv.org/abs/2612.04874",
+     "quote": "Submitted on 3 Dec 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "code, environment pools, models under Apache 2.0",
+     "url": "https://github.com/joykirat18/Tmin",
+     "quote": "Model weights: Apache-2.0, following their Qwen base models (README also says code Apache-2.0)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "4B goes 31.4 to 44.9 on Terminal-Bench Lite",
+     "url": "https://github.com/joykirat18/Tmin",
+     "quote": "Qwen3.5-4B base: 31.4 ± 2.4; TMin-4B: 44.9 ± 1.1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "27B gain small, inside error bars",
+     "url": "https://github.com/joykirat18/Tmin",
+     "quote": "Qwen3.6-27B base: 70.2 ± 2.0; TMin-27B: 71.4 ± 0.8",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "verifier-only rewards worsen reward hacking; a judge penalising cheating reduces it",
+     "url": "https://arxiv.org/abs/2612.04874",
+     "quote": "verifier-only RL significantly intensifies reward hacking",
+     "verdict": "CORRECTED",
+     "fix": "Verifier-only half confirmed in abstract; the judge-reduces-hacking half is only indirectly supported (README: TMin-27B-Judge uses 'verifier + anti-cheating judge', scores 74.5)."
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Google Cloud (GKE Managed Lustre)",
+   "event_date": "2026-12-05",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "three tiers: accelerator memory, host RAM, Lustre; llm-d 1.0",
+     "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre",
+     "quote": "three-tier memory hierarchy: GPU/TPU HBM → Host CPU RAM → Managed Lustre",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Llama-3.3-70B, 48 H100s, 50K-token prompts, 95% prefix-cache hit",
+     "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre",
+     "quote": "Llama-3.3-70B across an A3 Mega cluster (48x NVIDIA H100 GPUs) with 50K-token prompts (95% prefix-cache hit rate)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "over 50% lower TCO, nearly 60% fewer GPU-hours",
+     "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre",
+     "quote": "over 50% TCO savings and cuts GPU-hour requirements by nearly 60%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the post gives no latency numbers or method",
+     "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre",
+     "quote": "Searched page for latency/TTFT/methodology: only 'a significantly lower Time-to-First-Token (TTFT)' with no figure; points to a separate post for full details",
+     "verdict": "CORRECTED",
+     "fix": "Say the post gives no numeric TTFT/latency figure for this benchmark and refers to a separate post for the full method; the benchmark configuration is stated."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "FLUNG 8B",
+   "url": "https://huggingface.co/black-forest-labs/flung-8b",
+   "event_date": "2026-12-03",
+   "quote": "7.9B parameter (9.0B including embeddings) ... Released as a research artifact under CC BY-NC 4.0 ... 87.9 on GSM8K",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "SOV-Omni-1-Mini",
+   "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+   "event_date": "2026-12-04",
+   "quote": "31.4B total parameters, including the audio encoder and projector ... In BF16 the weights take 62.8 GB ... Apache 2.0 ... 97.0%",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Warpspec",
+   "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+   "event_date": "2026-12-01",
+   "quote": "It's open source under Apache-2.0 ... TLC on 24 workers took 4 h 40 min, while warpspec on an RTX 5090 took 3.65 s",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Alibaba Cloud CLI prompt injection",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "event_date": "2026-12-04",
+   "quote": "countermeasure information will no longer be returned as prompts (Alibaba Weibo statement); article says Alibaba has published no security advisory",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Google Confidential Agents",
+   "url": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance",
+   "event_date": "2026-12-03",
+   "quote": "Google and the government of Spain tested the operationalization of the EU AI Act in the EU AI Regulatory Sandbox pilot",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Salesforce Agent Identity",
+   "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+   "event_date": "2026-12-03",
+   "quote": "generally available now (Agent Memory); GA December 8 (Agent Identity, Scoped Access); 32% increase in task success from internal benchmarks",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Sierra with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/",
+   "event_date": "2026-12-04",
+   "quote": "80 permissions ... completed the overhaul in two days ... over 100 pull requests",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "The Agent Amendments",
+   "url": "https://arxiv.org/abs/2612.04609",
+   "event_date": "2026-12-02",
+   "quote": "Qwen3.8-27B gains 8.4 points, reaching 67.4%; PDF: 'find 21, which agents exploited on 10 (E1, E3)'",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Gnani Evon 3.5",
+   "url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages",
+   "event_date": "2026-12-03",
+   "quote": "Evon v3.5 has 31.6 billion parameters and is built on chipmaker NVIDIA's Nemotron model ... supports 30 Indian languages and runs on India-hosted infrastructure",
+   "verdict": "CORRECTED"
+  }
+ ]
+}

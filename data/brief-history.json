@@ -1,101 +1,5 @@
 [
  {
-  "date": "2026-11-04",
-  "slot": "top",
-  "title": "Binance internal AI tool breach",
-  "url": "https://www.binance.com/en/blog/community/3229153443759566763"
- },
- {
-  "date": "2026-11-04",
-  "slot": "models",
-  "title": "Cogent VR-1.1 vulnerability repair model",
-  "url": "https://siliconangle.com/2026/11/03/exclusive-cogent-securitys-vr-1-1-model-outscores-claude-code-and-codex-on-vulnerability-repair/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "agents",
-  "title": "Postman desktop auto-installs agent plugins",
-  "url": "https://github.com/postmanlabs/postman-app-support/issues/14370"
- },
- {
-  "date": "2026-11-04",
-  "slot": "research",
-  "title": "Tsinghua continual harness evolution forgetting",
-  "url": "https://huggingface.co/papers/2611.03219"
- },
- {
-  "date": "2026-11-04",
-  "slot": "people",
-  "title": "LangChain Harrison Chase context engineering challenges",
-  "url": "https://www.langchain.com/blog/context-engineering-challenges-late-2026"
- },
- {
-  "date": "2026-11-04",
-  "slot": "architecture",
-  "title": "Docker Sandboxes CVE-2026-103916 symlink escape",
-  "url": "https://www.endorlabs.com/learn/docker-sandboxes-vulnerability-lets-ai-agents-access-sensitive-files-outside-their-sandbox-cve-2026-103916"
- },
- {
-  "date": "2026-11-04",
-  "slot": "regional",
-  "title": "Amazon Bedrock Kimi K3 India-based inference",
-  "url": "https://aws.amazon.com/blogs/machine-learning/introducing-india-based-inference-for-kimi-k3-on-amazon-bedrock/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "Anthropic Claude message threads",
-  "url": "https://claude.com/resources/articles/message-threads"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "NVIDIA DeepSeek-V4.1-Flash NVFP4",
-  "url": "https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "CrowdStrike AI Kill Switch",
-  "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-introduces-ai-kill-switch-for-ai-safety/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "WorkOS ARTEX AI breach",
-  "url": "https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "Google LLMjacking report",
-  "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "vLLM 0.33.0",
-  "url": "https://github.com/vllm-project/vllm/releases"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "Google Cloud agent skills evaluation rules",
-  "url": "https://cloud.google.com/blog/topics/developers-practitioners/evaluate-agent-skills-before-they-bloat-your-context-window"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "Quantization effects on coding agents",
-  "url": "https://arxiv.org/abs/2611.02368"
- },
- {
-  "date": "2026-11-04",
-  "slot": "quick",
-  "title": "OpenAI eval-production behavior gap",
-  "url": "https://alignment.openai.com/eval-production-behavior-gap/"
- },
- {
   "date": "2026-11-05",
   "slot": "top",
   "title": "OpenAI kernel privilege-escalation pipeline",
@@ -2692,5 +2596,89 @@
   "slot": "quick",
   "title": "Google MedGemma 2",
   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "top",
+  "title": "Anthropic honeytokens for containing agents",
+  "url": "https://www.anthropic.com/research/honeytokens"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "models",
+  "title": "Recursive Flint 1.1 open-weight coding MoE",
+  "url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "agents",
+  "title": "AWS Greenlight agent policy preview",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "research",
+  "title": "TMin terminal-agent RL on four GPUs",
+  "url": "https://arxiv.org/abs/2612.04874"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "architecture",
+  "title": "Google GKE Managed Lustre KV cache offload",
+  "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "regional",
+  "title": "Gnani Evon 3.5 Indian-language model",
+  "url": "https://analyticsindiamag.com/ai-news/gnani-ai-launches-evon-35-language-model-supporting-30-indian-languages"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "quick",
+  "title": "Black Forest Labs FLUNG 8B",
+  "url": "https://huggingface.co/black-forest-labs/flung-8b"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "quick",
+  "title": "Salesforce SOV-Omni-1-Mini",
+  "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "quick",
+  "title": "Warpspec TLA+ GPU model checker",
+  "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "quick",
+  "title": "Alibaba Cloud CLI prompt injection",
+  "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "quick",
+  "title": "Google Confidential Agents compliance",
+  "url": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "quick",
+  "title": "Salesforce Agent Identity GA 8 December",
+  "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "quick",
+  "title": "Sierra OpenAI Codex access-control overhaul",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
+ },
+ {
+  "date": "2026-12-05",
+  "slot": "quick",
+  "title": "The Agent Amendments ALE repairs",
+  "url": "https://arxiv.org/abs/2612.04609"
  }
 ]

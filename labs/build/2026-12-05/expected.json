@@ -1,0 +1,29 @@
+{
+  "title": "Build: a contract gate, a lineage ledger with replay, and a PII scrub (synthetic bank payments)",
+  "post": "build/2026-12-05",
+  "command": ["run.py"],
+  "timeout_minutes": 10,
+  "gates": [
+    {"metric": "gate/false_alarms_on_20_clean_loads", "op": "==", "value": 0, "label": "false alarms on 20 clean loads whose size varies by 15%"},
+    {"metric": "gate/defects_caught_basic_rules", "op": "==", "value": 7, "label": "defects (of 8) caught by the eight basic contract rules"},
+    {"metric": "gate/unit_shift_caught_by_basic", "op": "==", "value": 0, "label": "a 100x unit shift on every row caught by the basic rules (1 = yes)"},
+    {"metric": "gate/defects_caught_with_drift_rule", "op": "==", "value": 8, "label": "defects (of 8) caught once a drift rule is added"},
+    {"metric": "drift/detected_at_0.1pct_rows", "op": "<=", "value": 0.5, "label": "share of runs where the drift rule sees 0.1% of rows shifted 100x"},
+    {"metric": "drift/detected_at_2pct_rows", "op": ">=", "value": 0.9, "label": "share of runs where the drift rule sees 2% of rows shifted 100x"},
+    {"metric": "lineage/replay_mismatch_pinned_snapshot", "op": "==", "value": 0, "label": "logged answers that differ when replayed against their pinned snapshot"},
+    {"metric": "lineage/replay_mismatch_current_table", "op": ">=", "value": 50, "label": "logged answers (of 200) that differ when replayed against the current table after a 0.3% correction"},
+    {"metric": "lineage/index_found_every_changed_answer", "op": "==", "value": 1, "label": "the row-to-answer index finds every answer whose total changed (1 = yes)"},
+    {"metric": "lineage/ledger_bytes_with_row_ids", "op": ">=", "value": 1000, "label": "ledger bytes per answer when every row id is stored"},
+    {"metric": "lineage/ledger_bytes_hash_only", "op": "<=", "value": 400, "label": "ledger bytes per answer when only a hash of the row ids is stored"},
+    {"metric": "pii/regex_only/card/precision", "op": "<=", "value": 0.5, "label": "precision of a bare 16-digit pattern for card numbers"},
+    {"metric": "pii/validated/card/precision", "op": ">=", "value": 0.7, "label": "precision of the card pattern plus a Luhn check"},
+    {"metric": "pii/validated/iban/precision", "op": ">=", "value": 0.9, "label": "precision of the IBAN pattern plus the mod-97 check"},
+    {"metric": "pii/validated/name/precision", "op": "<=", "value": 0.7, "label": "precision of the capitalised-pair name heuristic"},
+    {"metric": "pii/leak/after_structured_scrub", "op": ">=", "value": 0.2, "label": "share of notes still holding personal data after scrubbing emails, cards, IBANs and phones"}
+  ],
+  "experiments": [
+    {"name": "seed_2", "args": ["--seed", "2"], "label": "another random world (seed 2)"},
+    {"name": "seed_3", "args": ["--seed", "3"], "label": "a third random world (seed 3)"},
+    {"name": "small_load", "args": ["--n", "2000"], "label": "2,000 rows per load instead of 5,000"}
+  ]
+}

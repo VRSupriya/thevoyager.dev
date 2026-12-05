@@ -376,5 +376,12 @@
     "week": 9,
     "title": "datacontract-cli grades a contract change by whose data it breaks, and quietly ignores the rules it can't run",
     "topic_key": "github:datacontract-datacontract-cli-breaking-change-direction-perspective-unrunnable-rules-untrusted-api:data-quality-contracts-lineage"
+  },
+  {
+    "date": "2026-12-05",
+    "track": "build",
+    "week": 9,
+    "title": "Build: a contract gate that shows which defects it can't see, or a prompt builder that reads the contract",
+    "topic_key": "build:contract-gate-eight-defects-drift-rule-lineage-ledger-replay-pii-scrub-vs-contract-driven-prompt-builder:data-quality-contracts-lineage"
   }
 ]

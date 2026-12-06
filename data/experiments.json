@@ -362,5 +362,12 @@
   "source_url": "https://www.anthropic.com/research/honeytokens",
   "hypothesis": "Three random decoy strings planted in a sandbox trip on most escape attempts with no false positives on in-scope sessions.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Gemini system_input vs editing system_instruction on cache hits",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "hypothesis": "Adding a system_input step keeps cached-token share flat while editing the top-level instruction breaks it.",
+  "status": "suggested"
  }
 ]

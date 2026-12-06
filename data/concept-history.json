@@ -1251,5 +1251,21 @@
 "small & on-device models": 4,
 "voice agents": 3,
 "world models & robotics": 1
+},
+"2026-12-06": {
+"AI compute & data centres": 1,
+"AI governance & regulation": 2,
+"MCP security": 1,
+"RAG & retrieval": 1,
+"agent identity & permissions": 1,
+"agent memory": 1,
+"agent protocols (MCP/A2A)": 1,
+"coding agents": 4,
+"guardrails & AI safety": 2,
+"inference cost & routing": 2,
+"long context": 1,
+"open-weight models": 3,
+"reasoning & test-time compute": 1,
+"voice agents": 1
 }
 }

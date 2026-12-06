@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-06",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "OpenAI and Anthropic",
+   "event_date": "2026-12-05",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "joint statement on 5 December",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "Page dated December 5, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "researchers at each company, testing unreleased models, separately found weaknesses",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet; found while testing unreleased models",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "weaknesses are in the underlying maths and 'have always existed', not an immediate threat",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "The weaknesses are in the underlying mathematics and have always existed ... aren't an immediate threat to the public",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "both reported them to the US government and are restricting access to the details",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "promptly reported ... worked with the government since; have restricted access to the findings",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the statement doesn't name the affected algorithms",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "Searched the statement and Simon Willison's excerpt (simonwillison.net/2026/Dec/5/...): no algorithm named; only NIST post-quantum standards and Anthropic's lattice papers (as unaffected/unrelated) are mentioned",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "NIST's post-quantum standards aren't affected",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "do not affect NIST's post-quantum standards",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "both companies are moving their own systems to new cryptography by the first half of 2027",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "Both companies are moving their migration to post-quantum cryptography up to the first half of 2027, with critical systems finishing earlier (page text, paraphrase of fetch; note this is in the 5 Dec statement, not the 2 Dec one)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "a 2 December statement from a group of large tech companies backing US guidance to move to the NIST post-quantum algorithms",
+     "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+     "quote": "Dated December 2, 2026; signatories Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle; they 'strongly support' US government guidance urging a move to the NIST PQC standards",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "advisory line: Fixed in not applicable; If compromised not stated",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "Searched statement: no patch, fix, or consequence-of-exploitation described (page doesn't say)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "stopgap: move to the NIST post-quantum standards, which the statement says are unaffected",
+     "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "quote": "do not affect NIST's post-quantum standards",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Google (Gemini API)",
+   "event_date": "2026-12-03",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "public preview since 3 December on v1beta across Gemini 4 models",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "quote": "Posted Dec 03, 2026; Public preview; Interactions API through the v1beta endpoint; All Gemini 4 models",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "add a system_input step before a user turn; added_tools/removed_tools without touching top-level tool list",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "quote": "a step type you place directly before user_input ... added_tools / removed_tools ... Keep the top-level tools list identical across turns",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "no separate fee; standard input rates",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "quote": "No separate fee. system_input tokens are billed at the model's standard input rate",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "only function tools, not MCP server tools; controls aren't security controls, backend must authorise every call",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+     "quote": "supported only for function tools, not MCP server tools ... Your application must still authorize every function call on the backend",
+     "verdict": "CORRECTED",
+     "fix": "Source says to authorise every call on the backend and keep untrusted content out of system_input; the exact words 'aren't security controls' were not seen. Reword as 'your backend must still authorise every call'."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "LangChain (LangSmith Engine)",
+   "event_date": "2026-12-03",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "launched Engine Goals on 3 December",
+     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+     "quote": "Today we're launching Engine Goals (post dated December 3, 2026)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "can open a PR that instruments your agent to record the signal",
+     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+     "quote": "opening a PR to record the outcome as feedback on the relevant traces",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "content agent regenerated whole video on every revision; fix edited only relevant scenes",
+     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+     "quote": "small requests like 'change the closing slide' regenerated the whole video ... Engine's fix edited only the relevant scenes",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the post gives no before-and-after numbers",
+     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+     "quote": "Searched whole post: no before/after figures; results described qualitatively",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "each active goal needs its own metric",
+     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+     "quote": "Each Goal has its own metric",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "free for new LangSmith Plus users through the end of the year",
+     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+     "quote": "New LangSmith Plus users get Engine free 'through the end of the year'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-04",
+   "status": "Research",
+   "freshness_exception": "Paper itself is arXiv 2604.25907, first submitted 28 Apr 2026 (v3 30 Oct 2026); the news hook is Google Research's 4 Dec blog post",
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Google Research's blog (4 December)",
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+     "quote": "Dec 4, 2026, Chu-Cheng Lin and Eugene Ie",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "q from 0 to 1: q=0 standard RLVR, q=1 log marginal likelihood",
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+     "quote": "q=0 is RLVR. q=1 is the log marginal likelihood",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "plain GRPO without prompts scored zero accuracy on every benchmark; GARL escaped at q of 0.5 to 0.85",
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+     "quote": "GRPO without prompts: zero accuracy on FinQA, HotPotQA, MuSiQue; Qwen 3 0.6B q>=0.75; Qwen 3 8B q=0.85; Gemma 4 E4B q=0.5",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "20% corrupted labels: q=1 lost 29% relative pass@1 on one model; q=0.75 lost at most 3%",
+     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+     "quote": "At q=1, pass@1 fell 29% relative (21.9 to 15.6). At q=0.75, the drop was at most 3%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "each run used one 8-GPU A100 80GB machine, per the appendix",
+     "url": "https://arxiv.org/abs/2604.25907",
+     "quote": "Compute. Each run uses one 8-GPU (NVIDIA A100 80GB) machine.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "text QA only, mostly single runs",
+     "url": "https://arxiv.org/abs/2604.25907",
+     "quote": "The majority of experiments, and all multi-seed results, use Qwen 3 0.6B ... numbers are single-seed unless marked with ±",
+     "verdict": "CORRECTED",
+     "fix": "Many tables are single-seed but several key GARL results are 3-seed means; say 'mostly single-seed, with some 3-seed results on the 0.6B model'."
+    },
+    {
+     "kind": "absence",
+     "claim": "the paper releases no models or datasets; I found no code link",
+     "url": "https://arxiv.org/abs/2604.25907",
+     "quote": "Searched: arXiv abs page v3 (no Comments field; Subjects cs.LG, cs.AI; no code link), full PDF text (grep for github, release, released, will release, open-source, repository, publicly: no code/model/dataset release statement; 'checkpoint' hits are training checkpoints only), and the Google blog (links only to the paper)",
+     "verdict": "CORRECTED",
+     "fix": "'I found no code, model or dataset release in the paper, arXiv page or blog' is supported. 'The paper releases no models or datasets' is an absence-of-statement, not a stated fact; reword to 'does not announce any release'."
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "NVIDIA (LLM NIM tuning)",
+   "event_date": "2026-12-04",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "NVIDIA's 4 December post",
+     "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+     "quote": "Dec 04, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "headline up to 2x output-token throughput per GPU",
+     "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+     "quote": "up to 2x output-token throughput per GPU compared with the same model on its default open-source engine",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "37 models, 58 model and GPU combinations, geometric mean 1.39x",
+     "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+     "quote": "benchmarks 37 models, which yield 58 model-GPU combinations. The geometric mean gain ... is 1.39x",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "three models stayed within about 3% of default",
+     "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+     "quote": "Three configurations 'stayed within about 3%' of the default engine: Nemotron 3 Nano on B200, Nemotron 3.5 Content Safety on H200, Mistral Small 4 on H200",
+     "verdict": "CORRECTED",
+     "fix": "They are three model-GPU configurations (three models, each on one GPU); acceptable, but 'three model and GPU pairs' is exact."
+    },
+    {
+     "kind": "other",
+     "claim": "baseline is vLLM's base recipe; ITL <= 20 ms, TTFT <= 10 s",
+     "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+     "quote": "compare against the 'base vLLM recipe' ... mean inter-token latency of 20 ms or lower ... mean time to first token of 10 s or lower",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "tunes KV cache precision, batching, CUDA graph sizes, speculative decoding",
+     "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+     "quote": "KV cache data type, batched token budgets, CUDA graph capture sizes, kernel backends, and speculative decoding",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Datasette Agent",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "event_date": "2026-12-05",
+   "quote": "the AI assistant for Datasette ...; demo at agent.datasette.io, a 'preview instance'; access requires a GitHub login",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "JetBrains TeamCity CVE-2026-136858",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "event_date": "2026-12-03",
+   "quote": "an unauthenticated attacker who can reach a TeamCity server over HTTP(S) to impersonate an existing authorized build agent; All TeamCity On-Premises versions are vulnerable; fixed 2026.1.7, 2026.2.3, 2026.3 (JetBrains advisory not fetched; secondary source only)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Databricks adaptive admission control",
+   "url": "https://www.databricks.com/blog/fair-and-adaptive-admission-control-multi-tenant-systems",
+   "event_date": "2026-12-04",
+   "quote": "availability for non-offending tenants rose from 91.43% ... to 99.79%; scheduling-delay sampler adjusts concurrency; queue ordered by tenant usage",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "AWS IAM agent and workload identity",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+   "event_date": "2026-12-01",
+   "quote": "Posted on: Dec 1, 2026 ... now in preview ... all commercial AWS Regions ... SPIFFE ... short-lived credentials ... CloudTrail",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub expiring user tokens",
+   "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+   "event_date": "2026-12-04",
+   "quote": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. ... User access tokens for new apps expire after eight hours.",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

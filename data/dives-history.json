@@ -383,5 +383,12 @@
     "week": 9,
     "title": "Build: a contract gate that shows which defects it can't see, or a prompt builder that reads the contract",
     "topic_key": "build:contract-gate-eight-defects-drift-rule-lineage-ledger-replay-pii-scrub-vs-contract-driven-prompt-builder:data-quality-contracts-lineage"
+  },
+  {
+    "date": "2026-12-06",
+    "track": "lab",
+    "week": 9,
+    "title": "Lab, Step 1 (part 7): a bad init costs you more than a bad learning rate, and the default init beat our hand-tuned one",
+    "topic_key": "lab:step1:part7:init-loss-vs-ln-vocab-lr-sweep-clipping-residual-scaling-torch-default-init:data-quality-contracts-lineage"
   }
 ]

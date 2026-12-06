@@ -1,0 +1,82 @@
+vocabulary 65 characters, ln(V) = 4.174 nats (loss of a uniform guess)
+
+Study 1: loss at step 0
+std0.02        4.225  (+0.051 vs ln V)
+std0.02+scale  4.266  (+0.092 vs ln V)
+std0.5         14.529  (+10.355 vs ln V)
+torch default  4.340  (+0.166 vs ln V)
+
+Study 2: learning-rate sweep, init std0.02, clipping 1.0
+lr 0.0001                  val   2.438  first-100 mean 3.658  peak grad norm     4.16  24s
+lr 0.0003                  val   2.264  first-100 mean 3.394  peak grad norm     4.16  24s
+lr 0.001                   val   2.083  first-100 mean 3.093  peak grad norm     4.16  29s
+lr 0.003                   val   1.943  first-100 mean 2.911  peak grad norm     4.11  27s
+lr 0.01                    val   1.996  first-100 mean 2.814  peak grad norm     3.99  28s
+lr 0.03                    val   2.471  first-100 mean 2.841  peak grad norm    15.69  34s
+
+Study 3: same sweep, clipping off
+lr 0.0001, no clip         val   2.441  first-100 mean 3.691  peak grad norm     4.16  24s
+lr 0.0003, no clip         val   2.264  first-100 mean 3.437  peak grad norm     4.16  26s
+lr 0.001, no clip          val   2.076  first-100 mean 3.133  peak grad norm     4.16  26s
+lr 0.003, no clip          val   1.958  first-100 mean 2.939  peak grad norm     4.11  25s
+lr 0.01, no clip           val   1.910  first-100 mean 2.847  peak grad norm    22.81  26s
+lr 0.03, no clip           val   2.617  first-100 mean 2.976  peak grad norm    27.83  32s
+
+Study 4: init x learning rate (best lr from study 2: 0.003)
+std0.02+scale @ lr 0.003   val   1.945  first-100 mean 2.892  peak grad norm     4.88  24s
+std0.5 @ lr 0.003          val   2.601  first-100 mean 6.255  peak grad norm    88.02  34s
+torch default @ lr 0.003   val   1.835  first-100 mean 2.974  peak grad norm     1.15  22s
+{
+ "ln_vocab": 4.174,
+ "init_loss_std002": 4.225,
+ "init_loss_scaled": 4.266,
+ "init_loss_std05": 14.529,
+ "init_loss_torch_default": 4.34,
+ "best_lr": 0.003,
+ "best_val_loss": 1.9426,
+ "val_loss_by_lr": {
+  "0.0001": 2.4383,
+  "0.0003": 2.2635,
+  "0.001": 2.083,
+  "0.003": 1.9426,
+  "0.01": 1.9957,
+  "0.03": 2.4714
+ },
+ "val_loss_by_lr_noclip": {
+  "0.0001": 2.4412,
+  "0.0003": 2.2635,
+  "0.001": 2.0758,
+  "0.003": 1.9579,
+  "0.01": 1.9096,
+  "0.03": 2.6172
+ },
+ "peak_grad_norm_by_lr_noclip": {
+  "0.0001": 4.164,
+  "0.0003": 4.164,
+  "0.001": 4.161,
+  "0.003": 4.115,
+  "0.01": 22.807,
+  "0.03": 27.826
+ },
+ "lrs_within_0.1_of_best": 2,
+ "lr_range_within_0.1_ratio": 3.3,
+ "val_loss_std05_at_best_lr": 2.6007,
+ "val_loss_torch_default_at_best_lr": 1.8355,
+ "val_loss_scaled_at_best_lr": 1.9447,
+ "first100_std002": 2.9114,
+ "first100_std05": 6.2549,
+ "first100_torch_default": 2.974,
+ "n_diverged_noclip": 0,
+ "n_diverged_clip": 0,
+ "slow_lr_penalty": 0.4957,
+ "fast_lr_penalty": 0.5288,
+ "std05_penalty": 0.6581,
+ "torch_default_gain": 0.1071,
+ "clip_cost_at_1e-2": 0.0861,
+ "init_gap_std05": 10.355,
+ "init_gap_std002": 0.051
+}
+
+--- stderr ---
+/root/.cache/voyager-labs/cb4c768c4b63fc20/lib/python3.13/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))

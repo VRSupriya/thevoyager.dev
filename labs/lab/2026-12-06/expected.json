@@ -1,0 +1,56 @@
+{
+  "title": "Lab, Step 1 (part 7): initialisation and learning rate",
+  "post": "lab/2026-12-06",
+  "command": [
+    "run.py"
+  ],
+  "timeout_minutes": 15,
+  "gates": [
+    {
+      "metric": "init_gap_std002",
+      "op": "<=",
+      "value": 0.15,
+      "label": "loss at step 0 minus ln(V), std 0.02 init"
+    },
+    {
+      "metric": "init_gap_std05",
+      "op": ">=",
+      "value": 5,
+      "label": "loss at step 0 minus ln(V), std 0.5 init"
+    },
+    {
+      "metric": "best_val_loss",
+      "op": "<=",
+      "value": 2.0,
+      "label": "best val loss across the learning-rate sweep (1,000 steps)"
+    },
+    {
+      "metric": "best_lr",
+      "op": "between",
+      "value": [
+        0.001,
+        0.01
+      ],
+      "label": "best peak learning rate"
+    },
+    {
+      "metric": "slow_lr_penalty",
+      "op": ">=",
+      "value": 0.3,
+      "label": "val loss at lr 1e-4 minus the best (too slow)"
+    },
+    {
+      "metric": "fast_lr_penalty",
+      "op": ">=",
+      "value": 0.3,
+      "label": "val loss at lr 3e-2 minus the best (too fast)"
+    },
+    {
+      "metric": "std05_penalty",
+      "op": ">=",
+      "value": 0.2,
+      "label": "val loss with std 0.5 init at the best lr minus the best (1,000 steps)"
+    }
+  ],
+  "experiments": []
+}

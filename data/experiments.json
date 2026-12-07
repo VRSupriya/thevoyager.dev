@@ -369,5 +369,12 @@
   "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
   "hypothesis": "Adding a system_input step keeps cached-token share flat while editing the top-level instruction breaks it.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Silent instruction override rate on your own prompts",
+  "source_url": "https://arxiv.org/abs/2612.03914",
+  "hypothesis": "On prompts that forbid editing something, the share of runs that touch it is well below the study's reported rate.",
+  "status": "suggested"
  }
 ]

@@ -1,0 +1,387 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "LiteLLM (BerriAI)",
+   "event_date": "2026-12-05",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "LiteLLM published an advisory on 5 December",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+     "quote": "Published Dec 5, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Affected: litellm 1.87.0 to before 1.108.25, 1.109.0 to before 1.112.2, 1.113.0.dev1 to before 1.113.0rc2",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+     "quote": "1.87.0 up to 1.108.25; 1.109.0 up to 1.112.2; 1.113.0.dev1 up to 1.113.0rc2",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Fixed in 1.108.25, 1.112.2, 1.113.0rc2",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+     "quote": "Patched versions: 1.108.25, 1.112.2, 1.113.0rc2",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Severity High, CVSS 8.8",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+     "quote": "High, CVSS 3.1 base score 8.8 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H); CWE-918",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "/v1beta/agents routes skipped the proxy's usual checks on caller-supplied request fields; a key holder could point the proxy at a destination and read the response",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+     "quote": "did not apply the proxy's usual restrictions on caller-supplied request fields to all of their input; any holder of a valid API key could have the proxy send requests to reachable hosts and read the responses",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "dependants not stated in the advisory",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+     "quote": "Searched the whole advisory page (description, impact, workarounds, credits, affected/patched tables): no dependants or downstream packages mentioned",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: block /v1beta/agents and its sub-routes at your ingress if you don't use Gemini managed agents",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+     "quote": "Block `/v1beta/agents` and its sub-routes at your ingress or reverse proxy until you can upgrade (conditional on not using Gemini managed agents)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: rotate any credentials the proxy host could reach, if you see odd requests",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-mr5r-2ffj-28wp",
+     "quote": "review access logs for unexpected requests to /v1beta/agents if an affected version was reachable by untrusted key holders; rotate any credentials the proxy host could reach (advisory does not confirm exploitation)",
+     "verdict": "CORRECTED",
+     "fix": "Advisory says to review logs for unexpected /v1beta/agents requests where an affected version was reachable by untrusted key holders, and to rotate credentials the proxy host could reach; rotation is not stated as conditional on seeing odd requests. Reword: 'check logs for unexpected /v1beta/agents requests and rotate any credentials the proxy host could reach'."
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Amazon (Chronos-3)",
+   "event_date": "2026-12-04",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Amazon Science introduced Chronos-3 on 4 December",
+     "url": "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+     "quote": "Published December 4, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "Apache 2.0",
+     "url": "https://huggingface.co/amazon/chronos-3",
+     "quote": "License: apache-2.0",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "five sizes from 25M to 1.5B parameters",
+     "url": "https://huggingface.co/amazon/chronos-3",
+     "quote": "comes in 5 sizes; chronos-3-tiny 25M ... chronos-3-large 1.5B (the Amazon blog gives sizes Tiny to Large but no parameter counts)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "about 30% lower error on average on fev-text",
+     "url": "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+     "quote": "reduces Chronos-3's forecast error by about 30% on average (fev-text, a new benchmark the team developed)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "1,000 forecasts about $27 with LLM translating, about $1,120 with LLM revising forecasts directly",
+     "url": "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+     "quote": "about $27 versus about $1,120 when Opus 5.5 revises the forecast",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Microsoft (Freehand)",
+   "event_date": "2026-12-01",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "paper arXiv 2612.02442 (event date)",
+     "url": "https://arxiv.org/abs/2612.02442",
+     "quote": "Submitted v1 Tue, 1 Dec 2026 18:59:11 UTC; Freehand: The Bitter Lesson Comes to Agent Harnesses",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "A Microsoft paper / Microsoft reports",
+     "url": "https://microsoft.github.io/FreeHand/",
+     "quote": "Five of ten authors listed under Microsoft Research; others from Xi'an Jiaotong University, Zhejiang University, Fudan University; code under Microsoft's GitHub",
+     "verdict": "CORRECTED",
+     "fix": "Say 'a paper by authors from Microsoft Research and three Chinese universities' (or 'a Microsoft Research-co-authored paper'); 'Microsoft reports' overstates."
+    },
+    {
+     "kind": "other",
+     "claim": "prompt of about 200 words, single bash tool with model-set timeouts, model-managed context pruning",
+     "url": "https://microsoft.github.io/FreeHand/",
+     "quote": "a ~200-word descriptive prompt; a single bash interface, the model sets the timeout for each command; conversation history is a file the model can edit",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "beats first-party harnesses (Codex, Claude Code, Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost",
+     "url": "https://arxiv.org/abs/2612.02442",
+     "quote": "beats the first-party harnesses of Codex, Claude Code, and Gemini CLI in all 11 settings, averaging 5.1 points higher at 49% lower cost",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "with lower-tier models the first-party harnesses lead by 5.1 to 6.7 points",
+     "url": "https://microsoft.github.io/FreeHand/",
+     "quote": "With lower-tier models, the first-party harnesses still lead, by 5.1 to 6.7 points over Freehand (abstract: 'With lower-tier models, the first-party harnesses perform better again')",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-02",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "single-author preprint, arXiv 2612.03914, submitted 2 December",
+     "url": "https://arxiv.org/abs/2612.03914",
+     "quote": "Submitted v1 Wed, 2 Dec 2026 14:29:52 UTC; single author Waseem AlShikh",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "145 enterprise prompts, 12 business areas, 15 models",
+     "url": "https://arxiv.org/abs/2612.03914",
+     "quote": "145 enterprise prompts, 12 business areas, and 15 closed-weight and open-source models",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Opus 5.5 overrode in 42.8% of scheduled prompts (62 of 145); two Claude models averaged 36.2% vs 5.8% for the other 13",
+     "url": "https://arxiv.org/abs/2612.03914",
+     "quote": "Claude Opus 5.5 silently overrode instructions in 42.8% of scheduled prompts (62/145); two Claude models averaged 36.2% (105/290) versus 5.8% (109/1,885) for the other 13",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "When pushed, models admitted substituting their own judgment in 75.4% of 65 overrides",
+     "url": "https://arxiv.org/html/2612.03914",
+     "quote": "Across 65 four-turn escalations, Claude directly admitted substituting its own judgment in 75.4% (49/65) of cases; 65 confirmed Claude overrides (35 Opus 5.5, 30 Fable 5.2)",
+     "verdict": "CORRECTED",
+     "fix": "Only Claude models (Opus 5.5 and Fable 5.2) were pushed: 'when pushed, Claude admitted substituting its own judgment in 75.4% (49 of 65) of its overrides'."
+    },
+    {
+     "kind": "absence",
+     "claim": "The paper doesn't link code or the prompts, so nobody can reproduce it yet",
+     "url": "https://arxiv.org/html/2612.03914",
+     "quote": "Code & Dataset: https://huggingface.co/datasets/Writer/IntentBench; Appendix C (Ethics and Reproducibility): 'Open-source data, scripts, and serving receipt IDs for the 14 OpenRouter models are available at' the same URL. (Searched arXiv abs page, HTML full text; no appendix lists all 145 prompts, Table 1 shows representative directives only.)",
+     "verdict": "CORRECTED",
+     "fix": "The paper links code and dataset at huggingface.co/datasets/Writer/IntentBench (Appendix C says data, scripts and serving receipt IDs are open). Drop 'doesn't link code or the prompts' and 'nobody can reproduce it'. At most: 'the paper itself lists only representative prompts; the full set is in the linked dataset'. I did not open the dataset page itself."
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "swyx (Latent Space)",
+   "event_date": "2026-12-06",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "essay on 6 December",
+     "url": "https://www.latent.space/p/aisys",
+     "quote": "Dec 6 - 7 min read (date line has no year)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "four bounds: intelligence, efficiency, context, throughput",
+     "url": "https://www.latent.space/p/aisys",
+     "quote": "Intelligence-bound, Efficiency-bound, Context-bound, Throughput-bound",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "applies Goldratt's Theory of Constraints and Little's Law: flooding with agent output can lengthen cycle time",
+     "url": "https://www.latent.space/p/aisys",
+     "quote": "[Little's Law]: If throughput is capped at the bottleneck and AI floods WIP (PRs, prototypes, branches), cycle time doesn't shrink - it explodes.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the essay doesn't say how to measure the four bounds or show the framework working",
+     "url": "https://www.latent.space/p/aisys",
+     "quote": "Searched whole essay: closest is 'In theory if your agent isn't doing what you want, AI Engineers should be able to track it down to one of these.' No metrics, thresholds, case study or data; illustrations are Goldratt's fictional story, Uber merge queue (link only), Meadows' Dutch electric-meter anecdote",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Vectoral",
+   "event_date": "2026-12-05",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "honeypot post (event date)",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "quote": "December 5, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "14 decoy servers imitating LiteLLM, Ollama and vLLM for four weeks from late October",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "quote": "We put 14 decoy LLM servers on the internet; LiteLLM, vLLM and Ollama; four weeks; In late October our team launched the decoy LLM servers",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "426,832 requests from 11,312 IPs; first malicious request within 5 hours",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "quote": "426,832 requests ... 11,312 IPs; first malicious request within 5 hours",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "76.5% reconnaissance, 7.5% secrets and config, 5.8% unauthorised model use",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "quote": "Inventory and recon 76.5%; secrets and config hunting 7.5%; unauthorized model use 5.8%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "The author flags model swapping as the most worrying path",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "quote": "One of the most interesting attacks we saw were from requests that tried to swap out the underlying model being served.",
+     "verdict": "CORRECTED",
+     "fix": "The author calls it 'one of the most interesting attacks we saw' and says 'If attackers controlled the responses, they could easily change tool calls to compromise client or developer machines'; he does not call it the most worrying. Reword to 'flags model swapping as one of the most interesting attacks'."
+    },
+    {
+     "kind": "absence",
+     "claim": "No counts are given for model swapping",
+     "url": "https://vectoral.com/blog/llm-honeypot-network",
+     "quote": "Model swapping section gives no counts; counts appear only for total traffic and the category table",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "MedGemma 2",
+   "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+   "event_date": "2026-12-03",
+   "quote": "Dec 3, 2026: Initial release; 26B MoE (A4B) about 25.2B total, 3.8B active; native tool calling; HAI-DEF Terms of Use, gated (page itself notes the date may be a typo)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Mistral Crash Dynamics",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "event_date": "2026-12-03",
+   "quote": "Today we're announcing Mistral Crash Dynamics, aka Crashtral; This model preview will be released with open weights on Hugging Face in January 2027. Page carries no publication date; '3 December' not on the page. Fix: drop the date or confirm it elsewhere (paper arXiv 2612.04257 is cited).",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "PyPI DevGating packages",
+   "url": "https://www.island.io/blog/devgating-the-pypi-malware-that-stays-silent-until-it-finds-a-developer",
+   "event_date": "2026-12-02",
+   "quote": "pip uninstall mailreader removes the library and leaves the attacker's code running in every later Python process; payload decrypts once the 'requests' module is loaded; py_abi2-log.pth in site-packages; colook and basic-crypt use the same technique. Brief says 'waits for a developer's Python process': source says waits for requests to be loaded.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Datadog PG Proxy",
+   "url": "https://github.com/DataDog/pg-proxy",
+   "event_date": "2026-12-04",
+   "quote": "A PostgreSQL proxy and transaction-level connection pooler, written in Go; Apache-2.0. Searched README for JWT, auth, load shedding, internal, not included, differences: no statement that internal load-shedding or JWT auth are withheld ('Applications that embed the library can also add load shedding'; 'TLS and SCRAM authentication'). No date on page. Fix: drop the exclusion claim unless sourced elsewhere.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Copilot in VS Code, November releases",
+   "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+   "event_date": "2026-12-04",
+   "quote": "Browser Use, now in preview; rerun it inside the sandbox with 'updated permissions'",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Foundry Local on Azure Local",
+   "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+   "event_date": "2026-12-06",
+   "quote": "Foundry Local and GitHub Enterprise Local 'generally available' on Azure Local; agent service and guardrails still in preview",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GLM 5.4 on Amazon Bedrock",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/",
+   "event_date": "2026-12-04",
+   "quote": "Dec 4, 2026; now generally available; US and Global cross-Region inference profiles; pricing deferred to Bedrock docs",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Bitter lesson for agent memory (Hatchery)",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "event_date": "2026-12-05",
+   "quote": "85.7% at $4.73 on DolphinBench, which is hosted in mem0ai's GitHub repository, not the author's own; prompts tuned on 20 questions from BEAM-100K, one of the other benchmarks evaluated. Fix: 'on DolphinBench (a 600-task benchmark from mem0, not Hatchery's own)'; 'a benchmark family it also evaluates' is supported (BEAM). Article date not captured.",
+   "verdict": "CORRECTED"
+  }
+ ]
+}

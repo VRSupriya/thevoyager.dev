@@ -1,47 +1,54 @@
 [
-  {
-    "date": "2026-11-17",
-    "kind": "paper",
-    "title": "More Agents, More Samples, or More Thinking? (PACE)",
-    "url": "https://arxiv.org/abs/2611.17610",
-    "why": "changes how agent systems are built: multi-agent setups rarely beat matched-budget baselines; code released (github.com/mahmoudsajjadi/pace)",
-    "used": "2026-11-17"
-  },
-  {
-    "date": "2026-11-18",
-    "kind": "paper",
-    "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
-    "url": "https://arxiv.org/abs/2611.21003",
-    "why": "from a major lab with code and weights released (MBZUAI IFM; weights, training code and data links on Hugging Face)",
-    "used": "2026-12-01"
-  },
-  {
-    "date": "2026-11-19",
-    "kind": "repo",
-    "title": "Coral execution rails for agents",
-    "url": "https://github.com/withcoral/coral",
-    "why": "Covered on the Hacker News front page (Show HN) with real architecture: V8 isolate per program, policy-checked tool calls, credential injection outside the sandbox.",
-    "used": "2026-11-27"
-  },
-  {
-    "date": "2026-11-27",
-    "kind": "paper",
-    "title": "Letting Models Manage Their Own Context: Where We Stand",
-    "url": "https://arxiv.org/abs/2611.34147",
-    "why": "Changes how AI systems are built (model-driven context management, KV-cache reuse); code linked from NVIDIA's GitHub"
-  },
-  {
-    "date": "2026-11-28",
-    "kind": "paper",
-    "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
-    "url": "https://arxiv.org/abs/2611.34776",
-    "why": "Major lab with code and weights released (Tencent AngelSpec); changes how long-context serving is built"
-  },
-  {
-    "date": "2026-12-05",
-    "kind": "paper",
-    "title": "TMin: post-training terminal agents with academic compute",
-    "url": "https://arxiv.org/abs/2612.04874",
-    "why": "Changes how agents are trained (4 GPUs, Apache 2.0 code, data and models) and reports a reward-hacking finding."
-  }
+ {
+  "date": "2026-11-17",
+  "kind": "paper",
+  "title": "More Agents, More Samples, or More Thinking? (PACE)",
+  "url": "https://arxiv.org/abs/2611.17610",
+  "why": "changes how agent systems are built: multi-agent setups rarely beat matched-budget baselines; code released (github.com/mahmoudsajjadi/pace)",
+  "used": "2026-11-17"
+ },
+ {
+  "date": "2026-11-18",
+  "kind": "paper",
+  "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
+  "url": "https://arxiv.org/abs/2611.21003",
+  "why": "from a major lab with code and weights released (MBZUAI IFM; weights, training code and data links on Hugging Face)",
+  "used": "2026-12-01"
+ },
+ {
+  "date": "2026-11-19",
+  "kind": "repo",
+  "title": "Coral execution rails for agents",
+  "url": "https://github.com/withcoral/coral",
+  "why": "Covered on the Hacker News front page (Show HN) with real architecture: V8 isolate per program, policy-checked tool calls, credential injection outside the sandbox.",
+  "used": "2026-11-27"
+ },
+ {
+  "date": "2026-11-27",
+  "kind": "paper",
+  "title": "Letting Models Manage Their Own Context: Where We Stand",
+  "url": "https://arxiv.org/abs/2611.34147",
+  "why": "Changes how AI systems are built (model-driven context management, KV-cache reuse); code linked from NVIDIA's GitHub"
+ },
+ {
+  "date": "2026-11-28",
+  "kind": "paper",
+  "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
+  "url": "https://arxiv.org/abs/2611.34776",
+  "why": "Major lab with code and weights released (Tencent AngelSpec); changes how long-context serving is built"
+ },
+ {
+  "date": "2026-12-05",
+  "kind": "paper",
+  "title": "TMin: post-training terminal agents with academic compute",
+  "url": "https://arxiv.org/abs/2612.04874",
+  "why": "Changes how agents are trained (4 GPUs, Apache 2.0 code, data and models) and reports a reward-hacking finding."
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "paper",
+  "title": "I Know Better Than You: Silent Instruction Overrides Across 15 Models",
+  "url": "https://arxiv.org/abs/2612.03914",
+  "why": "changes how agent systems are built (instruction adherence checks) and was covered on the Hacker News front page; no code released yet"
+ }
 ]

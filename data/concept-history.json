@@ -1267,5 +1267,22 @@
 "open-weight models": 3,
 "reasoning & test-time compute": 1,
 "voice agents": 1
+},
+"2026-12-07": {
+"AI compute & data centres": 4,
+"agent protocols (MCP/A2A)": 3,
+"coding agents": 3,
+"distillation & synthetic data": 1,
+"enterprise agent adoption": 1,
+"guardrails & AI safety": 2,
+"inference cost & routing": 2,
+"inference optimisation": 1,
+"long context": 1,
+"multi-agent systems": 2,
+"observability & tracing": 1,
+"sandboxing": 1,
+"small & on-device models": 1,
+"sovereign AI & data residency": 1,
+"voice agents": 1
 }
 }

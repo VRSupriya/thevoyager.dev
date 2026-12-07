@@ -390,5 +390,12 @@
     "week": 9,
     "title": "Lab, Step 1 (part 7): a bad init costs you more than a bad learning rate, and the default init beat our hand-tuned one",
     "topic_key": "lab:step1:part7:init-loss-vs-ln-vocab-lr-sweep-clipping-residual-scaling-torch-default-init:data-quality-contracts-lineage"
+  },
+  {
+    "date": "2026-12-07",
+    "track": "models-agentic",
+    "week": 10,
+    "title": "AWS gives every agent its own IAM identity. Whether your retrieval layer checks it is a separate question",
+    "topic_key": "models-agentic:aws-iam-agent-workload-identity-preview-reinvent-2026:identity-permission-aware-access"
   }
 ]

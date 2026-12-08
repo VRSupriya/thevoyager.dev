@@ -376,5 +376,12 @@
   "source_url": "https://arxiv.org/abs/2612.03914",
   "hypothesis": "On prompts that forbid editing something, the share of runs that touch it is well below the study's reported rate.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Transcribe 2 vs current ASR on your own recordings",
+  "source_url": "https://cohere.com/blog/transcribe-2",
+  "hypothesis": "Transcribe 2 cuts word error rate by 10% or more on your audio at similar cost per hour",
+  "status": "suggested"
  }
 ]

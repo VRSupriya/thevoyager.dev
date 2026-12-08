@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-08",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Hex.pm",
+   "event_date": "2026-12-07",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "requests came from \"a security researcher's AI agent\", meant to test a local copy and ran against the real one",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "quote": "the requests came from a security researcher's AI agent",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "all 69 exploit requests match commands in the researcher's server journal; none touched the database or user data",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "quote": "Each of the 69 exploit requests in our logs matches a command in their server's journal. / We found no command that touched the database or user data",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "The server logs can't fully rule out a few records read in a manual shell",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "quote": "A read of a few individual records in that shell can't be excluded.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "one secret was printed in full",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "quote": "They printed one secret in full, the cookie our servers use to talk to each other",
+     "verdict": "CORRECTED",
+     "fix": "True, but the commands also showed partial values of three other secrets."
+    },
+    {
+     "kind": "attribution",
+     "claim": "Hex found it because a human noticed",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "quote": "we received a vulnerability report from a security researcher describing the same bug (19:07 UTC, 51 minutes after the first exploit request)",
+     "verdict": "CORRECTED",
+     "fix": "The post does not say how Hex first detected the exploit; it says a human researcher reported the same bug 51 minutes after the first request. Reword to say a human researcher's report reached Hex."
+    },
+    {
+     "kind": "number",
+     "claim": "CVE-2026-129514; content type application/vnd.hex+erlang",
+     "url": "https://hex.pm/blog/security-incident-on-hexpm",
+     "quote": "CVE-2026-129514 ... the application/vnd.hex+erlang content type",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "servers patched by 18:31 UTC on 23 November",
+     "url": "https://hex.pm/blog/security-incident-on-hexpm",
+     "quote": "Every hex.pm server was running the patched build by 18:31 UTC.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Hex 2.8.0, rebar3 3.28.1, Ash 3.38.0; no Gleam release yet",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "quote": "Update to 2.8.0 with `mix local.hex --force` / Update to 3.28.1 (Ash 3.38.0 per the 24 Nov report; Gleam has no release with the new design yet)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated in the post",
+     "url": "https://hex.pm/blog/security-incident-on-hexpm",
+     "quote": "searched both posts: no severity or CVSS rating; only describes remote command execution",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: fetch packages only from repo.hex.pm, not third-party mirrors",
+     "url": "https://hex.pm/blog/security-incident-on-hexpm",
+     "quote": "don't trust third-party mirrors and fetch packages only from repo.hex.pm",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: change password, replace 2FA secret, write to support@hex.pm about anything unusual",
+     "url": "https://hex.pm/blog/security-incident-follow-up",
+     "quote": "if you haven't changed your hex.pm password and replaced your two-factor authentication secret, please do. Contact support@hex.pm",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Cohere",
+   "event_date": "2026-12-07",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "open weights under Apache 2.0",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "quote": "This model is governed by an Apache 2.0 license.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "2B model plus Nano of about 450 million parameters; 14 languages incl. Arabic",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "quote": "open-weight 2B-parameter speech recognition (ASR) model for 14 languages ... Nano has 450M parameters",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "4.39% average English word error rate",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "quote": "4.39% WER on seven public English datasets (model card: 4.97% across all nine Open ASR Leaderboard sets)",
+     "verdict": "CORRECTED",
+     "fix": "4.39% is the average over seven public English datasets per the blog; the model card gives 4.97% over nine leaderboard sets. Say 'seven English datasets'."
+    },
+    {
+     "kind": "status",
+     "claim": "most accurate open-weight model on the Open ASR Leaderboard (Cohere's claim)",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "quote": "the most accurate open-weight model on the Open ASR Leaderboard",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "4,310x real time on one H100 with vLLM",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "quote": "On a single H100, Transcribe 2 serves at 4,310x real time",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Nano has no native streaming, no diarization and no custom vocabulary",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "quote": "No native streaming. / No speaker diarization. / free-form text prompts and custom vocabulary lists are not supported. Nano 'has 450M parameters and the same features'. (Blog does not mention these.)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "both models detect the language themselves; also in Cohere's API",
+     "url": "https://cohere.com/blog/transcribe-2",
+     "quote": "automatic, or set the language (card); available through the Cohere API",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "AWS Amplify",
+   "event_date": "2026-11-30",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "AWS announced the new Amplify on 30 November; InfoQ covered it 7 December",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/",
+     "quote": "Posted on: Nov 30, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "generally available in nine regions",
+     "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+     "quote": "It is generally available in nine regions.",
+     "verdict": "VERIFIED",
+     "fix": "AWS page itself says only 'available today in the following 9 AWS Regions'; GA wording is InfoQ's."
+    },
+    {
+     "kind": "other",
+     "claim": "replaces the AppSync and DynamoDB base of the previous generation, InfoQ says",
+     "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+     "quote": "AWS dropped the AppSync and DynamoDB foundation that Gen 2 relied on.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "each Git branch gets its own backend and database; migrations run before a new version goes live",
+     "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+     "quote": "Each Git branch gets its own backend with a separate database, users, and keys / database migrations are applied before a new version goes live",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "skill tells agents to ask before deploying to production and before deleting an app; --yes",
+     "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+     "quote": "tells the agent to ask before deploying to production, deleting an app or backend / stop in an agent session unless --yes is passed",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "default pauses a resource rather than billing overage; backend stays down until resumed",
+     "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+     "quote": "By default, Amplify pauses a resource instead of billing for extra usage.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "no documented migration path from the earlier generations",
+     "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/",
+     "quote": "no migration path from Gen 1 or Gen 2 is documented",
+     "verdict": "VERIFIED",
+     "fix": "Attributed to InfoQ in the brief; AWS page not searched for this and not claimed."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-04",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "submitted 4 December, accepted to AAAI 2027",
+     "url": "https://arxiv.org/abs/2612.06892",
+     "quote": "Submitted on 4 Dec 2026; Comments: Extended version (with Appendices A-J) of the paper accepted to AAAI 2027, Main Technical Track",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "best recall@5 across retriever and benchmark pairs; up to 15 points; 3.5x fewer decoded tokens than listwise",
+     "url": "https://arxiv.org/abs/2612.06892",
+     "quote": "ranks first on recall@5 in every evaluated retriever x benchmark cell ... up to 15 points over no reranking ... 3.5x fewer tokens than listwise reranking",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "7,255 queries; training-free; named-entity index",
+     "url": "https://arxiv.org/abs/2612.06892",
+     "quote": "7,255 multi-hop, single-hop, and news-domain queries; a training-free reranker; a named-entity index with a global-frequency gate",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "The arXiv page links no code",
+     "url": "https://arxiv.org/abs/2612.06892",
+     "quote": "Searched abstract, Comments field and Code/Data/Media section: only generic finder tools (alphaXiv, CatalyzeX, Hugging Face), no paper-specific repository",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Simon Willison",
+   "event_date": "2026-12-07",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "7 December Datasette Advent post",
+     "url": "https://simonwillison.net/2026/Dec/7/llm/",
+     "quote": "7th December 2026 ... Datasette Advent Day 7",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "features arrived in LLM 0.32 in August; reasoning tokens grey on stderr; llm openai endpoint",
+     "url": "https://simonwillison.net/2026/Dec/7/llm/",
+     "quote": "from LLM 0.32 in August ... reasoning tokens from models as grey text on standard error ... llm openai endpoint",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Qwen4-35B-A3B served by llama-server on localhost",
+     "url": "https://simonwillison.net/2026/Dec/7/llm/",
+     "quote": "Qwen4-35B-A3B ... llama-server ... http://localhost:8080/v1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Gemini 4 Hydrogen and Neon",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+   "event_date": "2026-12-08",
+   "quote": "Both Neon and Hydrogen ... inside a 1 million-token context window; roughly 50% to 80% lower cost per task than top competing frontier models with Neon; no prices stated",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Azure Speech LLM 11-2026",
+   "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+   "event_date": "2026-12-07",
+   "quote": "LLM Speech 11-2026 now supports 103 languages and 166 locales; deployed automatically on the service side; no pricing mentioned",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Foundry hosted agents on AKS",
+   "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+   "event_date": "2026-12-07",
+   "quote": "in public preview; Each session runs as its own pod in a lightweight VM; you deploy container images, not source code; memory snapshots aren't supported",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Amazon Bedrock new console",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/",
+   "event_date": "2026-12-07",
+   "quote": "now available in all commercial AWS Regions; Anthropic- and OpenAI-compatible APIs",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Agentic Geometric Perception",
+   "url": "https://arxiv.org/abs/2612.06322",
+   "event_date": "2026-12-03",
+   "quote": "outperforms the strongest existing method in 15 of 16 benchmark settings; Comments: Project page: (no code repo link)",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Core42 Compass One",
+   "url": "https://www.khaleejtimes.com/business/core42-targets-ai-governance-demand-with-compass-one-platform",
+   "event_date": "2026-12-07",
+   "quote": "unveiled the platform at GITEX GLOBAL 2026; software-as-a-service, hybrid and air-gapped; Jais, K2 and Falcon; no availability or pricing statements",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GITEX GLOBAL 2026",
+   "url": "https://www.gitex.com/",
+   "event_date": "2026-12-07",
+   "quote": "7-11 DEC 2026; Expo 8 - 11 DEC 2026, Dubai Exhibition Centre (DEC) Expo City Dubai",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

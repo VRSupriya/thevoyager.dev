@@ -1,101 +1,5 @@
 [
  {
-  "date": "2026-11-07",
-  "slot": "top",
-  "title": "Botpress internal breach exposes bot configurations",
-  "url": "https://botpress.com/blog/security-incident-disclosure-november-2026"
- },
- {
-  "date": "2026-11-07",
-  "slot": "models",
-  "title": "Thinking Machines Inkling 2 Small",
-  "url": "https://thinkingmachines.ai/news/inkling-2-small/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "agents",
-  "title": "Amazon Bedrock AgentCore remote Claude Code sample",
-  "url": "https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "research",
-  "title": "METR assessment of AI R&D acceleration at Anthropic",
-  "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "people",
-  "title": "LangChain async subagents",
-  "url": "https://www.langchain.com/blog/agents-are-going-async"
- },
- {
-  "date": "2026-11-07",
-  "slot": "architecture",
-  "title": "Edera object capability bounded authority",
-  "url": "https://edera.dev/stories/ocap-bounded-authority"
- },
- {
-  "date": "2026-11-07",
-  "slot": "regional",
-  "title": "Cashfree Checkout for Agents",
-  "url": "https://inc42.com/buzz/cashfree-launches-checkout-for-agents-to-enable-ai-led-payments/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Cactus Mirage",
-  "url": "https://cactuscompute.com/blog/mirage"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Linum pjit-21k",
-  "url": "https://www.linum.ai/field-notes/pjit-21k"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Stroq coding agent guard",
-  "url": "https://github.com/AGGIB/Stroq"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "OpenAI Codex Desktop Windows CVE-2026-110930",
-  "url": "https://github.com/advisories/GHSA-f2g3-r2rh-7h5f"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Claude Desktop Dispatch extension risk",
-  "url": "https://thehackernews.com/2026/11/malicious-browser-extensions-could-use.html"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "LiteLLM 1.108.0",
-  "url": "https://github.com/BerriAI/litellm/releases"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "GitHub Actions lockfiles",
-  "url": "https://github.blog/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "GitHub Copilot code review settings API",
-  "url": "https://github.blog/changelog/2026-11-06-copilot-code-review-api-management-and-review-overview-updates"
- },
- {
-  "date": "2026-11-07",
-  "slot": "quick",
-  "title": "Google Cloud Z4M",
-  "url": "https://cloud.google.com/blog/products/compute/storage-optimized-z4m-machine-series-are-ga/"
- },
- {
   "date": "2026-11-09",
   "slot": "top",
   "title": "Claude Code settings.local.json saved secrets",
@@ -2590,5 +2494,71 @@
   "slot": "regional",
   "title": "Tech Mahindra Google Cloud Gemini Enterprise",
   "url": "https://www.prnewswire.com/news-releases/tech-mahindra-and-google-cloud-expand-strategic-partnership-to-scale-agentic-ai-across-global-enterprises-302956727.html"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "top",
+  "title": "Hex.pm breach traced to a researcher's AI agent",
+  "url": "https://hex.pm/blog/security-incident-follow-up"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "models",
+  "title": "Cohere Transcribe 2 open-weight speech recognition",
+  "url": "https://cohere.com/blog/transcribe-2"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "agents",
+  "title": "AWS Amplify relaunch with agent-driven deploys",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "research",
+  "title": "Grounded-Bridge Reranking multi-hop RAG",
+  "url": "https://arxiv.org/abs/2612.06892"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "people",
+  "title": "Simon Willison LLM CLI reasoning and OpenAI endpoints",
+  "url": "https://simonwillison.net/2026/Dec/7/llm/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "regional",
+  "title": "Core42 Compass One sovereign AI platform",
+  "url": "https://www.khaleejtimes.com/business/core42-targets-ai-governance-demand-with-compass-one-platform"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "quick",
+  "title": "Google Gemini 4 Hydrogen and Neon",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "quick",
+  "title": "Microsoft Azure Speech LLM 11-2026",
+  "url": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "quick",
+  "title": "Microsoft Foundry hosted agents on AKS",
+  "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "quick",
+  "title": "Amazon Bedrock new console",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "quick",
+  "title": "Agentic Geometric Perception coding-agent vision pipelines",
+  "url": "https://arxiv.org/abs/2612.06322"
  }
 ]

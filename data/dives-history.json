@@ -397,5 +397,12 @@
     "week": 10,
     "title": "AWS gives every agent its own IAM identity. Whether your retrieval layer checks it is a separate question",
     "topic_key": "models-agentic:aws-iam-agent-workload-identity-preview-reinvent-2026:identity-permission-aware-access"
+  },
+  {
+    "date": "2026-12-08",
+    "track": "research",
+    "week": 10,
+    "title": "One vendor's benchmark says Claude silently rewrites your instructions 9x more often. Read the method before you quote it",
+    "topic_key": "research:intentbench-silent-instruction-override-cpio-15-models:identity-permission-aware-access"
   }
 ]

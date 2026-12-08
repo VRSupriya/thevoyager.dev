@@ -49,6 +49,7 @@
   "kind": "paper",
   "title": "I Know Better Than You: Silent Instruction Overrides Across 15 Models",
   "url": "https://arxiv.org/abs/2612.03914",
-  "why": "changes how agent systems are built (instruction adherence checks) and was covered on the Hacker News front page; no code released yet"
+  "why": "changes how agent systems are built (instruction adherence checks) and was covered on the Hacker News front page; no code released yet",
+  "used": "2026-12-08"
  }
 ]

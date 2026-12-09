@@ -1,0 +1,358 @@
+{
+ "date": "2026-12-09",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "GitHub Copilot Fusion",
+   "event_date": "2026-12-07",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "generally available on all Copilot plans",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "quote": "is now generally available on all Copilot plans",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Fusion Max 60 at $4.13 a task vs Claude Code Opus 5.5 58 and $12.61",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "quote": "Copilot Fusion Max 60, $4.13 per task; Claude Code with Claude Opus 5.5 (max) 58, $12.61 per task (index table)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "71.2% Terminal-Bench 4.1",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "quote": "On Terminal-Bench 4.1, Copilot Fusion Max achieved a 71.2% resolution rate.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "billed per model at standard rate, 30% off through 31 December on paid plans",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "quote": "You're billed for each model Copilot Fusion uses, at that model's standard rate. Until December 31, 2026, paid Copilot plans get 30% off those model costs.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "one root model keeps the conversation",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "quote": "One root model owns the conversation. Judges and critics read the work and return feedback.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "single model, cheap model checked by judge, draft reviewed by critics from another family",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+     "quote": "Cascade: an efficient model attempts, read-only judge scores 1-5; Critique: up to three critics from a different model family review the draft",
+     "verdict": "CORRECTED",
+     "fix": "Page says 'efficient' model, not 'cheap'; acceptable paraphrase."
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Google Nano Banana 3",
+   "event_date": "2026-12-09",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "generally available for business through the API",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+     "quote": "Starting today, Nano Banana 3 is generally available in Gemini for business via the API",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "background, graphic, image and text layers; layered SVG with editable text",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+     "quote": "Separate a flat image into background, graphic, image, and text layers ... prompt for SVG outputs to get a layered file with separate image layers and live text",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "recolour by HEX, name a font",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+     "quote": "Recolor products, packaging, and graphics with HEX codes, or restyle text by naming a font to stay on brand.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "$0.034 per 1K image, same as Nano Banana 2.1",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+     "quote": "at the same price as Nano Banana 2.1 ($0.034 / image at 1K)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "price given for 1K only",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+     "quote": "Only figure stated is $0.034 / image at 1K; no price for 2K/4K/8K; points to pricing page",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "SynthID and C2PA",
+     "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+     "quote": "generated images carry an imperceptible SynthID watermark and C2PA content credentials",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Diagrid",
+   "event_date": "2026-12-05",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "announced 5 December, preview",
+     "url": "https://www.diagrid.io/blog/diagrid-amazon-bedrock-agentcore-runtime",
+     "quote": "Post dated December 5, 2026: Today we're releasing a preview of Diagrid for Amazon Bedrock AgentCore Runtime.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "built on workflow engine of open-source Dapr",
+     "url": "https://www.diagrid.io/blog/diagrid-amazon-bedrock-agentcore-runtime",
+     "quote": "built on the workflow engine of open-source Dapr",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "stops after 15 minutes without requests, or 8 hours",
+     "url": "https://www.diagrid.io/blog/diagrid-amazon-bedrock-agentcore-runtime",
+     "quote": "stops it after 15 minutes without requests; sessions last up to 8 hours",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "replacement session connected 3 seconds after a crash (demo)",
+     "url": "https://www.diagrid.io/blog/diagrid-amazon-bedrock-agentcore-runtime",
+     "quote": "connected three seconds later",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "signed histories verified with diagrid workflow archive verify",
+     "url": "https://www.diagrid.io/blog/diagrid-amazon-bedrock-agentcore-runtime",
+     "quote": "post names the command and describes signed, chained batches",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "post doesn't give pricing",
+     "url": "https://www.diagrid.io/blog/diagrid-amazon-bedrock-agentcore-runtime",
+     "quote": "Searched whole page: no prices; only mentions a free trial, a free project and AWS Marketplace purchase",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-04",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "preprint submitted 4 December",
+     "url": "https://arxiv.org/abs/2612.08318",
+     "quote": "Submitted 4 December 2026 (v1)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "375 runs, four SkillsBench tasks, all GPT-5.5",
+     "url": "https://arxiv.org/abs/2612.08318",
+     "quote": "375 runs on four SkillsBench tasks ... GPT-5.5",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "rewriters' skills pass 93% and 83% of held-out tests; each agentic optimizer 53%",
+     "url": "https://arxiv.org/abs/2612.08318",
+     "quote": "simple rewriters pass 93% and 83% of held-out tests; each agentic optimizer passes 53%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "optimizers remove wrong rule in at most 50% of affected runs vs 95% for rewriters",
+     "url": "https://arxiv.org/abs/2612.08318",
+     "quote": "optimizers remove the wrong rule in at most 50% of affected runs; rewriters 95%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "three agentic optimizers vs two simple rewriters and no-skill baseline; recommendation no skill, then rewrite, then agentic",
+     "url": "https://arxiv.org/abs/2612.08318",
+     "quote": "authors recommend trying the agent with no skill first, then a simple rewriter, before agentic search",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Harrison Chase",
+   "event_date": "2026-12-06",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "post on 6 December",
+     "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+     "quote": "December 6, 2026, Harrison Chase",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "\"the hardest part of agent engineering is just communication\"",
+     "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+     "quote": "The hardest part of agent engineering is just communication, and ticketing systems are a great way to solve it!",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "helps with evals and specs, long-horizon state, async human approval",
+     "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+     "quote": "evals/specs, long-horizon state, async human-in-the-loop",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "humans to agents for many similar easy-to-verify jobs like support; agents to humans for always-on agents needing sign-off, LangChain GTM agent",
+     "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+     "quote": "many similar, independent tasks that are easy for humans to enumerate and verify ... a proactive, always-on agent ... needs human help or approval; LangChain's internal GTM agent",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Airwallex",
+   "event_date": "2026-12-09",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "Chronon open-source; one definition drives backfills, scheduled jobs, streaming, online reads",
+     "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+     "quote": "built on the open-source Chronon engine ... That definition is able to drive historical backfills, scheduled computation, streaming updates, and online retrieval",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Zipline AI runs it managed in Airwallex's own cloud project",
+     "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+     "quote": "Zipline deploys directly inside customers' cloud projects",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Bigtable online store with pre-aggregated time-bucketed tiles",
+     "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+     "quote": "pre-aggregated each entity's events into time buckets ... called tiles",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "roughly 8-12 ms client-side p99",
+     "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+     "quote": "client-side p99 latency of roughly 8-12 ms across its serving regions",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "sub-second freshness, tens of thousands of features",
+     "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+     "quote": "sub-second freshness ... tens of thousands of features",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Interoperable Context",
+   "url": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together",
+   "event_date": "2026-12-08",
+   "quote": "OpenAI, Microsoft, NVIDIA, Notion leading initiative, working group invited; builds on MCP, AGENTS.md, Agent Skills (and Agent Plugins). Article does NOT say no spec exists; says where standards don't exist they will develop them together.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Earshot",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "event_date": "2026-12-08",
+   "quote": "reducing it in size to ~290 MB ... still 933MB; successfully ran real time transcription through the model in Mobile Safari on my iPhone!",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub secret scanning for Actions logs",
+   "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+   "event_date": "2026-12-08",
+   "quote": "now generally available; The policy is off by default; Only workflow runs that complete after you enable the feature are scanned.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "EU AI Act",
+   "url": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification",
+   "event_date": "2026-12-08",
+   "quote": "fines up to EUR 35 million or 7% of worldwide annual turnover; feedback on draft guidelines open until 8 January 2027",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Microsoft Foundry hosted agents coding harnesses",
+   "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+   "event_date": "2026-12-08",
+   "quote": "Foundry hosted agents answer that today, with no gateway and no rewrite; Every session gets its own sandbox; agent's own Entra identity; ran bash with no approval prompts. Release status not stated.",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

@@ -2560,5 +2560,71 @@
   "slot": "quick",
   "title": "Agentic Geometric Perception coding-agent vision pipelines",
   "url": "https://arxiv.org/abs/2612.06322"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "top",
+  "title": "GitHub Copilot Fusion model routing GA",
+  "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "models",
+  "title": "Google Nano Banana 3 layered image editing",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "agents",
+  "title": "Diagrid durable execution on Amazon Bedrock AgentCore",
+  "url": "https://www.diagrid.io/blog/diagrid-amazon-bedrock-agentcore-runtime"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "research",
+  "title": "Simple rewriting beats agentic skill optimizers",
+  "url": "https://arxiv.org/abs/2612.08318"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "people",
+  "title": "Harrison Chase ticketing systems for agents",
+  "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "architecture",
+  "title": "Airwallex Zipline Chronon on Bigtable",
+  "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "quick",
+  "title": "Interoperable Context working group",
+  "url": "https://analyticsindiamag.com/ai-news/openai-microsoft-nvidia-back-initiative-to-make-ai-agents-work-together"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "quick",
+  "title": "Earshot on-device speech to text",
+  "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "quick",
+  "title": "GitHub secret scanning for Actions workflow logs GA",
+  "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "quick",
+  "title": "EU AI Act nudification ban applies",
+  "url": "https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification"
+ },
+ {
+  "date": "2026-12-09",
+  "slot": "quick",
+  "title": "Microsoft Foundry hosted agents coding harnesses",
+  "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/"
  }
 ]

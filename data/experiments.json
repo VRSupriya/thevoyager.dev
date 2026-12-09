@@ -383,5 +383,12 @@
   "source_url": "https://cohere.com/blog/transcribe-2",
   "hypothesis": "Transcribe 2 cuts word error rate by 10% or more on your audio at similar cost per hour",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Copilot Fusion routing vs single model: cost per resolved task",
+  "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+  "hypothesis": "Fusion Max resolves your repo tasks within 5 points of your best single model at about half the cost per resolved task.",
+  "status": "suggested"
  }
 ]

@@ -404,5 +404,12 @@
     "week": 10,
     "title": "One vendor's benchmark says Claude silently rewrites your instructions 9x more often. Read the method before you quote it",
     "topic_key": "research:intentbench-silent-instruction-override-cpio-15-models:identity-permission-aware-access"
+  },
+  {
+    "date": "2026-12-09",
+    "track": "system",
+    "week": 10,
+    "title": "An HR and legal assistant that has to keep secrets: design it so the permission check runs last, not first",
+    "topic_key": "system:hr-and-legal-assistant-strict-access-rules-enterprise-hr:identity-permission-aware-access"
   }
 ]

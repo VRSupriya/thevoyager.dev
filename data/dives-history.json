@@ -411,5 +411,12 @@
     "week": 10,
     "title": "An HR and legal assistant that has to keep secrets: design it so the permission check runs last, not first",
     "topic_key": "system:hr-and-legal-assistant-strict-access-rules-enterprise-hr:identity-permission-aware-access"
+  },
+  {
+    "date": "2026-12-10",
+    "track": "interview",
+    "week": 10,
+    "title": "AI/Solution Architect, customer scenario: the CISO asks how fast a leaver loses access to your MCP server",
+    "topic_key": "interview:customer-solution-scenario:anthropic:ai-solution-architect:mcp-per-user-identity-enterprise-managed-auth-token-lifetime-revocation:identity-permission-aware-access"
   }
 ]

@@ -390,5 +390,12 @@
   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
   "hypothesis": "Fusion Max resolves your repo tasks within 5 points of your best single model at about half the cost per resolved task.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-10",
+  "title": "Nanbeige4.3-3B as a sub-agent model on your own traces",
+  "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+  "hypothesis": "On 30 tasks from your own agent traces it resolves within 5 points of your current small model at a tenth of the cost per resolved task.",
+  "status": "suggested"
  }
 ]

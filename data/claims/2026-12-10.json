@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-10",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "CMA / Meta",
+   "event_date": "2026-12-09",
+   "status": "Policy",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "opened a Competition Act investigation",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+     "quote": "using its powers under the Competition Act 1998 to investigate these concerns",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "On 9 December",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+     "quote": "9 December 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "abusing its dominant position; withdrawing access; Muse readily accessible and prominently placed",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+     "quote": "abusing its dominant position; withdrawing previously available access for some agents; readily accessible and prominently placed on WhatsApp",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "no decision has yet been made on whether Meta has broken the law",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+     "quote": "no decision has yet been made on whether Meta has broken the law",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "minded to impose interim measures, which would make Meta restore the terms that applied before",
+     "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+     "quote": "minded to impose interim measures ... offer the same terms and conditions that were previously in place",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Nanbeige",
+   "event_date": "2026-12-08",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "Apache 2.0",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "quote": "License: apache-2.0",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "looped transformer, 3B non-embedding parameters, 512K context",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "quote": "a Looped Transformer architecture with only 3B non-embedding parameters; context length of up to 524,288 tokens (512K)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "distilled on-policy from a 33B sibling",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "quote": "OPD transfers capabilities from Nanbeige4.3-33B to the 3B student",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "68.57 on Terminal-Bench 2.1 and 67.85 on SWE-bench Pro",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "quote": "Terminal-Bench 2.1 68.57; SWE-bench Pro 67.85 (main results table)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the card doesn't say how they were run",
+     "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+     "quote": "Footnote: Evaluated in thinking mode with preserve_thinking=true in the chat template; Section 3.2 names harnesses (CodeBuddy Code, DeepSeek Harness, Claude Code). Searched whole card: no appendix or detailed eval protocol; sampling settings in Section 4 not stated as those used for scores.",
+     "verdict": "CORRECTED",
+     "fix": "The card gives some detail (thinking mode with preserve_thinking=true, harnesses named in section 3.2) but no scaffold details, no appendix or full eval protocol, and does not say the section 4 sampling settings were used for the scores. Say 'gives only partial detail on how they were run'."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "ServiceNow",
+   "event_date": "2026-12-09",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "version",
+     "claim": "version v0.19, an early specification",
+     "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-releases-open-source-Craft-Sharing-Protocol-that-enables-enterprises-to-get-smarter-as-their-people-and-AI-agents-solve-problems/default.aspx",
+     "quote": "released as version v0.19 ... an early specification",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "29 launch partners piloting it",
+     "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-releases-open-source-Craft-Sharing-Protocol-that-enables-enterprises-to-get-smarter-as-their-people-and-AI-agents-solve-problems/default.aspx",
+     "quote": "29 launch partners will pilot CSP",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "share insights from real work across a trusted network",
+     "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-releases-open-source-Craft-Sharing-Protocol-that-enables-enterprises-to-get-smarter-as-their-people-and-AI-agents-solve-problems/default.aspx",
+     "quote": "(fetch summary: page does not mention a trusted network)",
+     "verdict": "CORRECTED",
+     "fix": "The press release does not use 'trusted network'; drop it or say 'across organisations without a central registry'."
+    },
+    {
+     "kind": "licence",
+     "claim": "two public repositories under Apache-2.0, last updated on 9 December",
+     "url": "https://github.com/craftsharingprotocol",
+     "quote": "craftsharingprotocol: Apache-2.0, Dec 9, 2026; csp-demo-store: license not shown, Dec 9, 2026",
+     "verdict": "CORRECTED",
+     "fix": "Two public repos, both updated 9 Dec, but Apache-2.0 is shown only for craftsharingprotocol; the licence of csp-demo-store is not shown."
+    },
+    {
+     "kind": "other",
+     "claim": "sits beside MCP and A2A",
+     "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-releases-open-source-Craft-Sharing-Protocol-that-enables-enterprises-to-get-smarter-as-their-people-and-AI-agents-solve-problems/default.aspx",
+     "quote": "works alongside the Model Context Protocol (MCP) and Agent2Agent (A2A)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "open question is who can publish a craft and who vets one",
+     "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-releases-open-source-Craft-Sharing-Protocol-that-enables-enterprises-to-get-smarter-as-their-people-and-AI-agents-solve-problems/default.aspx",
+     "quote": "Creating, sharing, importing, and updating a craft needs a named person's approval ... a Store Owner can withdraw a craft",
+     "verdict": "CORRECTED",
+     "fix": "The release does say a named person must approve creating/sharing/importing/updating a craft and a Store Owner can withdraw one; it describes no wider vetting body. Phrase the open question accordingly, not as if nothing is stated."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-08",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "preprint from 8 December",
+     "url": "https://arxiv.org/abs/2612.12957",
+     "quote": "Submitted on 8 Dec 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "3.15x speedup over BF16 on Qwen3.8-27B, four-hour search, RTX PRO 6000, $42-59",
+     "url": "https://huggingface.co/papers/2612.12957",
+     "quote": "Loose scheme reaches 3.15x speedup over BF16 after 4 hours; a 4-hour search cost $42-59 in API usage",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "60-hour H200 search gave 2.50x with a 0.7-point accuracy loss",
+     "url": "https://huggingface.co/papers/2612.12957",
+     "quote": "After a 60-hour H200 search, the Tight scheme reaches 2.50x over BF16 with a 0.7-point accuracy loss",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "The arXiv page and the Hugging Face paper page link no code repository",
+     "url": "https://arxiv.org/abs/2612.12957",
+     "quote": "Searched arXiv abs page: no Comments field, 'Code, Data and Media' section links only generic third-party services, no paper-specific repo; HF page: no QScientist repository, GitHub links only in references (NVIDIA Model-Optimizer, DeepGEMM)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Pipedream",
+   "event_date": "2026-12-04",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "dev environment vulnerability on 2 December, workspace-invitation flaw on 3 December",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+     "quote": "Workspace Invitation vulnerability let the attacker join a limited number of workspaces, exfiltrate some static API keys (Dec 3); dev environment accessed and code copied (Dec 2)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "disabled its service on 4 December",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+     "quote": "Dec 04, 2026 - 17:27 UTC: Pipedream service temporarily disabled",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "end-user API keys for a subset of customers were compromised",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+     "quote": "compromised end-user API keys of a subset of customers identified",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "Connect estimated back on 11 December, no date for Workflows (8 Dec update)",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+     "quote": "Pipedream Connect will be available to customers by 5pm PST on Friday, December 11th; Workflows to be updated separately",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Fixed in: perimeter issues patched, systems being rearchitected; no version",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+     "quote": "Perimeter issues patched; confident that the issues exploited by the attacker have been remediated",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated in the advisory",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+     "quote": "Searched all 13 timeline updates: no severity rating; StepSecurity post also gives no severity or CVSS",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Stopgap: not stated by Pipedream",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+     "quote": "Page reports 'widespread credential rotations' by Pipedream on Dec 3 but gives no customer-side rotation guidance",
+     "verdict": "CORRECTED",
+     "fix": "True that no customer stopgap is given; but Pipedream says it undertook widespread credential rotations on Dec 3. Add that."
+    },
+    {
+     "kind": "attribution",
+     "claim": "StepSecurity recommends rotating every static key stored in Pipedream",
+     "url": "https://stepsecurity.io/blog/pipedream-security-incident",
+     "quote": "Rotate every static API key stored in Pipedream",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Pipedream contacts affected customers and asks them to notify end users while it asks vendors to revoke the keys",
+     "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+     "quote": "Affected customers contacted directly; customers asked to notify impacted end users; vendors asked to revoke impacted end-user API keys",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Theta",
+   "url": "https://weightspacelabs.ai/theta/",
+   "event_date": "2026-12-08",
+   "quote": "trained on 50,000 curated open-weight neural networks; 67.4% ImageNet top-1 ... compared with 76.3% for the original; weights on Hugging Face, code examples on GitHub",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Ray Data read_numpy",
+   "url": "https://github.com/ray-project/ray/security/advisories/GHSA-3pfc-79r8-p8r7",
+   "event_date": "2026-12-03",
+   "quote": "allow_pickle=True unconditionally; CVSS 8.0 (High); patched Ray 2.57.0",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "OpenAI NemesIIS",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "event_date": "2026-12-08",
+   "quote": "used Codex and OpenAI's Daybreak models to find NemesIIS ... reported the findings to Microsoft ... find where affected .NET Framework versions are installed",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "recall-eval",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "event_date": "2026-12-09",
+   "quote": "676 questions; BM25's top 30 messages miss the answer for 19% to 33% of questions; funes was tuned on this dataset",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Databricks Unity Gateway Smart Router",
+   "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router",
+   "event_date": "2026-12-09",
+   "quote": "two-week randomized crossover study with just under 800 engineers; no measurable drop in code quality or developer productivity; longest sessions nearly half as much",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Gemini agent for business",
+   "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/",
+   "event_date": "2026-12-09",
+   "quote": "Gemini 4 Neon's launch token volume was 2.8x that of Gemini 3 Pro in its first four days; Team Standard: 30-day free trial for up to 5 seats",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "AIM Indic Token Tax",
+   "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark",
+   "event_date": "2026-12-09",
+   "quote": "19 tokenizer families; 12 Indian languages; Claude 5.x models need 2.82x; Sarvam's 30B and 105B models need 1.39x",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "BHASHINI and LIC MoU",
+   "url": "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance",
+   "event_date": "2026-12-07",
+   "quote": "signed on December 7; will explore STT, TTS, machine translation, OCR; no launch or rollout dates",
+   "verdict": "CORRECTED"
+  }
+ ]
+}

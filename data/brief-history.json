@@ -1,95 +1,5 @@
 [
  {
-  "date": "2026-11-09",
-  "slot": "top",
-  "title": "Claude Code settings.local.json saved secrets",
-  "url": "https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html"
- },
- {
-  "date": "2026-11-09",
-  "slot": "models",
-  "title": "OpenRouter Auto Code router",
-  "url": "https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/"
- },
- {
-  "date": "2026-11-09",
-  "slot": "agents",
-  "title": "OpenAI Agents SDK 0.24.0-alpha.7 defaults",
-  "url": "https://github.com/openai/openai-agents-python/releases"
- },
- {
-  "date": "2026-11-09",
-  "slot": "people",
-  "title": "Pragmatic Engineer: Neil Kakkar on Tano 10x PRs",
-  "url": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing"
- },
- {
-  "date": "2026-11-09",
-  "slot": "architecture",
-  "title": "Microsoft agentic tooling hunting exposed secrets",
-  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Tencent Qwen3.8-27B-DSpine",
-  "url": "https://huggingface.co/tencent/Qwen3.8-27B-DSpine-b16"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Nous Research Arete-27B",
-  "url": "https://huggingface.co/NousResearch/Arete-27B"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Video Rebirth HyperFlow H3 Flash",
-  "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "LG K-EXAONE 2.5",
-  "url": "https://www.digitaltoday.co.kr/en/view/122771/lg-ai-research-opens-k-exaone-2-5-api-free-says-performance-up-70-percent"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Google Cloud agent security tools",
-  "url": "https://securitybrief.com.au/story/google-cloud-launches-new-security-tools-for-ai-agents"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Cloudflare trusted agent delegation",
-  "url": "https://blog.cloudflare.com/trusted-agent-delegation"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "LangChain Stagehand browser tools for Deep Agents",
-  "url": "https://langchain.com/blog/how-we-optimized-browser-use-for-deep-agents"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "Kimi K3.1 Pro on Amazon Bedrock",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/moonshot-ai-kimi-k3-1-pro-on-amazon-bedrock"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "LoreKit agent-memory format",
-  "url": "https://www.lorekit.io/blog/open-agent-memory-format"
- },
- {
-  "date": "2026-11-09",
-  "slot": "quick",
-  "title": "GitHub Copilot weekly releases November 2",
-  "url": "https://github.blog/changelog/2026-11-06-github-copilot-weekly-releases-november-2"
- },
- {
   "date": "2026-11-10",
   "slot": "top",
   "title": "Fireworks AI breach widened to datasets and model weights",
@@ -2626,5 +2536,83 @@
   "slot": "quick",
   "title": "Microsoft Foundry hosted agents coding harnesses",
   "url": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "top",
+  "title": "Meta WhatsApp CMA investigation into blocking rival AI agents",
+  "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "models",
+  "title": "Nanbeige4.3-3B open model",
+  "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "agents",
+  "title": "ServiceNow Craft Sharing Protocol",
+  "url": "https://newsroom.servicenow.com/press-releases/details/2026/ServiceNow-releases-open-source-Craft-Sharing-Protocol-that-enables-enterprises-to-get-smarter-as-their-people-and-AI-agents-solve-problems/default.aspx"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "research",
+  "title": "Quantization Scientist agent-driven quantization recipes",
+  "url": "https://arxiv.org/abs/2612.12957"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "architecture",
+  "title": "Pipedream breach and stolen agent keys",
+  "url": "https://status.pipedream.com/incidents/b0z0nrj3gdk9"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "quick",
+  "title": "Theta weight-space foundation model",
+  "url": "https://weightspacelabs.ai/theta/"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "quick",
+  "title": "Ray Data read_numpy deserialization GHSA-3pfc-79r8-p8r7",
+  "url": "https://github.com/ray-project/ray/security/advisories/GHSA-3pfc-79r8-p8r7"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "quick",
+  "title": "OpenAI NemesIIS coordinated vulnerability response",
+  "url": "https://openai.com/index/vulnerability-response-with-ai"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "quick",
+  "title": "Hugging Face recall-eval agent memory benchmark",
+  "url": "https://huggingface.co/blog/recall-eval"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "quick",
+  "title": "Databricks Unity Gateway Smart Router",
+  "url": "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "quick",
+  "title": "Google Gemini agent for business",
+  "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "regional",
+  "title": "AIM Research Indic Token Tax",
+  "url": "https://analyticsindiamag.com/ai-news/aim-research-publishes-indic-token-tax-benchmark"
+ },
+ {
+  "date": "2026-12-10",
+  "slot": "regional",
+  "title": "BHASHINI and LIC MoU",
+  "url": "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance"
  }
 ]

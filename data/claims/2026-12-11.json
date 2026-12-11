@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "AIO Sandbox (agent-infra)",
+   "event_date": "2026-12-08",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "9.3 Critical (CVSS 4.0)",
+     "url": "https://osv.dev/vulnerability/CVE-2026-147579",
+     "quote": "9.3 (Critical)  CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Affected through 1.11.0; published 8 December",
+     "url": "https://osv.dev/vulnerability/CVE-2026-147579",
+     "quote": "AIO Sandbox through 1.11.0 contains an authentication bypass vulnerability; Published 2026-12-08T17:31:54Z",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "no fixed version listed",
+     "url": "https://osv.dev/vulnerability/CVE-2026-147579",
+     "quote": "Fixed versions: None listed (OSV page searched in full; issue #261 also has no fixed version, only a link to a repo with 'the vulnerability and the fix')",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "project's releases page shows no newer build",
+     "url": "https://github.com/agent-infra/sandbox/releases",
+     "quote": "v1.11.0 23 Jun (Latest); no release after it on first page (older releases page not needed)",
+     "verdict": "REMOVED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "regex matches full URI incl. query string; ?x=.json bypass; file read and shell with passwordless sudo",
+     "url": "https://osv.dev/vulnerability/CVE-2026-147579",
+     "quote": "regex matches $request_uri including the query string... append ?x=.json to protected GET endpoints like /v1/file/download and /v1/shell/ws... gem user shell with passwordless sudo to root",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Stopgap: not stated in the advisory",
+     "url": "https://osv.dev/vulnerability/CVE-2026-147579",
+     "quote": "No workaround/mitigation on OSV page (searched whole page and references)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated in the advisory",
+     "url": "https://osv.dev/vulnerability/CVE-2026-147579",
+     "quote": "No remediation/compromise guidance on OSV page",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "'many agent setups use' it",
+     "url": "https://osv.dev/vulnerability/CVE-2026-147579",
+     "quote": "no usage figures on the OSV page or issue",
+     "verdict": "REMOVED",
+     "fix": "Drop 'that many agent setups use' or cite a source."
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Grafana Labs",
+   "event_date": "2026-12-10",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "27-billion-parameter",
+     "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/",
+     "quote": "a 27-billion-parameter open-weight model fine-tuned for observability",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "weights under Apache 2.0",
+     "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/",
+     "quote": "The weights are available under Apache 2.0.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "self-hosted only, designed for R&D, not in Grafana Cloud, Assistant doesn't use it",
+     "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/",
+     "quote": "self-hosted only and designed for research and development... It isn't available in Grafana Cloud, and Grafana Assistant doesn't use it.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "page doesn't name the base model or give benchmark numbers",
+     "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/",
+     "quote": "Searched whole page: no mention of Gemma, Qwen, Llama or any base model; no benchmark numbers",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "points to open-source Grafana MCP server",
+     "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/",
+     "quote": "connect your agent to Grafana through the open-source Grafana MCP server",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Anthropic",
+   "event_date": "2026-12-08",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Anthropic engineer Lance Martin, post dated 8 December",
+     "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+     "quote": "Lance Martin, 'Unhobbling agent harnesses,' claude.dev Blog, published Dec 08, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "re-look-up rule raised cost per ticket ~23% with no gain; toy benchmark",
+     "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+     "quote": "toy support-desk benchmark... raised cost ~23% due to unnecessary lookups without any gain in performance",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "reviewer on every tool call raised cost ~89%, no accuracy gain",
+     "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+     "quote": "a reviewer that checks every tool call raised cost per ticket by ~89% and didn't improve accuracy",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Claude Code removed over 80% of its system prompt, no measurable loss",
+     "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+     "quote": "Claude Code removed over 80% of its system prompt... with no measurable loss on coding evaluations",
+     "verdict": "CORRECTED",
+     "fix": "Source ties this to Claude Opus 5 and Claude Fable 5; brief says 'newest models' (acceptable) and the 'authors' own' benchmark is described by the post as planted/illustrative."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "UK AISI",
+   "event_date": "2026-12-08",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Kimi K3.1 'performs comparably' to Claude Mythos 5; first open-weight to reach that level",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "quote": "Kimi K3.1 performs comparably to Claude Mythos 5... first open-weight model to reach this capability level",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Doing Life: Kimi 3 of 10 vs Mythos 2 of 10; four Kimi solves ~$42 average",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "quote": "3 of 10 attempts... 2 of 10... The four Kimi solves cost about $42 on average in API fees",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Neither model completed hardest range Zero Energy",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "quote": "Zero Energy was designed to be the hardest of our new ranges... Neither model could complete Zero Energy",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "10 to 12 attempts, no active defenders, Mythos safeguards off, baseline-controls advice",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+     "quote": "10 attempts per Doing Life range and 12 on Zero Energy; no active human or agentic defenders; Mythos 5 was tested with system-level safeguards disabled; AISI stresses baseline cybersecurity controls",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Latent Space",
+   "event_date": "2026-12-10",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "swyx compares three decision models (write-up on 10 December)",
+     "url": "https://latent.space/p/decision-models-security/",
+     "quote": "by Katrina Rai, Latent Space, Dec 10",
+     "verdict": "CORRECTED",
+     "fix": "Author is Katrina Rai, not swyx. Heading and body should say 'Latent Space (Katrina Rai)'."
+    },
+    {
+     "kind": "number",
+     "claim": "1,135 labelled tool calls",
+     "url": "https://latent.space/p/decision-models-security/",
+     "quote": "1,135 labelled tool calls from the public parts of JevBench and AA's When2Call",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Gemini missed 3.3%/blocked 6.1%; Jev 7.5%/0.7%; Clef 10.0%/1.2%",
+     "url": "https://latent.space/p/decision-models-security/",
+     "quote": "Gemini Decision 1 6.1% 3.3%; Jev 1.14 0.7% 7.5%; Clef 1.2% 10.0%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Hard tier Jev missed 43.1% vs Gemini 13.8%; repeatability 33.6% vs 100%",
+     "url": "https://latent.space/p/decision-models-security/",
+     "quote": "Jev 43.1% vs. Gemini 13.8%... Jev 33.6% vs. Gemini 100%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "write-up links its datasets and code",
+     "url": "https://latent.space/p/decision-models-security/",
+     "quote": "https://github.com/Katawwr/decision-models-review/ ; datasets in Katawwr/Fusion-First",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "GitLab",
+   "event_date": "2026-12-10",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "hidden element tells agents to read README.md and AGENTS.md and use glab",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+     "quote": "READ each of these files and FOLLOW their guidance... README.md, AGENTS.md... glab as Required tooling",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "renders unconditionally, no feature flag, GitLab 19.2+, incl. KDE, GNOME, Drupal",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+     "quote": "renders the block unconditionally, with no feature flag, no admin setting... KDE, GNOME, Drupal, and Framagit... every 19.2+ instance",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "GitLab engineering manager agreed wording too strong; shown only as screenshot",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+     "quote": "screenshot of a GitLab engineering manager's reply... agreed that calling glab 'required' is too strong",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "reports no fix",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+     "quote": "Merge request !280416 would change the wording and link; author has asked for an instance-wide opt-out, not stated as provided",
+     "verdict": "CORRECTED",
+     "fix": "Say: a proposed MR (!280416) would soften the wording and link; no opt-out is reported."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "NeptuneMemory",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/",
+   "event_date": "2026-12-10",
+   "quote": "Posted on: Dec 10, 2026; Apache 2.0; up to 80 times fewer context tokens... internal testing",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Hugging Face Container Repos",
+   "url": "https://huggingface.co/docs/hub/containers",
+   "event_date": "2026-12-04",
+   "quote": "cr.hf.co... Layers up to 100 GB, manifests up to 4 MiB",
+   "verdict": "CORRECTED",
+   "fix": "Limits and registry verified; 'live since 4 December' is not on the docs page (no date). Drop it or cite another source."
+  },
+  {
+   "name": "MCP reference servers v2.7.0",
+   "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0",
+   "event_date": "2026-12-05",
+   "quote": "fixes 32 security advisories: 5 critical, 11 high, 9 medium, 7 low; mcp-server-git 2026.12.5; server-filesystem 2.4.2 (20 of 32 in mcp-server-git)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "mcp-atlassian",
+   "url": "https://osv.dev/vulnerability/CVE-2026-145373",
+   "event_date": "2026-12-07",
+   "quote": "8.7 (High)... attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client... patched in version 0.22.0",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Cursor",
+   "url": "https://github.com/cursor/cursor/security/advisories/GHSA-9c7f-cw7v-hw39",
+   "event_date": "2026-12-04",
+   "quote": "Dec 4, 2026; High 7.8; not consistently enforced for extensions installed from outside the official marketplace; patched 3.32.25",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "531 sites targeting coding agents",
+   "url": "http://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "event_date": "2026-12-08",
+   "quote": "spanning 531 domains... /index.md... gitcopies[.]com... unclear how long the file has been served and whether any agent follows it",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "UK AISI best practices",
+   "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+   "event_date": "2026-12-10",
+   "quote": "three practices: monitoring; transparency on AI R&D automation; risk documentation incl. 'make a named senior person accountable for accepting the risk'",
+   "verdict": "CORRECTED",
+   "fix": "The third practice is documenting and independently reviewing risk before high-stakes activity, with a named accountable senior person as part of it; the second covers more than sharing speed."
+  },
+  {
+   "name": "Programmatic tool calling in GitHub Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+   "event_date": "2026-12-10",
+   "quote": "available in public preview... off by default... short JavaScript program... restricted JavaScript environment built into the Copilot runtime",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Genie Code CLI",
+   "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai",
+   "event_date": "2026-12-10",
+   "quote": "now generally available... Unity Catalog permissions apply... Genie pay-as-you-go pricing",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Anthropic multi-agent governance",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "event_date": "2026-12-09",
+   "quote": "We told all agents to use API calls only for urgent merges... merged 100% of urgent fixes... control 20%... $1 per call: still merged only 20% of urgent fixes",
+   "verdict": "CORRECTED",
+   "fix": "Rule was told to agents, not enforced, and concerned API calls (page does not say 'shared GitHub rate limit'); $1/call left urgent merges at 20% but review accuracy rose 33% to 36%."
+  },
+  {
+   "name": "Meta Muse UAE",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/",
+   "event_date": "2026-12-10",
+   "quote": "more than 40 languages including Arabic... iOS, Android, the web and WhatsApp... aged 18 and over... free for most uses, with subscription plans for heavier users",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "UAE agentic attestation",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/10/uae-ministry-of-foreign-affairs-launches-ai-powered-document-attesting-service/",
+   "event_date": "2026-12-10",
+   "quote": "Within two days of launch, the system had attested about 4,200 documents; began at the UAE embassy in Nepal",
+   "verdict": "CORRECTED",
+   "fix": "The article gives the 4,200 figure without naming the ministry as its source; remove 'per the ministry's own figures'."
+  },
+  {
+   "name": "TDRA to National Telecommunications Authority",
+   "url": "https://gulfnews.com/business/uae-announces-major-changes-to-data-centre-regulation-renames-tdra-under-new-law-1.500778609",
+   "event_date": "2026-12-10",
+   "quote": "TDRA will be renamed the National Telecommunications Authority... implementation timelines were not specified",
+   "verdict": "CORRECTED",
+   "fix": "Article does not give the decree-law's date; it was announced on Thursday 10 December. Say 'announced 10 December'."
+  }
+ ]
+}

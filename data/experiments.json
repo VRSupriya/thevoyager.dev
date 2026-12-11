@@ -397,5 +397,12 @@
   "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
   "hypothesis": "On 30 tasks from your own agent traces it resolves within 5 points of your current small model at a tenth of the cost per resolved task.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Remove one verification rule from an agent harness",
+  "source_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "hypothesis": "Dropping one rule-based verification step changes accuracy within noise on 20 resolved tasks while lowering cost per resolved task.",
+  "status": "suggested"
  }
 ]

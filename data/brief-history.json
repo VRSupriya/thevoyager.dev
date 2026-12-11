@@ -1,107 +1,5 @@
 [
  {
-  "date": "2026-11-10",
-  "slot": "top",
-  "title": "Fireworks AI breach widened to datasets and model weights",
-  "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident-update"
- },
- {
-  "date": "2026-11-10",
-  "slot": "models",
-  "title": "Claude Fable 5.2 and Mythos 5.2",
-  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"
- },
- {
-  "date": "2026-11-10",
-  "slot": "agents",
-  "title": "Kong Token Vault for agent OAuth",
-  "url": "https://konghq.com/blog/product-releases/kong-token-vault"
- },
- {
-  "date": "2026-11-10",
-  "slot": "research",
-  "title": "MemoryDojo memory poisoning benchmark",
-  "url": "https://arxiv.org/abs/2611.09721"
- },
- {
-  "date": "2026-11-10",
-  "slot": "people",
-  "title": "Simon Willison: agent PR descriptions in details tag",
-  "url": "https://simonwillison.net/2026/Nov/9/details-summary/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "architecture",
-  "title": "Google Cloud llm-d cache-aware routing on Kubernetes",
-  "url": "https://cloud.google.com/blog/topics/developers-practitioners/the-open-ai-native-stack-on-kubernetes-from-open-models-to-distributed-inference-and-agents/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "regional",
-  "title": "Abu Dhabi AI-native government pilot",
-  "url": "https://www.thenationalnews.com/future/technology/2026/11/06/openai-deal-to-cut-abu-dhabi-government-processing-times-from-days-to-minutes/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Meta Muse Ember",
-  "url": "https://research.meta.ai/blog/muse-ember"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore Web Search API",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-web-search-api/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Tiger Data pg_vectorsearch",
-  "url": "https://www.infoq.com/news/2026/11/postgresql-vector-search/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "WorkOS ARTEX researcher attribution",
-  "url": "https://workos.com/security/bulletins/update-for-october-30th-2026-data-security-incident"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Varonis NotC2",
-  "url": "https://www.varonis.com/blog/notc2-ai-powered-c2-channel"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Amazon Bedrock managed knowledge base agentic retrieval",
-  "url": "https://aws.amazon.com/blogs/machine-learning/single-shot-and-agentic-retrieval-with-amazon-bedrock-managed-knowledge-base/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Google GKE Dynamic Slicing",
-  "url": "https://cloud.google.com/blog/products/containers-kubernetes/gke-dynamic-slicing-on-tpus/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Google TPU 8tx",
-  "url": "https://cloud.google.com/blog/topics/ai-infrastructure/tpu-8tx-and-tpu-8i-max/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Microsoft Azure Content Understanding agentic mode",
-  "url": "https://devblogs.microsoft.com/foundry/when-one-pass-isnt-enough-agentic-mode-in-azure-content-understanding/"
- },
- {
-  "date": "2026-11-10",
-  "slot": "quick",
-  "title": "Anthropic agent memory components",
-  "url": "https://www.anthropic.com/research/components-of-agent-memory"
- },
- {
   "date": "2026-11-11",
   "slot": "top",
   "title": "Railway breach: attackers decrypted variables for AI provider keys",
@@ -2614,5 +2512,119 @@
   "slot": "regional",
   "title": "BHASHINI and LIC MoU",
   "url": "https://analyticsindiamag.com/ai-news/bhashini-signs-mou-with-lic-to-bring-indic-language-ai-to-insurance"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "top",
+  "title": "agent-infra AIO Sandbox auth bypass CVE-2026-147579",
+  "url": "https://osv.dev/vulnerability/CVE-2026-147579"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "models",
+  "title": "Grafana O11y-1 Flash open-weight observability model",
+  "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "agents",
+  "title": "Anthropic Unhobbling agent harnesses",
+  "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "research",
+  "title": "UK AISI Kimi K3.1 Pro vs Claude Mythos 5 on cyber ranges",
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "people",
+  "title": "Latent Space decision models for security",
+  "url": "https://latent.space/p/decision-models-security/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "architecture",
+  "title": "GitLab hidden agent prompt on work item pages",
+  "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "AWS NeptuneMemory open source agent memory",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "Hugging Face Container Repos",
+  "url": "https://huggingface.co/docs/hub/containers"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "MCP reference servers v2.7.0 security release",
+  "url": "https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "mcp-atlassian SSRF CVE-2026-145373",
+  "url": "https://osv.dev/vulnerability/CVE-2026-145373"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "Cursor extension signature bypass GHSA-9c7f-cw7v-hw39",
+  "url": "https://github.com/cursor/cursor/security/advisories/GHSA-9c7f-cw7v-hw39"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "Unit 42 531 sites targeting coding agents",
+  "url": "http://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "UK AISI technical best practices",
+  "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "GitHub Copilot programmatic tool calling",
+  "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "Databricks Genie Code CLI GA",
+  "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "quick",
+  "title": "Anthropic multi-agent governance",
+  "url": "https://www.anthropic.com/research/multi-agent-governance"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "regional",
+  "title": "Meta Muse UAE launch",
+  "url": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "regional",
+  "title": "UAE MoFA agentic document attestation",
+  "url": "https://www.thenationalnews.com/news/uae/2026/12/10/uae-ministry-of-foreign-affairs-launches-ai-powered-document-attesting-service/"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "regional",
+  "title": "UAE TDRA renamed National Telecommunications Authority",
+  "url": "https://gulfnews.com/business/uae-announces-major-changes-to-data-centre-regulation-renames-tdra-under-new-law-1.500778609"
  }
 ]

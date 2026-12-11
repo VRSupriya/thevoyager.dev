@@ -1,13 +1,5 @@
 [
  {
-  "date": "2026-11-19",
-  "kind": "repo",
-  "title": "Coral execution rails for agents",
-  "url": "https://github.com/withcoral/coral",
-  "why": "Covered on the Hacker News front page (Show HN) with real architecture: V8 isolate per program, policy-checked tool calls, credential injection outside the sandbox.",
-  "used": "2026-11-27"
- },
- {
   "date": "2026-11-27",
   "kind": "paper",
   "title": "Letting Models Manage Their Own Context: Where We Stand",

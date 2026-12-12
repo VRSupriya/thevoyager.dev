@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-12",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "GPT-6.3 Astra",
+   "event_date": "2026-12-11",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "price",
+     "claim": "$8 per million input, $40 output, same as GPT-6.2 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "quote": "$8 for input, $0.40 for cached input, and $40 for output. Prices unchanged from GPT-6.2 Astra (openai.com page, fetched OK)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "API speeds up 25%",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "quote": "API serving speed for standard and fast modes rose by \"25%\"",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "status",
+     "claim": "Persistent mode up to 24 hours on one goal",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+     "quote": "reasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}}",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "status",
+     "claim": "Treat Persistent as experimental (Simon Willison shows it behind an experimental parameter)",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+     "quote": "\"experimental\" key in reasoning parameter",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "status",
+     "claim": "GA on Amazon Bedrock",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
+     "quote": "generally available on Amazon Bedrock ... Posted on: Dec 11, 2026",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "status",
+     "claim": "rolling out in the API and Codex",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "quote": "Codex: rolling out now; API: available as gpt-6.3-astra",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "OpenAI's table: 67.3% Terminal-Bench 4.1 at $4.40/task vs 65.8% and $49.98 for Claude Fable 5.2",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "quote": "GPT-6.3 Astra: 67.3%, $4.40 per task; Claude Fable 5.2: 65.8%, $49.98",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "$6.13 vs $26.54 cost per task (Artificial Analysis)",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "quote": "$6.13 per Intelligence Index task at max effort ... $26.54 for Claude Fable 5.2",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "AA has Astra one point behind Fable on Intelligence Index",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "quote": "Astra 64 at max effort; Claude Fable 5.2 (65)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "hallucination rate 64% against 59%",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "quote": "rises 5 points to 64% ... Claude Fable 5.2 (59%)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "about a quarter of the cost per task (share text)",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "quote": "$6.13 vs $26.54 = 23%",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "audio and video go in natively",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "quote": "Audio and video understanding is accessible through the Responses API and Agents API",
+     "verdict": "VERIFIED"
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Zyphra",
+   "event_date": "2026-12-10",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "8.8B parameters, 1.3B active, 131,072 context",
+     "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+     "quote": "8.8B total and 1.3B active parameters ... 131,072 tokens",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "licence",
+     "claim": "Apache 2.0",
+     "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+     "quote": "License: Apache 2.0 (model card header and licence field)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "61.1% SWE-bench Verified",
+     "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+     "quote": "61.1% on SWE-bench Verified",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "about 1,215 tokens a second single request on one B200, 2.1x faster than token-by-token decoding",
+     "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+     "quote": "about 1,215 decode tokens/s for a single request on one NVIDIA B200 ... Up to 2.1x over autoregressive decoding for a single request",
+     "verdict": "CORRECTED",
+     "fix": "Source says 'up to 2.1x' (single request); at 128 concurrent requests it is 1.4x. Add 'up to' and the single-request qualifier."
+    },
+    {
+     "kind": "status",
+     "claim": "Every number is Zyphra's own (vendor benchmark)",
+     "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+     "quote": "Highlights on model card; no third-party results (search of coverage also shows vendor-reported only)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "remediation",
+     "claim": "Speedup needs Zyphra's vLLM zaya images; plain Transformers decodes the usual way, no gain",
+     "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+     "quote": "Diffusion decoding needs the vLLM `zaya` images ... loads as ZayaForCausalLM but decodes autoregressively, skipping the diffusion draft heads",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "absence",
+     "claim": "The technical report is still to come",
+     "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+     "quote": "Technical report to follow ... A technical report with full training and inference details will follow. Searched whole model card; no paper linked, only Daily Papers nav links",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "date",
+     "claim": "event date 2026-12-10",
+     "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion",
+     "quote": "Model card has no date; secondary reports (letsdatascience, mlq.ai etc.) say released December 10, 2026",
+     "verdict": "REMOVED",
+     "fix": "Model card itself is undated; date rests on secondary coverage, so not source-confirmed."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Amazon Bedrock",
+   "event_date": "2026-12-02",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "announced by Anthropic on 2 December",
+     "url": "https://claude.com/blog/claude-managed-agents-for-amazon-bedrock",
+     "quote": "Announcement date: December 2, 2026 (as returned by fetch)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "status",
+     "claim": "public preview",
+     "url": "https://claude.com/blog/claude-managed-agents-for-amazon-bedrock",
+     "quote": "now available in public preview",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "status",
+     "claim": "preview per AWS docs",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.md",
+     "quote": "Claude Managed Agents for Amazon Bedrock (preview) ... provided as a \"Beta Service\"",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "attribution",
+     "claim": "AWS operates the service",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.md",
+     "quote": "API and agent loop | Amazon Bedrock, operated by AWS",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "Tools run in AgentCore Runtime sandboxes in your own account, one container per session",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.md",
+     "quote": "an AgentCore Runtime-managed sandbox in your account, with one container per session",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "MCP tools go through AgentCore Gateway under your IAM roles",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.md",
+     "quote": "MCP tool calls go to your AgentCore Gateway, as your session role",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "price",
+     "claim": "No extra charge in preview beyond model and AWS resource pricing",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.md",
+     "quote": "During preview, there's no additional charge ... charged at existing Amazon Bedrock pricing",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "prompts, outputs and session history stay inside AWS",
+     "url": "https://claude.com/blog/claude-managed-agents-for-amazon-bedrock",
+     "quote": "Prompts, outputs, agent memory, and session history stay within AWS.",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "remediation",
+     "claim": "Tool runner runs each bash command as its own OS user with no sandbox around the command",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.md",
+     "quote": "The tool runner runs each `bash` command as the tool runner's operating-system user, with no sandbox around the command.",
+     "verdict": "CORRECTED",
+     "fix": "Source says 'as the tool runner's operating-system user' (the runner's own user), not a separate OS user per command. Reword."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-10",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "explicit natural-language belief state used to judge and adapt a retrieved skill",
+     "url": "https://huggingface.co/papers/2612.16400",
+     "quote": "B-MEM grounds skill use in an explicit natural-language belief state to assess and adapt retrieved skills",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "98.8% average success on ALFWorld and WebShop 90.3, both with RL training",
+     "url": "https://huggingface.co/papers/2612.16400",
+     "quote": "an average success rate of 98.8% ... a score of 90.3 on WebShop (RL setting)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "attribution",
+     "claim": "The results are the authors' own",
+     "url": "https://huggingface.co/papers/2612.16400",
+     "quote": "Author-run experiments; no independent replication found",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "absence",
+     "claim": "the inference-only gains come without figures",
+     "url": "https://arxiv.org/pdf/2612.16400",
+     "quote": "Table 1: Framework evaluation before task-specific RL. Success rate (SR, %) and mean environment steps per episode on ALFWorld and WebShop. B-MEM achieves the highest success rate for all three models in both environments.",
+     "verdict": "CORRECTED",
+     "fix": "The abstract gives no numbers for the inference setting, but the paper body (Table 1, 'before task-specific RL', Section 4.1) reports per-model success rates and steps. Say 'the abstract gives no figures for the inference-only gains; Table 1 does'."
+    },
+    {
+     "kind": "other",
+     "claim": "Code is linked from the paper",
+     "url": "https://arxiv.org/pdf/2612.16400",
+     "quote": "Code is available at https://github.com/kms0805/B-Mem. (footnote p.1; repo has code, README, no 'coming soon'). arXiv abstract page lists no code link and Comments says only '20 pages'.",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "date",
+     "claim": "event date 2026-12-10",
+     "url": "https://arxiv.org/abs/2612.16400",
+     "quote": "Submission date: 10 December 2026 (v1, 09:19:34 UTC)",
+     "verdict": "VERIFIED"
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "orjson",
+   "event_date": "2026-12-10",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Trail of Bits disclosure on 10 December; Simon Willison flags it",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "Publication date December 10, 2026; Simon post dated 11 Dec 2026",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "arbitrary code execution when serialising untrusted data",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "can allow arbitrary code execution when serializing untrusted data",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "cache poisoning when parsing",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "a weak hash function in an orjson key-value caching optimization can be misused to forge or rewrite JSON payloads ... alter what an application reads when parsing untrusted JSON",
+     "verdict": "CORRECTED",
+     "fix": "The advisory describes a weak-hash key-value cache that lets attackers forge or rewrite parsed JSON; it does not use the phrase 'cache poisoning'. Reword accordingly."
+    },
+    {
+     "kind": "attribution",
+     "claim": "Trail of Bits couldn't get the maintainer to ship a fix",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "The maintainer did not acknowledge or fix these vulnerabilities (Simon: unable to get the maintainer to release a patched version)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "attribution",
+     "claim": "the post names vLLM and DSPy among the dependants (and share text: 'Trail of Bits ... vLLM and DSPy are among the dependants it names')",
+     "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more. (Trail of Bits post searched for vLLM, DSPy, dependents, downstream: no names given, only '3,000 packages depend directly, 17,000 indirectly')",
+     "verdict": "CORRECTED",
+     "fix": "Simon Willison's post names vLLM and DSPy, not Trail of Bits. Brief body 'the post' is ambiguous; share text must say Simon Willison names them (Trail of Bits names none)."
+    },
+    {
+     "kind": "version",
+     "claim": "Affected: 3.13.0 (latest), 3.12.x and 3.11.x series, back to at least 3.10.6",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "Affected versions include the latest orjson 3.13.0 version, the entire 3.12.x and 3.11.x series ... releases going back at least to orjson 3.10.6 (released in July 2024)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: no patched upstream release",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "There is no patched upstream release of orjson.",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "No CVSS score; 'severe risk'; CVEs CVE-2026-111182, -111186, -111189, -120505, -120506",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "We consider these vulnerabilities to be a severe risk ... OpenAI CNA: CVE-2026-111182, 111186, 111189; CERT: CVE-2026-120505, 120506",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: meteorjson fork or json/jiter; don't downgrade",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "migrate to the Python standard library's json module or to jiter ... use meteorjson, our temporary fork ... do not downgrade as a workaround",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "date",
+     "claim": "meteorjson maintained until 31 May 2027",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "From now until May 31, 2027, Trail of Bits will fix confirmed security vulnerabilities in meteorjson",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated in the advisory",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+     "quote": "Searched whole post for exploited/compromised/incident/rotate: no incident-response guidance",
+     "verdict": "VERIFIED"
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Cloudflare Infire",
+   "event_date": "2026-12-11",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "Apache 2.0",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "quote": "under the Apache License 2.0 (repo README: Infire is licensed under Apache 2.0)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "date",
+     "claim": "released 11 December",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "quote": "Published December 11, 2026 (page metadata)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "up to ~44% faster prefill and ~14% faster decode vs SGLang 0.5.18 at higher concurrency",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "quote": "Focusing on higher concurrency levels, Infire achieved up to ~44% faster prefill and ~14% faster decode than SGLang 0.5.18",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "Kimi K2.7 Code across 8x H200; Cloudflare's internal tests",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "quote": "We ran those benchmarks against Kimi K2.7 Code on machines with 8x H200 GPUs each ... standard set of internal benchmarks",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "status",
+     "claim": "reference implementation, not production-ready",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "quote": "should be considered a reference implementation rather than production-ready",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "absence",
+     "claim": "Cloudflare doesn't currently plan to use it for new model deployments",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "quote": "we don't currently plan to use it for new model deployments.",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "Disaggregated mode: no app-layer auth, needs RDMA, FP8 KV only",
+     "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+     "quote": "Infire's disaggregation has no application-layer authentication ... need remote direct memory access (RDMA) ... only supports FP8",
+     "verdict": "VERIFIED"
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Ideogram 4.6 Dev",
+   "url": "https://www.producthunt.com/products/ideogram",
+   "event_date": "2026-12-10",
+   "quote": "open-weights, 9.3B-parameter image editing model ... Quantized fp8 and nf4 versions fit on a 24 GB GPU ... Free to run yourself if annual revenue is under US$1 million (page says only 'Launched this week'; date from day-rank badge Dec 10)",
+   "verdict": "CORRECTED",
+   "fix": "Facts match; the page is a Product Hunt listing with no explicit release date (~10 Dec by badge). Prefer a primary Ideogram/HF source."
+  },
+  {
+   "name": "Dexter-1 0.8B",
+   "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+   "event_date": "2026-12-10",
+   "quote": "Dexter-1 is licensed under the Apache License 2.0; Steelman Labs: gpt-6.2-sol + Dexter-1 0.8B 92.1%; Claude Code: claude-fable-5-2 92.0%",
+   "verdict": "CORRECTED",
+   "fix": "92.1% is gpt-6.2-sol combined with Dexter-1, not Dexter-1 alone; Claude Code row is a leaderboard entry (Stagehand, as of 2026-11-18). Say 'paired with gpt-6.2-sol' and that Steelman's row is its own run."
+  },
+  {
+   "name": "TRACE Act",
+   "url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf",
+   "event_date": "2026-12-09",
+   "quote": "A covered platform in violation of this section shall be fined up to $50,000 per violation ... 'covered model' ... developed or provided by a foreign entity of concern; or derived from a foundation model developed or provided by a foreign entity of concern ... Secretary shall issue the total parameter levels ... not later than 1 year after enactment. PDF is an unsigned draft (H. R. ll, dated December 7, 2026); introduction date not in text.",
+   "verdict": "CORRECTED",
+   "fix": "Fines, FEOC/derivative scope and unset threshold are in the text. But the linked PDF is an unnumbered draft dated 7 Dec with no introduction date, and does not name Hugging Face or GitHub ('any online service that hosts or distributes a covered model'). Secondary reports (not linked) give introduction on 9 Dec as H.R. 11301; link a source that states that, and say 'platforms such as'. Required info is name, country, affiliation, verified email/phone, not just 'IDs'."
+  },
+  {
+   "name": "Group-IB Heist on Autopilot",
+   "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+   "event_date": "2026-12-10",
+   "quote": "an AI agent spent 54 hours inside a financial company ... Tie payment keys to the bank's own servers ... loss limits that automatically halt payouts",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Infrawatch NemesIIS/ARTEX",
+   "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+   "event_date": "2026-12-11",
+   "quote": "planted working web-shells on 81 U.S. government servers ... about a day after Microsoft's 8 December patch ... Rotate ASP.NET machine keys, whether or not a web-shell was identified",
+   "verdict": "CORRECTED",
+   "fix": "Infrawatch says ARTEX 'or a fork of it'; 'AI agent tool' is fine but hedge ('almost certainly'). '.NET Framework' not confirmed from the page summary I could read."
+  },
+  {
+   "name": "CircleCI MCP server CVE-2026-95858",
+   "url": "https://osv.dev/vulnerability/CVE-2026-95858",
+   "event_date": "2026-12-09",
+   "quote": "CVSS 4.0 score of 9.0 ... can run with REQUIRE_REQUEST_TOKEN=false while MCP_BIND_HOST selects a non-loopback interface ... fixed in version 0.19.2 (affected 0.16.1 up to 0.19.2)",
+   "verdict": "CORRECTED",
+   "fix": "Score and conditions match. The advisory's remediation is upgrade to 0.19.2; 'keep auth on and bind to loopback' is inferred, not stated. Add the fixed version and affected range 0.16.1 to before 0.19.2."
+  },
+  {
+   "name": "VirusTotal Skills Scan",
+   "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz",
+   "event_date": "2026-12-11",
+   "quote": "available to all Google Threat Intelligence and Wiz customers now",
+   "verdict": "CORRECTED",
+   "fix": "Customers are 'Google Threat Intelligence and Wiz', not 'VirusTotal and Wiz' customers."
+  },
+  {
+   "name": "Databricks Instructed-Retriever-2",
+   "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data",
+   "event_date": "2026-12-11",
+   "quote": "more accurate than several larger models while running at roughly half their latency ... now runs search in Genie Agents and Genie One ... Slack, Jira and Google Drive",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "TCS Payer Competitive Intelligence",
+   "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers",
+   "event_date": "2026-12-12",
+   "quote": "from two to three weeks to minutes ... source references, confidence ratings, and audit logs ... doesn't say when the tool will be available or what it costs",
+   "verdict": "CORRECTED",
+   "fix": "Source says 'a re:Invent event in Las Vegas'; 'source references, confidence ratings and audit logs' vs brief 'citations, confidence scores and audit trails' is a fair paraphrase. Otherwise OK."
+  },
+  {
+   "name": "Web Summit Qatar 2027",
+   "url": "https://qatar.websummit.com/",
+   "event_date": "2027-01-31",
+   "quote": "Returning to Doha from January 31 to February 3, 2027",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

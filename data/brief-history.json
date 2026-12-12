@@ -1,95 +1,5 @@
 [
  {
-  "date": "2026-11-11",
-  "slot": "top",
-  "title": "Railway breach: attackers decrypted variables for AI provider keys",
-  "url": "https://blog.railway.com/p/incident-report-october-security-incident"
- },
- {
-  "date": "2026-11-11",
-  "slot": "models",
-  "title": "Google Gemini 4 Carbon general availability",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "agents",
-  "title": "Teleport Beams GA for agents",
-  "url": "https://goteleport.com/about/newsroom/press-releases/teleport-beams-trusted-runtime-ai-agents-general-availability/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "research",
-  "title": "Microsoft Research Lazarus dormant-neuron agent backdoor",
-  "url": "https://www.microsoft.com/en-us/research/blog/lazare-veni-foras-reprogramming-dormant-neurons-to-backdoor-ai-agents/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "architecture",
-  "title": "NVIDIA Snapshot GPU checkpoint and restore",
-  "url": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Zyphra ZONOS3-Mini",
-  "url": "https://huggingface.co/Zyphra/ZONOS3-Mini"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "GoogleChrome modern-web-guidance",
-  "url": "https://github.com/GoogleChrome/modern-web-guidance"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "MiniMax H3-Image open weights",
-  "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Near AI SGLang breach",
-  "url": "https://near.ai/blog/security-incident-report-sglang-vulnerability"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Australia mandatory AI breach reporting",
-  "url": "https://www.abc.net.au/news/2026-11-10/openai-medicare-hack-government-loophole/107368330"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "GitHub secret scanning in Actions logs",
-  "url": "https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "GitHub Dependabot alerts pause on inactive repos",
-  "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore Runtime V2 updates",
-  "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Google agent distraction",
-  "url": "https://developers.googleblog.com/agent-distraction/"
- },
- {
-  "date": "2026-11-11",
-  "slot": "quick",
-  "title": "Google DeepMind AlphaProof Code",
-  "url": "https://deepmind.google/blog/introducing-alphaproof-code/"
- },
- {
   "date": "2026-11-12",
   "slot": "top",
   "title": "Grok Build apps exposed by default",
@@ -2626,5 +2536,95 @@
   "slot": "regional",
   "title": "UAE TDRA renamed National Telecommunications Authority",
   "url": "https://gulfnews.com/business/uae-announces-major-changes-to-data-centre-regulation-renames-tdra-under-new-law-1.500778609"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "top",
+  "title": "OpenAI GPT-6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "models",
+  "title": "Zyphra ZAYA1.5-8B-Diffusion",
+  "url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "agents",
+  "title": "Amazon Bedrock Claude Managed Agents preview",
+  "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.md"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "research",
+  "title": "B-MEM belief-grounded skill use",
+  "url": "https://huggingface.co/papers/2612.16400"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "people",
+  "title": "orjson unpatched critical vulnerabilities (Trail of Bits)",
+  "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "architecture",
+  "title": "Cloudflare Infire open-source inference engine",
+  "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "regional",
+  "title": "TCS Payer Competitive Intelligence",
+  "url": "https://analyticsindiamag.com/ai-news/tcs-unveils-agentic-ai-tool-for-us-health-insurers"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "quick",
+  "title": "Ideogram 4.6 Dev",
+  "url": "https://www.producthunt.com/products/ideogram"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "quick",
+  "title": "Steelman Dexter-1 0.8B",
+  "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "quick",
+  "title": "TRACE Act draft",
+  "url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/TRACE_Act_xml.pdf"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "quick",
+  "title": "Group-IB Heist on Autopilot",
+  "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "quick",
+  "title": "Infrawatch ARTEX NemesIIS",
+  "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "quick",
+  "title": "CircleCI MCP server CVE-2026-95858",
+  "url": "https://osv.dev/vulnerability/CVE-2026-95858"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "quick",
+  "title": "VirusTotal Skills Scan",
+  "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "quick",
+  "title": "Databricks Instructed-Retriever-2",
+  "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"
  }
 ]

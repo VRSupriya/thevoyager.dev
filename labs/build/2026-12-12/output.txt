@@ -1,0 +1,22 @@
+[1] filter yield, 10000 documents, a user who can see 5% of them, 5 results wanted
+    independent       post-filter at 1x/3x/10x over-fetch: 0.25 / 0.76 / 2.24   zero-result queries at 10x: 11%   pre-filter on-topic results: 5.00 of 5.00
+    topic_correlated  post-filter at 1x/3x/10x over-fetch: 2.58 / 2.53 / 2.45   zero-result queries at 10x: 51%   pre-filter on-topic results: 2.53 of 5.00
+[2] revocation lag, 400 revocations, the revoked user asks about once an hour for 3 days
+    nightly_batch                  leaked answers per revocation   11.95   revocations with any leak 96%   p95 lag   1326.0 min
+    hourly_batch                   leaked answers per revocation    0.52   revocations with any leak 36%   p95 lag     55.9 min
+    events_2pct_dropped            leaked answers per revocation    1.48   revocations with any leak 2%   p95 lag      2.0 min
+    events_plus_nightly_reconcile  leaked answers per revocation    0.24   revocations with any leak 2%   p95 lag      2.0 min
+    one_hour_token                 leaked answers per revocation    0.50   revocations with any leak 36%   p95 lag     57.8 min
+    read_time_check                leaked answers per revocation    0.00   revocations with any leak 0%   p95 lag      0.0 min
+    events never applied (dropped, no reconcile): 8 of 400
+[3] delegation, 2000 tool calls, 764 of them reach a resource the agent holds and the user doesn't
+    shared_key      over-grants 1100   under-grants   0   injected calls that got through  764
+    agent_only      over-grants  764   under-grants   0   injected calls that got through  764
+    user_only       over-grants  106   under-grants   0   injected calls that got through    0
+    agent_and_user  over-grants    0   under-grants   0   injected calls that got through    0
+[4] answer cache, 3000 asks, 4 permission groups
+    key_question             hit rate 0.98   answers served from a wider scope 1722
+    key_question_and_scope   hit rate 0.92   answers served from a wider scope 0
+    key_question_and_user    hit rate 0.61   answers served from a wider scope 0
+
+wrote /home/user/thevoyager.dev/labs/build/2026-12-12/results.json in 6.2s

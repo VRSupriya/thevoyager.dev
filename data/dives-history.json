@@ -425,5 +425,12 @@
     "week": 10,
     "title": "Infisical's Agent Vault: the agent holds no credential, and the proxy re-checks who it acts for on every call",
     "topic_key": "github:infisical-infisical-agent-vault-credential-injecting-proxy-session-reresolve-on-behalf-of-intersection:identity-permission-aware-access"
+  },
+  {
+    "date": "2026-12-12",
+    "track": "build",
+    "week": 10,
+    "title": "Build: a permission lab that breaks four ways, or a read-time check that fails closed",
+    "topic_key": "build:permission-lab-filter-yield-revocation-lag-delegation-cache-key-vs-read-time-check-fails-closed:identity-permission-aware-access"
   }
 ]

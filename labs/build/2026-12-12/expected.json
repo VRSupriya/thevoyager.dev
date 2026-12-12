@@ -1,0 +1,30 @@
+{
+  "title": "Build: permission-aware access under test (filter yield, revocation lag, delegation, caches) on a synthetic HR corpus",
+  "post": "build/2026-12-12",
+  "command": ["run.py"],
+  "timeout_minutes": 10,
+  "gates": [
+    {"metric": "filter/independent/post_filter_mean_x3", "op": "<=", "value": 1.5, "label": "post-filter yield (of 5) at 3x over-fetch for a user who sees 5% of documents, permissions independent of topic"},
+    {"metric": "filter/independent/pre_filter_results", "op": "==", "value": 5, "label": "results a pre-filter returns for the same user"},
+    {"metric": "filter/topic_correlated/queries_with_zero_results_x10", "op": ">=", "value": 0.3, "label": "share of queries returning nothing at 10x over-fetch when the user sees whole departments"},
+    {"metric": "filter/topic_correlated/pre_filter_on_topic", "op": "<=", "value": 3.5, "label": "on-topic results (of 5) a pre-filter returns when the user sees whole departments"},
+    {"metric": "revocation/nightly_batch/mean_leaked_answers_per_revocation", "op": ">=", "value": 5, "label": "answers a revoked user still gets per revocation under a nightly sync"},
+    {"metric": "revocation/hourly_batch/share_with_any_leak", "op": "between", "value": [0.15, 0.6], "label": "share of revocations with at least one leaked answer under an hourly sync"},
+    {"metric": "revocation/events_2pct_dropped/revocations_never_applied", "op": ">=", "value": 1, "label": "revocations never applied when 2% of events are dropped and nothing reconciles"},
+    {"metric": "revocation/events_plus_nightly_reconcile/p95_lag_minutes", "op": "<=", "value": 10, "label": "p95 revocation lag (minutes) for events plus a nightly reconcile"},
+    {"metric": "revocation/read_time_check/mean_leaked_answers_per_revocation", "op": "==", "value": 0, "label": "answers leaked after revocation when every read re-checks"},
+    {"metric": "delegation/shared_key/over_grants", "op": ">=", "value": 500, "label": "calls (of 2,000) a shared key allows that the user and agent together should not"},
+    {"metric": "delegation/agent_only/injected_calls_that_got_through", "op": ">=", "value": 300, "label": "calls to a resource only the agent can reach that an agent-only policy lets through"},
+    {"metric": "delegation/user_only/over_grants", "op": ">=", "value": 20, "label": "calls a user-only policy allows beyond the agent's own mandate"},
+    {"metric": "delegation/agent_and_user/over_grants", "op": "==", "value": 0, "label": "over-grants when both the agent and the user must hold the permission"},
+    {"metric": "delegation/agent_and_user/under_grants", "op": "==", "value": 0, "label": "legitimate calls refused under agent-and-user"},
+    {"metric": "cache/key_question/leaked_answers", "op": ">=", "value": 500, "label": "answers served from a wider scope when the cache key is the question alone"},
+    {"metric": "cache/key_question_and_scope/leaked_answers", "op": "==", "value": 0, "label": "answers served from a wider scope when the key includes the permission scope"},
+    {"metric": "cache/key_question_and_scope/hit_rate", "op": ">=", "value": 0.8, "label": "hit rate with the scope in the key"}
+  ],
+  "experiments": [
+    {"name": "seed_2", "args": ["--seed", "2"], "label": "another random world (seed 2)"},
+    {"name": "seed_3", "args": ["--seed", "3"], "label": "a third random world (seed 3)"},
+    {"name": "small_corpus", "args": ["--n", "4000"], "label": "4,000 documents instead of 10,000"}
+  ]
+}

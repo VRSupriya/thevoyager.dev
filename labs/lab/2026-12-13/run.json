@@ -1,0 +1,151 @@
+{
+ "lab": "labs/lab/2026-12-13",
+ "ran_at": "2026-12-13T03:32:32+00:00",
+ "seconds": 333.5,
+ "passed": true,
+ "gates": [
+  {
+   "metric": "accum_rel_diff",
+   "op": "<=",
+   "value": 0.001,
+   "label": "4 micro-batches of 3, loss divided by 4, against one batch of 12: relative gradient difference",
+   "observed": 2.9257643063829164e-07,
+   "passed": true
+  },
+  {
+   "metric": "unscaled_norm_ratio",
+   "op": "between",
+   "value": [
+    3.5,
+    4.5
+   ],
+   "label": "gradient norm without the division, as a multiple of the full-batch norm",
+   "observed": 4.0,
+   "passed": true
+  },
+  {
+   "metric": "equal_steps_gain_48_vs_3",
+   "op": ">=",
+   "value": 0.3,
+   "label": "val loss, batch 3 minus batch 48, same 1,000 steps",
+   "observed": 0.6592,
+   "passed": true
+  },
+  {
+   "metric": "spread_fixed_lr",
+   "op": ">=",
+   "value": 0.1,
+   "label": "val loss spread across batch 3..48 at an equal token budget, fixed lr",
+   "observed": 0.1922,
+   "passed": true
+  },
+  {
+   "metric": "noise_scale_trained",
+   "op": ">=",
+   "value": 20,
+   "label": "gradient noise scale after training, in sequences",
+   "observed": 99.8,
+   "passed": true
+  }
+ ],
+ "metrics": {
+  "token_budget": 768000,
+  "accum_rel_diff": 2.9257643063829164e-07,
+  "unscaled_norm_ratio": 4.0,
+  "val_loss_fixed_lr": {
+   "3": 1.9502,
+   "6": 1.9368,
+   "12": 1.9473,
+   "24": 2.0052,
+   "48": 2.129
+  },
+  "val_loss_scaled_lr": {
+   "3": 1.9353,
+   "6": 1.9241,
+   "12": 1.9473,
+   "24": 1.9871,
+   "48": 2.0644
+  },
+  "seconds_fixed_lr": {
+   "3": 46.8,
+   "6": 30.8,
+   "12": 22.1,
+   "24": 18.7,
+   "48": 18.2
+  },
+  "peak_grad_norm_fixed_lr": {
+   "3": 5.019,
+   "6": 4.222,
+   "12": 4.115,
+   "24": 4.025,
+   "48": 3.867
+  },
+  "best_batch_fixed_lr": 6,
+  "best_batch_scaled_lr": 6,
+  "spread_fixed_lr": 0.1922,
+  "val_loss_equal_steps": {
+   "3": 2.3789,
+   "12": 1.9473,
+   "48": 1.7197
+  },
+  "equal_steps_gain_48_vs_3": 0.6592,
+  "noise_scale_step0": 0.9,
+  "noise_scale_trained": 99.8,
+  "grad_sq_norm_step0": {
+   "batch3": 18.0227,
+   "batch96": 13.8677
+  },
+  "grad_sq_norm_trained": {
+   "batch3": 3.9805,
+   "batch96": 0.2369
+  }
+ },
+ "config": {
+  "n_layer": 4,
+  "n_head": 4,
+  "n_embd": 128,
+  "block_size": 64,
+  "base_batch": 12,
+  "base_iters": 1000,
+  "lr": 0.003,
+  "eval_iters": 50,
+  "seed": 1337,
+  "threads": 4
+ },
+ "curve": [
+  [
+   3,
+   1.9502,
+   1.9353
+  ],
+  [
+   6,
+   1.9368,
+   1.9241
+  ],
+  [
+   12,
+   1.9473,
+   1.9473
+  ],
+  [
+   24,
+   2.0052,
+   1.9871
+  ],
+  [
+   48,
+   2.129,
+   2.0644
+  ]
+ ],
+ "experiments": [],
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "threads": 4,
+  "cpu_count": 4,
+  "runner_python": "3.13.18"
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Lab, Step 1 (part 8): batch size, gradient accumulation and gradient noise",
+  "post": "lab/2026-12-13",
+  "command": [
+    "run.py"
+  ],
+  "timeout_minutes": 15,
+  "gates": [
+    {
+      "metric": "accum_rel_diff",
+      "op": "<=",
+      "value": 0.001,
+      "label": "4 micro-batches of 3, loss divided by 4, against one batch of 12: relative gradient difference"
+    },
+    {
+      "metric": "unscaled_norm_ratio",
+      "op": "between",
+      "value": [
+        3.5,
+        4.5
+      ],
+      "label": "gradient norm without the division, as a multiple of the full-batch norm"
+    },
+    {
+      "metric": "equal_steps_gain_48_vs_3",
+      "op": ">=",
+      "value": 0.3,
+      "label": "val loss, batch 3 minus batch 48, same 1,000 steps"
+    },
+    {
+      "metric": "spread_fixed_lr",
+      "op": ">=",
+      "value": 0.1,
+      "label": "val loss spread across batch 3..48 at an equal token budget, fixed lr"
+    },
+    {
+      "metric": "noise_scale_trained",
+      "op": ">=",
+      "value": 20,
+      "label": "gradient noise scale after training, in sequences"
+    }
+  ],
+  "experiments": []
+}

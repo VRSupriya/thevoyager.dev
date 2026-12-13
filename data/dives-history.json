@@ -432,5 +432,12 @@
     "week": 10,
     "title": "Build: a permission lab that breaks four ways, or a read-time check that fails closed",
     "topic_key": "build:permission-lab-filter-yield-revocation-lag-delegation-cache-key-vs-read-time-check-fails-closed:identity-permission-aware-access"
+  },
+  {
+    "date": "2026-12-13",
+    "track": "lab",
+    "week": 10,
+    "title": "Lab, Step 1 (part 8): gradient accumulation is exact, and more sequences per step only pay off up to a point",
+    "topic_key": "lab:step1:part8:gradient-accumulation-exactness-batch-size-equal-tokens-vs-equal-steps-noise-scale:identity-permission-aware-access"
   }
 ]

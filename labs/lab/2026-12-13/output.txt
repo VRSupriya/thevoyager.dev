@@ -1,0 +1,80 @@
+vocabulary 65 characters; token budget 768,000 (12 sequences x 1000 steps x 64 tokens)
+
+Study 1: gradient accumulation
+  4 x 3 vs 12: max |difference| / max |gradient| = 2.93e-07
+  4 x 3 without dividing the loss: gradient norm is 4.000x the full-batch norm
+
+Study 3: equal token budget (steps = budget / batch), peak lr fixed vs scaled by sqrt(batch/12)
+fixed lr                           batch   3 x 4000 steps  lr 0.0030  val  1.950  47s
+fixed lr                           batch   6 x 2000 steps  lr 0.0030  val  1.937  31s
+fixed lr                           batch  12 x 1000 steps  lr 0.0030  val  1.947  22s
+fixed lr                           batch  24 x  500 steps  lr 0.0030  val  2.005  19s
+fixed lr                           batch  48 x  250 steps  lr 0.0030  val  2.129  18s
+lr x sqrt(batch/12)                batch   3 x 4000 steps  lr 0.0015  val  1.935  46s
+lr x sqrt(batch/12)                batch   6 x 2000 steps  lr 0.0021  val  1.924  28s
+lr x sqrt(batch/12)                batch  24 x  500 steps  lr 0.0042  val  1.987  18s
+lr x sqrt(batch/12)                batch  48 x  250 steps  lr 0.0060  val  2.064  18s
+
+Study 2: gradient noise scale (batch 3 vs batch 96), at step 0 and after the 12 x 1000 run
+  step 0   |g|^2 batch3 18.023  batch96 13.868  true |G|^2 13.734  noise scale 0.9 sequences
+  trained  |g|^2 batch3 3.980  batch96 0.237  true |G|^2 0.116  noise scale 99.8 sequences
+
+Study 4: equal steps (1000), batch 3 vs 12 vs 48
+equal steps                        batch   3 x 1000 steps  lr 0.0030  val  2.379  12s
+equal steps                        batch  48 x 1000 steps  lr 0.0030  val  1.720  69s
+{
+ "token_budget": 768000,
+ "accum_rel_diff": 2.9257643063829164e-07,
+ "unscaled_norm_ratio": 4.0,
+ "val_loss_fixed_lr": {
+  "3": 1.9502,
+  "6": 1.9368,
+  "12": 1.9473,
+  "24": 2.0052,
+  "48": 2.129
+ },
+ "val_loss_scaled_lr": {
+  "3": 1.9353,
+  "6": 1.9241,
+  "12": 1.9473,
+  "24": 1.9871,
+  "48": 2.0644
+ },
+ "seconds_fixed_lr": {
+  "3": 46.8,
+  "6": 30.8,
+  "12": 22.1,
+  "24": 18.7,
+  "48": 18.2
+ },
+ "peak_grad_norm_fixed_lr": {
+  "3": 5.019,
+  "6": 4.222,
+  "12": 4.115,
+  "24": 4.025,
+  "48": 3.867
+ },
+ "best_batch_fixed_lr": 6,
+ "best_batch_scaled_lr": 6,
+ "spread_fixed_lr": 0.1922,
+ "val_loss_equal_steps": {
+  "3": 2.3789,
+  "12": 1.9473,
+  "48": 1.7197
+ },
+ "equal_steps_gain_48_vs_3": 0.6592,
+ "noise_scale_step0": 0.9,
+ "noise_scale_trained": 99.8,
+ "grad_sq_norm_step0": {
+  "batch3": 18.0227,
+  "batch96": 13.8677
+ },
+ "grad_sq_norm_trained": {
+  "batch3": 3.9805,
+  "batch96": 0.2369
+ }
+}
+
+--- stderr ---
+/root/.cache/voyager-labs/cb4c768c4b63fc20/lib/python3.13/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))

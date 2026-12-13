@@ -404,5 +404,12 @@
   "source_url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
   "hypothesis": "Dropping one rule-based verification step changes accuracy within noise on 20 resolved tasks while lowering cost per resolved task.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-13",
+  "title": "Scan trace and prompt stores for key-shaped strings",
+  "source_url": "https://posthog.com/blog/posthog-attack-dec-2026",
+  "hypothesis": "Prompt and trace stores contain provider API keys in plain text; redaction at ingest brings key-shaped hits to zero.",
+  "status": "suggested"
  }
 ]

@@ -1,26 +1,5 @@
 [
  {
-  "date": "2026-12-08",
-  "what": "GitHub pauses Dependabot alerts on repositories with no activity in the past year (alerts archived, restored by a push or re-enabling)",
-  "who": "Owners of dormant repos on github.com and GHE Cloud with data residency",
-  "url": "https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/",
-  "added": "2026-11-11"
- },
- {
-  "date": "2026-12-11",
-  "what": "OpenAI removes gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro from the API",
-  "who": "OpenAI API users on those models",
-  "url": "https://developers.openai.com/api/docs/deprecations",
-  "added": "2026-10-26"
- },
- {
-  "date": "2026-12-13",
-  "what": "Vertex AI retires gemini-live-2.5-flash-native-audio; replacement gemini-3.8-live",
-  "who": "Vertex AI voice agent users",
-  "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
-  "added": "2026-11-30"
- },
- {
   "date": "2026-12-14",
   "what": "GitHub Copilot retires Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3",
   "who": "Teams with Copilot workflows pinned to those models",
@@ -33,6 +12,13 @@
   "who": "OpenAI API users fine-tuning",
   "url": "https://developers.openai.com/api/docs/deprecations",
   "added": "2026-12-07"
+ },
+ {
+  "date": "2026-12-15",
+  "what": "Gemini API earliest shutdown of gemini-4-argon (auto-routed to gemini-4-carbon)",
+  "who": "Gemini API users on gemini-4-argon",
+  "url": "https://aistudio.google.com/docs/deprecations",
+  "added": "2026-12-13"
  },
  {
   "date": "2026-12-18",
@@ -70,20 +56,6 @@
   "added": "2026-11-02"
  },
  {
-  "date": "2027-01-06",
-  "what": "OpenAI removes tts-1, tts-1-hd and gpt-4o-mini-tts (replacement gpt-realtime-2.1-mini); self-serve fine-tuning job creation restricted",
-  "who": "API users of OpenAI TTS and fine-tuning",
-  "url": "https://developers.openai.com/api/docs/deprecations",
-  "added": "2026-11-23"
- },
- {
-  "date": "2027-01-06",
-  "what": "OpenAI shuts down tts-1, tts-1-hd and gpt-4o-mini-tts; replacement gpt-realtime-2.1-mini",
-  "who": "OpenAI API voice users",
-  "url": "https://developers.openai.com/api/docs/deprecations",
-  "added": "2026-12-07"
- },
- {
   "date": "2027-01-08",
   "what": "Amazon Bedrock end-of-life for Claude Opus 4.1 (us-east-1, us-east-2, us-west-2)",
   "who": "Teams calling Claude Opus 4.1 through Bedrock",
@@ -119,15 +91,8 @@
   "added": "2026-11-30"
  },
  {
-  "date": "2027-01-22",
-  "what": "Anthropic retires claude-opus-4-5; replacement claude-opus-5-5",
-  "who": "Claude API users on Opus 4.5",
-  "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-  "added": "2026-12-07"
- },
- {
   "date": "2027-01-28",
-  "what": "Vertex AI retires gemini-3.7-flash; replacement gemini-3.8-flash",
+  "what": "Vertex AI retires gemini-3.7-flash and gemini-3.6-flash; replacement gemini-4-hydrogen",
   "who": "Vertex AI users on gemini-3.7-flash",
   "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
   "added": "2026-11-02"
@@ -159,5 +124,12 @@
   "who": "Image API users",
   "url": "https://developers.openai.com/api/docs/deprecations",
   "added": "2026-11-16"
+ },
+ {
+  "date": "2027-02-26",
+  "what": "OpenAI removes whisper-1, gpt-4o-transcribe, gpt-4o-mini-transcribe, gpt-4o-transcribe-diarize and /v1/audio/translations (replacements gpt-live-transcribe or gpt-transcribe; /v1/realtime/translations)",
+  "who": "OpenAI API users on those transcription endpoints",
+  "url": "https://developers.openai.com/api/docs/deprecations",
+  "added": "2026-12-13"
  }
 ]

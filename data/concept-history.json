@@ -1439,5 +1439,20 @@
 "small & on-device models": 3,
 "voice agents": 9,
 "world models & robotics": 2
+},
+"2026-12-13": {
+"AI compute & data centres": 2,
+"agent harnesses": 1,
+"agent protocols (MCP/A2A)": 4,
+"agent skills": 2,
+"coding agents": 4,
+"distillation & synthetic data": 1,
+"enterprise agent adoption": 1,
+"guardrails & AI safety": 1,
+"sandboxing": 3,
+"small & on-device models": 1,
+"sovereign AI & data residency": 1,
+"voice agents": 2,
+"world models & robotics": 1
 }
 }

@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-13",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "PostHog",
+   "event_date": "2026-12-11",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "329 third-party AI provider keys",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "329 third-party AI provider keys were taken from plain-text data",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "250 Google keys; 26 OpenAI, 25 Anthropic",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "Google: 250; OpenAI: 26; Anthropic: 25",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "names and emails for 321 customers viewed",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "Names and email addresses for 321 customers were viewed",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "disclosed on 11 December",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "Dec 11, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "searched 14 days of query logs and internal AI traces",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "14 days of query logs and our internal AI traces for secrets",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "no evidence attacker downloaded analytics events",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "We have no evidence that the attacker downloaded any customer's analytics events, session recordings, or other product data.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated in the post",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "The post includes no explicit severity rating (searched whole post)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Fixed: hosted service, no version; endpoint closed 8 December",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "We've fixed every bug we know the attacker used ... the endpoint was closed at 13:53 (Dec 8)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "PostHog blocked the MCP access",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "Post lists blocking attacker network addresses, revoking tokens, blocking data-warehouse internet access; no explicit 'blocked MCP access' line seen",
+     "verdict": "CORRECTED",
+     "fix": "Say PostHog fixed the bugs, closed the deprecated endpoint on 8 Dec and blocked the attacker's addresses; drop 'blocked the MCP access' unless re-checked."
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap and if-compromised steps; security@posthog.com only sender",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "Review and remove personal API keys...; Never put a secret in a prompt, event, or trace. If you did, replace it in the service it belongs to; security emails come only from security@posthog.com",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "saved AI Observability keys treated as exposed",
+     "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+     "quote": "encrypted but are being treated as exposed",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Meta Muse Ember 1.1",
+   "event_date": "2026-12-08",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Announced 8 December",
+     "url": "https://research.meta.ai/blog/muse-ember-1.1",
+     "quote": "December 8, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "1M context, up to 512K output",
+     "url": "https://research.meta.ai/blog/muse-ember-1.1",
+     "quote": "1M-token context window, up to 512K output tokens.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "$0.07/M input, $0.35/M output after 15 Dec; free through 15 Dec",
+     "url": "https://research.meta.ai/blog/muse-ember-1.1",
+     "quote": "Free through December 15. $0.07 per million input tokens and $0.35 per million output tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "30% below Ember 1.0",
+     "url": "https://research.meta.ai/blog/muse-ember-1.1",
+     "quote": "30% below Muse Ember 1.0, with no premium for long prompts",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "AA index 41 vs Claude Haiku 5.5 37; Terminal-Bench 4.1-AA 54.0",
+     "url": "https://research.meta.ai/blog/muse-ember-1.1",
+     "quote": "41 ... Claude Haiku 5.5 ... 37; Terminal-Bench 4.1-AA 54.0",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Platforms: Meta Model API, Google Cloud, Cloudflare, Oracle, OpenRouter, Vercel",
+     "url": "https://research.meta.ai/blog/muse-ember-1.1",
+     "quote": "Muse Code and the Meta Model API ... Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel, and Box",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "doesn't say whether weights are released or the licence",
+     "url": "https://research.meta.ai/blog/muse-ember-1.1",
+     "quote": "Searched whole page for weights, open release, licence: none for Ember 1.1; 'Open' only appears for other models (Muse Spark Open, Muse Glimmer)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "GitHub Copilot",
+   "event_date": "2026-12-12",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "public preview on all Copilot plans",
+     "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+     "quote": "available in public preview across all GitHub Copilot plans for programmatic and headless use",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "not in model pickers",
+     "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+     "quote": "They do not appear in interactive model pickers.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "decisions.ask up to 32 questions over shared context",
+     "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+     "quote": "ask up to 32 structured questions over shared context in one request",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "copilot -p with --decision; example models",
+     "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+     "quote": "copilot -p using the --decision option; gpt-6-luna-decisions and microsoft-decision-1-1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "page gives no pricing or rate limits",
+     "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+     "quote": "Searched whole changelog for pricing, premium requests, billing, rate limits: none mentioned",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-12",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "Part 2 of Hugging Face swarm series; same 4,096-token budget",
+     "url": "https://huggingface.co/blog/training-swarms-part-2",
+     "quote": "Part 2 of a blog series ...; 4,096 generated tokens per question",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "blackboard 0.369, fact forwarding 0.959, shared+forwarding 0.972, single agent 0.942",
+     "url": "https://huggingface.co/blog/training-swarms-part-2",
+     "quote": "0.369 / 0.959 / 0.972; single agent given all the facts at equal budget scored 94.2%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "4-bit Qwen3-4B-Instruct-2507, 60 held-out questions, board beat vote by 10",
+     "url": "https://huggingface.co/blog/training-swarms-part-2",
+     "quote": "the visible board beat the vote by 10 questions at the larger cap",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "A chat room alone can do far worse than voting",
+     "url": "https://huggingface.co/blog/training-swarms-part-2",
+     "quote": "Blackboard 36.9%: 'That was enough to beat the independent vote.' Worse-than-vote result is for a different task set (same information, Qwen3.5-9B): 'debate, a shared blackboard and a coordinator agent all scored at or below the token-matched vote'",
+     "verdict": "CORRECTED",
+     "fix": "On HiddenBench the plain blackboard (0.369) still beat the independent vote; it did far worse than fact forwarding. Debate/blackboard scored at or below the vote only on tasks where all agents saw the same information (Qwen3.5-9B). Also the section title 'beat a vote only when they pass facts' overstates: the blackboard also beat the vote."
+    },
+    {
+     "kind": "other",
+     "claim": "scripts and results in public Hugging Face bucket",
+     "url": "https://huggingface.co/blog/training-swarms-part-2",
+     "quote": "scripts and recorded results are in a public Hugging Face bucket",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "LangChain",
+   "event_date": "2026-12-10",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "published 10 December",
+     "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+     "quote": "December 10, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "1,100+ agent engineers and executives",
+     "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+     "quote": "surveyed 1,100+ agent engineers and executives",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "33% security and compliance barrier",
+     "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+     "quote": "33% of companies cite security and compliance as a barrier to deploying agents",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "87% use evals, 12% very confident",
+     "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+     "quote": "87% of companies use evals, yet only 12% are very confident they can catch quality regressions in production",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Managed Agents and Engine Goals added to LangSmith",
+     "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+     "quote": "Managed Agents ... on LangSmith; Engine Goals ...",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Google Cloud",
+   "event_date": "2026-12-12",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "12 December Google Cloud post by developer-relations engineers",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+     "quote": "Google Cloud Blog, December 12, 2026. Authors: Joe Shirey and Amanda Fitch (Developer Relations Research Engineers)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "27 of 37 passing runs failed hidden answer key, first 48-run trial",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+     "quote": "In our first 48-run trial, 27 of 37 runs that passed the agent's own suites failed our secret answer key.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "20 identical workers caught none of 12 planted faults",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+     "quote": "We spun up 20 identical workers on Cloud Run ... They caught zero of 12 planted bugs",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "14% fewer weak-test gaps, no loss in code quality",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+     "quote": "Weak-test gaps on held-out mutants went down by 14% with zero loss in code quality.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "same-family second reviewers passed 87% to 100% of missed attacks",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+     "quote": "87% to 100% of the first officer's missed attacks without contesting them",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "14% not yet replicated across all 18 SWE-bench jobs; self-contained Python repos",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+     "quote": "We still have to replicate our 14% mutation gain on 6 tasks across all 18 SWE-bench jobs; self-contained Python repositories",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Inkling 2 Mini Base",
+   "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+   "event_date": "2026-12-11",
+   "quote": "License: apache-2.0; 26.4B total, 5.4B active; up to 512K; December 11, 2026; intended as a research and fine-tuning checkpoint, not production deployment",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Cloudflare clef-2",
+   "url": "https://huggingface.co/Cloudflare/clef-2",
+   "event_date": "2026-12-08",
+   "quote": "Apache-2.0; Qwen/Qwen4-35B-A3B backbone; returns probabilities for the allowed options in one forward pass; no free-form text generation. Page states no release date (event_date is a placeholder; confirm)",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "orjson / Home Assistant",
+   "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+   "event_date": "2026-12-11",
+   "quote": "replace orjson with meteorjson, a fork by Trail of Bits that contains the fixes. Source does not say 'first named downstream fix'; it lists Home Assistant, Supervisor, Music Assistant, ESPHome. 'No patched upstream' supported only by the linked advisory title 'Unpatched critical vulnerabilities in orjson' and web reports ('there is no upstream fix'). Fix: drop 'first'.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Claude Code 2.1.346",
+   "url": "https://code.claude.com/docs/en/changelog",
+   "event_date": "2026-12-11",
+   "quote": "Linux: Changed (breaking) the sandbox to start your system's bwrap and socat even if others come first on PATH; managed sandbox.bwrapPath and sandbox.socatPath pick others. ... most such writes now fail with an error",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GKE agent topologies",
+   "url": "https://cloud.google.com/blog/topics/ai-infrastructure/choose-the-right-topology-for-ai-agents/",
+   "event_date": "2026-12-11",
+   "quote": "co-located: host egress injects keys; decoupled: brain holds model keys outside sandbox; multi-agent: no model-key placement stated",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Mozilla GPT-6 Cyber",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "event_date": "2026-12-11",
+   "quote": "reported 146 bugs, 17 of them high severity, over about three weeks; objective check then second agent; engineers wrote the final patches",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Lean ERH proofs",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "event_date": "2026-12-12",
+   "quote": "whether they say what the papers claim is a separate question, not settled by these checks",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Raschka US/Chinese LLMs",
+   "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+   "event_date": "2026-12-12",
+   "quote": "The original LLaMA paper explicitly credits RoFormer for this idea and design. (RoFormer 2021, Zhuiyi Technology, Shenzhen)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Indic Shift",
+   "url": "https://analyticsindiamag.com/ai-news/chariot-open-sources-indic-shift-to-reduce-token-use-across-22-indian-languages",
+   "event_date": "2026-12-10",
+   "quote": "Apache 2.0 license ... pip install indic-shift; 10 Brahmic scripts; 1.73 tokens per word (262K), 1.91 (131K). Page date not retrieved",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Abu Dhabi CustomsGX",
+   "url": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-advances-ai-enabled-trade-ecosystem-with-launch-of-customsgx-at-gitex-global-2026/",
+   "event_date": "2026-12-10",
+   "quote": "orderly transition from the Dhabi system to the new platform; no usage figures given",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Deadline 2026-12-14 Copilot deprecations",
+   "url": "https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/",
+   "event_date": "2026-11-13",
+   "quote": "All six deprecated 2026-12-14; Kimi K3: To be announced",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Deadline 2026-12-15 Gemini argon + OpenAI fine-tuning",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "event_date": "2026-12-15",
+   "quote": "gemini-4-argon shutdown December 15, 2026 -> gemini-4-carbon (earliest possible date). The page says nothing about OpenAI fine-tuning; that is on developers.openai.com/api/docs/deprecations ('stop accepting new self-serve fine-tuning jobs' on Dec 15). Fix: cite the OpenAI page for that half. Note: OpenAI date is for stopping NEW jobs.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Deadline 2026-12-18 Gemini TTS",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "event_date": "2026-12-18",
+   "quote": "December 18, 2026; replacements gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts (earliest possible dates)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Deadline 2027-01-14 OpenAI",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2027-01-14",
+   "quote": "Jan 14, 2027 ... gpt-6-luna",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "OpenAI stops accepting new self-serve fine-tuning jobs 2026-12-15",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2026-12-15",
+   "quote": "stop accepting new self-serve fine-tuning jobs (per verifier, OpenAI deprecations page)",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

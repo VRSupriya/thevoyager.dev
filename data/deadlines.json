@@ -8,17 +8,24 @@
  },
  {
   "date": "2026-12-15",
-  "what": "OpenAI ends creation of new self-serve fine-tuning jobs",
+  "what": "OpenAI removes the self-serve fine-tuning API and the Fine-tuning tab in the Platform dashboard (moved up from 2027-01-06); fine-tuned models keep inference until their base model shuts down",
   "who": "OpenAI API users fine-tuning",
   "url": "https://developers.openai.com/api/docs/deprecations",
   "added": "2026-12-07"
  },
  {
   "date": "2026-12-15",
-  "what": "Gemini API earliest shutdown of gemini-4-argon (auto-routed to gemini-4-carbon)",
+  "what": "Gemini API: gemini-4-argon no longer available to select in Google AI Studio (earliest possible date; replacement gemini-4-carbon or gemini-4-neon)",
   "who": "Gemini API users on gemini-4-argon",
   "url": "https://aistudio.google.com/docs/deprecations",
   "added": "2026-12-13"
+ },
+ {
+  "date": "2026-12-15",
+  "what": "Gemini API shuts down lyria-realtime-exp and the Live Music API (replacement lyria-3.5 or lyria-3-clip-preview)",
+  "who": "Teams building on the Live Music API",
+  "url": "https://aistudio.google.com/docs/deprecations",
+  "added": "2026-12-14"
  },
  {
   "date": "2026-12-18",
@@ -33,6 +40,13 @@
   "who": "Copilot users and admins on MAI-Code-1.1-Flash",
   "url": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/",
   "added": "2026-11-23"
+ },
+ {
+  "date": "2026-12-31",
+  "what": "Mistral Codestral 25.08 (codestral-2508, alias codestral-latest) retires",
+  "who": "Codestral API users",
+  "url": "https://docs.mistral.ai/getting-started/models/",
+  "added": "2026-12-14"
  },
  {
   "date": "2027-01-01",
@@ -77,6 +91,20 @@
   "added": "2026-10-26"
  },
  {
+  "date": "2027-01-14",
+  "what": "Azure retires gpt-4o 2024-05-13 in all inference offers (replacement gpt-5.1; provisioned deployments don't auto-upgrade)",
+  "who": "Azure OpenAI users on gpt-4o 2024-05-13",
+  "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+  "added": "2026-12-14"
+ },
+ {
+  "date": "2027-01-17",
+  "what": "Azure Foundry retires serverless Phi-4, Phi-4-mini-instruct, Phi-4-mini-reasoning, Phi-4-multimodal-instruct and Phi-4-reasoning (replacement: Managed Compute)",
+  "who": "Foundry serverless Phi-4 users",
+  "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+  "added": "2026-12-14"
+ },
+ {
   "date": "2027-01-20",
   "what": "OpenAI removes gpt-realtime, gpt-4o-realtime, gpt-audio and related audio models (replacements gpt-realtime-2.1, gpt-audio-1.5)",
   "who": "Voice-agent teams on OpenAI realtime/audio models",
@@ -103,13 +131,6 @@
   "who": "Teams whose agents call Workspace APIs",
   "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
   "added": "2026-11-25"
- },
- {
-  "date": "2027-02-01",
-  "what": "Google begins technical enforcement: AI agents and similar tools must use Workspace MCP servers or the Workspace CLI instead of calling Workspace REST APIs directly (Standard/Scaled billing from 2027-04-01)",
-  "who": "Teams running agents that call Gmail, Drive or Calendar APIs",
-  "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-  "added": "2026-11-28"
  },
  {
   "date": "2027-02-01",

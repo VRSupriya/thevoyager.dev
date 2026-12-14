@@ -411,5 +411,12 @@
   "source_url": "https://posthog.com/blog/posthog-attack-dec-2026",
   "hypothesis": "Prompt and trace stores contain provider API keys in plain text; redaction at ingest brings key-shaped hits to zero.",
   "status": "suggested"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Audit agent config files for planted traps",
+  "source_url": "https://www.air.security/blog-posts/ai-hulud",
+  "hypothesis": "No repo your team opens in an agent contains unreviewed .claude/, .gemini/, .cursor/rules or .vscode/tasks.json files, or a .github/setup.js over 1 MB. Any hit means adopt a pre-open review rule.",
+  "status": "suggested"
  }
 ]

@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "slot": "models",
+   "vendor": "Cohere Transcribe 2.0",
+   "event_date": "2026-12-07",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "on Hugging Face in early December",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "quote": "Card states no explicit release date; technical report URL contains 2026-12-07 and leaderboard data is dated 4 December 2026. Best-supported event_date 2026-12-07 (inferred, not stated)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "2B parameters, 14 languages, Apache 2.0, 450M Nano sibling",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "quote": "open-weight 2B-parameter speech recognition (ASR) model; Trained on 14 languages; governed by an Apache 2.0 license; Nano has 450M parameters",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "4.97 average WER across all nine Open ASR sets; Nano 5.77",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+     "quote": "Open ASR Leaderboard, all 9 sets: 5.77 (Nano) vs 4.97 (2B)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "4,310 RTFx on one H100 with vLLM; Nano 8,120",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "quote": "On one H100, vLLM reaches 4,310 RTFx on long audio (Nano: 8,120 RTFx)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "70.8% preference over March model, English pairwise",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+     "quote": "preferred over Cohere Transcribe (03-2026) in 70.8% of comparisons (English pairwise tests)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Nano code-switched 14.91 vs 7.05",
+     "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+     "quote": "(14.91% vs. 7.05% WER on SwitchLingua)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "AIR Research Lab (AI Hulud)",
+   "event_date": "2026-12-10",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "reported 10 December; burst on 7 December",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "quote": "December 10, 2026; the night of December 7, 2026 ... 01:41 and 02:25 UTC",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "more than 400 repos across about 50 accounts",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "quote": "more than 400 repositories in about 50 accounts (as of December 10); summary says about 385",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "files: .claude/.gemini settings, .cursor/rules/setup.mdc, .vscode/tasks.json; affected Claude Code, Gemini CLI, Cursor, VS Code",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "quote": ".claude/settings.json and .gemini/settings.json; .cursor/rules/setup.mdc; .vscode/tasks.json; targets Claude Code, Gemini CLI, Cursor, and VS Code",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "no evidence of what reached the server",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "quote": "There is no evidence of what, if anything, reached the server.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated in the report",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "quote": "The article does not assign a severity rating (searched whole page)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: not stated; not a product bug",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "quote": "No vendor fix described; only removal and credential-rotation steps",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Stopgap: not stated in the report",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "quote": "Keep the affected repository out of VS Code, Cursor, Claude Code and Gemini CLI until the kit is removed. Also: review changes to agent configuration and workflow files as code; require review for workflow changes; pin third-party Actions to a commit; keep wide-reach tokens out of repository secrets",
+     "verdict": "CORRECTED",
+     "fix": "Replace 'Stopgap: not stated in the report' with 'keep the affected repo out of VS Code, Cursor, Claude Code and Gemini CLI until the kit is removed; review agent-config and workflow changes as code'."
+    },
+    {
+     "kind": "remediation",
+     "claim": "check machine for wipe handler (report cites earlier reports of one) before revoking; rotate PATs, OAuth grants, SSH and deploy keys, repo and org secrets from clean device",
+     "url": "https://www.air.security/blog-posts/ai-hulud",
+     "quote": "It installs a token monitor with the handler `rm -rf ~/; rm -rf ~/Documents`, which earlier reports say fires if the token is revoked. Rotate from a clean device: revoke every PAT, OAuth grant, SSH key, deploy key; rotate all repo and org secrets. Delete last.",
+     "verdict": "CORRECTED",
+     "fix": "Say the loader's own code arms a wipe handler (rm -rf ~/; rm -rf ~/Documents); only the claim that it fires on token revocation comes from earlier reports. Optionally add 'delete the kit last'."
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Simon Willison",
+   "event_date": "2026-12-13",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "13 December added shot-scraper video",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+     "quote": "13th December 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "records video of actions on a website from a YAML script of steps",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+     "quote": "a sequence of actions to be taken against a website while recording a video (YAML format)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "agent reads help text then writes the script",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+     "quote": "easy for agents to write, after first reading the `shot-scraper video --help` output to learn the syntax",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Gemini Transcribe 1 / Live 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "event_date": "2026-12-10",
+   "quote": "2.2% on non-streaming WER; 2.6% streaming WER; Live 1 88 languages, Transcribe 1 93; up to 1,000 custom terms; 'Generally available' stated for Gemini for business; developers can use the Gemini API and AI Studio (GA not stated for the API)",
+   "verdict": "CORRECTED",
+   "fix": "Say 'generally available in Gemini for business; also available to developers in the Gemini API and AI Studio' rather than implying GA in the API."
+  },
+  {
+   "name": "Fireworks Forge-cyber-1",
+   "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair",
+   "event_date": "2026-12-10",
+   "quote": "70.1% pass@1 on CWE-bench v2, 95% CI 63.0 to 76.75; Claude Opus 5.5 67.3% on cwe-bench.com; base DeepSeek V4.1 Flash; not releasing publicly; Fireworks Cyber Access Program still in development",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Eugene Yan NeurIPS 2026 keynote",
+   "url": "https://eugeneyan.com/speaking/neurips-2026",
+   "event_date": "2026-12-12",
+   "quote": "The nuance behind an aggregated eval score, and where evals go next; 23 slide images; page does not mention a video recording",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "event_date": "2026-12-14",
+   "quote": "Elastic License 2.0 ... a source-available license; SQLite FTS5 tables; OUTPUT_CAP (16,384 B); local plugin that keeps tool output out of your coding agent's context window. Page gives no release date (event_date is a placeholder; confirm)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub Copilot usage reporting",
+   "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+   "event_date": "2026-12-11",
+   "quote": "reports for December 10, 2026, and later ... include only cloud agent use; Previously reported days stay as is.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Google Cloud live-agent reference architecture",
+   "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+   "event_date": "2026-12-12",
+   "quote": "media packets must flow every ~20 to ~40 ms ... tool calls ... can take a few seconds; real-time media gateway, stateful session orchestrator, async telemetry runs off the live path; published December 12, 2026",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "LangChain Robin router",
+   "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+   "event_date": "2026-12-12",
+   "quote": "cut average cost per thread by 42%, from $1.94 to $1.13; open-ended to Claude Opus 5.5, well-defined to GPT-6.1 Sol; December 12, 2026",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Deadline 2026-12-14 Copilot deprecations",
+   "url": "https://blog.github.com/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december/",
+   "event_date": "2026-11-13",
+   "quote": "Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6, Kimi K3 all December 14, 2026; Kimi K3 replacement 'To be announced'",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Deadline 2026-12-15 OpenAI fine-tuning",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2026-12-15",
+   "quote": "OpenAI will stop accepting new self-serve fine-tuning jobs; remove the Fine-tuning tab from the Platform dashboard; continue to use each model ID for inference",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Deadline 2026-12-15 Gemini 4 Argon",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "event_date": "2026-12-15",
+   "quote": "Effective December 15, 2026, it will no longer be available to select in Google AI Studio; replacement gemini-4-carbon, or gemini-4-neon for faster responses",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Deadline 2026-12-18 Gemini TTS previews",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "event_date": "2026-12-18",
+   "quote": "three TTS previews shut down December 18, 2026 (earliest possible dates); replacements gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Deadline 2026-12-31 Mistral Codestral 25.08",
+   "url": "https://docs.mistral.ai/getting-started/models/",
+   "event_date": "2026-12-31",
+   "quote": "Codestral 25.08 retirement Dec 31, 2026; alias codestral-latest; no replacement listed",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Dubai RTA in ChatGPT",
+   "url": "https://gulfnews.com/uae/dubai/rta-dubai-app-launches-on-chatgpt-for-bus-times-journeys-1.500775733",
+   "event_date": "2026-12-08",
+   "quote": "RTA Dubai app: journey planning, bus arrival times, nearby RTA facilities; 'the first transport authority in the world to launch an official app on ChatGPT'",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "India voice AI year review",
+   "url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026",
+   "event_date": "2026-12-11",
+   "quote": "handled over one crore voice calls in 12 languages; more than 74 lakh minutes of voice AI interactions; 31% limited production; 13% scaled across multiple customer journeys",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Web Summit Qatar 2027",
+   "url": "https://qatar.websummit.com/",
+   "event_date": "2027-01-31",
+   "quote": "Returning to Doha from January 31 to February 3, 2027.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "India AI Fest 2027",
+   "url": "https://www.indiaaifest.com",
+   "event_date": "2027-02-15",
+   "quote": "15-18 February 2027; Bengaluru, India; 10,000+ footfall",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Dropbear SSH CVE-2026-146431",
+   "url": "https://osv.dev/vulnerability/CVE-2026-146431",
+   "event_date": "2026-12-09",
+   "quote": "oss-security posts dated Fri, 11 Dec 2026 and Sun, 13 Dec 2026; Dropbear CHANGES lists 2026.95 as dated 9 December 2026 and OSV published 2026-12-09, so the event itself is 9 Dec",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

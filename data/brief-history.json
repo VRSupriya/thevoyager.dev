@@ -1,101 +1,5 @@
 [
  {
-  "date": "2026-11-13",
-  "slot": "top",
-  "title": "wfx CI secret-stealer campaign hijacks GitHub accounts",
-  "url": "https://www.endorlabs.com/learn/github-actions-supply-chain-attack-targeting-ci-secrets-at-scale"
- },
- {
-  "date": "2026-11-13",
-  "slot": "models",
-  "title": "Google Gemini 4 Hydrogen",
-  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "agents",
-  "title": "NVIDIA Agent Substrate",
-  "url": "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "research",
-  "title": "Hugging Face token pooling-aware multi-vector training",
-  "url": "https://huggingface.co/blog/token-pooling"
- },
- {
-  "date": "2026-11-13",
-  "slot": "people",
-  "title": "Simon Willison: ownership sentence in Fable 5.2 prompting",
-  "url": "https://simonwillison.net/2026/Nov/10/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "architecture",
-  "title": "Amazon Bedrock AgentCore next-gen runtime",
-  "url": "https://aws.amazon.com/blogs/machine-learning/run-agents-securely-and-efficiently-with-the-next-generation-agentcore-runtime/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "regional",
-  "title": "OpenAI India inference residency",
-  "url": "https://developers.openai.com/api/docs/guides/your-data"
- },
- {
-  "date": "2026-11-13",
-  "slot": "regional",
-  "title": "e& UAE AI Marketing Hub",
-  "url": "https://www.eand.ae/en/smb/products/ai-solutions/ai-marketing-hub.html"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Google TPU Sync",
-  "url": "https://github.com/google/tpu-sync"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Apache HTTP Server 2.4.71 mod_http2 RCE",
-  "url": "https://httpd.apache.org/security/vulnerabilities_24.html"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "LiteLLM proxy Azure parameter secret exposure",
-  "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-2rwg-2wh4-7c4f"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Notion Fireworks AI chat transcript exposure",
-  "url": "https://notion.com/help/security-incident-involving-a-third-party-ai-vendor"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Chainstack breach via ARTEX agent framework",
-  "url": "https://chainstack.com/security-incident-nov-2026/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Simon Willison llm 0.37.2 key fix",
-  "url": "https://simonwillison.net/2026/Nov/11/llm/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "Google Cloud Organization Policy MCP server",
-  "url": "https://cloud.google.com/blog/products/identity-security/ai-powered-cloud-governance-whats-new-in-organization-policy/"
- },
- {
-  "date": "2026-11-13",
-  "slot": "quick",
-  "title": "OpenAI fuzzy-robustness red teaming",
-  "url": "https://alignment.openai.com/fuzzy-robustness/"
- },
- {
   "date": "2026-11-14",
   "slot": "top",
   "title": "Anthropic Claude Managed Agents self-hosted",
@@ -2644,5 +2548,95 @@
   "slot": "regional",
   "title": "Abu Dhabi Customs CustomsGX",
   "url": "https://www.mediaoffice.abudhabi/en/technology/abu-dhabi-advances-ai-enabled-trade-ecosystem-with-launch-of-customsgx-at-gitex-global-2026/"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "top",
+  "title": "Infrawatch NemesIIS ARTEX 81 US government servers",
+  "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "models",
+  "title": "Google Gemini Transcribe 1 and Transcribe Live 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "agents",
+  "title": "AIR AI Hulud worm coding-agent config traps",
+  "url": "https://www.air.security/blog-posts/ai-hulud"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "people",
+  "title": "Simon Willison shot-scraper video",
+  "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "architecture",
+  "title": "Google Cloud live multimodal agents reference architecture",
+  "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "quick",
+  "title": "Qwen4-35B-A3B open model",
+  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "quick",
+  "title": "Cohere Transcribe 2.0",
+  "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "quick",
+  "title": "Fireworks Forge-cyber-1",
+  "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "quick",
+  "title": "Google Magenta RealTime 3",
+  "url": "https://huggingface.co/google/magenta-realtime-3"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "quick",
+  "title": "Dropbear SSH CVE-2026-146431",
+  "url": "https://osv.dev/vulnerability/CVE-2026-146431"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "quick",
+  "title": "context-mode coding agent context plugin",
+  "url": "https://github.com/mksglu/context-mode"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "quick",
+  "title": "GitHub Copilot usage reporting fixes",
+  "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "quick",
+  "title": "LangChain Robin model router",
+  "url": "https://www.langchain.com/blog/second-frontier-of-intelligence"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "regional",
+  "title": "Dubai RTA app in ChatGPT",
+  "url": "https://gulfnews.com/uae/dubai/rta-dubai-app-launches-on-chatgpt-for-bus-times-journeys-1.500775733"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "regional",
+  "title": "AIM India voice AI year review",
+  "url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026"
  }
 ]

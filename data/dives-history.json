@@ -439,5 +439,12 @@
     "week": 10,
     "title": "Lab, Step 1 (part 8): gradient accumulation is exact, and more sequences per step only pay off up to a point",
     "topic_key": "lab:step1:part8:gradient-accumulation-exactness-batch-size-equal-tokens-vs-equal-steps-noise-scale:identity-permission-aware-access"
+  },
+  {
+    "date": "2026-12-14",
+    "track": "models-agentic",
+    "week": 11,
+    "title": "GPT-6.3 Astra can work for 24 hours on one request. Whatever it remembers, your context budget decides",
+    "topic_key": "models-agentic:openai-gpt-6-3-astra-persistent-mode:context-engineering-memory"
   }
 ]

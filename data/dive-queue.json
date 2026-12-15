@@ -4,7 +4,8 @@
   "kind": "paper",
   "title": "Letting Models Manage Their Own Context: Where We Stand",
   "url": "https://arxiv.org/abs/2611.34147",
-  "why": "Changes how AI systems are built (model-driven context management, KV-cache reuse); code linked from NVIDIA's GitHub"
+  "why": "Changes how AI systems are built (model-driven context management, KV-cache reuse); code linked from NVIDIA's GitHub",
+  "used": "2026-12-15"
  },
  {
   "date": "2026-11-28",

@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-11",
-  "title": "One-pass decision models vs generative LLM call for routing/classification",
-  "source_url": "https://huggingface.co/Cloudflare/clef",
-  "hypothesis": "Typed one-pass decision models (OpenAI Decisions, Clef-flash) match a generative call on closed-set tasks within 2 accuracy points at under a third of the cost and latency.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-12",
   "title": "Audit agents for vulnerable AgentCore SDK versions",
   "source_url": "https://www.infosecurity-magazine.com/news/aws-agentcore-sdk-flaws-ai/",
@@ -417,6 +410,13 @@
   "title": "Audit agent config files for planted traps",
   "source_url": "https://www.air.security/blog-posts/ai-hulud",
   "hypothesis": "No repo your team opens in an agent contains unreviewed .claude/, .gemini/, .cursor/rules or .vscode/tasks.json files, or a .github/setup.js over 1 MB. Any hit means adopt a pre-open review rule.",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Parallel tool calls: DeepSeek V4.1 Flash-1214 vs current model",
+  "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "hypothesis": "Parallel tool calls cut end-to-end task time on tool-heavy agent traces without losing task success",
   "status": "suggested"
  }
 ]

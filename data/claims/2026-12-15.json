@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-15",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "OpenAI Skydive",
+   "event_date": "2026-12-14",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "over 10x faster, 17x Default, 26x Fastest",
+     "url": "https://openai.com/index/meet-skydive/",
+     "quote": "over 10× faster ... 17× faster on our Default tier ... 26× faster",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "Rolling out to Pro users outside EEA, Switzerland, UK and Business Premium everywhere; macOS only, Windows soon",
+     "url": "https://openai.com/index/meet-skydive/",
+     "quote": "all Pro users outside of the European Economic Area, United Kingdom, and Switzerland ... desktop app for macOS ... and to Windows, soon",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "announced 14 December",
+     "url": "https://openai.com/index/meet-skydive/",
+     "quote": "December 14, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "DeepSeek V4.1 Flash-1214",
+   "event_date": "2026-12-14",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "MIT-licensed weights on Hugging Face",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "quote": "This repository and the model weights are licensed under the MIT License.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Terminal-Bench 4.1 39.2 to 61.1; OSWorld V2.1 74.9 to 83.3; Opus 5.5 87.2; 82-task offline subset asterisk",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+     "quote": "1214: 61.1 / 83.3*; 1017: 39.2 / 74.9*; Claude Opus 5.5 87.2*; official offline subset (82 tasks without internet access)",
+     "verdict": "VERIFIED",
+     "fix": "Figures are on the model card, not in the text of the news page linked as Source."
+    },
+    {
+     "kind": "attribution",
+     "claim": "can read your screen, operate your computer in the background; parallel tool calls; gap remains",
+     "url": "https://api-docs.deepseek.com/news/news261214",
+     "quote": "can read your screen, operate your computer in the background and complete complex tasks for you ... a gap remains with leading proprietary models",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "OpenRouter $0.30 input / $1.20 output per million",
+     "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+     "quote": "$0.30 per million input tokens and $1.20 per million output tokens",
+     "verdict": "CORRECTED",
+     "fix": "Page says DeepSeek bills by UTC time of day and there is a second price for this provider; say 'lists $0.30/$1.20 for one time window'."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "AWS Agent Tokenomics Framework",
+   "event_date": "2026-12-14",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "reference implementation for controlling the token cost of multi-agent applications; Sonnet 5.5 orchestrator, Haiku 5.5 specialists; EventBridge/Lambda/DynamoDB; five flag-toggled optimisations",
+     "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
+     "quote": "reference implementation for controlling the token cost of multi-agent applications",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Quotas per user, per agent and per session are checked in a hook before every model call",
+     "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
+     "quote": "A Strands BeforeModelCallEvent hook checks the user's quota before every model call",
+     "verdict": "CORRECTED",
+     "fix": "The hook checks the user's quota; per-agent ceilings and a per-session budget exist in the usage plans but the source only says the hook checks the user quota."
+    },
+    {
+     "kind": "absence",
+     "claim": "AWS gives no savings figures for the sample app",
+     "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/",
+     "quote": "AWS publishes no savings figures for the sample app (searched whole article for savings/percent/cost reduction; only partner SourceFuse figures 70-80%). AWS blog body did not load.",
+     "verdict": "CORRECTED",
+     "fix": "Absence confirmed in InfoQ article only; AWS blog body could not be read. Say 'InfoQ's report shows no AWS savings figures'."
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Kinference (Buoyant)",
+   "event_date": "2026-12-14",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "Apache 2.0, alpha, hasn't seen sustained production exposure",
+     "url": "https://github.com/Kinference-AI/kinference",
+     "quote": "licensed under the Apache License, Version 2.0 ... alpha software and hasn't seen sustained production exposure",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "token rate limiting and admission control still in development",
+     "url": "https://github.com/Kinference-AI/kinference",
+     "quote": "Token rate limiting: In development; Admission control: In development",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "65-95% median TTFT cut; 6.88 s vs 0.31 s shared prefix; 6.92 vs 6.83 no prefix",
+     "url": "https://github.com/Kinference-AI/kinference",
+     "quote": "reduction of 65-95% in median TTFT ... 6.88 s to 0.31 s ... 6.92 s vs. 6.83 s",
+     "verdict": "VERIFIED",
+     "fix": "Note baseline is random kube-proxy routing (InfoQ), and 6.92/6.83 is median latency per README."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Cloudsmith AI Skills Registry",
+   "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/",
+   "event_date": "2026-12-12",
+   "quote": "plus a SHA-256 checksum ... The press release says available now, the blog describes early access",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Saviynt Agent Identity Authority",
+   "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+   "event_date": "2026-12-07",
+   "quote": "general availability of Agent Identity Authority (article dated Dec 7; no separate GA date given)",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "zotero-mcp-server",
+   "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised",
+   "event_date": "2026-12-10",
+   "quote": "0.18.1 wheel 17:06:52 ... quarantined by 20:52; also 0.18.2 malicious on GitHub and GHCR; last clean 0.18.0",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Vite CVE-2026-140097",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "event_date": "2026-12-11",
+   "quote": "Added to the Known Exploited Vulnerabilities Catalog \"based on evidence of active exploitation\" (CVE-2026-140097, Vite), December 11, 2026",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "SGLang Mori transfer backend",
+   "url": "https://github.com/sgl-project/sglang/issues/57486",
+   "event_date": "2026-12-12",
+   "quote": "one 26 MB frame carrying 1,000,000 memory descriptors made the receiving process grow by 537 MB",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "AWS Network Firewall",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+   "event_date": "2026-12-14",
+   "quote": "IOCs for ARTEX, Cairn, HexStrike, Strix; rule groups enabled by default in Network Firewall policies",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "NVIDIA TensorRT LLM Vera Rubin",
+   "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+   "event_date": "2026-12-14",
+   "quote": "time to train of 28.47 minutes ... from about 21 to 2.5 seconds",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Anthropic resellers Japan/Korea",
+   "url": "https://www.koreaherald.com/article/10969846",
+   "event_date": "2026-12-15",
+   "quote": "Nine companies ... one contract and one invoice ... Samsung SDS and SK AX ... through Bedrock",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

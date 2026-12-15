@@ -1,71 +1,5 @@
 [
  {
-  "date": "2026-11-14",
-  "slot": "top",
-  "title": "Anthropic Claude Managed Agents self-hosted",
-  "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
- },
- {
-  "date": "2026-11-14",
-  "slot": "models",
-  "title": "Edge0 Edge0-145B-NVFP4",
-  "url": "https://huggingface.co/Edge0/Edge0-145B-NVFP4"
- },
- {
-  "date": "2026-11-14",
-  "slot": "agents",
-  "title": "Corelight pinned MCP servers dependency drift",
-  "url": "https://corelight.com/blog/mcp-server-supply-chain-risk"
- },
- {
-  "date": "2026-11-14",
-  "slot": "research",
-  "title": "Noise floor of a quantization comparison",
-  "url": "https://arxiv.org/abs/2611.15671"
- },
- {
-  "date": "2026-11-14",
-  "slot": "architecture",
-  "title": "Netflix ontology-driven observability knowledge graph",
-  "url": "https://www.infoq.com/news/2026/11/netflix-ai-driven-observability/"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "Google AQuA ambient quality agent",
-  "url": "https://github.com/google/adk-recipes/tree/main/core/python/ambient-quality-agent"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "Microsoft 365 Copilot outage",
-  "url": "https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "GitHub Copilot model retirements December",
-  "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "Meituan LongCat-2.5",
-  "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
- },
- {
-  "date": "2026-11-14",
-  "slot": "quick",
-  "title": "JioHotstar coding agent knowledge base benchmark",
-  "url": "https://www.infoq.com/news/2026/11/jiohotstar-codingagent-retrieval/"
- },
- {
-  "date": "2026-11-14",
-  "slot": "regional",
-  "title": "HUMAIN Infra SAR 2.5B AI data centre financing",
-  "url": "https://www.gdnonline.com/Details/1412389/Infra,-Humain-ink-$667m-financing-deals-for-Saudi-AI-infrastructure"
- },
- {
   "date": "2026-11-15",
   "slot": "top",
   "title": "Cursor breach via Fireworks access key and malicious Claude Code extension",
@@ -2638,5 +2572,77 @@
   "slot": "regional",
   "title": "AIM India voice AI year review",
   "url": "https://analyticsindiamag.com/ai-features/how-voice-ai-grew-up-in-india-in-2026"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "top",
+  "title": "OpenAI Skydive voice control of your Mac",
+  "url": "https://openai.com/index/meet-skydive/"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "models",
+  "title": "DeepSeek V4.1 Flash-1214 computer use and parallel tool calls",
+  "url": "https://api-docs.deepseek.com/news/news261214"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "agents",
+  "title": "AWS Agent Tokenomics Framework",
+  "url": "https://aws.amazon.com/blogs/opensource/introducing-agent-tokenomics-framework-govern-and-optimize-agentic-ai-costs-on-amazon-bedrock-agentcore/"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "architecture",
+  "title": "Buoyant Kinference inference control plane",
+  "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "quick",
+  "title": "Cloudsmith AI Skills Registry",
+  "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "quick",
+  "title": "Saviynt Agent Identity Authority",
+  "url": "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "quick",
+  "title": "zotero-mcp-server PyPI compromise",
+  "url": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "quick",
+  "title": "Vite CVE-2026-140097",
+  "url": "https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "quick",
+  "title": "SGLang Mori transfer backend unauthenticated ZMQ",
+  "url": "https://github.com/sgl-project/sglang/issues/57486"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "quick",
+  "title": "AWS Network Firewall agentic offensive frameworks",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "quick",
+  "title": "NVIDIA TensorRT LLM MLPerf v6.1 RL training",
+  "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "quick",
+  "title": "Anthropic Claude resellers Japan and Korea",
+  "url": "https://www.koreaherald.com/article/10969846"
  }
 ]

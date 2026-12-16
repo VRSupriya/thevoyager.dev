@@ -28,5 +28,12 @@
   "url": "https://arxiv.org/abs/2612.03914",
   "why": "changes how agent systems are built (instruction adherence checks) and was covered on the Hacker News front page; no code released yet",
   "used": "2026-12-08"
+ },
+ {
+  "date": "2026-12-16",
+  "kind": "paper",
+  "title": "FLEx: Failure Logit Extrapolation",
+  "url": "https://arxiv.org/abs/2612.21487",
+  "why": "from Meta with code listed in the arXiv comments; changes how test-time search is done"
  }
 ]

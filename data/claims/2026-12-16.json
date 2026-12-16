@@ -1,0 +1,334 @@
+{
+ "date": "2026-12-16",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "GitHub Copilot",
+   "event_date": "2026-12-15",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "On 15 December GitHub said you can ask Copilot to run, test and debug applications in the cloud",
+     "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+     "quote": "Date: December 15, 2026; ask GitHub Copilot to \"run, test, and debug applications in the cloud\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "operates desktop apps and a preinstalled web browser, shares screenshots and videos",
+     "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+     "quote": "interact directly with desktop applications and use the preinstalled web browser in its cloud sandbox ... share screenshots and videos of these interactions",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "works from Copilot app, VS Code, github.com and GitHub Mobile",
+     "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+     "quote": "including the GitHub Copilot app, Visual Studio Code, github.com, and GitHub Mobile",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "labelled Release and doesn't state plans, limits or security notes",
+     "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+     "quote": "Label: Release; page does not mention plans, limits or security (links to docs)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Fish Audio",
+   "event_date": "2026-12-11",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "thinker is 35B-A3B, 262,144-token context, speech in, text/tool calls out",
+     "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+     "quote": "35B total / 3B active parameters per token; 262,144-token context; speech-in, text/tool-call-out",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "atd is 4.86B, 16 kHz audio, 320 ms chunks, streaming turn detector",
+     "url": "https://huggingface.co/fishaudio/realtime1-mini-atd",
+     "quote": "4.86B total parameters; raw 16 kHz microphone stream; one turn token every 320 ms chunk",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "S2S Index 84.9 on Artificial Analysis S2S v2.1, measured on its own full endpoint",
+     "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+     "quote": "84.9 S2S Index on Artificial Analysis Speech-to-Speech v2.1 ... official evaluation on Fish Audio's full production voice-agent endpoint",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "Fish Audio Community License v1.1, limited commercial use under USD 500,000 revenue, separate licence for hosted services or above",
+     "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+     "quote": "Fish Audio Community License Agreement (Version 1.1); annual gross revenue below USD 500,000",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "needs Fish's custom model code rather than stock transformers",
+     "url": "https://huggingface.co/fishaudio/realtime1-mini-thinker",
+     "quote": "Standard transformers.AutoModel cannot load this checkpoint out of the box",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "NVIDIA",
+   "event_date": "2026-12-15",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "open 8B model, about 18 ms median latency on one RTX PRO 6000",
+     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+     "quote": "median latency is about 18 ms per decision on one NVIDIA RTX PRO 6000",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Thoughtworks 59 of 66 injections at 0.48 s per message vs 14.2 s with Nemotron 3.5 Lightning",
+     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+     "quote": "59 of 66; 0.48 seconds per message instead of 14.2 seconds",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "SAP 98.7% of 4,062 held-out invoice decisions",
+     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+     "quote": "answered 98.7% of 4,062 held-out decisions correctly",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "NVFP4 and BF16 on Hugging Face; vLLM, SGLang, llama.cpp and NIM",
+     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+     "quote": "available on Hugging Face in NVFP4 (recommended) and BF16; vLLM, SGLang, llama.cpp; NVIDIA NIM",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the post doesn't name a licence",
+     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+     "quote": "Searched whole post for licen[cs]e: no mention; only 'open and customizable 8B model'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-14",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "Solve@8 averaged 42.81% versus 46.15%, gain of 3.3 points; 8 models 4B to 235B, 6 benchmarks",
+     "url": "https://huggingface.co/papers/2612.21487",
+     "quote": "improves mean solve@8 from 42.81% to 46.15%, a gain of 3.34 percentage points over independent sampling",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "training-free decoding, two forward passes per token",
+     "url": "https://huggingface.co/papers/2612.21487",
+     "quote": "FLEx runs the same model on both contexts H_c and H_f at each decoding step",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "paper dated 14 December",
+     "url": "https://arxiv.org/abs/2612.21487",
+     "quote": "Submitted v1 Mon, 14 Dec 2026 04:53:26 UTC",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the paper doesn't quantify the decoding overhead",
+     "url": "https://huggingface.co/papers/2612.21487",
+     "quote": "Searched HF paper page text (all but nothing relevant in final section) and arXiv abs page for overhead/cost/latency/compute: no overhead figure found; only 'gains grow as more sampling budget is provided'. Full PDF not searched.",
+     "verdict": "CORRECTED",
+     "fix": "Soften to 'I found no overhead figure on the paper page' or search the PDF. Note arXiv Comments says 'Code available at' facebookresearch/FLEx (brief does not claim otherwise)."
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Snap / Google Cloud",
+   "event_date": "2026-12-16",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "53.4 s to 19.9 s, 2.68x",
+     "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+     "quote": "2.68x speedup in RL training step execution (53.4s to 19.9s)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "single node 8x H100, Qwen3-0.6B, GRPO on veRL",
+     "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+     "quote": "exact same 8-GPU H100 node on GKE; Qwen3-0.6B; GRPO on open-source veRL",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "training 29.5 s to 5.8 s by sharing ~800-token input across 32 candidates and micro-batch 32 to 256",
+     "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+     "quote": "each ~800-token input sequence is paired with 32 three-token candidates; micro-batch (32 to 256); 29.5s to 5.8s",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "generation 20.4 s to 11.1 s after num-cpus: 0 on Ray head pod",
+     "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+     "quote": "Setting num-cpus: 0 ... on the head pod ... (20.4s to 11.1s)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the post gives no run counts or variance",
+     "url": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+     "quote": "Searched post: no run count, variance or CIs reported, BUT it says 'Same-day paired A/B latency on 1x 8-H100 nodes (Window A in Pair 1; Window B in Pairs 2-3)', i.e. three paired comparisons",
+     "verdict": "CORRECTED",
+     "fix": "Say: 'three same-day paired A/B comparisons, no variance or confidence intervals reported'. The post also says the benchmark does not establish equivalence in recommendation quality."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "ThinkingCap-Qwen4-35B-A3B",
+   "url": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+   "event_date": "2026-12-08",
+   "quote": "Released under the base model's own license, Apache 2.0; cuts output tokens by 29% on average; average accuracy of 76.7% against the base model's 77.9%. (Page gives no publication date; 8 Dec only as MTP head update.)",
+   "verdict": "CORRECTED",
+   "fix": "Numbers and licence verified. Page does not use the word 'self-reported' (results are the publisher's own, labelled 'Ours'); page gives no release date."
+  },
+  {
+   "name": "hf-s3ream",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "event_date": "2026-12-11",
+   "quote": "11.7 million files, 1,017 TiB; 5 h 40 min; less than $1 of Jobs per TiB; Apache-2.0; Published December 11, 2026; does not compare the content of the files, as there is no checksum",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "OpenAI exploitability / GPT-6 Cyber",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "event_date": "2026-12-15",
+   "quote": "RSS: OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought. pubDate Tue, 15 Dec 2026 18:00:00 GMT",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Kimi K3.1 Pro in Copilot",
+   "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+   "event_date": "2026-12-15",
+   "quote": "is now generally available in GitHub Copilot; Pro, Pro+, Max, Business, Enterprise plans with usage-based billing; Moonshot AI's per-token list rates; off by default for Copilot Business and Copilot Enterprise",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub pull request artifacts",
+   "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+   "event_date": "2026-12-15",
+   "quote": "Pull request artifacts are now in public preview; Markdown or HTML attachments; PUT /repos/{owner}/{repo}/pulls/{pr_number}/artifacts/{name}; gh-pr-artifact; GitHub MCP Server v2.3.0 or later",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "RESCUE",
+   "url": "https://arxiv.org/abs/2612.22000",
+   "event_date": "2026-12-14",
+   "quote": "raises 7B resolution from 14.1% to 18.2%; reaches the discard baseline's final performance with 0.61x the rollouts, or 0.70x once certification-execution overhead is charged; no repository link on abs page; Comments: Accepted at AAAI 2027. 16 pages, including technical appendices",
+   "verdict": "CORRECTED",
+   "fix": "Add that 0.61x becomes 0.70x once certification-execution overhead is charged. 'Page links no code' verified (abs page lists only generic third-party code services). 'matched the discard baseline' = reaches its final performance."
+  },
+  {
+   "name": "Snowflake and Core42 UAE MoU",
+   "url": "https://www.zawya.com/en/press-release/companies-news/snowflake-and-core42-sign-mou-to-explore-sovereign-enabled-data-solutions-across-the-uae-2945680",
+   "event_date": "2026-12-15",
+   "quote": "Memorandum of Understanding (MoU); keeping sensitive data stored, processed and governed in-country under UAE jurisdiction; local, in-country AI inferencing through Core42's Compass platform; do not represent commitments to deliver specific features or timelines",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GitHub Enterprise Cloud data residency India and Brazil",
+   "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+   "event_date": "2026-12-15",
+   "quote": "data residency in Brazil and India is now generally available; India and Brazil join our existing data residency regions in the European Union, the United States, Australia, and Japan; Copilot in-region processing listed under 'Not yet available'",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "datasette-agent-sandbox-sprites",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "event_date": "2026-12-15",
+   "quote": "Fly.io released Sprites 2.0 today (15 Dec 2026); the brand new datasette-agent-sandbox-sprites plugin; Today's video is a demo",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "datasette-agent-sandbox-sprites",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "event_date": "2026-12-15",
+   "quote": "the first backend for my planned general [datasette-agent-sandbox]",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "datasette-agent-sandbox-sprites",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "event_date": "2026-12-15",
+   "quote": "running data cleanup operations that can't be expressed using just SQL queries",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "datasette-agent-sandbox-sprites",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "event_date": "2026-12-15",
+   "quote": "Searched post: no mention of limits or security; only 'sandboxed code execution environment'",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "datasette-agent-sandbox-sprites",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "event_date": "2026-12-15",
+   "quote": "Fly.io have sponsored my work in the past ... have not been compensated for this video",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

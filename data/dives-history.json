@@ -453,5 +453,12 @@
   "week": 11,
   "title": "Let the model decide when to compact? One model went from 21% to 56%, another barely tried",
   "topic_key": "research:letting-models-manage-their-own-context-nooa-collapse-api-context-anxiety-suffix-kv-reuse:context-engineering-memory"
+ },
+ {
+  "date": "2026-12-16",
+  "track": "system",
+  "week": 11,
+  "title": "A sales agent that remembers every account: design the forgetting before the remembering",
+  "topic_key": "system:sales-and-crm-agent-long-running-account-memory-b2b-software:context-engineering-memory"
  }
 ]

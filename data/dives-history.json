@@ -460,5 +460,12 @@
   "week": 11,
   "title": "A sales agent that remembers every account: design the forgetting before the remembering",
   "topic_key": "system:sales-and-crm-agent-long-running-account-memory-b2b-software:context-engineering-memory"
+ },
+ {
+  "date": "2026-12-17",
+  "track": "interview",
+  "week": 11,
+  "title": "Forward Deployed Engineer, project deep-dive: your agent outlived one context window. What did it forget?",
+  "topic_key": "interview:project-deep-dive:meta:forward-deployed-engineer:agent-past-one-context-window-rule-retention-probe-compaction-memory-handover:context-engineering-memory"
  }
 ]

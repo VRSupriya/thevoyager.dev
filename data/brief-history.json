@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-11-16",
-  "slot": "top",
-  "title": "FBI FLASH on ARTEX open-source AI intrusion agent",
-  "url": "https://www.ic3.gov/CSA/2026/261113.pdf"
- },
- {
-  "date": "2026-11-16",
-  "slot": "agents",
-  "title": "Uber secure AI framework for agents",
-  "url": "https://www.uber.com/us/en/blog/securing-ai-agents/"
- },
- {
-  "date": "2026-11-16",
-  "slot": "research",
-  "title": "Ai2 XYBench misconception benchmark",
-  "url": "https://huggingface.co/blog/allenai/xybench"
- },
- {
-  "date": "2026-11-16",
-  "slot": "people",
-  "title": "Sebastian Raschka positional embeddings",
-  "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings"
- },
- {
-  "date": "2026-11-16",
-  "slot": "architecture",
-  "title": "Google BigQuery agent observability",
-  "url": "https://cloud.google.com/blog/products/data-analytics/enterprise-ai-agent-observability-with-bigquery-and-looker/"
- },
- {
-  "date": "2026-11-16",
-  "slot": "regional",
-  "title": "Chariot TTS multilingual",
-  "url": "https://chariot.in/"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Tencent LoopForge",
-  "url": "https://github.com/Tencent/LoopForge"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Andrew Ng OpenWorker",
-  "url": "https://github.com/andrewyng/openworker"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Vercel UI SDK",
-  "url": "https://github.com/vercel-labs/ui"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "GitHub AI Scan REST API",
-  "url": "https://github.blog/changelog/2026-11-13-manage-ai-scan-for-repositories-using-the-rest-api"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore Identity OAuth 2.0 discovery",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/"
- },
- {
-  "date": "2026-11-16",
-  "slot": "quick",
-  "title": "Amazon Bedrock cost attribution by IAM principal",
-  "url": "https://aws.amazon.com/blogs/machine-learning/cost-attribution-and-controls-for-ai-developer-and-productivity-tools-on-amazon-bedrock/"
- },
- {
   "date": "2026-11-17",
   "slot": "top",
   "title": "Google GTIG agentic threat activity crosses a threshold",
@@ -2638,5 +2566,83 @@
   "slot": "quick",
   "title": "RESCUE hindsight relabeling for agent RL",
   "url": "https://arxiv.org/abs/2612.22000"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "top",
+  "title": "Redis GitHub token compromise and signing key rotation",
+  "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "models",
+  "title": "Google Gemini Titanium cyber-defense model",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "agents",
+  "title": "Replit acquires Cline",
+  "url": "https://replit.com/news/replit-acquires-cline"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "research",
+  "title": "ServeRoofline LLM serving latency prediction",
+  "url": "https://arxiv.org/abs/2612.25078"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "people",
+  "title": "LangChain raven-1 agent trajectory evaluation model",
+  "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "architecture",
+  "title": "Cloudflare Artifacts Git for agents GA",
+  "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "regional",
+  "title": "Meta Muse agent India launch",
+  "url": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "quick",
+  "title": "Google Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "quick",
+  "title": "Loyal 6GB ternary 27B model",
+  "url": "https://huggingface.co/LoyalAI/loyal-6gb"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "quick",
+  "title": "naklecha caramel-2 text-to-speech",
+  "url": "https://huggingface.co/naklecha/caramel-2"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "quick",
+  "title": "Julia CI secrets compromise",
+  "url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "quick",
+  "title": "vLLM CVE-2026-59719 and CVE-2026-59718",
+  "url": "https://osv.dev/vulnerability/GHSA-v267-gpq6-pvhv"
+ },
+ {
+  "date": "2026-12-17",
+  "slot": "quick",
+  "title": "Databricks Unity Ontology",
+  "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
  }
 ]

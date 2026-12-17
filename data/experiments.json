@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-13",
-  "title": "Flows vs single agent on a seeded research task",
-  "source_url": "https://www.latent.space/p/claude-dynamic-workflows",
-  "hypothesis": "Claude Managed Agents flows find more of a seeded 20-fact set than a single agent on the same token budget, at a cost multiple smaller than the recall gain.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-14",
   "title": "Gemini 4 Argon vs current model on real agent traces",
   "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud/",
@@ -417,6 +410,13 @@
   "title": "Replay one agent gate through Nemotron 3.5 Decision",
   "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
   "hypothesis": "A small decision model matches your LLM on one yes/no agent gate at about a tenth of the latency.",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Predict TPOT with ServeRoofline on one served model",
+  "source_url": "https://arxiv.org/abs/2612.25078",
+  "hypothesis": "Roofline bound plus one short run on your GPU predicts decode latency within 10% median error",
   "status": "suggested"
  }
 ]

@@ -1,0 +1,457 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Redis",
+   "event_date": "2026-12-16",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Redis disclosed on 16 December that an attacker used compromised GitHub tokens on 14 December to add malicious workflows to public and internal repositories",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "Published: 2026-12-16 ... On December 14, an attacker used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Nine public repos hit, including Redis Search, RedisJSON, Redis Time Series",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "We disabled GitHub Actions in all nine public repositories where we found malicious workflow files. These repositories include projects that provide Redis Search, RedisJSON, and Redis Time Series features",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "8.4 MB of backup data from 26 entry-level databases",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "the attacker retrieved 8.4 MB of backup data from a small set of 26 entry level Redis databases",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "no confirmed tampering with packages or container images in the logs reviewed; none of the official client libraries affected",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "we have no confirmed tampering of Redis packages or container images in the distribution logs and Docker Hub activity we reviewed ... None of the official Redis client libraries were affected.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "rotated the open-source signing key; swap in new key from packages.redis.io before next update",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "we replaced the previous Open Source Redis signing key and created separate signing keys for APT and RPM ... remove the old key and configure the replacement before your next install or update.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Affected: Redis Software installed or updated on or after 14 December; Terraform provider 2.21.0 (verification pending)",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "If you installed or updated Redis Software on or after December 14 ... Verification of version 2.21.0 against its source and build records is pending.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: no versions named",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "Searched whole post for fixed/patched version numbers: none; only 'version 2.21.0' (Terraform, verification pending) and key replacement.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated in the advisory",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "Searched whole post for severity/CVSS/CVE/critical/high: no match.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Stopgap: not stated in the advisory",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "As precautionary measures, keep APT signature verification enabled. (Also: 'As part of our response ... remove the old key and configure the replacement'; 'For questions about automatic updates, version pinning, or a planned upgrade, contact Redis Support')",
+     "verdict": "CORRECTED",
+     "fix": "The advisory does give a precaution: keep APT signature verification enabled (and contact Support about pinning/auto-update questions). Say 'no formal workaround; precaution: keep APT signature verification on'."
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: contact Redis Support; rotate any secrets stored in the exposed backups",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "quote": "We have contacted the owners of all affected databases directly ... For help checking your account, include your subscription and database IDs in your support request. (Searched: no instruction to rotate secrets in backups.)",
+     "verdict": "CORRECTED",
+     "fix": "Source says Redis contacted the 26 affected database owners directly and customers needing help should contact Redis Support (planned upgrades: current/target versions; Cloud backups: subscription and database IDs). 'Rotate secrets stored in backups' is the brief's own advice, not in the advisory; label it so or drop it."
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Google",
+   "event_date": "2026-12-16",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "On 16 December Google introduced Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "quote": "Dec 16, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "tightly vetted tier called Fairwind Beacon, for approved critical-infrastructure operators, allied governments and authorized security researchers",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "quote": "a new tier built for critical infrastructure defense and specialized security testing ... vetted critical-infrastructure operators, friendly governments, and accredited offensive-testing and research firms",
+     "verdict": "CORRECTED",
+     "fix": "Source says 'vetted critical-infrastructure operators, friendly governments, and accredited offensive-testing and research firms'; reword 'authorized security researchers' to 'accredited offensive-testing and research firms'."
+    },
+    {
+     "kind": "other",
+     "claim": "Wider API access 'as the rollout progresses'; CodeMender 'in the coming weeks'",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "quote": "Additional select partners, government agencies, and critical infrastructure providers will be able to access the model in Gemini for business via API as the rollout progresses ... In the coming weeks, it will also be available in CodeMender",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "$6 per million input tokens and $30 per million output",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "quote": "priced at $6 per million input tokens and $30 per million output tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "140 previously unknown Chromium vulnerabilities and 5x more verified vulnerabilities than competing models in its class",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "quote": "discovered 5x more verified vulnerabilities than competing models in its class ... 140 previously unknown vulnerabilities",
+     "verdict": "CORRECTED",
+     "fix": "Figures are reported by Chrome's security team in Google's post; attribute to 'Chrome's security team, per Google' rather than just 'Google's own numbers'. Vendor-reported, not independent."
+    },
+    {
+     "kind": "other",
+     "claim": "cyber-misuse controls are configurable only in that tier",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "quote": "cyber-misuse controls are configurable for authorized security testing in Fairwind Beacon",
+     "verdict": "CORRECTED",
+     "fix": "Source says controls are configurable in Fairwind Beacon; it does not say 'only'. Drop 'only'."
+    },
+    {
+     "kind": "absence",
+     "claim": "the announcement gives no general availability date",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "quote": "Searched whole page for 'general availability', 'GA', 'available to all', dates: none; only 'as the rollout progresses' and 'in the coming weeks' (CodeMender).",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Replit / Cline",
+   "event_date": "2026-12-16",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Replit announced on 16 December that it acquired Cline",
+     "url": "https://replit.com/news/replit-acquires-cline",
+     "quote": "December 16, 2026 ... today announced it has acquired Cline",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "over 15 million downloads and 100,000 daily active users",
+     "url": "https://replit.com/news/replit-acquires-cline",
+     "quote": "over 15 million downloads of its software ... more than 100,000 daily active users",
+     "verdict": "CORRECTED",
+     "fix": "Source says 'more than 100,000 daily active users' (brief says 'over 100,000' effectively; fine). Vendor-stated figures."
+    },
+    {
+     "kind": "licence",
+     "claim": "stay Apache 2.0 and model-agnostic; team joins Replit",
+     "url": "https://replit.com/news/replit-acquires-cline",
+     "quote": "Cline will remain open source under the Apache 2.0 license ... model-agnostic, provider-agnostic and platform-agnostic architecture ... entire Cline team will join Replit immediately",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "new sign-ups closed on 16 December; ClinePass won't auto-renew; credits work until 15 January 2027",
+     "url": "https://cline.bot/",
+     "quote": "As of Dec 16, 2026, new account sign ups are closed ... your subscription will not auto-renew next month ... still available to use in the next 30 days, until Jan 15, 2027",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "The hosted service doesn't carry over / 'the hosted side shuts down' (headline)",
+     "url": "https://cline.bot/",
+     "quote": "Searched cline.bot and Replit post: no statement that the hosted service shuts down; only sign-ups closed, no auto-renew, credits usable until Jan 15, 2027; 'we are joining a larger platform at Replit'; ClinePass users get a free month of Replit Pro.",
+     "verdict": "CORRECTED",
+     "fix": "Headline overstates: source says sign-ups closed, subscriptions won't renew and credits usable until 15 Jan 2027, not an explicit shutdown. Say 'hosted sign-ups close and credits end 15 Jan'. Optionally add the free month of Replit Pro for ClinePass users."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-15",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "preprint posted on 15 December",
+     "url": "https://arxiv.org/abs/2612.25078",
+     "quote": "Submission date 15 December 2026 (v1, 18:38:29 UTC)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "from Trinity College Dublin",
+     "url": "https://arxiv.org/html/2612.25078v1",
+     "quote": "Affiliation: Trinity College Dublin (both authors, Yasmin Moslem and John D. Kelleher; abs page and GitHub README list no affiliation)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "3,286 InferenceX runs; median error 11.7 to 12.4% vs 68.5% for the bound alone",
+     "url": "https://arxiv.org/html/2612.25078v1",
+     "quote": "from 3,286 runs of the public InferenceX benchmark ... Near the training data, the learned methods have median TPOT errors of 11.7 to 12.4% ... against 68.5% for the bound",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "one short run: under 7% median error in every blind NVIDIA test, 21.7 to 23.3% on MI350X",
+     "url": "https://arxiv.org/html/2612.25078v1",
+     "quote": "With one short run on the target GPU, rescaling the bound gives a median error below 7% in every blind test on NVIDIA GPUs ... 21.7 to 23.3% on AMD MI350X",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "corrections trained on InferenceX alone overestimate latency on about nine of ten of the authors' new runs",
+     "url": "https://arxiv.org/html/2612.25078v1",
+     "quote": "On our runs, corrections trained on InferenceX alone overestimate latency on about nine runs in ten.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "The arXiv page links code (ServeRoofline) and a benchmark dataset",
+     "url": "https://arxiv.org/abs/2612.25078",
+     "quote": "Comments: Code: this https URL (-> https://github.com/ymoslem/ServeRoofline). Abs page links no dataset; dataset is linked in paper HTML and README: https://hf.co/datasets/ymoslem/ServeRoofline-Bench",
+     "verdict": "CORRECTED",
+     "fix": "The arXiv abs page links only the code (Comments field). The benchmark dataset (ServeRoofline-Bench) is linked from the paper text and the GitHub README (hf.co/collections/ymoslem/serveroofline), not the abs page. Say 'the paper links code and a benchmark dataset'. Code Apache 2.0, datasets CC BY 4.0 per README."
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "LangChain",
+   "event_date": "2026-12-16",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "On 16 December LangChain released raven-1",
+     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+     "quote": "December 16, 2026 ... Today, we introduced raven-1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "70M-parameter projection model keeps relevant 128-token chunks; Qwen3.6-35B-A3B with 8 of 40 layers removed; one pass",
+     "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+     "quote": "a 70M-parameter model that reads the whole trajectory in 128-token chunks ... based on Qwen3.6-35B-A3B ... We removed eight of its 40 layers ... Process the trajectory once.",
+     "verdict": "CORRECTED",
+     "fix": "Verified in the 'How we built' post, not the main post. 'Keeps the relevant chunks' not separately checked; it scores each chunk against the questions. 'Answers all questions in one pass' = trajectory processed once with KV cache reused across questions."
+    },
+    {
+     "kind": "number",
+     "claim": "77.3 at $1.14 per 1,000 trajectories vs 85.3 at $497 for Opus 5.5; '90% of Opus 5.5's accuracy at 450x lower cost'",
+     "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+     "quote": "raven-1 scored 77.3 ... $1.14 per 1,000 trajectories; Opus 5.5 85.3 at $497 per 1,000 trajectories; 90% of Opus 5.5's accuracy at 450x lower cost",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "It's an internal benchmark on LangChain's own agents",
+     "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+     "quote": "trajectories from six internal agents ... 23,767 question/answer pairs",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the posts don't say whether weights or code are open",
+     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+     "quote": "Searched both posts for weights, open source, licence, Hugging Face, GitHub, 'open': main post has none (only nav 'Open Source' for LangChain frameworks); how-we-built post links only the Qwen base model on Hugging Face and says nothing on raven-1 weights, code or licence. Product is called via LangSmith evaluators / OpenRouter.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "free in LangSmith online evaluators until 31 December, then $0.00075 per request plus $0.0025 per million input tokens; on OpenRouter",
+     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+     "quote": "free in LangSmith Online Evaluators until December 31, 2026 ... $0.00075 per request plus $0.0025 per million input tokens ... OpenRouter as langchain/raven-1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Cloudflare",
+   "event_date": "2026-12-10",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "Artifacts is generally available, after a beta that began in April",
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "quote": "Artifacts is now Generally Available (GA) to all Cloudflare customers, including those on the free tier ... When we launched Artifacts in April",
+     "verdict": "CORRECTED",
+     "fix": "GA and April launch verified; the post prose says 'launched ... in April' and links a beta announcement (slug artifacts-git-for-agents-beta). Say 'launched in beta in April'."
+    },
+    {
+     "kind": "date",
+     "claim": "Cloudflare said on 10 December",
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "quote": "datePublished 2026-12-10T14:02:57Z (InfoQ coverage dated Dec 16, 2026)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Each repo is its own Durable Object with embedded SQLite, Git objects beside SQL tables",
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "quote": "every repository backed by its own Durable Object ... raw compressed Git objects right alongside structured SQL tables for commits",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "40 million repos, ~1.5 billion operations a month, 500,000+ new repos a day",
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "quote": "more than 40 million repositories ... about 1.5 billion operations per month ... over 500,000 repositories created a day",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "paid plan: first 10,000 operations and 1 GB a month included, then $0.15 per additional 1,000 operations and $0.50 per GB-month",
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "quote": "First 10,000 per month ... $0.15 per additional 1,000 operations ... First 1 GB per month ... $0.50 per additional GB-mo",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "short-lived token locked to that repo; 128 MB memory limit on each Durable Object",
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "quote": "Every sandbox needs its own short-lived token locked to one repository and nothing else ... Durable Objects have a 128 MB memory limit",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "The trade-off is lock-in to Durable Objects",
+     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+     "quote": "Post does not discuss lock-in or portability (searched).",
+     "verdict": "CORRECTED",
+     "fix": "Label as the brief's own judgement, not Cloudflare's. The 128 MB limit is in the post but it said the limit shaped the Zig engine design, not that it's a user-facing cap per repo."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "event_date": "2026-12-15",
+   "quote": "in public preview with Gemini for business; $0.10 per 1M input tokens with $0 output tokens; lowers end-to-end API latency to 120-170 ms; probability scores for each option; Dec 15, 2026",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Loyal 6GB",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "event_date": "2026-12-16",
+   "quote": "27B ternary (26.90B), built on Qwen3.8-27B; 6.16 GB GGUF; Apache License 2.0; 'first checkpoint ... still training'; specific llama.cpp commit plus patch; scores published by LoyalAI itself. Page gives no date.",
+   "verdict": "CORRECTED",
+   "fix": "Facts verified; page gives no release date, so event_date is unverified; drop or caveat it."
+  },
+  {
+   "name": "caramel-2",
+   "url": "https://huggingface.co/naklecha/caramel-2",
+   "event_date": "2026-12-16",
+   "quote": "1.1B parameter text-to-speech model; Apache 2.0; Apple Silicon; first sound after about 0.2 seconds on M3 Pro; 'We haven't compared it side by side with other voice models yet.' Page gives no date.",
+   "verdict": "CORRECTED",
+   "fix": "Facts verified; no release date on page."
+  },
+  {
+   "name": "Julia CI secrets compromise",
+   "url": "https://discourse.julialang.org/t/security-advisory-no-user-action-required-wide-scale-compromise-of-ci-secrets/143871",
+   "event_date": "2026-12-16",
+   "quote": "'we do not believe user action is required'; 4 AWS IAM keys revoked but with 'evidence of attempted malicious use' (~154-205 API calls per key, mostly failed); 2 PyPI tokens (enzyme-ad, enzyme-jax) 'were not used and they have now been revoked'",
+   "verdict": "CORRECTED",
+   "fix": "Only the 2 PyPI tokens were unused. The 4 AWS IAM keys showed attempted malicious use (mostly failed due to narrow IAM scoping) before revocation. Advisory says 'we do not believe user action is required' (not flatly 'no user action'); older Julia versions may show failing signature checks, so update to the latest point release."
+  },
+  {
+   "name": "vLLM CVE-2026-59719 / CVE-2026-59718",
+   "url": "https://osv.dev/vulnerability/GHSA-v267-gpq6-pvhv",
+   "event_date": "2026-12-16",
+   "quote": "CVE-2026-59719: oversized images exhaust server memory, 8.2 High (CVSS v4.0), vllm < 0.25.0, fixed 0.25.0. CVE-2026-59718 (osv.dev/vulnerability/CVE-2026-59718): tokenizer resource consumption, 6.5 Medium (CVSS v3.1), >=0.22.0 and <0.25.0, fixed 0.25.0",
+   "verdict": "CORRECTED",
+   "fix": "Both fixed in 0.25.0 and scores right, but 59718 affects only 0.22.0 to 0.24.0, not 'versions before 0.25.0' generally; the GHSA link covers only 59719, so cite the CVE-2026-59718 page too."
+  },
+  {
+   "name": "Databricks Unity Ontology",
+   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+   "event_date": "2026-12-16",
+   "quote": "now Generally Available (Ontology Manager); ontology_search MCP tool; Genie ... 91% of business questions correctly vs 45% and 58% for two leading frontier agents; benchmark 'built with Turing'",
+   "verdict": "CORRECTED",
+   "fix": "91% vs 45%/58% and GA verified, but the benchmark was built with partner Turing, not purely Databricks' own; say 'Databricks-reported benchmark built with Turing'. Result is for Genie powered by Genie Ontology."
+  },
+  {
+   "name": "Meta Muse India",
+   "url": "https://analyticsindiamag.com/ai-news/metas-muse-arrives-in-india-after-whatsapp-restricts-rival-ai-agents",
+   "event_date": "2026-12-16",
+   "quote": "published December 16, 2026; iOS and WhatsApp, Android later; free tier with limits and paid plans; more than 20 local brands, UPI; asks approval before sensitive actions; 'days after Meta restricted third-party AI agents, including Instinct and Twin, from WhatsApp's Business API'. (Page also contained injected text about quoting dates/brand counts; ignored.)",
+   "verdict": "CORRECTED",
+   "fix": "Article is dated 16 December but I saw no explicit 'launched on 16 December'; say 'reported 16 December'. Single secondary source (Analytics India Magazine)."
+  },
+  {
+   "name": "Deadline: Cline hosted credits end",
+   "url": "https://cline.bot/",
+   "event_date": "2026-12-16",
+   "quote": "until Jan 15, 2027 ... new account sign ups are closed ... will not auto-renew next month",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

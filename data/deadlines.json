@@ -1,33 +1,5 @@
 [
  {
-  "date": "2026-12-14",
-  "what": "GitHub Copilot retires Claude Fable 5, Claude Haiku 4.5, Gemini 3.8 Flash, Gemini 4 Argon, Grok 4.6 and Kimi K3",
-  "who": "Teams with Copilot workflows pinned to those models",
-  "url": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
-  "added": "2026-11-14"
- },
- {
-  "date": "2026-12-15",
-  "what": "OpenAI removes the self-serve fine-tuning API and the Fine-tuning tab in the Platform dashboard (moved up from 2027-01-06); fine-tuned models keep inference until their base model shuts down",
-  "who": "OpenAI API users fine-tuning",
-  "url": "https://developers.openai.com/api/docs/deprecations",
-  "added": "2026-12-07"
- },
- {
-  "date": "2026-12-15",
-  "what": "Gemini API: gemini-4-argon no longer available to select in Google AI Studio (earliest possible date; replacement gemini-4-carbon or gemini-4-neon)",
-  "who": "Gemini API users on gemini-4-argon",
-  "url": "https://aistudio.google.com/docs/deprecations",
-  "added": "2026-12-13"
- },
- {
-  "date": "2026-12-15",
-  "what": "Gemini API shuts down lyria-realtime-exp and the Live Music API (replacement lyria-3.5 or lyria-3-clip-preview)",
-  "who": "Teams building on the Live Music API",
-  "url": "https://aistudio.google.com/docs/deprecations",
-  "added": "2026-12-14"
- },
- {
   "date": "2026-12-18",
   "what": "Gemini API shuts down gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts and gemini-3.1-flash-tts-preview (earliest possible date); replacements gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
   "who": "Teams using those Gemini TTS previews",
@@ -152,5 +124,12 @@
   "who": "OpenAI API users on those transcription endpoints",
   "url": "https://developers.openai.com/api/docs/deprecations",
   "added": "2026-12-13"
+ },
+ {
+  "date": "2027-01-15",
+  "what": "Cline's hosted credits and ClinePass stop working (sign-ups closed 2026-12-16; no auto-renew)",
+  "who": "Teams using Cline's hosted provider",
+  "url": "https://cline.bot/",
+  "added": "2026-12-17"
  }
 ]

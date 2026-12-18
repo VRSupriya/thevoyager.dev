@@ -1,0 +1,435 @@
+{
+ "date": "2026-12-18",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Mistral",
+   "event_date": "2026-12-17",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "released on 17 December, both labelled preview",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "quote": "These are preview releases; more improvement coming soon.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Flash 422B/24B active; Nano 95B/7B active",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "quote": "Nano has 95B total parameters with 7B active",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "Flash $0.21 in / $0.60 out; Nano $0.105 / $0.30",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "quote": "Flash: $0.21 input",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Mistral says Nano runs on a single NVIDIA Hopper GPU",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "quote": "on a single NVIDIA Hopper GPU",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "free to use unless you're making a lot of money from the models (model hosters or big companies)",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "quote": "Essentially, they are free to use unless you are making a lot of money from them (model hosters or big companies).",
+     "verdict": "CORRECTED",
+     "fix": "Page's wording is 'a lot of money (model hosters or big companies)'; it sets no revenue threshold and does not reproduce the licence text. Name is Mistral Ecosystem Open-Weight 5 license. Soften 'significant revenue' and the 'revenue threshold' phrase in the Watch line, or say the page gives no threshold."
+    },
+    {
+     "kind": "attribution",
+     "claim": "vendor-reported benchmarks; Mistral's page cites a Surge AI agentic-coding evaluation where Flash won 68% against Kimi K3.1",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "quote": "win rates of 68% against Kimi K3.1",
+     "verdict": "CORRECTED",
+     "fix": "The 68% is from an agentic coding evaluation run by Surge AI (a third party) as reported on Mistral's page; the Intelligence Index is Artificial Analysis's index. They are vendor-reported, not 'all Mistral's own'. 'Blind' not confirmed on the page."
+    },
+    {
+     "kind": "number",
+     "claim": "Flash scores 40.4 on the Artificial Analysis Intelligence Index",
+     "url": "https://mistral.ai/news/mistral-5/",
+     "quote": "With a score of 40.4 on the AA Intelligence Index",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "TypeSafe AI",
+   "event_date": "2026-12-16",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "guaranteed 24-month lifespan; LTSafe 12-month deprecation notice",
+     "url": "https://typesafe.ai/blog/jev-1-16",
+     "quote": "Jev 1.16 will also have a guaranteed lifespan of 24 months.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "first System One Model, in early access",
+     "url": "https://typesafe.ai/blog/jev-1-16",
+     "quote": "Try our first System One Model, Jev, in early access.",
+     "verdict": "VERIFIED",
+     "fix": "Note: early access appears only in the page metadata description, not the article body."
+    },
+    {
+     "kind": "number",
+     "claim": "up to 100 workspaces per organisation, each with its own rate and spend limit; HIPAA next to ZDR",
+     "url": "https://typesafe.ai/blog/jev-1-16",
+     "quote": "We now support organizations with up to 100 workspaces, each with its own rate limit and spend limit.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "50% promotional discount through end of 2026; US-only endpoint 10% premium",
+     "url": "https://typesafe.ai/blog/jev-1-16",
+     "quote": "This endpoint guarantees US processing for a 10% premium in token costs.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "EU and APAC processing due mid-January 2027, not before 16 January",
+     "url": "https://typesafe.ai/blog/jev-1-16",
+     "quote": "will be updated mid-January 2027 to process in EU and APAC",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "The post has no benchmarks; early praise comes from TypeSafe's own team",
+     "url": "https://typesafe.ai/blog/jev-1-16",
+     "quote": "this blog contains no benchmarks",
+     "verdict": "VERIFIED",
+     "fix": "Searched whole page; footnote 5 defines earliest users as the TypeSafe team."
+    },
+    {
+     "kind": "date",
+     "claim": "released jev-1.16.0 on 16 December",
+     "url": "https://typesafe.ai/blog/jev-1-16",
+     "quote": "Dec 16, 2026",
+     "verdict": "VERIFIED",
+     "fix": "Page metadata says Dec 18 2026 01:21 UTC; header says Dec 16."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "-",
+   "event_date": "2026-12-16",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "GitHub published the Agent Host Protocol as an open standard on 16 December, per InfoQ",
+     "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+     "quote": "GitHub has published the protocol as an open standard",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Root, session and chat channels required; terminals, MCP additions, OpenTelemetry optional",
+     "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+     "quote": "Required channels include root, session, and chat",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Libraries in Rust, TypeScript, Kotlin, Swift, .NET and Go; two independent hosts",
+     "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+     "quote": "AHP libraries are available in Rust, TypeScript, Kotlin, Swift, .NET, and Go",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Copilot Chat extension is over 400,000 lines of TypeScript; VS Code needed a new harness",
+     "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+     "quote": "Adopting AHP in VS Code required a new agent harness and stack.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Clients send ordered actions to a host, host owns state and broadcasts; client replays queued actions",
+     "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+     "quote": "Clients send ordered actions to the host, which acts as the authority for state changes and broadcasts updates.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "I'd read the spec's auth and security sections first (spec link)",
+     "url": "https://microsoft.github.io/agent-host-protocol/",
+     "quote": "The host is the arbiter of state and can choose to reject or reconcile concurrent conflicting actions.",
+     "verdict": "REMOVED",
+     "fix": "Landing page only; auth/security sections not on it, so their existence is unconfirmed. Opinion, no factual change required."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-17",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "81.6% accuracy vs 81.9% with document in context, Mistral-7B, three classification tasks",
+     "url": "https://huggingface.co/papers/2612.26372",
+     "quote": "our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context.",
+     "verdict": "VERIFIED",
+     "fix": "Body: 3 of the 12 classification tasks (TREC, CommonsenseQA, SST-2)."
+    },
+    {
+     "kind": "number",
+     "claim": "about 80 MiB VRAM instead of roughly 1 GiB KV cache for 8K-token document",
+     "url": "https://huggingface.co/papers/2612.26372",
+     "quote": "our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "At 64 concurrent requests 26.6% GPU time saved at 4K and 46.9% at 8K",
+     "url": "https://huggingface.co/papers/2612.26372",
+     "quote": "At 64 concurrent requests the adapter saves 26.6% of GPU time per request at 4K and 46.9% at 8K.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "GSM8K Qwen accuracy fell from 95.1% to 87.5%",
+     "url": "https://huggingface.co/papers/2612.26372",
+     "quote": "from 95.1% to 87.5%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Code is released; measurements ran on one NVIDIA L40S",
+     "url": "https://huggingface.co/papers/2612.26372",
+     "quote": "Each serving-time measurement uses 1 NVIDIA L40S.",
+     "verdict": "VERIFIED",
+     "fix": "Last 11k characters of the page were not read."
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Hamel Husain",
+   "event_date": "2026-12-17",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Hamel Husain and Antaripa Saha's 17 December post",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "quote": "Published December 17, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "41 of 65 Terminal-Bench 4 tasks graded rules the prompt never stated; fixing them lifted Claude Sonnet 5.5 from 62.8% to 89.2%",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "quote": "41 of 65 tasks graded rules the prompt never stated.",
+     "verdict": "CORRECTED",
+     "fix": "Numbers right, but the audit was by Preference Model as cited in the post. Share text 'Hamel Husain's audit' should read 'an audit cited by Hamel Husain' (or 'Preference Model's audit')."
+    },
+    {
+     "kind": "attribution",
+     "claim": "Running LiveMCPBench 23 times with the same agent and judge moved scores from 58% to 77%",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "quote": "running LiveMCPBench 23 times with the same agent and judge swung scores from 58% to 77%",
+     "verdict": "CORRECTED",
+     "fix": "The result is from Eugene Yan's NeurIPS 2026 keynote, cited in the post; attribute it. (Quote is the fetch tool's paraphrase of the page; wording may differ slightly.)"
+    },
+    {
+     "kind": "attribution",
+     "claim": "His advice is to treat public benchmarks as a rough filter, then decide on your own evals",
+     "url": "https://hamel.dev/blog/posts/benchmarks/",
+     "quote": "Public benchmarks are fine for getting a rough sense of model capabilities.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Google Cloud",
+   "event_date": "2026-12-18",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "Google's claim is 24 hours down to under 6 seconds",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+     "quote": "compresses end-to-end knowledge update latency from 24 hours down to under 6 seconds",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "the post says the figures are design estimates, not measured benchmarks",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+     "quote": "single-request design estimates for typical 1–2 KB Markdown runbooks on warm serverless instances",
+     "verdict": "VERIFIED",
+     "fix": "Page says 'design estimates' and 'target latency budgets'; the phrase 'not measured benchmarks' is the brief's inference."
+    },
+    {
+     "kind": "other",
+     "claim": "embedding generated and written in the same transaction as the HNSW index update on Cloud SQL for PostgreSQL",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+     "quote": "Because embedding generation and HNSW index updates happen inside the same database transaction",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Access control is a SQL join on target audience before similarity ranking; tools read identity from session context",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+     "quote": "filtering out unauthorized records by using each article's `target_audience` metadata before performing similarity ranking",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "publishers must write structured frontmatter or the pipeline rejects the file; chunk by heading",
+     "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+     "quote": "then the service synchronously rejects the payload with actionable feedback",
+     "verdict": "CORRECTED",
+     "fix": "Rejection confirmed (missing Target_Audience, expired Last_Verified_Date, prohibited macros). 'Chunk by heading' not confirmed: page says an AST chunker on Cloud Run."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Gemini Live Duplex 1",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "event_date": "2026-12-16",
+   "quote": "debuts at #1 overall",
+   "verdict": "CORRECTED",
+   "fix": "Page says 'our full-duplex model that can see, listen, and talk at once'; 'first' full-duplex model is not stated. Remaining facts (AI Studio, Live Interactions API, primarily optimized for English, #1 on Speech-to-Speech Index) confirmed."
+  },
+  {
+   "name": "Muse Video 2 and Image 2",
+   "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+   "event_date": "2026-12-16",
+   "quote": "Up to 30 seconds, from a prompt.",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "SGLang-Omni",
+   "url": "https://sgl-project.github.io/sglang-omni/",
+   "event_date": "2026-12-15",
+   "quote": "Run preprocessing, inference, and audio generation as stages with independent scheduling",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "Four-state lawsuit over High-Risk AI",
+   "url": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks",
+   "event_date": "2026-12-17",
+   "quote": "High-Risk AI",
+   "verdict": "CORRECTED",
+   "fix": "Page names only Kentucky and New Hampshire (Rhode Island court implied); defendants OpenAI, Anthropic, Google, Meta, SpaceX plus four unnamed Chinese labs. Relief (freeze until outside monitors judge safe) and CBS/NPR attribution confirmed. Event date is newsletter date; NPR link 16 Dec."
+  },
+  {
+   "name": "tokenizers 1.0",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "event_date": "2026-12-16",
+   "quote": "transformers still uses 0.23, because it relies on some of those missing features.",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "LangSmith CLI for agents",
+   "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+   "event_date": "2026-12-17",
+   "quote": "the named commands used 30–78% fewer tokens than the raw `langsmith api` command alone",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "GitHub Copilot in Xcode",
+   "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+   "event_date": "2026-12-16",
+   "quote": "GitHub Copilot is now generally available in Xcode",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "Cognition + Zellic and V12",
+   "url": "https://cognition.com/blog/zellic-joining-cognition",
+   "event_date": "2026-12-16",
+   "quote": "Cognition is acquiring Zellic and V12 to secure every company's systems.",
+   "verdict": "VERIFIED",
+   "fix": "Searched page for closing date, terms, price: none stated. Page says V12 is one of the strongest autonomous vulnerability research agents and 'These capabilities will power Devin Security'."
+  },
+  {
+   "name": "Cloudflare on crawler waste",
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness",
+   "event_date": "2026-12-16",
+   "quote": "32% of requests from named crawlers were redundant",
+   "verdict": "CORRECTED",
+   "fix": "32% and 16-29 Nov confirmed. Proposal is per-page signals ('For each page, they say that it exists, whether it loads, whether it has changed, and how much interest it gets'), not 'site-level change signals'."
+  },
+  {
+   "name": "Epoch AI inference scaling",
+   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+   "event_date": "2026-12-16",
+   "quote": "A 32-agent swarm solved 25% of problems",
+   "verdict": "CORRECTED",
+   "fix": "$4.5M, 68 Erdos problems, 32x budget, 25% swarm and small-sample caveat confirmed. 'Returns kept improving up to 32x' not directly confirmed; page says results at 32x rest on only four to six solved problems."
+  },
+  {
+   "name": "Mappls World",
+   "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform",
+   "event_date": "2026-12-17",
+   "quote": "supports 31 languages, with several initially available through translations",
+   "verdict": "VERIFIED",
+   "fix": "Searched page for pricing: not mentioned. 'limited, invite-only beta', JS/Kotlin/Swift SDKs confirmed."
+  },
+  {
+   "name": "CERT-In BFSI drill",
+   "url": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats",
+   "event_date": "2026-12-17",
+   "quote": "The four-day exercise was conducted in 13 batches with over 1,800 participants.",
+   "verdict": "VERIFIED",
+   "fix": "Searched for obligations, mandates, guidelines: none new; only a recommendation urging AI developers to isolate research workloads and a mention of an earlier advisory."
+  }
+ ]
+}

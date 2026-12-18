@@ -1,113 +1,5 @@
 [
  {
-  "date": "2026-11-17",
-  "slot": "top",
-  "title": "Google GTIG agentic threat activity crosses a threshold",
-  "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "models",
-  "title": "Alibaba Qwen4 Max",
-  "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max"
- },
- {
-  "date": "2026-11-17",
-  "slot": "agents",
-  "title": "Anthropic Claude Code VS Code extension symlink prompt",
-  "url": "https://ultrastrike.io/2026/11/claude-code-vscode-plugin-workspace-escape-via-misleading-permission-prompt/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "research",
-  "title": "More agents, more samples, or more thinking multi-agent baselines",
-  "url": "https://arxiv.org/abs/2611.17610"
- },
- {
-  "date": "2026-11-17",
-  "slot": "people",
-  "title": "Nathan Lambert open-source AI without Jensen",
-  "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen"
- },
- {
-  "date": "2026-11-17",
-  "slot": "architecture",
-  "title": "Amazon SageMaker KV cache-aware routing",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-kv-cache-routing/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "regional",
-  "title": "San Francisco Declaration AI supply chain",
-  "url": "https://inc42.com/buzz/india-nine-other-nations-sign-declaration-to-secure-ai-supply-chains/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "regional",
-  "title": "CtrlS 4.4 GW data centre plan",
-  "url": "https://analyticsindiamag.com/ai-features/inside-ctrlss-44-gw-bet-on-indias-data-centre-boom"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Baidu ERNIE 5.5 Flash Preview",
-  "url": "https://ernie.baidu.com/release/ernie-5-5-flash-preview/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Nvidia Nemotron-Labs-Sigma 8B",
-  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Sigma-8B-instruct"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "California v. OpenAI agent incidents",
-  "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Anthropic disclosure windows 30 days",
-  "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Optimizely Web injected scripts",
-  "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Windows 11 coding-agent telemetry",
-  "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "AWS Emulator",
-  "url": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "GitHub VS Code Local harness retirement",
-  "url": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "AWS Nitro Sandboxes",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/nitro-sandboxes-eks-ecs-ec2/"
- },
- {
-  "date": "2026-11-17",
-  "slot": "quick",
-  "title": "Unfinished-Bench persistent agent rule violations",
-  "url": "https://arxiv.org/abs/2611.17460"
- },
- {
   "date": "2026-11-18",
   "slot": "top",
   "title": "OpenJDK Java4Shell CVE-2026-114938 found with Codex",
@@ -2644,5 +2536,113 @@
   "slot": "quick",
   "title": "Databricks Unity Ontology",
   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "top",
+  "title": "Mistral 5 Flash and Nano open-weight previews",
+  "url": "https://mistral.ai/news/mistral-5/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "models",
+  "title": "TypeSafe AI Jev 1.16 24-month lifespan",
+  "url": "https://typesafe.ai/blog/jev-1-16"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "agents",
+  "title": "GitHub Agent Host Protocol",
+  "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "research",
+  "title": "Online Context Distillation adapter while serving",
+  "url": "https://huggingface.co/papers/2612.26372"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "people",
+  "title": "Hamel Husain Lies, Damned Lies, and AI Benchmarks",
+  "url": "https://hamel.dev/blog/posts/benchmarks/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "architecture",
+  "title": "Google Cloud ADK and Cloud SQL support agent 6-second knowledge refresh",
+  "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "regional",
+  "title": "MapmyIndia Mappls World 3D AI mapping beta",
+  "url": "https://analyticsindiamag.com/ai-news/ce-info-systems-takes-mappls-beyond-maps-with-3d-world-ai-platform"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "regional",
+  "title": "CERT-In BFSI cyber drill generative AI threats",
+  "url": "https://analyticsindiamag.com/ai-news/cert-ins-cyber-drill-brings-together-over-400-bfsi-companies-to-fight-ai-driven-threats"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "Google Gemini Live Duplex 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "Meta Muse Video 2 and Image 2",
+  "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "SGLang-Omni",
+  "url": "https://sgl-project.github.io/sglang-omni/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "Four-state lawsuit over High-Risk AI",
+  "url": "https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "Hugging Face tokenizers 1.0",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "LangChain LangSmith CLI for coding agents",
+  "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "GitHub Copilot in Xcode GA",
+  "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "Cognition acquires Zellic and V12",
+  "url": "https://cognition.com/blog/zellic-joining-cognition"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "Cloudflare crawler waste",
+  "url": "https://blog.cloudflare.com/crawler-waste-freshness"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "quick",
+  "title": "Epoch AI inference scaling research mathematics",
+  "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
  }
 ]

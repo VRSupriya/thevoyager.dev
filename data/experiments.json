@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-14",
-  "title": "Gemini 4 Argon vs current model on real agent traces",
-  "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-argon-available-on-google-cloud/",
-  "hypothesis": "On 20 of your own hard agent traces, Argon cuts cost per resolved task by 20%+ at equal pass rate, including at the post-Nov 30 price.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-15",
   "title": "BigQuery AI token quota: silent empty rows",
   "source_url": "https://cloud.google.com/blog/products/data-analytics/using-bigquerys-generative-ai-cost-management-features/",
@@ -417,6 +410,13 @@
   "title": "Predict TPOT with ServeRoofline on one served model",
   "source_url": "https://arxiv.org/abs/2612.25078",
   "hypothesis": "Roofline bound plus one short run on your GPU predicts decode latency within 10% median error",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Replay 20 agentic coding tasks through Mistral 5 Flash",
+  "source_url": "https://mistral.ai/news/mistral-5/",
+  "hypothesis": "Mistral 5 Flash passes within 5 points of your current model on your own agentic coding tasks at under half the cost per passed task",
   "status": "suggested"
  }
 ]

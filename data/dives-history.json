@@ -467,5 +467,12 @@
   "week": 11,
   "title": "Forward Deployed Engineer, project deep-dive: your agent outlived one context window. What did it forget?",
   "topic_key": "interview:project-deep-dive:meta:forward-deployed-engineer:agent-past-one-context-window-rule-retention-probe-compaction-memory-handover:context-engineering-memory"
+ },
+ {
+  "date": "2026-12-18",
+  "track": "github",
+  "week": 11,
+  "title": "Hindsight: an agent memory server where the filter that protects tenants is the one that defaults to leaking",
+  "topic_key": "github:hindsightai-hindsight-agent-memory-rrf-recall-observation-consolidation-tag-filter-defaults:context-engineering-memory"
  }
 ]

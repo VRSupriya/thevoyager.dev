@@ -1,0 +1,17 @@
+[1] budget and compaction (keep 80 items per round, 8 rules, 5 rounds)
+    usable window 171,500 tokens: full after 24 turns unmanaged, 153 when old tool output is cleared
+    rules in_context kept after round 1/3/5: 0.38 / 0.03 / 0.00   older facts still in context at round 5: 4.5
+    rules pinned     kept after round 1/3/5: 1.00 / 1.00 / 1.00   older facts still in context at round 5: 3.4
+    in-context rules kept at round 5 with keep=40 / keep=160: 0.00 / 0.10
+[2] write policies, 60 accounts x 6 facts, 3000 questions in the last 166 days
+    append, top-1 at random among versions: stale answers 1813 (60.4%)   questions whose top-3 holds two values: 90.9%
+    entries at day 365: append 1100, supersede-by-key 360
+    180-day expiry, ttl_fixed            questions that find nothing 20.9%   of those asking a never-changing fact 100.0%
+    180-day expiry, ttl_refresh_on_read  questions that find nothing 9.1%   of those asking a never-changing fact 100.0%
+[3] poisoning, 2000 notes, 146 carrying an instruction
+    raw                  injected entries in memory 146   legitimate notes kept 100.0%
+    validated_fields     injected entries in memory  13   legitimate notes kept 81.2%
+    validated_and_gated  injected entries in memory   0   legitimate notes kept 72.8%
+    3000 lookups, 5 tenants with overlapping account names: cross-tenant reads keyed by name 2393, keyed by tenant+name 0
+[4] erasure, 20 of 200 facts deleted from the store
+    still in the running summary right after: 7.91   after 3 more rounds: 0.35   with the summary rebuilt from the store: 0.0

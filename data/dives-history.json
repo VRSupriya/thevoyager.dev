@@ -474,5 +474,12 @@
   "week": 11,
   "title": "Hindsight: an agent memory server where the filter that protects tenants is the one that defaults to leaking",
   "topic_key": "github:hindsightai-hindsight-agent-memory-rrf-recall-observation-consolidation-tag-filter-defaults:context-engineering-memory"
+ },
+ {
+  "date": "2026-12-19",
+  "track": "build",
+  "week": 11,
+  "title": "Build: a memory lab that loses your rules, stales your facts and keeps erased data, or a write gate for agent memory",
+  "topic_key": "build:memory-lab-compaction-rule-loss-write-policy-poisoning-gate-tenant-key-erasure-vs-memory-write-gate:context-engineering-memory"
  }
 ]

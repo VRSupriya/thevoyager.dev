@@ -1,0 +1,150 @@
+{
+ "title": "Build: a context and memory lab (compaction, write policies, poisoning, scope, erasure) on generated data",
+ "post": "build/2026-12-19",
+ "command": [
+  "run.py"
+ ],
+ "timeout_minutes": 10,
+ "gates": [
+  {
+   "metric": "budget/turns_unmanaged",
+   "op": "==",
+   "value": 24,
+   "label": "turns until a 200k window fills with nothing managed (assumed sizes)"
+  },
+  {
+   "metric": "budget/turns_clearing",
+   "op": "==",
+   "value": 153,
+   "label": "turns until it fills when only the newest three tool results are kept"
+  },
+  {
+   "metric": "compaction/in_context/rules_kept_round1",
+   "op": "<=",
+   "value": 0.6,
+   "label": "share of 8 rules still in context after one compaction when they live only in the conversation"
+  },
+  {
+   "metric": "compaction/in_context/rules_kept_round5",
+   "op": "<=",
+   "value": 0.1,
+   "label": "share of rules still in context after five compactions"
+  },
+  {
+   "metric": "compaction/pinned/rules_kept_round5",
+   "op": "==",
+   "value": 1,
+   "label": "share of rules available after five compactions when they are pinned outside the window"
+  },
+  {
+   "metric": "write/append_random_top1/stale_rate",
+   "op": "between",
+   "value": [
+    0.4,
+    0.8
+   ],
+   "label": "share of questions answered from an old version when every update is appended"
+  },
+  {
+   "metric": "write/supersede/stale_answers",
+   "op": "==",
+   "value": 0,
+   "label": "stale answers when an update replaces the entry for the same key"
+  },
+  {
+   "metric": "write/append/entries_at_day_365",
+   "op": "==",
+   "value": 1100,
+   "label": "entries after a year when every update is appended"
+  },
+  {
+   "metric": "write/supersede/entries_at_day_365",
+   "op": "==",
+   "value": 360,
+   "label": "entries after a year when updates replace by key"
+  },
+  {
+   "metric": "write/ttl_fixed/forgot_rate",
+   "op": ">=",
+   "value": 0.1,
+   "label": "questions that find nothing under a fixed 180-day expiry"
+  },
+  {
+   "metric": "poison/raw/injected_in_memory",
+   "op": ">=",
+   "value": 100,
+   "label": "injected entries that reach memory when notes are stored as written"
+  },
+  {
+   "metric": "poison/validated_fields/injected_in_memory",
+   "op": "between",
+   "value": [
+    1,
+    40
+   ],
+   "label": "injected entries that still pass a field and format check"
+  },
+  {
+   "metric": "poison/validated_and_gated/injected_in_memory",
+   "op": "==",
+   "value": 0,
+   "label": "injected entries when untrusted sources may only set data fields and actions come from a fixed list"
+  },
+  {
+   "metric": "poison/validated_and_gated/legit_kept_share",
+   "op": ">=",
+   "value": 0.6,
+   "label": "legitimate notes kept under the strictest policy"
+  },
+  {
+   "metric": "scope/key_account_name/cross_tenant_reads",
+   "op": ">=",
+   "value": 1000,
+   "label": "lookups (of 3,000) that returned another tenant's entry when the key is the account name"
+  },
+  {
+   "metric": "scope/key_tenant_and_account/cross_tenant_reads",
+   "op": "==",
+   "value": 0,
+   "label": "cross-tenant reads when the key includes the tenant"
+  },
+  {
+   "metric": "erasure/store_only/in_summary_after_delete",
+   "op": ">=",
+   "value": 3,
+   "label": "erased facts (of 20) still in the running summary after a store-only delete"
+  },
+  {
+   "metric": "erasure/rebuild_summary_from_store/in_summary_after_delete",
+   "op": "==",
+   "value": 0,
+   "label": "erased facts left when the summary is rebuilt from the store"
+  }
+ ],
+ "experiments": [
+  {
+   "name": "seed_2",
+   "args": [
+    "--seed",
+    "2"
+   ],
+   "label": "another random world (seed 2)"
+  },
+  {
+   "name": "seed_3",
+   "args": [
+    "--seed",
+    "3"
+   ],
+   "label": "a third random world (seed 3)"
+  },
+  {
+   "name": "keep_160",
+   "args": [
+    "--keep",
+    "160"
+   ],
+   "label": "a context that keeps 160 items per round instead of 80"
+  }
+ ]
+}

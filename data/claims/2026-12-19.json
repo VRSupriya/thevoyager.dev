@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-19",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Anthropic",
+   "event_date": "2026-12-18",
+   "status": "Policy",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Anthropic announced on 18 December",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "quote": "Dec 18, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "starting with the next Opus model, it will block requests about LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "quote": "we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Most RL and kernel work isn't blocked on that model, though more blocks may follow",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "quote": "Most reinforcement learning (RL) and kernel work won’t be blocked on our next Opus model.",
+     "verdict": "VERIFIED",
+     "fix": "Page also says: 'we expect to add more blocks to future models, possibly including on RL work.'"
+    },
+    {
+     "kind": "other",
+     "claim": "Blocked work falls back to an earlier Claude model in Anthropic's apps, and API developers can opt in",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "quote": "Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "training changes since Claude Fable 5.2 aim to stop its models advancing much past Opus 5.5 at pretraining methods",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "quote": "keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.",
+     "verdict": "VERIFIED",
+     "fix": "Page: 'Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models.'"
+    },
+    {
+     "kind": "attribution",
+     "claim": "the blocks \"won't be perfect and may flag some work we didn't mean to block\", and its internal research models don't have these limits",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+     "quote": "the blocks won’t be perfect and may flag some work we didn’t mean to block. / Our internal research models do not have these limits",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Google Gemini Helium",
+   "event_date": "2026-12-18",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "price",
+     "claim": "$1.50 per million input tokens and $7.50 for output, with a 1M-token context window",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "quote": "$1.50 per million input tokens and $7.50 per million output tokens.",
+     "verdict": "VERIFIED",
+     "fix": "1M context confirmed: 'a 1 million-token context window'."
+    },
+    {
+     "kind": "status",
+     "claim": "Google released Gemini Helium on 18 December; in the Gemini API, AI Studio and Antigravity",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "quote": "rolling out today / available to everyone today",
+     "verdict": "CORRECTED",
+     "fix": "Page dated 18 Dec and lists Gemini API, AI Studio, Antigravity, but never labels Helium GA/preview; it mentions early-access testing only for enterprise partners. Say 'rolling out' rather than implying a GA label from Google."
+    },
+    {
+     "kind": "number",
+     "claim": "55 vs 50 on the Artificial Analysis Intelligence Index against Hydrogen",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "quote": "a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen.",
+     "verdict": "VERIFIED",
+     "fix": "Score is at xhigh thinking level."
+    },
+    {
+     "kind": "number",
+     "claim": "43% lower median task time and 17% lower median cost per task on Arena's agent benchmark (vs Hydrogen)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "quote": "it also outperforms Hydrogen at xhigh on Arena's Agent Arena Index (1,284 vs. 1,265), finishing tasks in 43% less median time and at a 17% lower median cost per task.",
+     "verdict": "VERIFIED",
+     "fix": "Hydrogen at xhigh. The $1.25 vs $2.42 figure is vs larger competing models, not Hydrogen."
+    },
+    {
+     "kind": "number",
+     "claim": "1.3% vs 3.7% of attacks succeeding on Gray Swan's indirect prompt-injection test",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "quote": "only 1.3% of attacks succeeded (vs 3.7% with Hydrogen",
+     "verdict": "VERIFIED",
+     "fix": "Indirect Prompt Injection Benchmark 2.0, over 15 attempts."
+    },
+    {
+     "kind": "attribution",
+     "claim": "Google's own numbers; 'cheaper model for agentic coding'",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "quote": "agentic coding",
+     "verdict": "CORRECTED",
+     "fix": "Figures are presented by Google; page doesn't say who ran the third-party-named benchmarks. Page does not use the word 'cheaper' (it says lower cost / cost-effective); 'agentic coding' is only a bullet label."
+    },
+    {
+     "kind": "status",
+     "claim": "GitHub made it generally available in Copilot, billed at provider list pricing",
+     "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+     "quote": "Google's Gemini Helium is now generally available in GitHub Copilot. / This model is billed at provider list pricing under usage-based billing.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Perplexity",
+   "event_date": "2026-12-17",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Perplexity for Engineering, launched on 17 December; Mac app and a CLI for macOS and Linux",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "quote": "Dec 17, 2026",
+     "verdict": "VERIFIED",
+     "fix": "Page: Mac app and Perplexity CLI (macOS and Linux), on Pro and Max plans."
+    },
+    {
+     "kind": "other",
+     "claim": "You can switch models mid-task, for example one to write and another to review",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "quote": "between two messages",
+     "verdict": "VERIFIED",
+     "fix": "Switching is between two messages, across providers, keeping task history."
+    },
+    {
+     "kind": "number",
+     "claim": "60.2 on the Artificial Analysis Coding Agent Index, with Gemini 4 Carbon writing and Claude Opus 5.5 reviewing",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "quote": "Perplexity CLI scored 60.2 ... Gemini 4 Carbon writes the code and Claude Opus 5.5 reviews it",
+     "verdict": "VERIFIED",
+     "fix": "Paraphrase from fetch tool; the page lists it as the highest score in its table."
+    },
+    {
+     "kind": "number",
+     "claim": "on Terminal-Bench 4.1 a 56% pass rate at $3.04 per task against 55% at $4.31 for Claude Code",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "quote": "On Claude Opus 5.5 at high effort, Computer reached a 56% pass rate at $3.04 per task, versus 55% and $4.31 for Claude Code.",
+     "verdict": "CORRECTED",
+     "fix": "Numbers right, but the table labels the product 'Computer', not Perplexity for Engineering/CLI, and the run is single-model Opus 5.5 at high effort (not the writer/reviewer split). Page calls it 28% lower API cost than Claude Code."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "OpenAI",
+   "event_date": "2026-12-18",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "classifier over 150,000 internal Codex context windows from April to November",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/",
+     "quote": "150,000 internal context windows",
+     "verdict": "VERIFIED",
+     "fix": "April 1 to November 30."
+    },
+    {
+     "kind": "number",
+     "claim": "16x more design decisions in November than in April, while traffic grew 8x",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/",
+     "quote": "16× more research design decisions in November than in April, compared with an 8× increase in traffic",
+     "verdict": "CORRECTED",
+     "fix": "Figure excludes bulk workflows; say so."
+    },
+    {
+     "kind": "number",
+     "claim": "for decisions rated level 2 or higher, researchers objected to about 6%",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/",
+     "quote": "Researchers later objected to about 6 percent of all decisions their agent made.",
+     "verdict": "CORRECTED",
+     "fix": "Page frames it as about 6% of all decisions, measured for L2+ decisions in October and November only."
+    },
+    {
+     "kind": "number",
+     "claim": "Codex disclosed just under half of its decisions in its final answer",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/",
+     "quote": "Codex disclosed just under half of the decisions it made in its final answer.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "94 researchers got 45% of 266 attempted comprehension questions right, unsure 43% of the time",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/",
+     "quote": "94 researchers answered 540 comprehension questions. Of the 266 questions they attempted, 45% were answered correctly.",
+     "verdict": "VERIFIED",
+     "fix": "Unsure about 43% confirmed."
+    },
+    {
+     "kind": "attribution",
+     "claim": "OpenAI's own caveat: low objection rate doesn't show decisions were good; survey was after the fact",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/",
+     "quote": "a low objection rate does not tell us that the agent is making good decisions.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "ByteByteGo / Uber",
+   "event_date": "2026-12-16",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "ByteByteGo's 16 December write-up",
+     "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "quote": "Dec 16, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "grew from one skill to more than 5K in about a year, over a million skill calls a month",
+     "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "quote": "from one skill to more than 5K in about a year",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "About 100 skills always on; description ~100 tokens; body under 500 lines",
+     "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "quote": "under 500 lines",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "more than 100 tools: MCP tool definitions took 50K-70K tokens before the user's request",
+     "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "quote": "those definitions occupied 50K to 70K tokens before the user entered a request",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "without the skill: 13% more tool calls, 6x tool errors, 31% longer runs",
+     "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "quote": "made 13% more tool calls, encountered six times as many tool errors, and took 31% longer",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "eval mix about 5% golden, 80% real prompts, 15% judged by author",
+     "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "quote": "5% Golden Cases ... 80% Real Prompts ... 15% Cases Judged By The Author",
+     "verdict": "VERIFIED",
+     "fix": "Page says these are Uber's guidelines, not universal rules. 'Graded on trajectory' not separately checked."
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "SGLang",
+   "event_date": "2026-12-16",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "SGLang published a critical advisory on 16 December (CVE-2026-15976)",
+     "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47",
+     "quote": "CVE-2026-15976 ... Published Dec 16, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "loader reads .bin and .pt with weights_only=True but retries with weights_only=False when PyTorch rejects a legacy .tar",
+     "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47",
+     "quote": "SGLang loads `.bin` and `.pt` checkpoints with `torch.load(weights_only=True)`.",
+     "verdict": "VERIFIED",
+     "fix": "From 0.5.8 through 0.5.22 the loader retried with weights_only=False."
+    },
+    {
+     "kind": "other",
+     "claim": "reachable at startup, LoRA adapters and /update_weights_from_disk pointed at an attacker-controlled Hugging Face repo",
+     "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47",
+     "quote": "such as a Hugging Face repo, which the server downloads",
+     "verdict": "VERIFIED",
+     "fix": "Advisory adds that /update_weights_from_disk needs no credential before 1.0.0 on servers started without API keys, and says not to rely on API keys alone."
+    },
+    {
+     "kind": "version",
+     "claim": "Affected: sglang >= 0.5.8 and < 0.5.23; Fixed in 0.5.23",
+     "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47",
+     "quote": ">= 0.5.8, < 0.5.23",
+     "verdict": "VERIFIED",
+     "fix": "Patched version 0.5.23 (PR #42760) removes the retry and rejects legacy .tar checkpoints."
+    },
+    {
+     "kind": "number",
+     "claim": "Severity: Critical, CVSS 9.8",
+     "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47",
+     "quote": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "verdict": "VERIFIED",
+     "fix": "Critical, 9.8."
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: load checkpoints only from trusted sources, prefer safetensors, restrict /update_weights_from_disk to trusted admins at network boundary or reverse proxy",
+     "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47",
+     "quote": "Restrict `/update_weights_from_disk` to trusted admins at the network edge or a reverse proxy",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "major dependants: not stated in the advisory",
+     "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47",
+     "quote": "(no mention of dependants anywhere on the page)",
+     "verdict": "VERIFIED",
+     "fix": "Searched the whole advisory for dependants/downstream/projects using SGLang: nothing."
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated beyond rotating any keys that may have been exposed (also asks to block /server_info and /get_server_info, CVE-2026-15977, if an admin key was used)",
+     "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47",
+     "quote": "If you use an admin key on an affected release ... rotate any keys that may have been exposed.",
+     "verdict": "CORRECTED",
+     "fix": "Key rotation is conditional on using an admin key on an affected release, not a general compromise step. Advisory gives no indicators of compromise or way to check for exploitation. CVE-2026-15977 (GHSA-vwmc-327h-6x3j): those endpoints disclose the admin key before 1.0.0."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Meta Muse Glimmer 1.5",
+   "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "event_date": "2026-12-18",
+   "quote": "24 GiB GPUs fit 512K context or 1M with vision encoder CPU offloading.",
+   "verdict": "CORRECTED",
+   "fix": "30B dense multimodal, Apache 2.0, available now on Hugging Face, DeepSWE v1.1 74.1 vs 63.0 confirmed. The 24 GiB/512K claim applies to the INT4 or NVFP4 checkpoints, not full precision. Page does not say who ran DeepSWE (links Meta's own methodology report)."
+  },
+  {
+   "name": "Tether QVAC Grid",
+   "url": "https://qvac.tether.io/blog/introducing-qvac-grid",
+   "event_date": "2026-12-18",
+   "quote": "With a single user on B300, it writes 509 tokens per second, 2.6 times SGLang's 195.",
+   "verdict": "VERIFIED",
+   "fix": "Grid free under Apache 2.0; 24% more than vLLM at 64 users on eight H100; in-house benchmark; eight B300 per page benchmark section."
+  },
+  {
+   "name": "Inkling Interaction",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+   "event_date": "2026-12-17",
+   "quote": "The playground is now available for free in the United States to anyone 18 or older.",
+   "verdict": "VERIFIED",
+   "fix": "API is a waitlist for a small group of design partners. Screen is shown in demos ('Share your screen'); body says 'multiple voices and live video'."
+  },
+  {
+   "name": "Kaspersky on malicious pickle files",
+   "url": "https://securelist.ru/python-pickle-exploitation/118160/",
+   "event_date": "2026-12-16",
+   "quote": "немедленно исполняется через builtins.exec",
+   "verdict": "CORRECTED",
+   "fix": "builtins.exec and reverse shell confirmed. '7,500+' is not stated: monthly table of product triggers sums to 7,587 (plus 2,077 unique malicious pickle files), so say 'about 7,600 detections' or 'monthly counts sum to 7,587'. The page says providers are moving to JSON/safetensors; 'prefer safetensors or JSON' is the brief's advice."
+  },
+  {
+   "name": "MCP Python SDK 2.4.0",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0",
+   "event_date": "2026-12-18",
+   "quote": "Stateless servers respond to `GET` with 405.",
+   "verdict": "VERIFIED",
+   "fix": "'The SDK now requires Python 3.11 or newer'; health checks on GET /mcp need own route via @mcp.custom_route(). Release shown as 18 Dec."
+  },
+  {
+   "name": "NVIDIA Dynamo 1.8.0",
+   "url": "https://github.com/ai-dynamo/dynamo/releases/tag/v1.8.0",
+   "event_date": "2026-12-18",
+   "quote": "Dynamo Sidecar graduates from experimental for vLLM, SGLang, and TensorRT-LLM.",
+   "verdict": "CORRECTED",
+   "fix": "Graduation, unmodified engines, and 32 breaking changes confirmed. Page never says 'Rust sidecar' (language not stated; only 'crates' mentioned) and never says engines run 'in their own containers' (says it runs 'beside an unmodified engine over the engine's native API'). Drop 'Rust' and 'in their own containers'. Last 44k chars of page not read."
+  },
+  {
+   "name": "GPT-Live-1.2",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "event_date": "2026-12-18",
+   "quote": "GPT‑Live‑1.2 extends this architecture to live video.",
+   "verdict": "CORRECTED",
+   "fix": "API availability and speech_eagerness confirmed. In ChatGPT live video is on iOS and Android for paid users only; add that qualifier."
+  },
+  {
+   "name": "Databricks Decisions API",
+   "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms",
+   "event_date": "2026-12-17",
+   "quote": "on average, 28x faster and 10x lower cost",
+   "verdict": "CORRECTED",
+   "fix": "GA, 1,200-question benchmark, run by Databricks' own research team confirmed (built from public datasets and synthetic scenarios). Comparison is against the smallest frontier LLMs, not frontier LLMs in general."
+  },
+  {
+   "name": "GitHub Apps trust Actions workflows",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "event_date": "2026-12-18",
+   "quote": "up to 10 policies for each GitHub App",
+   "verdict": "VERIFIED",
+   "fix": "Public preview confirmed; OIDC token authenticates as app. 'No stored private key' is a paraphrase (page: avoids managing app private keys / static credentials). Each policy trusts one workflow file, repo and branch."
+  },
+  {
+   "name": "Penro Loop",
+   "url": "https://arxiv.org/abs/2612.27532",
+   "event_date": "2026-12-16",
+   "quote": "a training-free context self-management method",
+   "verdict": "CORRECTED",
+   "fix": "Training-free, 41% cost cut, code at github.com/muzhi-xie/penro-loop confirmed; submitted 16 Dec 2026. Abstract gives 93% and 86% at 1M for the two models, and ties 41% to software engineering tasks; 'up to 93%' is acceptable but name the 272K figure's task domain."
+  },
+  {
+   "name": "Claude Code auto mode deadline",
+   "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+   "event_date": "2027-02-16",
+   "quote": "Update to Claude Code 2.1.345 or later.",
+   "verdict": "VERIFIED",
+   "fix": "Effective date February 16, 2027; server-side checks required, client-side stop working; update anywhere running `claude -p`, CI and self-hosted runners; remove CLAUDE_CODE_AUTO_MODE_SERVER=0. Changelog publication date not shown; event_date is the deadline."
+  },
+  {
+   "name": "Claude voice and dictation in Indian languages",
+   "url": "https://support.claude.com/en/articles/11101966-use-voice-mode",
+   "event_date": "2026-12-18",
+   "quote": "Languages other than English are in beta.",
+   "verdict": "CORRECTED",
+   "fix": "Voice list (Hindi, Kannada, Marathi, Tamil, Telugu, Urdu), beta, and dictation 11 languages (Assamese, Bengali, Gujarati, Hindi, Kannada, Malayalam, Marathi, Punjabi, Tamil, Telugu, Urdu; dictation article: 'Support for languages other than English is in beta') confirmed. 'Live translation is limited to paid plans' is NOT in the voice page: it only says live translation exists and links to a separate article. Searched page for translation/paid/Pro/Max/plan/free. Remove or verify at the live-translation article. Support page date not shown; event_date approximate."
+  },
+  {
+   "name": "Emirates NBD agentic commerce",
+   "url": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-becomes-first-bank-in-the-region-to-launch-agentic-commerce-capabilities",
+   "event_date": "2026-12-14",
+   "quote": "establish monthly spending and individual transaction limits",
+   "verdict": "VERIFIED",
+   "fix": "14 December 2026; ENBD X app; review and manage agents connected to cards; passkeys. No rollout date given; control-centre eligibility only 'cardholders' (passkeys for credit cardholders)."
+  },
+  {
+   "name": "E2E Networks BlazeBox",
+   "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch",
+   "event_date": "2026-12-16",
+   "quote": "each sandbox can start in about 108 milliseconds",
+   "verdict": "VERIFIED",
+   "fix": "microVM per agent, outbound blocked by default, Credential Vault keeps keys outside sandbox, per-second billing. Launched 16 Dec; article 18 Dec."
+  }
+ ]
+}

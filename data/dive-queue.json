@@ -35,5 +35,12 @@
   "title": "FLEx: Failure Logit Extrapolation",
   "url": "https://arxiv.org/abs/2612.21487",
   "why": "from Meta with code listed in the arXiv comments; changes how test-time search is done"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "paper",
+  "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+  "url": "https://arxiv.org/abs/2612.27532",
+  "why": "code linked from the arXiv Comments field; changes how long-context agent sessions are managed"
  }
 ]

@@ -1,107 +1,5 @@
 [
  {
-  "date": "2026-11-18",
-  "slot": "top",
-  "title": "OpenJDK Java4Shell CVE-2026-114938 found with Codex",
-  "url": "https://calif.io/java4shell/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "models",
-  "title": "OpenAI GPT-6.2 Astra and Sol",
-  "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
- },
- {
-  "date": "2026-11-18",
-  "slot": "agents",
-  "title": "Runta FrontierHarness Eval v1.1 harness cost",
-  "url": "https://runta.com/blog/introducing-frontierharness-eval-v1-1/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "research",
-  "title": "MBZUAI K2-Horizon open 375B model",
-  "url": "https://arxiv.org/abs/2611.21003"
- },
- {
-  "date": "2026-11-18",
-  "slot": "people",
-  "title": "Simon Willison: external sandboxes for coding agents",
-  "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "architecture",
-  "title": "Microsoft agent-framework malicious PyPI releases",
-  "url": "https://www.aikido.dev/blog/two-malicious-agent-framework-releases-hit-pypi-in-33-minutes"
- },
- {
-  "date": "2026-11-18",
-  "slot": "regional",
-  "title": "Karnataka AI skilling MoUs",
-  "url": "https://thefederal.com/category/states/south/karnataka/karnataka-sign-mou-five-tech-firms-ai-training-63200-students-263237"
- },
- {
-  "date": "2026-11-18",
-  "slot": "regional",
-  "title": "Sarvam Token Factory",
-  "url": "https://www.sarvam.ai/token-factory"
- },
- {
-  "date": "2026-11-18",
-  "slot": "regional",
-  "title": "Google agentic assistant India rollout",
-  "url": "https://inc42.com/buzz/google-begins-rolling-out-personal-ai-assistant-tasks-in-india/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Microsoft MAI Code 2 and Code 2 Flash",
-  "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "OVHcloud Olala mini",
-  "url": "https://corporate.ovhcloud.com/en/newsroom/news/ovh-olala-mini/"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Bitdefender poisoned GitHub repos targeting coding agents",
-  "url": "https://www.bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "MLflow SSRF advisory GHSA-mr9f-g8qf-4w4j",
-  "url": "https://github.com/mlflow/mlflow/security/advisories/GHSA-mr9f-g8qf-4w4j"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "GitHub Copilot Evals",
-  "url": "https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Perplexity Monitor API",
-  "url": "https://www.perplexity.ai/hub/blog/introducing-perplexitys-monitor-api"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Replit Missions",
-  "url": "https://replit.com/blog/introducing-replit-missions"
- },
- {
-  "date": "2026-11-18",
-  "slot": "quick",
-  "title": "Amazon Bedrock AgentCore Memory 10-year retention",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-bedrock-agentcore-memory-10-year-retention"
- },
- {
   "date": "2026-11-19",
   "slot": "top",
   "title": "vLLM unauthenticated DoS advisories fixed in 0.33.0",
@@ -2644,5 +2542,119 @@
   "slot": "quick",
   "title": "Epoch AI inference scaling research mathematics",
   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "top",
+  "title": "Anthropic next Opus blocks LLM pretraining research",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "models",
+  "title": "Google Gemini Helium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "agents",
+  "title": "Perplexity for Engineering coding agent",
+  "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "research",
+  "title": "OpenAI human oversight of Codex design decisions",
+  "url": "https://openai.com/index/human-oversight-of-ai-research/"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "people",
+  "title": "ByteByteGo Uber agent skills evaluation",
+  "url": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "architecture",
+  "title": "SGLang CVE-2026-15976 torch.load RCE",
+  "url": "https://github.com/sgl-project/sglang/security/advisories/GHSA-f4vj-wx52-xw47"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "regional",
+  "title": "Anthropic Claude voice Indian languages",
+  "url": "https://support.claude.com/en/articles/11101966-use-voice-mode"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "regional",
+  "title": "Emirates NBD agentic control centre",
+  "url": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-becomes-first-bank-in-the-region-to-launch-agentic-commerce-capabilities"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "regional",
+  "title": "E2E Networks BlazeBox agent sandboxes",
+  "url": "https://analyticsindiamag.com/ai-news/e2e-networks-enters-ai-agent-compute-market-with-blazebox-launch"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "Meta Muse Glimmer 1.5",
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "Tether QVAC Grid",
+  "url": "https://qvac.tether.io/blog/introducing-qvac-grid"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "Thinking Machines Inkling Interaction",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "Kaspersky malicious pickle models",
+  "url": "https://securelist.ru/python-pickle-exploitation/118160/"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "MCP Python SDK 2.4.0",
+  "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "NVIDIA Dynamo 1.8.0 sidecar",
+  "url": "https://github.com/ai-dynamo/dynamo/releases/tag/v1.8.0"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "OpenAI GPT-Live-1.2",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "Databricks Decisions API GA",
+  "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "GitHub Apps trust Actions workflows",
+  "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "quick",
+  "title": "Penro Loop context self-management",
+  "url": "https://arxiv.org/abs/2612.27532"
  }
 ]

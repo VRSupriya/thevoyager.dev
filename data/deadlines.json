@@ -1,19 +1,5 @@
 [
  {
-  "date": "2026-12-18",
-  "what": "Gemini API shuts down gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts and gemini-3.1-flash-tts-preview (earliest possible date); replacements gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-  "who": "Teams using those Gemini TTS previews",
-  "url": "https://aistudio.google.com/docs/deprecations",
-  "added": "2026-11-16"
- },
- {
-  "date": "2026-12-18",
-  "what": "GitHub Copilot deprecates MAI-Code-1.1-Flash across all experiences (replacement: latest MAI Code Flash model)",
-  "who": "Copilot users and admins on MAI-Code-1.1-Flash",
-  "url": "https://github.blog/changelog/2026-11-17-upcoming-deprecation-of-mai-code-1-1-flash-in-december/",
-  "added": "2026-11-23"
- },
- {
   "date": "2026-12-31",
   "what": "Mistral Codestral 25.08 (codestral-2508, alias codestral-latest) retires",
   "who": "Codestral API users",
@@ -70,6 +56,13 @@
   "added": "2026-12-14"
  },
  {
+  "date": "2027-01-15",
+  "what": "Cline's hosted credits and ClinePass stop working (sign-ups closed 2026-12-16; no auto-renew)",
+  "who": "Teams using Cline's hosted provider",
+  "url": "https://cline.bot/",
+  "added": "2026-12-17"
+ },
+ {
   "date": "2027-01-17",
   "what": "Azure Foundry retires serverless Phi-4, Phi-4-mini-instruct, Phi-4-mini-reasoning, Phi-4-multimodal-instruct and Phi-4-reasoning (replacement: Managed Compute)",
   "who": "Foundry serverless Phi-4 users",
@@ -119,17 +112,17 @@
   "added": "2026-11-16"
  },
  {
+  "date": "2027-02-16",
+  "what": "Claude Code auto mode requires server-side safety checks; client-side checks stop working (needs Claude Code 2.1.345+, remove CLAUDE_CODE_AUTO_MODE_SERVER=0)",
+  "who": "Teams running claude -p in scripts, CI or self-hosted runners",
+  "url": "https://claude.com/changelog/auto-mode-changes-february-16",
+  "added": "2026-12-19"
+ },
+ {
   "date": "2027-02-26",
   "what": "OpenAI removes whisper-1, gpt-4o-transcribe, gpt-4o-mini-transcribe, gpt-4o-transcribe-diarize and /v1/audio/translations (replacements gpt-live-transcribe or gpt-transcribe; /v1/realtime/translations)",
   "who": "OpenAI API users on those transcription endpoints",
   "url": "https://developers.openai.com/api/docs/deprecations",
   "added": "2026-12-13"
- },
- {
-  "date": "2027-01-15",
-  "what": "Cline's hosted credits and ClinePass stop working (sign-ups closed 2026-12-16; no auto-renew)",
-  "who": "Teams using Cline's hosted provider",
-  "url": "https://cline.bot/",
-  "added": "2026-12-17"
  }
 ]

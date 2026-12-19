@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-15",
-  "title": "BigQuery AI token quota: silent empty rows",
-  "source_url": "https://cloud.google.com/blog/products/data-analytics/using-bigquerys-generative-ai-cost-management-features/",
-  "hypothesis": "With a quota at ~10% of a batch, AI.GENERATE rows past the limit come back empty with a quota error in status, and downstream jobs don't notice unless they check.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-16",
   "title": "Temporal serverless worker cold start on Cloud Run",
   "source_url": "https://cloud.google.com/blog/products/serverless/temporal-serverless-workers-on-cloud-run-worker-pools/",
@@ -417,6 +410,13 @@
   "title": "Replay 20 agentic coding tasks through Mistral 5 Flash",
   "source_url": "https://mistral.ai/news/mistral-5/",
   "hypothesis": "Mistral 5 Flash passes within 5 points of your current model on your own agentic coding tasks at under half the cost per passed task",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Replay 20 agentic tasks through Gemini Helium",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "hypothesis": "Helium passes within 5 points of your current mid-tier model at lower cost per passed task",
   "status": "suggested"
  }
 ]

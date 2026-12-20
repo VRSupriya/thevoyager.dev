@@ -1,0 +1,53 @@
+{
+  "title": "Lab, Step 1 (part 9): Adam's beta2 half-life in steps or in tokens",
+  "post": "lab/2026-12-20",
+  "command": [
+    "run.py"
+  ],
+  "timeout_minutes": 15,
+  "gates": [
+    {
+      "metric": "half_life_ratio_48_vs_1_fixed_beta2",
+      "op": "between",
+      "value": [
+        47.9,
+        48.1
+      ],
+      "label": "with beta2 fixed, the half-life in tokens at batch 48 is 48x that at batch 1"
+    },
+    {
+      "metric": "worst_val_loss",
+      "op": "<=",
+      "value": 2.3,
+      "label": "every one of the 12 trainings finishes below this val loss"
+    },
+    {
+      "metric": "seed_to_seed_diff_batch12",
+      "op": "<=",
+      "value": 0.05,
+      "label": "val loss difference between two seeds at batch 12 (the noise floor)"
+    },
+    {
+      "metric": "spread_fixed",
+      "op": "between",
+      "value": [
+        0.1,
+        0.4
+      ],
+      "label": "val loss spread across batch 1..48 at an equal token budget, beta2 fixed"
+    },
+    {
+      "metric": "gain_batch1_tokens_vs_fixed",
+      "op": "<=",
+      "value": 0.01,
+      "label": "batch 1: val loss with beta2 fixed minus beta2 matched in tokens (positive would mean matching helps)"
+    },
+    {
+      "metric": "gain_batch48_two_seed_mean",
+      "op": "<=",
+      "value": 0.01,
+      "label": "batch 48, mean of two seeds: val loss with beta2 fixed minus beta2 matched in tokens"
+    }
+  ],
+  "experiments": []
+}

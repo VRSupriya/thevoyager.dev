@@ -1,0 +1,173 @@
+{
+ "lab": "labs/lab/2026-12-20",
+ "ran_at": "2026-12-20T03:37:28+00:00",
+ "seconds": 455.4,
+ "passed": true,
+ "gates": [
+  {
+   "metric": "half_life_ratio_48_vs_1_fixed_beta2",
+   "op": "between",
+   "value": [
+    47.9,
+    48.1
+   ],
+   "label": "with beta2 fixed, the half-life in tokens at batch 48 is 48x that at batch 1",
+   "observed": 48.0,
+   "passed": true
+  },
+  {
+   "metric": "worst_val_loss",
+   "op": "<=",
+   "value": 2.3,
+   "label": "every one of the 12 trainings finishes below this val loss",
+   "observed": 2.1482,
+   "passed": true
+  },
+  {
+   "metric": "seed_to_seed_diff_batch12",
+   "op": "<=",
+   "value": 0.05,
+   "label": "val loss difference between two seeds at batch 12 (the noise floor)",
+   "observed": 0.0128,
+   "passed": true
+  },
+  {
+   "metric": "spread_fixed",
+   "op": "between",
+   "value": [
+    0.1,
+    0.4
+   ],
+   "label": "val loss spread across batch 1..48 at an equal token budget, beta2 fixed",
+   "observed": 0.1817,
+   "passed": true
+  },
+  {
+   "metric": "gain_batch1_tokens_vs_fixed",
+   "op": "<=",
+   "value": 0.01,
+   "label": "batch 1: val loss with beta2 fixed minus beta2 matched in tokens (positive would mean matching helps)",
+   "observed": -0.0351,
+   "passed": true
+  },
+  {
+   "metric": "gain_batch48_two_seed_mean",
+   "op": "<=",
+   "value": 0.01,
+   "label": "batch 48, mean of two seeds: val loss with beta2 fixed minus beta2 matched in tokens",
+   "observed": -0.021,
+   "passed": true
+  }
+ ],
+ "metrics": {
+  "half_life_ratio_48_vs_1_fixed_beta2": 48.0,
+  "beta2_tokens": {
+   "1": 0.99916,
+   "3": 0.99749,
+   "12": 0.99,
+   "48": 0.9606
+  },
+  "half_life_tokens_fixed_beta2": {
+   "1": 4414,
+   "3": 13242,
+   "12": 52967,
+   "48": 211868
+  },
+  "val_loss_fixed": {
+   "1": 1.9837,
+   "3": 1.9502,
+   "12": 1.9473,
+   "48": 2.129
+  },
+  "val_loss_tokens": {
+   "1": 2.0188,
+   "3": 1.9359,
+   "12": 1.9473,
+   "48": 2.1482
+  },
+  "val_loss_fixed_seed2": {
+   "3": 1.9435,
+   "12": 1.9601,
+   "48": 2.1126
+  },
+  "val_loss_tokens_seed2": {
+   "3": 1.9489,
+   "12": 1.9601,
+   "48": 2.1353
+  },
+  "gain_tokens_minus_fixed": {
+   "1": -0.0351,
+   "3": 0.0143,
+   "12": 0.0,
+   "48": -0.0192
+  },
+  "gain_two_seed_mean": {
+   "3": 0.0044,
+   "48": -0.021
+  },
+  "gain_batch1_tokens_vs_fixed": -0.0351,
+  "gain_batch3_two_seed_mean": 0.0044,
+  "gain_batch48_two_seed_mean": -0.021,
+  "spread_fixed": 0.1817,
+  "spread_tokens": 0.2123,
+  "seed_to_seed_diff_batch12": 0.0128,
+  "worst_val_loss": 2.1482,
+  "peak_grad_norm_fixed": {
+   "1": 8.566,
+   "3": 5.019,
+   "12": 4.115,
+   "48": 3.867
+  },
+  "peak_grad_norm_tokens": {
+   "1": 15.179,
+   "3": 4.499,
+   "12": 4.115,
+   "48": 3.867
+  }
+ },
+ "config": {
+  "n_layer": 4,
+  "n_head": 4,
+  "n_embd": 128,
+  "block_size": 64,
+  "base_batch": 12,
+  "base_iters": 1000,
+  "lr": 0.003,
+  "eval_iters": 50,
+  "seed": 1337,
+  "seed2": 2024,
+  "beta2": 0.99,
+  "threads": 4
+ },
+ "curve": [
+  [
+   1,
+   1.9837,
+   2.0188
+  ],
+  [
+   3,
+   1.9502,
+   1.9359
+  ],
+  [
+   12,
+   1.9473,
+   1.9473
+  ],
+  [
+   48,
+   2.129,
+   2.1482
+  ]
+ ],
+ "experiments": [],
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39",
+  "threads": 4,
+  "cpu_count": 4,
+  "runner_python": "3.13.18"
+ }
+}

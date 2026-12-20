@@ -1,0 +1,95 @@
+vocabulary 65 characters; token budget 768,000 (12 sequences x 1000 steps x 64 tokens)
+
+Study 1: the arithmetic (half-life of Adam's second-moment average)
+  batch  steps  beta2 fixed  half-life (tokens)  beta2 for equal tokens  half-life
+      1  12000      0.99000               4,414                 0.99916     52,967
+      3   4000      0.99000              13,242                 0.99749     52,967
+     12   1000      0.99000              52,967                 0.99000     52,967
+     48    250      0.99000             211,868                 0.96060     52,967
+
+Study 2: equal token budget, beta2 fixed or matched in tokens (seed 1337)
+beta2 fixed                batch   1 x 12000 steps  beta2 0.99000  half-life   4,414 tokens  val  1.984  92s
+beta2 matched in tokens    batch   1 x 12000 steps  beta2 0.99916  half-life  52,967 tokens  val  2.019  93s
+beta2 fixed                batch   3 x  4000 steps  beta2 0.99000  half-life  13,242 tokens  val  1.950  41s
+beta2 matched in tokens    batch   3 x  4000 steps  beta2 0.99749  half-life  52,967 tokens  val  1.936  43s
+beta2 fixed                batch  12 x  1000 steps  beta2 0.99000  half-life  52,967 tokens  val  1.947  20s
+beta2 fixed                batch  48 x   250 steps  beta2 0.99000  half-life 211,868 tokens  val  2.129  14s
+beta2 matched in tokens    batch  48 x   250 steps  beta2 0.96060  half-life  52,967 tokens  val  2.148  14s
+
+Study 3: second seed (2024) for batches 3, 12 and 48
+beta2 fixed                batch   3 x  4000 steps  beta2 0.99000  half-life  13,242 tokens  val  1.944  42s
+beta2 matched in tokens    batch   3 x  4000 steps  beta2 0.99749  half-life  52,967 tokens  val  1.949  41s
+beta2 fixed                batch  12 x  1000 steps  beta2 0.99000  half-life  52,967 tokens  val  1.960  19s
+beta2 fixed                batch  48 x   250 steps  beta2 0.99000  half-life 211,868 tokens  val  2.113  14s
+beta2 matched in tokens    batch  48 x   250 steps  beta2 0.96060  half-life  52,967 tokens  val  2.135  14s
+
+{
+ "half_life_ratio_48_vs_1_fixed_beta2": 48.0,
+ "beta2_tokens": {
+  "1": 0.99916,
+  "3": 0.99749,
+  "12": 0.99,
+  "48": 0.9606
+ },
+ "half_life_tokens_fixed_beta2": {
+  "1": 4414,
+  "3": 13242,
+  "12": 52967,
+  "48": 211868
+ },
+ "val_loss_fixed": {
+  "1": 1.9837,
+  "3": 1.9502,
+  "12": 1.9473,
+  "48": 2.129
+ },
+ "val_loss_tokens": {
+  "1": 2.0188,
+  "3": 1.9359,
+  "12": 1.9473,
+  "48": 2.1482
+ },
+ "val_loss_fixed_seed2": {
+  "3": 1.9435,
+  "12": 1.9601,
+  "48": 2.1126
+ },
+ "val_loss_tokens_seed2": {
+  "3": 1.9489,
+  "12": 1.9601,
+  "48": 2.1353
+ },
+ "gain_tokens_minus_fixed": {
+  "1": -0.0351,
+  "3": 0.0143,
+  "12": 0.0,
+  "48": -0.0192
+ },
+ "gain_two_seed_mean": {
+  "3": 0.0044,
+  "48": -0.021
+ },
+ "gain_batch1_tokens_vs_fixed": -0.0351,
+ "gain_batch3_two_seed_mean": 0.0044,
+ "gain_batch48_two_seed_mean": -0.021,
+ "spread_fixed": 0.1817,
+ "spread_tokens": 0.2123,
+ "seed_to_seed_diff_batch12": 0.0128,
+ "worst_val_loss": 2.1482,
+ "peak_grad_norm_fixed": {
+  "1": 8.566,
+  "3": 5.019,
+  "12": 4.115,
+  "48": 3.867
+ },
+ "peak_grad_norm_tokens": {
+  "1": 15.179,
+  "3": 4.499,
+  "12": 4.115,
+  "48": 3.867
+ }
+}
+
+--- stderr ---
+/root/.cache/voyager-labs/cb4c768c4b63fc20/lib/python3.13/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))

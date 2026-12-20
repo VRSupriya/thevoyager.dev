@@ -481,5 +481,12 @@
   "week": 11,
   "title": "Build: a memory lab that loses your rules, stales your facts and keeps erased data, or a write gate for agent memory",
   "topic_key": "build:memory-lab-compaction-rule-loss-write-policy-poisoning-gate-tenant-key-erasure-vs-memory-write-gate:context-engineering-memory"
+ },
+ {
+  "date": "2026-12-20",
+  "track": "lab",
+  "week": 11,
+  "title": "Lab, Step 1 (part 9): we matched Adam's memory to the batch size, and it didn't help",
+  "topic_key": "lab:step1:part9:adam-beta2-half-life-tokens-vs-steps-batch-size-matching:context-engineering-memory"
  }
 ]

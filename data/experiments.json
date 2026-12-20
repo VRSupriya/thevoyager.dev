@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-16",
-  "title": "Temporal serverless worker cold start on Cloud Run",
-  "source_url": "https://cloud.google.com/blog/products/serverless/temporal-serverless-workers-on-cloud-run-worker-pools/",
-  "hypothesis": "With min instances 0, p95 backlog-to-start latency after 10 idle minutes is clearly higher than with min 1; adopt for bursty agent queues only if the gap fits your SLA.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-17",
   "title": "Trace-based vs final-message grading of agent runs",
   "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/four-eval-engineering-lessons/",
@@ -417,6 +410,13 @@
   "title": "Replay 20 agentic tasks through Gemini Helium",
   "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
   "hypothesis": "Helium passes within 5 points of your current mid-tier model at lower cost per passed task",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "INTELLECT-4 on your own long-horizon agent tasks",
+  "source_url": "https://primeintellect.ai/blog/intellect-4",
+  "hypothesis": "INTELLECT-4 in its native harness matches your current open model within 5 points at lower cost per solved task; vendor benchmark leads will not fully hold.",
   "status": "suggested"
  }
 ]

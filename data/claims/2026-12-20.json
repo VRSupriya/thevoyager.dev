@@ -1,0 +1,303 @@
+{
+ "date": "2026-12-20",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "LiteLLM",
+   "event_date": "2026-12-18",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "LiteLLM's maintainers published five GitHub advisories for the proxy on 18 December",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+     "quote": "Dec 18, 2026 (5 advisories)",
+     "verdict": "VERIFIED",
+     "fix": "Listing shows five advisories dated Dec 18 (two Critical, three High) and five more on Dec 16."
+    },
+    {
+     "kind": "number",
+     "claim": "Critical (CVSS 9.9): a mixed-case form Content-Type header lets any valid virtual key, even one limited to a single model, make the proxy send provider requests to an address the attacker picks, using the configured provider API key; can reach internal hosts and read environment variables incl. master key, database URL, cloud credentials",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+     "quote": "Mixed-case form Content-Type header lets any virtual key bypass request body checks and read the proxy's credentials (Critical, CVSS 9.9)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "A second Critical advisory (9.8) covers unauthenticated proxy_admin takeover through a spend-log query injection on older builds",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534",
+     "quote": "Unauthenticated proxy_admin takeover via failed-authentication spend-log query injection; Critical; CVSS 9.8",
+     "verdict": "VERIFIED",
+     "fix": "It is a failed-authentication request, no credentials needed."
+    },
+    {
+     "kind": "version",
+     "claim": "Affected: pip litellm below 1.108.33, 1.109.0 to below 1.112.9, 1.113.0 to below 1.113.7 and 1.114.0 to below 1.114.1",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+     "quote": "Below 1.108.33; 1.109.0 up to but not including 1.112.9; 1.113.0 up to but not including 1.113.7; 1.114.0 up to but not including 1.114.1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "unauthenticated takeover: below 1.108.21, and 1.109.0 to below 1.111.1; fixed in 1.108.21 or 1.111.1",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534",
+     "quote": "Affected versions: < 1.108.21; >= 1.109.0, < 1.111.1. Patched versions: 1.108.21 and 1.111.1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Fixed in: 1.114.1, 1.113.7, 1.112.9 or 1.108.33",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+     "quote": "Patched versions: 1.108.33, 1.112.9, 1.113.7, 1.114.1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "a third advisory is High, 8.8",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg",
+     "quote": "Authenticated spend-log query injection yields proxy_admin ... High, CVSS 8.8 (CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H)",
+     "verdict": "VERIFIED",
+     "fix": "The brief's other two advisories are also High, so 'a third advisory is High' is accurate but not exclusive."
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: at a reverse proxy or load balancer, reject requests whose Content-Type media type is not lowercase, and don't set parse_request_body_like_route to false",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+     "quote": "reject requests whose Content-Type media type is not written in lowercase ... setting general_settings.parse_request_body_like_route to false reintroduces this issue",
+     "verdict": "VERIFIED",
+     "fix": "This stopgap belongs to the 9.9 advisory only. The 9.8 takeover advisory lists no workaround, and the 8.8 advisory's workaround is disable_spend_logs and disable_error_logs true (plus avoiding the custom_code guardrail). The telegram_private line 'behind a Content-Type filter' therefore does not cover the 9.8 takeover builds; patching is the only listed fix there."
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated in the advisory",
+     "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv",
+     "quote": "(searched full page of all three linked advisories, GHSA-6g5v-v6mm-qqfv, GHSA-w3rf-r5cc-8jcg, GHSA-pr9m-xfj5-j534, for rotate/rotation/compromise/incident/exploited: no guidance on what to do if exploited; they only list exposed items such as provider API keys, master key, salt key, database URL, cloud credentials)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Prime Intellect INTELLECT-4",
+   "event_date": "2026-12-18",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "284B-parameter mixture-of-experts model with 13B active parameters and a 1M-token context, released 18 December",
+     "url": "https://primeintellect.ai/blog/intellect-4",
+     "quote": "284B-parameter Mixture-of-Experts model with 13B active parameters ... a 1M-token context window (DEC 18TH, 2026)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "published on Hugging Face under the MIT licence; post-trained from DeepSeek-V4-Flash-Base",
+     "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+     "quote": "INTELLECT-4 is released under the MIT License.",
+     "verdict": "VERIFIED",
+     "fix": "Licence is on the model card only; the blog post never names a licence (searched whole post). Base 'DeepSeek-V4-Flash-Base' is the model card wording; blog says DeepSeek-V4-Flash."
+    },
+    {
+     "kind": "other",
+     "claim": "Trained as a recursive language model: writes Python in a persistent kernel, calls tools from code, delegates to sub-agents and compacts its own context; a single rollout can run up to 48 hours",
+     "url": "https://primeintellect.ai/blog/intellect-4",
+     "quote": "It writes Python in a persistent kernel, calls tools from code, hands subtasks to sub-agents, and compacts its own context ... a single agentic rollout can run for up to 48 hours.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "trails Inkling 2 Small on DeepSWE 1.1 (58.0 vs 72.1) and GLM-5.3 Flash on Terminal-Bench 2.1 (81.0 vs 84.3)",
+     "url": "https://primeintellect.ai/blog/intellect-4",
+     "quote": "DeepSWE 1.1: INTELLECT-4 58.0, Inkling 2 Small 72.1, GLM-5.3 Flash 63.7; Terminal-Bench 2.1: 81.0, 81.3, 84.3",
+     "verdict": "VERIFIED",
+     "fix": "Numbers right. Also trails GLM-5.3 Flash on DeepSWE (63.7) and Inkling 2 Small on Terminal-Bench (81.3), and on EnterpriseOps-Gym, GDP.pdf, GameDevBench."
+    },
+    {
+     "kind": "attribution",
+     "claim": "it leads on several of Prime Intellect's own harness benchmarks",
+     "url": "https://primeintellect.ai/blog/intellect-4",
+     "quote": "for each one, reports the higher of the published score and its own evaluation score (paraphrase of the post's methodology)",
+     "verdict": "CORRECTED",
+     "fix": "It tops six benchmarks in the table (SWE-sweep, ProgramBench, AutomationBench, PI-AutomationBench, APEX-Agents 1.1, HLE-Diamond text only) and ties PI-OfficeQA v2. The post does not call them 'Prime Intellect's own harness benchmarks'; it says the table shows, per benchmark, the higher of the published score and Prime Intellect's own evaluation. Say 'on a vendor-run table that takes the better of published and its own scores'."
+    },
+    {
+     "kind": "other",
+     "claim": "designed around Prime Intellect's own agent harness, and serving needs vLLM with the model's own parsers",
+     "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+     "quote": "The intellect4 tokenizer mode, reasoning parser and tool-call parser are required. ... has no Jinja chat template.",
+     "verdict": "VERIFIED",
+     "fix": "Support is on vLLM main, expected in 0.37.0; nightly build until then. Blog: model was co-designed with the RLM harness (Prime Agent)."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "Hugging Face harness-hub (Qwen4 adapter)",
+   "event_date": "2026-12-18",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "published a single LoRA adapter for Qwen4-35B-A3B on 18 December covering low, high and xhigh reasoning levels",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+     "quote": "Published December 18, 2026 ... train one adapter for all three reasoning levels",
+     "verdict": "VERIFIED",
+     "fix": "'harness-hub' is the Hub namespace; the byline lists six Hugging Face people (Younes B, ben burtenshaw, Nathan Habib, Lysandre, Joel Niklaus, Lewis Tunstall); the page does not itself say 'harness-hub team'."
+    },
+    {
+     "kind": "other",
+     "claim": "trained with reinforcement learning inside the Pi coding agent on UltraTerminal tasks",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+     "quote": "the Pi coding agent ... our UltraTerminal dataset ... 447 tasks from the hard subset of UltraTerminal",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "The released checkpoint cut output tokens by 19% for a mean change of -0.4 points on avg@3",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+     "quote": "By step 140, the gap had narrowed to 0.4 points, and the model still used 19% fewer tokens.",
+     "verdict": "CORRECTED",
+     "fix": "19% and -0.4 are the table row for 'Baseline, step 140' (mean over six benchmark/effort settings); the page links step 140 to the release but never states outright that it is the released checkpoint. The post's headline figure is a different one: 'uses 21% fewer output tokens per solved attempt'. Also a separate 19-33% on SWE-bench Pro is for tasks both models solved. Say 'about 19% fewer tokens at step 140'."
+    },
+    {
+     "kind": "number",
+     "claim": "at low effort Terminal-Bench 2.1 dropped 4.5 points",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+     "quote": "The largest drop was on Terminal-Bench 2.1 at low effort (-4.5 points, 95% interval from -10.7 to +1.9).",
+     "verdict": "VERIFIED",
+     "fix": "The interval includes zero; the post says intervals included zero in all six comparisons."
+    },
+    {
+     "kind": "other",
+     "claim": "The adapter, a GGUF build and the dataset are on Hugging Face",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+     "quote": "harness-hub/Qwen4-35B-A3B-pi-adapted-GGUF ... harness-hub/UltraTerminal",
+     "verdict": "VERIFIED",
+     "fix": "No licence stated for any of them (searched whole post)."
+    },
+    {
+     "kind": "attribution",
+     "claim": "those numbers come from one harness and the authors' own evals",
+     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+     "quote": "Benchmarks are small (89 Terminal-Bench 2.1 tasks; 51 SWE-bench Pro Hard tasks).",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Sebastian Raschka",
+   "event_date": "2026-12-19",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "Raschka's roundup measures open-weight models as trailing the proprietary frontier by about three months",
+     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+     "quote": "That puts the Chinese and US open-weight leaders about 3 months apart (as of when this plot was created) by this measure.",
+     "verdict": "CORRECTED",
+     "fix": "The ~3 months is the gap between the Chinese and US open-weight leaders, not open vs proprietary. Open vs proprietary: 'anywhere from about 2 to 6 months' (Dec 3 post) and 'As of December 16, the best open-weight model was 106 days behind the proprietary frontier' (about 3.5 months). Also 'private labs like Anthropic and OpenAI are said to have more capable models internally'."
+    },
+    {
+     "kind": "number",
+     "claim": "Qwen4 test on a DGX Spark reaches about 55 tokens/s against 11.5 for Qwen3.8-27B, peak RAM 32.5 GiB against 20.2 GiB",
+     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+     "quote": "Peak RAM was 32.5 GiB for Qwen4 and 20.2 GiB for Qwen3.8-27B.",
+     "verdict": "VERIFIED",
+     "fix": "Setup: llama.cpp, 8K context, Q4_K_M weights."
+    },
+    {
+     "kind": "number",
+     "claim": "a lazy-loading mode drops it to 10.9 GiB for a 3.5 to 5% speed cost",
+     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+     "quote": "token generation was only about 5% slower with a 512-token prompt and 3.5% slower with a 4,096-token prompt.",
+     "verdict": "VERIFIED",
+     "fix": "10.9 GiB is the peak with --lazy-mode on."
+    },
+    {
+     "kind": "number",
+     "claim": "about 41% of DeepSeek's attempts hit the 1M-token limit on Terminal-Bench-Science, so its index score depends on context compaction",
+     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+     "quote": "AA reported that about 41% of DeepSeek's attempts on Terminal-Bench-Science hit the 1-million-token limit and counted as failures.",
+     "verdict": "CORRECTED",
+     "fix": "41% confirmed, and it is reported by Artificial Analysis (AA), quoted by Raschka. 'Depends on context compaction' is the brief's inference; the page says those attempts counted as failures (score would be about 71% instead of about 30% if they were not)."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Anthropic Rattle",
+   "url": "https://github.com/anthropics/rattle",
+   "event_date": "2026-12-19",
+   "quote": "Research preview. Not maintained and not accepting contributions.",
+   "verdict": "VERIFIED",
+   "fix": "Rust-like, dependently-typed language, contracts and proofs written in AnTT, Apache License 2.0 confirmed. Repo page shows no date (1 commit, no releases); event_date is approximate."
+  },
+  {
+   "name": "Fake Anthropic SDK packages on PyPI",
+   "url": "https://www.island.io/blog/beyond-pypi-uncovering-new-malware-behind-a-fake-anthropic-sdk",
+   "event_date": "2026-12-15",
+   "quote": "the official anthropic package on PyPI was not affected",
+   "verdict": "VERIFIED",
+   "fix": "anthropic-utils 0.28.1/0.28.2 and claude-utils 1.0.0/1.0.2/1.0.3 confirmed; 'Rebuild affected environments from trusted sources' and rotate exposed credentials confirmed. Post dated 15 Dec."
+  },
+  {
+   "name": "SpannerCG",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
+   "event_date": "2026-12-19",
+   "quote": "SpannerCG allows AI coding agents to use up to 50% fewer tokens and make up to 65% fewer tool calls.",
+   "verdict": "VERIFIED",
+   "fix": "Google blog says 'internal A/B tests'; licence is not on the blog but the repo (github.com/cloudspannerecosystem/spannercg) says 'Licensed under the MIT License'; repo is derived from CodeGraph by Colby Mchenry."
+  },
+  {
+   "name": "GitHub Copilot model deprecations",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+   "event_date": "2026-12-18",
+   "quote": "Kimi K3 ... Kimi K3.1 Pro; MAI-Code-1.1-Flash ... MAI Code 2 Flash",
+   "verdict": "VERIFIED",
+   "fix": "Business and Enterprise admins may need to enable the replacement models in model policies."
+  },
+  {
+   "name": "Cloudflare Spend Management",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/",
+   "event_date": "2026-12-19",
+   "quote": "blocks new billable invocations",
+   "verdict": "CORRECTED",
+   "fix": "Beta, Workers and Durable Objects only, and blocking at the cap confirmed. The 'up to about 10 minutes' lag is a Reddit user's warning quoted by InfoQ, not a Cloudflare statement; Cloudflare calls it near real time and aims for under a minute. Say 'a user reports spend can lag by up to about 10 minutes'."
+  },
+  {
+   "name": "BharatGen Param 2 Embedding 1B",
+   "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-142b-parameter-embedding-model-for-search-across-23-languages",
+   "event_date": "2026-12-18",
+   "quote": "an average of 79.97 across 20 tasks",
+   "verdict": "VERIFIED",
+   "fix": "1.42B params, Apache 2.0, English plus all 22 scheduled Indian languages confirmed. '8 GB' is 'a single GPU with at least 8 GB of free memory'. Searched article body for UAE/GCC: not mentioned (GCC only in site navigation)."
+  },
+  {
+   "name": "PRATHAM, Indian Army LLM",
+   "url": "https://inc42.com/buzz/pratham-inside-the-indian-armys-first-sovereign-ai-model/",
+   "event_date": "2026-12-15",
+   "quote": "independent benchmarking results supporting these claims have not been publicly disclosed",
+   "verdict": "CORRECTED",
+   "fix": "10B-parameter MoE, Neuralix AI, inaugurated 15 December (President Murmu), air-gapped, no independent benchmarks confirmed (article 18 Dec). 'For Army use only' is not in the article, which says 'Developed specifically for the Army' and integrated with the Army's EKAM AI platform; drop 'for Army use only' or say 'built for the Army'."
+  }
+ ]
+}

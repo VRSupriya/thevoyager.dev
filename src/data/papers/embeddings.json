@@ -1,0 +1,1183 @@
+{
+ "slug": "embeddings",
+ "title": "Embeddings and vector search",
+ "blurb": "Turning meaning into numbers, and finding the nearest ones fast.",
+ "query": "text embeddings dense retrieval vector search",
+ "generated": "2026-12-21",
+ "candidates": 140,
+ "classic": "2004.04906",
+ "reading_path": [
+  {
+   "why": "The classic: where it started",
+   "id": "2004.04906"
+  },
+  {
+   "why": "The map: a survey of the field",
+   "id": "2211.14876"
+  },
+  {
+   "why": "A key step forward",
+   "id": "1908.10084"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2212.10496"
+  },
+  {
+   "why": "Where it's going now",
+   "id": "2508.21038"
+  }
+ ],
+ "lists": {
+  "start_here": [
+   "2211.14876",
+   "2508.21038",
+   "2412.19048",
+   "2004.04906",
+   "2212.10496",
+   "2006.11632",
+   "1908.10084",
+   "2402.03216",
+   "2312.15503",
+   "2005.00181",
+   "2212.03533",
+   "1603.09320"
+  ],
+  "influential": [
+   "2004.04906",
+   "1908.10084",
+   "2212.10496",
+   "2402.03216",
+   "2508.21038",
+   "2212.03533",
+   "2412.19048",
+   "1603.09320",
+   "2007.00808",
+   "2005.00181",
+   "1405.4053",
+   "2211.14876"
+  ],
+  "trending": [
+   "2508.21038",
+   "2611.32203",
+   "2611.31495",
+   "2611.18179",
+   "2605.29507",
+   "2508.17858",
+   "2605.12487",
+   "2604.20429",
+   "2610.02148",
+   "2507.03761",
+   "2608.18855",
+   "2511.13885"
+  ]
+ },
+ "papers": {
+  "2211.14876": {
+   "arxiv": "2211.14876",
+   "version": 1,
+   "doi": "10.1145/3637870",
+   "title": "Dense Text Retrieval Based on Pretrained Language Models: A Survey",
+   "authors": [
+    "Wayne Xin Zhao",
+    "Jing Liu",
+    "Ruiyang Ren",
+    "Ji-Rong Wen"
+   ],
+   "year": 2022,
+   "date": "2022-11-27",
+   "venue": "ACM Transactions on Information Systems",
+   "abstract": "Text retrieval is a long-standing research topic on information seeking, where a system is required to return relevant information resources to user’s queries in natural language. From heuristic-based retrieval methods to learning-based ranking functions, the underlying retrieval models have been continually evolved with the ever-lasting technical innovation. To design effective retrieval models, a key point lies in how to learn text representations and model the relevance matching. The recent success of pretrained language models (PLM) sheds light on developing more capable text-retrieval approaches by leveraging the excellent modeling capacity of PLMs. With powerful PLMs, we can effectively learn the semantic representations of queries and texts in the latent representation space, and further construct the semantic matching function between the dense vectors for relevance modeling.…",
+   "tldr": "This survey systematically reviews the recent progress on PLM-based dense retrieval, and takes a new perspective to organize the related studies by four major aspects, including architecture, training, indexing and integration, and thoroughly summarize the mainstream techniques for each aspect.",
+   "citations": 571,
+   "influential": 10,
+   "cites_per_year": 140.4,
+   "upvotes": 0,
+   "code": "https://github.com/RUCAIBox/DenseRetrieval",
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1145/3637870",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.518,
+    "recency": 0.131,
+    "buzz": 0.0,
+    "learner": 1.0
+   },
+   "scores": {
+    "start_here": 0.786,
+    "influential": 0.5915
+   },
+   "sources": [
+    "openalex",
+    "arxiv",
+    "huggingface"
+   ],
+   "id": "2211.14876"
+  },
+  "2508.21038": {
+   "arxiv": "2508.21038",
+   "version": 2,
+   "doi": "10.48550/arxiv.2508.21038",
+   "title": "On the Theoretical Limitations of Embedding-Based Retrieval",
+   "authors": [
+    "Orion Weller",
+    "Michael Boratko",
+    "Iftekhar Naim",
+    "Jinhyuk Lee"
+   ],
+   "year": 2025,
+   "date": "2025-08-28",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Vector embeddings have been tasked with an ever-increasing set of retrieval tasks over the years, with a nascent rise in using them for reasoning, instruction-following, coding, and more. These new benchmarks push embeddings to work for any query and any notion of relevance that could be given. While prior works have pointed out theoretical limitations of vector embeddings, there is a common assumption that these difficulties are exclusively due to unrealistic queries, and those that are not can be overcome with better training data and larger models. In this work, we demonstrate that we may encounter these theoretical limitations in realistic settings with extremely simple queries. We connect known results in learning theory, showing that the number of top-k subsets of documents capable of being returned as the result of some query is limited by the dimension of the embedding. We…",
+   "tldr": "This work shows the limits of embedding models under the existing single vector paradigm and calls for future research to develop new techniques that can resolve this fundamental limitation.",
+   "citations": 216,
+   "influential": 19,
+   "cites_per_year": 164.4,
+   "upvotes": 21,
+   "code": "https://github.com/google-deepmind/limit",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/130b10e31f5c3d730162323b2685bd19-Abstract-Conference.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.554,
+    "recency": 0.519,
+    "buzz": 0.96,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.7049,
+    "influential": 0.7267,
+    "trending": 0.8011
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Accepted to ICLR'26",
+   "noticed": true,
+   "id": "2508.21038"
+  },
+  "2412.19048": {
+   "arxiv": "2412.19048",
+   "version": 2,
+   "doi": "10.48550/arxiv.2412.19048",
+   "title": "Jasper and Stella: distillation of SOTA embedding models",
+   "authors": [
+    "Dun Zhang",
+    "Jiacheng Li",
+    "Ziyang Zeng",
+    "Fulong Wang"
+   ],
+   "year": 2024,
+   "date": "2024-12-26",
+   "abstract": "A crucial component in many deep learning applications, such as Frequently Asked Questions (FAQ) and Retrieval-Augmented Generation (RAG), is dense retrieval. In this process, embedding models transform raw text into numerical vectors. However, the embedding models that currently excel on text embedding benchmarks, like the Massive Text Embedding Benchmark (MTEB), often have numerous parameters and high vector dimensionality. This poses challenges for their application in real-world scenarios. To address this issue, we propose a novel multi-stage distillation framework that enables a smaller student embedding model to distill multiple larger teacher embedding models through three carefully designed losses. Meanwhile, we utilize Matryoshka Representation Learning (MRL) to reduce the vector dimensionality of the student embedding model effectively. Our student model named Jasper with 2…",
+   "tldr": "This work proposes a novel multi-stage distillation framework that enables a smaller student embedding model to distill multiple larger teacher embedding models through three carefully designed losses, and utilizes Matryoshka Representation Learning (MRL) to reduce the vector dimensionality of the student embedding model effectively.",
+   "citations": 233,
+   "influential": 18,
+   "cites_per_year": 117.4,
+   "upvotes": 4,
+   "code": "https://github.com/NLPJCL/RAG-Retrieval",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2412.19048",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.523,
+    "recency": 0.372,
+    "buzz": 0.5,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6669,
+    "influential": 0.6562
+   },
+   "sources": [
+    "arxiv",
+    "huggingface",
+    "openalex"
+   ],
+   "comment": "7 pages, 1 figure",
+   "id": "2412.19048"
+  },
+  "2004.04906": {
+   "arxiv": "2004.04906",
+   "version": 3,
+   "doi": "10.18653/v1/2020.emnlp-main.550",
+   "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+   "authors": [
+    "Vladimir Karpukhin",
+    "Barlas Oğuz",
+    "Sewon Min",
+    "Patrick Lewis",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-01-01",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "Open-domain question answering relies on efficient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dual-encoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong Lucene-BM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.",
+   "tldr": "This work shows that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dual-encoder framework.",
+   "citations": 10420,
+   "influential": 1186,
+   "cites_per_year": 1494.9,
+   "upvotes": 3,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+   "signals": {
+    "relevance": 0.975,
+    "impact": 0.898,
+    "recency": 0.031,
+    "buzz": 0.431,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6626,
+    "influential": 0.8311
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "huggingface",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "comment": "EMNLP 2020",
+   "id": "2004.04906"
+  },
+  "2212.10496": {
+   "arxiv": "2212.10496",
+   "version": 1,
+   "doi": "10.18653/v1/2023.acl-long.99",
+   "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+   "authors": [
+    "Luyu Gao",
+    "Xueguang Ma",
+    "Jimmy Lin",
+    "Jamie Callan"
+   ],
+   "year": 2022,
+   "date": "2022-12-20",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "abstract": "While dense retrieval has been shown to be effective and efficient across tasks and languages, it remains difficult to create effective fully zero-shot dense retrieval systems when no relevance labels are available. In this paper, we recognize the difficulty of zero-shot learning and encoding relevance. Instead, we propose to pivot through Hypothetical Document Embeddings (HyDE). Given a query, HyDE first zero-shot prompts an instruction-following language model (e.g., InstructGPT) to generate a hypothetical document. The document captures relevance patterns but is “fake” and may contain hallucinations. Then, an unsupervised contrastively learned encoder (e.g., Contriever) encodes the document into an embedding vector. This vector identifies a neighborhood in the corpus embedding space, from which similar real documents are retrieved based on vector similarity. This second step grounds…",
+   "tldr": "The proposed Hypothetical Document Embeddings (HyDE) significantly outperforms the state-of-the-art unsupervised dense retriever Contriever and shows strong performance comparable to fine-tuned retrievers across various tasks and in non-English languages.",
+   "citations": 1478,
+   "influential": 118,
+   "cites_per_year": 369.2,
+   "upvotes": 6,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2023.acl-long.99",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.691,
+    "recency": 0.135,
+    "buzz": 0.605,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6322,
+    "influential": 0.7473
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "id": "2212.10496"
+  },
+  "2006.11632": {
+   "arxiv": "2006.11632",
+   "version": 2,
+   "doi": "10.1145/3394486.3403305",
+   "title": "Embedding-based Retrieval in Facebook Search",
+   "authors": [
+    "Jui-Ting Huang",
+    "Ashish Sharma",
+    "Shuying Sun",
+    "Li Xia",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-06-20",
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "abstract": "Search in social networks such as Facebook poses different challenges than in classical web search: besides the query text, it is important to take into account the searcher's context to provide relevant results. Their social graph is an integral part of this context and is a unique aspect of Facebook search. While embedding-based retrieval (EBR) has been applied in web search engines for years, Facebook search was still mainly based on a Boolean matching model. In this paper, we discuss the techniques for applying EBR to a Facebook Search system. We introduce the unified embedding framework developed to model semantic embeddings for personalized search, and the system to serve embedding-based retrieval in a typical search system based on an inverted index. We discuss various tricks and experiences on end-to-end optimization of the whole system, including ANN parameter tuning and…",
+   "tldr": "The unified embedding framework developed to model semantic embeddings for personalized search, and the system to serve embedding-based retrieval in a typical search system based on an inverted index are introduced.",
+   "citations": 574,
+   "influential": 22,
+   "cites_per_year": 88.3,
+   "upvotes": 0,
+   "code": "https://github.com/liyinxiao/UnifiedEmbeddingModel",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1145/3394486.3403305",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.506,
+    "recency": 0.039,
+    "buzz": 0.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.621,
+    "influential": 0.5803
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "9 pages, 3 figures, 3 tables, to be published in KDD '20",
+   "id": "2006.11632"
+  },
+  "1908.10084": {
+   "arxiv": "1908.10084",
+   "version": 1,
+   "doi": "10.18653/v1/d19-1410",
+   "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "authors": [
+    "Nils Reimers",
+    "Iryna Gurevych"
+   ],
+   "year": 2019,
+   "date": "2019-01-01",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "BERT (Devlin et al., 2018) and RoBERTa (Liu et al., 2019) has set a new state-of-the-art performance on sentence-pair regression tasks like semantic textual similarity (STS). However, it requires that both sentences are fed into the network, which causes a massive computational overhead: Finding the most similar pair in a collection of 10,000 sentences requires about 50 million inference computations (~65 hours) with BERT. The construction of BERT makes it unsuitable for semantic similarity search as well as for unsupervised tasks like clustering. In this publication, we present Sentence-BERT (SBERT), a modification of the pretrained BERT network that use siamese and triplet network structures to derive semantically meaningful sentence embeddings that can be compared using cosine-similarity. This reduces the effort for finding the most similar pair from 65 hours with BERT / RoBERTa to…",
+   "tldr": "Sentence-BERT (SBERT), a modification of the pretrained BERT network that use siamese and triplet network structures to derive semantically meaningful sentence embeddings that can be compared using cosine-similarity is presented.",
+   "citations": 26713,
+   "influential": 2803,
+   "cites_per_year": 3351.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/d19-1410",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 1.0,
+    "recency": 0.019,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6134,
+    "influential": 0.791
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "Published at EMNLP 2019",
+   "id": "1908.10084"
+  },
+  "2402.03216": {
+   "arxiv": "2402.03216",
+   "version": 5,
+   "doi": "10.18653/v1/2024.findings-acl.137",
+   "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+   "authors": [
+    "Jianlyu Chen",
+    "Shitao Xiao",
+    "Peitian Zhang",
+    "Kun Luo",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "abstract": "In this paper, we introduce a new embedding model called M3-Embedding, which is distinguished for its versatility in Multi-Linguality, Multi-Functionality, and Multi-Granularity. It provides a uniform support for the semantic retrieval of more than 100 working languages. It can simultaneously accomplish the three common retrieval functionalities: dense retrieval, multi-vector retrieval, and sparse retrieval. Besides, it is also capable of processing inputs of different granularities, spanning from short sentences to long documents of up to 8,192 tokens. The effective training of M3-Embedding presents a series of technical contributions. Notably, we propose a novel self-knowledge distillation approach, where the relevance scores from different retrieval functionalities can be integrated as the teacher signal to enhance the training quality. We also optimize the batching strategy, which…",
+   "tldr": "A novel self-knowledge distillation approach, where the relevance scores from different retrieval functionalities can be integrated as the teacher signal to enhance the training quality and improve the discriminativeness of embeddings.",
+   "citations": 3756,
+   "influential": 241,
+   "cites_per_year": 1264.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2024.findings-acl.137",
+   "signals": {
+    "relevance": 0.89,
+    "impact": 0.823,
+    "recency": 0.227,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6066,
+    "influential": 0.731
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2402.03216"
+  },
+  "2312.15503": {
+   "arxiv": "2312.15503",
+   "version": 2,
+   "doi": "10.18653/v1/2024.acl-long.191",
+   "title": "Llama2Vec: Unsupervised Adaptation of Large Language Models for Dense Retrieval",
+   "authors": [
+    "Chaofan Li",
+    "Zheng Liu",
+    "Shitao Xiao",
+    "Yingxia Shao",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-12-24",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "abstract": "Dense retrieval calls for discriminative embeddings to represent the semantic relationship between query and document. It may benefit from the using of large language models (LLMs), given LLMs’ strong capability on semantic understanding. However, the LLMs are learned by auto-regression, whose working mechanism is completely different from representing whole text as one discriminative embedding. Thus, it is imperative to study how to adapt LLMs properly so that they can be effectively initialized as the backbone encoder for dense retrieval. In this paper, we propose a novel approach, called Llama2Vec , which performs unsupervised adaptation of LLM for its dense retrieval application. Llama2Vec consists of two pretext tasks: EBAE (Embedding-Based Auto-Encoding) and EBAR (Embedding-Based Auto-Regression), where the LLM is prompted to reconstruct the input sentence and predict the next…",
+   "tldr": "This paper proposes a novel approach, called Llama2Vec, which performs unsupervised adaptation of LLM for its dense retrieval application, and substantially improves the model's fine-tuned performances on a variety of dense retrieval benchmarks.",
+   "citations": 211,
+   "influential": 7,
+   "cites_per_year": 70.5,
+   "upvotes": 2,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2024.acl-long.191",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.447,
+    "recency": 0.224,
+    "buzz": 0.341,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5625,
+    "influential": 0.5912
+   },
+   "sources": [
+    "openalex",
+    "arxiv"
+   ],
+   "comment": "ACL 2024",
+   "id": "2312.15503"
+  },
+  "2005.00181": {
+   "arxiv": "2005.00181",
+   "version": 3,
+   "doi": "10.1162/tacl_a_00369",
+   "title": "Sparse, Dense, and Attentional Representations for Text Retrieval",
+   "authors": [
+    "Yi Luan",
+    "Jacob Eisenstein",
+    "Kristina Toutanova",
+    "Michael Collins"
+   ],
+   "year": 2020,
+   "date": "2020-05-01",
+   "venue": "Transactions of the Association for Computational Linguistics",
+   "abstract": "Dual encoders perform retrieval by encoding documents and queries into dense low-dimensional vectors, scoring each document by its inner product with the query. We investigate the capacity of this architecture relative to sparse bag-of-words models and attentional neural networks. Using both theoretical and empirical analysis, we establish connections between the encoding dimension, the margin between gold and lower-ranked documents, and the document length, suggesting limitations in the capacity of fixed-length encodings to support precise retrieval of long documents. Building on these insights, we propose a simple neural model that combines the efficiency of dual encoders with some of the expressiveness of more costly attentional architectures, and explore sparse-dense hybrids to capitalize on the precision of sparse retrieval. These models outperform strong alternatives in…",
+   "tldr": "A simple neural model is proposed that combines the efficiency of dual encoders with some of the expressiveness of more costly attentional architectures, and is explored to explore sparse-dense hybrids to capitalize on the precision of sparse retrieval.",
+   "citations": 660,
+   "influential": 53,
+   "cites_per_year": 99.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1162/tacl_a_00369",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.548,
+    "recency": 0.036,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5613,
+    "influential": 0.6032
+   },
+   "sources": [
+    "openalex",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "comment": "To appear in TACL 2020. The arXiv version is a pre-MIT Press publication version",
+   "id": "2005.00181"
+  },
+  "2212.03533": {
+   "arxiv": "2212.03533",
+   "version": 2,
+   "doi": "10.48550/arxiv.2212.03533",
+   "title": "Text Embeddings by Weakly-Supervised Contrastive Pre-training",
+   "authors": [
+    "Liang Wang",
+    "Nan Yang",
+    "Xiaolong Huang",
+    "Binxing Jiao",
+    "et al."
+   ],
+   "year": 2022,
+   "date": "2022-12-07",
+   "abstract": "This paper presents E5, a family of state-of-the-art text embeddings that transfer well to a wide range of tasks. The model is trained in a contrastive manner with weak supervision signals from our curated large-scale text pair dataset (called CCPairs). E5 can be readily used as a general-purpose embedding model for any tasks requiring a single-vector representation of texts such as retrieval, clustering, and classification, achieving strong performance in both zero-shot and fine-tuned settings. We conduct extensive evaluations on 56 datasets from the BEIR and MTEB benchmarks. For zero-shot settings, E5 is the first model that outperforms the strong BM25 baseline on the BEIR retrieval benchmark without using any labeled data. When fine-tuned, E5 obtains the best results on the MTEB benchmark, beating existing embedding models with 40x more parameters.",
+   "tldr": "E5 is the first model that outperforms the strong BM25 baseline on the BEIR retrieval benchmark without using any labeled data, and when fine-tuned, E5 obtains the best results on the MTEB benchmark, beating existing embedding models with 40x more parameters.",
+   "citations": 2575,
+   "influential": 157,
+   "cites_per_year": 637.6,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2212.03533",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.748,
+    "recency": 0.133,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5561,
+    "influential": 0.6581
+   },
+   "sources": [
+    "openalex",
+    "pinned"
+   ],
+   "comment": "17 pages, v2 fixes the SummEval numbers",
+   "id": "2212.03533"
+  },
+  "1603.09320": {
+   "arxiv": "1603.09320",
+   "version": 4,
+   "doi": "10.1109/tpami.2018.2889473",
+   "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+   "authors": [
+    "Yu. A. Malkov",
+    "D. A. Yashunin"
+   ],
+   "year": 2016,
+   "date": "2016-03-30",
+   "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+   "abstract": "We present a new approach for the approximate K-nearest neighbor search based on navigable small world graphs with controllable hierarchy (Hierarchical NSW, HNSW). The proposed solution is fully graph-based, without any need for additional search structures, which are typically used at the coarse search stage of the most proximity graph techniques. Hierarchical NSW incrementally builds a multi-layer structure consisting from hierarchical set of proximity graphs (layers) for nested subsets of the stored elements. The maximum layer in which an element is present is selected randomly with an exponentially decaying probability distribution. This allows producing graphs similar to the previously studied Navigable Small World (NSW) structures while additionally having the links separated by their characteristic distance scales. Starting search from the upper layer together with utilizing the…",
+   "tldr": "The proposed general metric space search index is able to strongly outperform previous opensource state-of-the-art vector-only approaches and similarity of the algorithm to the skip list structure allows straightforward balanced distributed implementation.",
+   "citations": 4405,
+   "influential": 452,
+   "cites_per_year": 410.6,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/1603.09320",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.75,
+    "recency": 0.005,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5503,
+    "influential": 0.6528
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "13 pages, 15 figures",
+   "id": "1603.09320"
+  },
+  "2007.00808": {
+   "arxiv": "2007.00808",
+   "version": 2,
+   "doi": "10.48550/arxiv.2007.00808",
+   "title": "Approximate Nearest Neighbor Negative Contrastive Learning for Dense Text Retrieval",
+   "authors": [
+    "Lee Xiong",
+    "Chenyan Xiong",
+    "Ye Li",
+    "Kehan Tang",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-07-01",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Conducting text retrieval in a dense learned representation space has many intriguing advantages over sparse retrieval. Yet the effectiveness of dense retrieval (DR) often requires combination with sparse retrieval. In this paper, we identify that the main bottleneck is in the training mechanisms, where the negative instances used in training are not representative of the irrelevant documents in testing. This paper presents Approximate nearest neighbor Negative Contrastive Estimation (ANCE), a training mechanism that constructs negatives from an Approximate Nearest Neighbor (ANN) index of the corpus, which is parallelly updated with the learning process to select more realistic negative training instances. This fundamentally resolves the discrepancy between the data distribution used in the training and testing of DR. In our experiments, ANCE boosts the BERT-Siamese DR model to…",
+   "tldr": "Approximate nearest neighbor Negative Contrastive Estimation (ANCE) is presented, a training mechanism that constructs negatives from an Approximate Nearest Neighbor (ANN) index of the corpus, which is parallelly updated with the learning process to select more realistic negative training instances.",
+   "citations": 1925,
+   "influential": 295,
+   "cites_per_year": 297.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2007.00808",
+   "signals": {
+    "relevance": 0.75,
+    "impact": 0.706,
+    "recency": 0.039,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5259,
+    "influential": 0.6152
+   },
+   "sources": [
+    "openalex",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "id": "2007.00808"
+  },
+  "1405.4053": {
+   "arxiv": "1405.4053",
+   "version": 2,
+   "doi": "10.48550/arxiv.1405.4053",
+   "title": "Distributed Representations of Sentences and Documents",
+   "authors": [
+    "Quoc Viet Le",
+    "Tomáš Mikolov"
+   ],
+   "year": 2014,
+   "date": "2014-05-16",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Many machine learning algorithms require the input to be represented as a fixed-length feature vector. When it comes to texts, one of the most common fixed-length features is bag-of-words. Despite their popularity, bag-of-words features have two major weaknesses: they lose the ordering of the words and they also ignore semantics of the words. For example, \"powerful,\" \"strong\" and \"Paris\" are equally distant. In this paper, we propose Paragraph Vector, an unsupervised algorithm that learns fixed-length feature representations from variable-length pieces of texts, such as sentences, paragraphs, and documents. Our algorithm represents each document by a dense vector which is trained to predict words in the document. Its construction gives our algorithm the potential to overcome the weaknesses of bag-of-words models. Empirical results show that Paragraph Vectors outperform bag-of-words…",
+   "tldr": "Paragraph Vector is an unsupervised algorithm that learns fixed-length feature representations from variable-length pieces of texts, such as sentences, paragraphs, and documents, and its construction gives the algorithm the potential to overcome the weaknesses of bag-of-words models.",
+   "citations": 10423,
+   "influential": 1274,
+   "cites_per_year": 827.2,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v32/le14.html",
+   "signals": {
+    "relevance": 0.417,
+    "impact": 0.85,
+    "recency": 0.002,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4602,
+    "influential": 0.5927
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "id": "1405.4053"
+  },
+  "2611.32203": {
+   "arxiv": "2611.32203",
+   "version": 1,
+   "doi": "10.48550/arxiv.2611.32203",
+   "title": "OmniEVIE: Evidence-Vector-Informed Embedding for Multi-modal Retrieval",
+   "authors": [
+    "Zifei Wang",
+    "Wei Wen",
+    "Qiang Ji",
+    "Qian-Wen Zhang",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-11-24",
+   "abstract": "Multimodal retrieval must match dense pages, fine-grained entities, ordered video, and agent tools and memory. Single-vector embeddings lose local evidence, cross-encoders reread every recalled item online, and uncompressed late interaction is too large to serve. We present OmniEVIE, a 4.5B multi-vector embedding model covering text, images, visual documents, video, and tools with one compressed index and a three-stage retriever. Each record stores at most 128 int8 vectors of dimension 64 (9,472 bytes, or 8.82 GiB per million records), providing a mean vector, 1-bit signs, and int8 multi-vectors for coarse, middle, and final search while localizing each hit to a page region or video interval. Training, merging, indexing, and retrieval are co-designed: all tasks share one retrieval format, a three-grade evidence check removes false negatives, dynamic sampling follows the…",
+   "tldr": "OmniEVIE is presented, a 4.5B multi-vector embedding model covering text, images, visual documents, video, and tools with one compressed index and a three-stage retriever with co-designed training, merging, indexing, and retrieval.",
+   "citations": 1,
+   "influential": 0,
+   "cites_per_year": 2.0,
+   "upvotes": 3,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2611.32203",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.135,
+    "recency": 0.966,
+    "buzz": 0.431,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5261,
+    "influential": 0.4657,
+    "trending": 0.7611
+   },
+   "sources": [
+    "openalex",
+    "arxiv-new"
+   ],
+   "comment": "28 pages, 10 figures",
+   "noticed": true,
+   "id": "2611.32203"
+  },
+  "2611.31495": {
+   "arxiv": "2611.31495",
+   "version": 1,
+   "doi": "10.48550/arxiv.2611.31495",
+   "title": "ModernELECTRA: Replaced-Token Detection with Boundary-Window Reconstruction for Compact Encoders that Classify and Embed",
+   "authors": [
+    "Mykhailo Shtopko",
+    "Ihor Stepanov",
+    "Dmytro Vodianytskyi",
+    "Oleksandr Lukashov"
+   ],
+   "year": 2026,
+   "date": "2026-11-23",
+   "abstract": "ELECTRA-style replaced-token detection (RTD) is a sample-efficient objective for pre-training text encoders, and RTD-trained models such as DeBERTaV3 are strong on classification benchmarks. The same models, however, are known to be poor backbones for embedding tasks such as retrieval and semantic similarity: the binary \"original vs. replaced\" signal does not ask the final layer to retain the token identity and contextual content that dense representations rely on. We introduce ModernELECTRA, a pre-training recipe that keeps RTD as the main objective and adds a lightweight auxiliary task, boundary-window reconstruction. For every token, we sample a window of 3-12 tokens that strictly contains it and reconstruct the token's original identity only from the discriminator's hidden states at the two window boundaries. The task costs one small FFN at training time and is discarded…",
+   "tldr": "ModernELECTRA is introduced, a pre-training recipe that keeps RTD as the main objective and adds a lightweight auxiliary task, boundary-window reconstruction, for every token that strictly contains it and reconstructs the token's original identity only from the discriminator's hidden states at the two window boundaries.",
+   "citations": 1,
+   "influential": 0,
+   "cites_per_year": 2.0,
+   "upvotes": 5,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2611.31495",
+   "signals": {
+    "relevance": 0.887,
+    "impact": 0.135,
+    "recency": 0.961,
+    "buzz": 0.557,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4982,
+    "influential": 0.4441,
+    "trending": 0.7515
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "23 pages, 2 figures. Models: https://huggingface.co/knowledgator/EdgeCoder-31M and https://huggingface.co/knowledgator/EdgeCoder-Multilingual-61M. Code: https://github.com/Knowledgator/FlashDeBERTa",
+   "noticed": true,
+   "id": "2611.31495"
+  },
+  "2611.18179": {
+   "arxiv": "2611.18179",
+   "version": 3,
+   "doi": "10.48550/arxiv.2611.18179",
+   "title": "Explanations that Transfer: Interpreting Medical Retrieval with Sparse AutoEncoders",
+   "authors": [
+    "Diane Bouchacourt",
+    "Gaëtan Brison"
+   ],
+   "year": 2026,
+   "date": "2026-11-13",
+   "abstract": "Medical AI systems that answer users' queries rely on retrieving medical knowledge from large document collections. In this context, finetuning general models on medical datasets can improve retrieval relevance. Yet the dense embeddings underlying modern retrieval systems remain largely opaque, making it difficult to understand the mechanics behind their results. Moreover, adapting to a specific medical dataset risks losing transferability to new clinical corpora. In this work, we tackle these issues by applying Sparse Autoencoders (SAEs) to medical information retrieval, transforming dense text embeddings into semantically interpretable representations. To do so, our model combines a reconstruction objective with an InfoNCE contrastive loss that directly preserves query-document relevance. We evaluate three embedding models across six medical retrieval datasets, both in-domain and…",
+   "tldr": "This work applies Sparse Autoencoders (SAEs) to medical information retrieval, transforming dense text embeddings into semantically interpretable representations whose semantic content can be inferred from the queries and documents that activate them most strongly.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 3,
+   "code": "https://github.com/doctolib-lab/doctosae",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2611.18179",
+   "signals": {
+    "relevance": 0.863,
+    "impact": 0.0,
+    "recency": 0.951,
+    "buzz": 0.431,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5205,
+    "influential": 0.3495,
+    "trending": 0.6951
+   },
+   "sources": [
+    "arxiv",
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "Proceedings of Machine Learning Research 346, 2026 (Machine Learning for Health, ML4H 2026). Code: https://github.com/doctolib-lab/doctosae",
+   "noticed": true,
+   "id": "2611.18179"
+  },
+  "2605.29507": {
+   "arxiv": "2605.29507",
+   "version": 2,
+   "doi": "10.48550/arxiv.2605.29507",
+   "title": "Xetrieval: Mechanistically Explaining Dense Retrieval",
+   "authors": [
+    "Zhixin Cai",
+    "Jun Bai",
+    "Yang Liu",
+    "Jiaqi Li",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-05-28",
+   "abstract": "Explaining why dense retrievers assign high relevance scores remains challenging because retrieval decisions are made through opaque high-dimensional embeddings. Existing explanations often focus on surface signals, such as lexical matches, token alignments, or post-hoc textual rationales, and thus provide limited insight into the latent factors that shape dense retrieval behavior at the embedding level. We propose Xetrieval, an embedding-level mechanistic framework for explaining dense retrieval. Xetrieval first introduces a lightweight reasoning internalizer that approximates Chain-of-Thought reasoning directly in the embedding space with a single forward pass, enriching sentence embeddings with reasoning-oriented information while avoiding expensive autoregressive generation. It then decomposes these reasoning-enhanced embeddings into sparse, human-interpretable features, each…",
+   "tldr": "Xetrieval, a framework for explaining dense retrieval through feature elicitation, is introduced and it is shown that Xetrieval yields more interpretable features than an SAE baseline and identifies feature sets with a stronger influence on the retriever's scores.",
+   "citations": 2,
+   "influential": 0,
+   "cites_per_year": 3.5,
+   "upvotes": 16,
+   "code": "https://github.com/Hihiczx/Xetrieval",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2605.29507",
+   "signals": {
+    "relevance": 0.475,
+    "impact": 0.185,
+    "recency": 0.752,
+    "buzz": 0.88,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.4628,
+    "influential": 0.3699,
+    "trending": 0.6303
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Code: https://github.com/Hihiczx/Xetrieval ; Project page: https://hihiczx.github.io/Xetrieval",
+   "noticed": true,
+   "id": "2605.29507"
+  },
+  "2508.17858": {
+   "arxiv": "2508.17858",
+   "version": 2,
+   "doi": "10.3233/faia251083",
+   "title": "LexSemBridge: Fine-Grained Dense Representation Enhancement through Token-Aware Embedding Augmentation",
+   "authors": [
+    "Shaoxiong Zhan",
+    "Hai Lin",
+    "Hongming Tan",
+    "Xiaodong Cai",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-08-25",
+   "venue": "Frontiers in artificial intelligence and applications",
+   "abstract": "As queries in retrieval-augmented generation (RAG) pipelines powered by large language models (LLMs) become increasingly complex and diverse, dense retrieval models have demonstrated strong performance in semantic matching. Nevertheless, they often struggle with fine-grained retrieval tasks, where precise keyword alignment and span-level localization are required, even in cases with high lexical overlap that would intuitively suggest easier retrieval. To systematically evaluate this limitation, we introduce two targeted tasks, keyword retrieval and part-of-passage retrieval, designed to simulate practical fine-grained scenarios. Motivated by these observations, we propose LexSemBridge, a unified framework that enhances dense query representations through fine-grained, input-aware vector modulation. LexSemBridge constructs latent enhancement vectors from input tokens using three…",
+   "tldr": "This work proposes LexSemBridge, a unified framework that enhances dense query representations through fine-grained, input-aware vector modulation and shows that this modulation preserves the semantic direction while selectively amplifying discriminative dimensions.",
+   "citations": 10,
+   "influential": 0,
+   "cites_per_year": 7.6,
+   "upvotes": 10,
+   "code": "https://github.com/Jasaxion/LexSemBridge",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.3233/faia251083",
+   "signals": {
+    "relevance": 0.725,
+    "impact": 0.265,
+    "recency": 0.517,
+    "buzz": 0.745,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5393,
+    "influential": 0.4636,
+    "trending": 0.6216
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "8 pages, 4 figures. Accepted to ECAI",
+   "noticed": true,
+   "id": "2508.17858"
+  },
+  "2605.12487": {
+   "arxiv": "2605.12487",
+   "version": 1,
+   "doi": "10.48550/arxiv.2605.12487",
+   "title": "Task-Adaptive Embedding Refinement via Test-time LLM Guidance",
+   "authors": [
+    "Ariel Gera",
+    "Shir Ashury-Tahan",
+    "Gal Bloch",
+    "Ohad Eytan",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-05-12",
+   "abstract": "We explore the effectiveness of an LLM-guided query refinement paradigm for extending the usability of embedding models to challenging zero-shot search and classification tasks. Our approach refines the embedding representation of a user query using feedback from a generative LLM on a small set of documents, enabling embeddings to adapt in real time to the target task. We conduct extensive experiments with state-of-the-art text embedding models across a diverse set of challenging search and classification benchmarks. Empirical results indicate that LLM-guided query refinement yields consistent gains across all models and datasets, with relative improvements of up to +25% in literature search, intent detection, key-point matching, and nuanced query-instruction following. The refined queries improve ranking quality and induce clearer binary separation across the corpus, enabling the…",
+   "tldr": "This approach refines the embedding representation of a user query using feedback from a generative LLM on a small set of documents, enabling embeddings to adapt in real time to the target task, expanding the range of practical settings in which embedding models can be effectively deployed.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 1,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2605.12487",
+   "signals": {
+    "relevance": 0.825,
+    "impact": 0.0,
+    "recency": 0.737,
+    "buzz": 0.215,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4176,
+    "influential": 0.3058,
+    "trending": 0.5636
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2605.12487"
+  },
+  "2604.20429": {
+   "arxiv": "2604.20429",
+   "version": 1,
+   "doi": "10.48550/arxiv.2604.20429",
+   "title": "Efficient Remote Sensing Image-Text Retrieval via Interaction-Free Recall and Text-Guided Reranking",
+   "authors": [
+    "Xi Chen",
+    "Xu Chen",
+    "Xiamgyang Jia",
+    "Wei Wang",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-04-22",
+   "abstract": "Remote sensing (RS) image-text retrieval plays a critical role in understanding massive RS imagery. However, the dense multi-object distribution and complex backgrounds in RS imagery make it difficult to simultaneously achieve fine-grained cross-modal alignment and efficient retrieval. Existing methods either rely on complex cross-modal interactions that lead to low retrieval efficiency, or depend on large-scale vision-language adaptation, which requires massive data and computational resources. To address these issues, we develop a fast-then-fine (FTF) retrieval framework centered on interaction-free multi-granular recall and parameter-free text-guided cross-modal reranking with the Balanced Text-guided Interaction Block (BTIB). Specifically, interaction-free multi-granular recall pre-computes gallery embeddings and matches them with the corresponding query embedding without…",
+   "citations": 3,
+   "cites_per_year": 4.5,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2604.20429",
+   "signals": {
+    "relevance": 0.762,
+    "impact": 0.21,
+    "recency": 0.715,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4393,
+    "influential": 0.3799,
+    "trending": 0.5022
+   },
+   "sources": [
+    "arxiv",
+    "arxiv-new",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2604.20429"
+  },
+  "2610.02148": {
+   "arxiv": "2610.02148",
+   "version": 1,
+   "doi": "10.18653/2026.findings-emnlp.2470",
+   "title": "Omni-Embed-Mini: Binding Modalities Without Forgetting via Dense Distillation",
+   "authors": [
+    "Mohammed Irfan Kurpath",
+    "Jaseel Muhammad Kaithakkodan",
+    "Sahal Shaji Mullappilly",
+    "Ivan Laptev",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "abstract": "Extending a text embedding model to new modalities typically degrades text retrieval quality, and existing omni-modal embedders compensate with multi-billion parameters. We present Omni-Embed-Mini, a 0.9B-parameter model that maps text, speech, audio, images, video, and visually-rich documents into a single shared cosine space without updating any text-side parameter. Our key insight is that the teacher signal requires no separate embedding model: each media sample is paired with a dense cascaded caption, and the teacher target is simply the frozen backbone's own embedding of that caption. Because teacher and student share the same backbone weights, they inhabit byte-identical geometry, and lightweight projectors plus phased LoRA adapters on the modality encoders suffice for alignment. Training combines a Matryoshka SigLIP contrastive loss with an online hybrid hard-negative miner…",
+   "tldr": "This work presents Omni-Embed-Mini, a 0.9B-parameter model that maps text, speech, audio, images, video, and visually-rich documents into a single shared cosine space without updating any text-side parameter, and is competitive with the closed gemini-embedding-2, edging ahead of it on the overall-modality average.",
+   "citations": 3,
+   "influential": 0,
+   "cites_per_year": 3.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/2026.findings-emnlp.2470",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.174,
+    "recency": 0.616,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4368,
+    "influential": 0.3665,
+    "trending": 0.4822
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "Findings of EMNLP 2026. 26 pages, 8 figures, 14 tables. Project page: https://omniembed.cvmbzuai.com",
+   "noticed": true,
+   "id": "2610.02148"
+  },
+  "2507.03761": {
+   "arxiv": "2507.03761",
+   "version": 1,
+   "doi": "10.48550/arxiv.2507.03761",
+   "title": "Ranking-based Fusion Algorithms for Extreme Multi-label Text Classification (XMTC)",
+   "authors": [
+    "Celso França",
+    "Gestefane Rabbi",
+    "Thiago Salles",
+    "Washington Cunha",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-07-04",
+   "abstract": "In the context of Extreme Multi-label Text Classification (XMTC), where labels are assigned to text instances from a large label space, the long-tail distribution of labels presents a significant challenge. Labels can be broadly categorized into frequent, high-coverage \\textbf{head labels} and infrequent, low-coverage \\textbf{tail labels}, complicating the task of balancing effectiveness across all labels. To address this, combining predictions from multiple retrieval methods, such as sparse retrievers (e.g., BM25) and dense retrievers (e.g., fine-tuned BERT), offers a promising solution. The fusion of \\textit{sparse} and \\textit{dense} retrievers is motivated by the complementary ranking characteristics of these methods. Sparse retrievers compute relevance scores based on high-dimensional, bag-of-words representations, while dense retrievers utilize approximate nearest neighbor (ANN)…",
+   "tldr": "Rank-based fusion algorithms leverage differences by combining the precise matching capabilities of sparse retrievers with the semantic richness of dense retrievers, thereby producing a final ranking that improves the effectiveness across both head and tail labels.",
+   "citations": 4,
+   "influential": 0,
+   "cites_per_year": 2.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2507.03761",
+   "signals": {
+    "relevance": 0.875,
+    "impact": 0.161,
+    "recency": 0.482,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4493,
+    "influential": 0.3752,
+    "trending": 0.4669
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2507.03761"
+  },
+  "2608.18855": {
+   "arxiv": "2608.18855",
+   "version": 2,
+   "doi": "10.1145/3799682.3840844",
+   "title": "Think-to-Personalize: Unifying Reasoning and Retrieval for User-Centric Personalized Dense Retrieval",
+   "authors": [
+    "Angqing Jiang",
+    "Gaoming Zhang",
+    "Jianchun Song",
+    "Kena Qi",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-08-19",
+   "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+   "abstract": "Dense retrieval has become a cornerstone of modern local-lifestyle e-commerce search by encoding queries and items into semantic embedding spaces. While recent advancements have transitioned from BERT-based embedding models to Large Language Models (LLMs), most approaches still treat LLMs as static text encoders, neglecting their inherent reasoning capabilities. Furthermore, standard dense retrieval models remain query-centric, which is insufficient in e-commerce scenarios where sparse and ambiguous queries create an intent gap that can only be bridged by the rich context of user history. Meanwhile, existing personalized retrieval methods typically rely on implicit embedding interactions, which lack the reasoning capability to effectively disambiguate user intent from noisy historical behaviors. To address these challenges, we propose Think-to-Personalize (TTP), a novel framework that…",
+   "tldr": "Think-to-Personalize (TTP) is proposed, a novel framework that unifies explicit user-centric intent reasoning with dense retrieval and significantly outperforms state-of-the-art baselines on both proprietary and public benchmarks.",
+   "citations": 4,
+   "influential": 0,
+   "cites_per_year": 8.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1145/3799682.3840844",
+   "signals": {
+    "relevance": 0.5,
+    "impact": 0.271,
+    "recency": 0.844,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3824,
+    "influential": 0.3412,
+    "trending": 0.4553
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "Accepted at CIKM 2026. 11 pages, 8 figures, and 9 tables",
+   "noticed": true,
+   "id": "2608.18855"
+  },
+  "2511.13885": {
+   "arxiv": "2511.13885",
+   "version": 2,
+   "doi": "10.18653/2026.emnlp-industry.73",
+   "title": "Retrieval-GRPO: Reinforcement Learning for Dense Retrieval in Taobao Search",
+   "authors": [
+    "Xingxian Liu",
+    "Dongshuai Li",
+    "Jiahui Wan",
+    "T. Wen",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-11-17",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "Dense retrieval is a fundamental component of e-commerce search, projecting user queries and items into a shared semantic representation space for large-scale, real-time retrieval. While LLM-based embedding models are increasingly replacing BERT-style encoders, prevalent training pipelines still largely rely on BERT-like supervised fine-tuning and hard negative mining. Such paradigms require intricate offline negative construction, thereby constraining model iteration efficiency and limiting the evolution of learned semantic representations. We propose Retrieval-GRPO, a dense retrieval framework based on reinforcement learning. It dispenses with offline hard negative mining by performing dynamic Top-K candidates retrieval during training. Moreover, we introduce a relevance-oriented LLM as a reward model to provide real-time supervisory signals. Guided by the resulting reinforcement…",
+   "tldr": "Retrieval-GRPO is proposed, a multi-objective reinforcement learning-based dense retrieval framework designed to address challenges of large-scale real-time semantic retrieval and removes dependency on hard negatives and mitigates the seesaw effect through collaborative multi-objective optimization.",
+   "citations": 11,
+   "influential": 0,
+   "cites_per_year": 10.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/2026.emnlp-industry.73",
+   "signals": {
+    "relevance": 0.67,
+    "impact": 0.297,
+    "recency": 0.58,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4267,
+    "influential": 0.3933,
+    "trending": 0.4382
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "noticed": true,
+   "id": "2511.13885"
+  }
+ },
+ "weights": {
+  "start_here": {
+   "relevance": 0.3,
+   "impact": 0.25,
+   "recency": 0.05,
+   "buzz": 0.05,
+   "learner": 0.35
+  },
+  "influential": {
+   "relevance": 0.3,
+   "impact": 0.55,
+   "recency": 0.05,
+   "buzz": 0.1,
+   "learner": 0.0
+  },
+  "trending": {
+   "relevance": 0.35,
+   "impact": 0.1,
+   "recency": 0.3,
+   "buzz": 0.25,
+   "learner": 0.0
+  }
+ },
+ "failed": []
+}

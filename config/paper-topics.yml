@@ -1,7 +1,8 @@
 # 📄 Paper Room topics. scripts/fetch_papers.py searches each topic, ranks the papers and writes
 # src/data/papers/<slug>.json. `query` goes to OpenAlex and arXiv; `must` are words a paper's title or
 # abstract needs at least one of (keeps off-topic papers out); `pin` lists arXiv ids that are always
-# considered (landmark papers search may miss).
+# considered (landmark papers search may miss). `also` (optional) lists words of which at least one must
+# appear as well, for topics whose `must` words are common in other fields.
 
 topics:
   - slug: transformers
@@ -70,6 +71,7 @@ topics:
   - slug: evaluation
     title: Evaluating language models
     blurb: How we measure what models can do, and why benchmarks can mislead.
-    query: evaluation benchmark large language models
-    must: [evaluation, benchmark, benchmarks]
-    pin: ["2009.03300", "2306.05685", "2211.09110"]
+    query: evaluating large language models benchmark
+    must: [evaluation, evaluating, benchmark, benchmarks]
+    also: [large language model, large language models, llm, llms]
+    pin: ["2009.03300", "2306.05685", "2211.09110", "2307.03109"]

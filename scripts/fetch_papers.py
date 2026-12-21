@@ -353,7 +353,10 @@ def score(pool: list[dict], topic: dict, guides: set[str]) -> None:
         hits = sum(len(re.findall(rf"\b{re.escape(m)}\b", (p.get("abstract") or "").lower())) for m in must)
         in_title = any(re.search(rf"\b{re.escape(m)}\b", title) for m in must)
         # On topic: pinned, the title names the topic, or the abstract keeps coming back to it.
-        p["on_topic"] = p.get("arxiv") in pins or in_title or hits >= 2
+        # `also`: words of which at least one must appear too (e.g. keeps "evaluation" to language models).
+        text = f"{title} {(p.get('abstract') or '').lower()}"
+        also_ok = not topic.get("also") or any(re.search(rf"\b{re.escape(a.lower())}\b", text) for a in topic["also"])
+        p["on_topic"] = p.get("arxiv") in pins or ((in_title or hits >= 2) and also_ok)
         p["_in_title"] = in_title
         rel = max(p["ranks"].values(), default=0.0)
         if in_title:

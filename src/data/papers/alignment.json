@@ -1,0 +1,1217 @@
+{
+ "slug": "alignment",
+ "title": "Alignment and RLHF",
+ "blurb": "How models learn to be helpful and safe from human feedback.",
+ "query": "reinforcement learning from human feedback alignment language models",
+ "generated": "2026-12-21",
+ "candidates": 110,
+ "classic": "2203.02155",
+ "reading_path": [
+  {
+   "why": "The classic: where it started",
+   "id": "2203.02155"
+  },
+  {
+   "why": "The map: a survey of the field",
+   "id": "2312.14925"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2204.05862"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2305.18290"
+  },
+  {
+   "why": "Where it's going now",
+   "id": "2605.27355"
+  }
+ ],
+ "lists": {
+  "start_here": [
+   "2203.02155",
+   "2312.14925",
+   "2310.12773",
+   "2204.05862",
+   "2504.12501",
+   "2305.03047",
+   "2307.12950",
+   "2605.27355",
+   "2305.18290",
+   "2402.04792",
+   "2212.08073",
+   "2408.10075"
+  ],
+  "influential": [
+   "2203.02155",
+   "2204.05862",
+   "2305.18290",
+   "2310.12773",
+   "2212.08073",
+   "2402.04792",
+   "2303.11366",
+   "2303.17651",
+   "2312.14925",
+   "2305.03047",
+   "2309.16609",
+   "2504.12501"
+  ],
+  "trending": [
+   "2605.27355",
+   "2607.03248",
+   "2507.04453",
+   "2602.01685",
+   "2604.02507",
+   "2508.01930",
+   "doi:10.1016/j.eswa.2025.130113",
+   "2506.22578",
+   "2507.04136",
+   "2612.24019",
+   "2612.22550",
+   "2610.23550"
+  ]
+ },
+ "papers": {
+  "2203.02155": {
+   "arxiv": "2203.02155",
+   "version": 1,
+   "doi": "10.52202/068431-2011",
+   "title": "Training Language Models to Follow Instructions with Human Feedback",
+   "authors": [
+    "Long Ouyang",
+    "Jeffrey Wu",
+    "Xu Jiang",
+    "Diogo Almeida",
+    "et al."
+   ],
+   "year": 2022,
+   "date": "2022-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Making language models bigger does not inherently make them better at following a user's intent. For example, large language models can generate outputs that are untruthful, toxic, or simply not helpful to the user. In other words, these models are not aligned with their users. In this paper, we show an avenue for aligning language models with user intent on a wide range of tasks by fine-tuning with human feedback. Starting with a set of labeler-written prompts and prompts submitted through the OpenAI API, we collect a dataset of labeler demonstrations of the desired model behavior, which we use to fine-tune GPT-3 using supervised learning. We then collect a dataset of rankings of model outputs, which we use to further fine-tune this supervised model using reinforcement learning from human feedback. We call the resulting models InstructGPT. In human evaluations on our prompt…",
+   "tldr": "The results show that fine-tuning with human feedback is a promising direction for aligning language models with human intent and showing improvements in truthfulness and reductions in toxic output generation while having minimal performance regressions on public NLP datasets.",
+   "citations": 33646,
+   "influential": 2622,
+   "cites_per_year": 6770.9,
+   "upvotes": 26,
+   "code": "https://github.com/openai/following-instructions-human-feedback",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/068431-2011",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 1.0,
+    "recency": 0.083,
+    "buzz": 0.802,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.7867,
+    "influential": 0.9344
+   },
+   "sources": [
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "id": "2203.02155"
+  },
+  "2312.14925": {
+   "arxiv": "2312.14925",
+   "version": 3,
+   "doi": "10.48550/arxiv.2312.14925",
+   "title": "A Survey of Reinforcement Learning from Human Feedback",
+   "authors": [
+    "Timo Kaufmann",
+    "Paul Weng",
+    "Viktor Bengs",
+    "Eyke Hüllermeier"
+   ],
+   "year": 2023,
+   "date": "2023-12-22",
+   "venue": "Transactions on machine learning research",
+   "abstract": "Reinforcement learning from human feedback (RLHF) is a variant of reinforcement learning (RL) that learns from human feedback instead of relying on an engineered reward function. Building on prior work on the related setting of preference-based reinforcement learning (PbRL), it stands at the intersection of artificial intelligence and human-computer interaction. This positioning provides a promising approach to enhance the performance and adaptability of intelligent systems while also improving the alignment of their objectives with human values. The success in training large language models (LLMs) has impressively demonstrated this potential in recent years, where RLHF has played a decisive role in directing the model's capabilities towards human objectives. This article provides an overview of the fundamentals of RLHF, exploring how RL agents interact with human feedback. While…",
+   "tldr": "This article provides an overview of the fundamentals of RLHF, exploring how RL agents interact with human feedback, and provides the most comprehensive coverage in control and robotics, where many fundamental techniques originate.",
+   "citations": 570,
+   "influential": 24,
+   "cites_per_year": 190.1,
+   "upvotes": 1,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://openreview.net/pdf?id=f7OkIurx4b",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.54,
+    "recency": 0.223,
+    "buzz": 0.169,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.7346,
+    "influential": 0.625
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Published version (TMLR): https://openreview.net/pdf?id=f7OkIurx4b",
+   "id": "2312.14925"
+  },
+  "2310.12773": {
+   "arxiv": "2310.12773",
+   "version": 1,
+   "doi": "10.48550/arxiv.2310.12773",
+   "title": "Safe RLHF: Safe Reinforcement Learning from Human Feedback",
+   "authors": [
+    "Josef Dai",
+    "Xuehai Pan",
+    "Ruiyang Sun",
+    "Jiaming Ji",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-10-19",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "With the development of large language models (LLMs), striking a balance between the performance and safety of AI systems has never been more critical. However, the inherent tension between the objectives of helpfulness and harmlessness presents a significant challenge during LLM training. To address this issue, we propose Safe Reinforcement Learning from Human Feedback (Safe RLHF), a novel algorithm for human value alignment. Safe RLHF explicitly decouples human preferences regarding helpfulness and harmlessness, effectively avoiding the crowdworkers' confusion about the tension and allowing us to train separate reward and cost models. We formalize the safety concern of LLMs as an optimization task of maximizing the reward function while satisfying specified cost constraints. Leveraging the Lagrangian method to solve this constrained problem, Safe RLHF dynamically adjusts the balance…",
+   "tldr": "This work formalizes the safety concern of LLMs as an optimization task of maximizing the reward function while satisfying specified cost constraints and proposes Safe Reinforcement Learning from Human Feedback (Safe RLHF), a novel algorithm for human value alignment.",
+   "citations": 1068,
+   "influential": 115,
+   "cites_per_year": 336.6,
+   "upvotes": 27,
+   "code": "https://github.com/pku-alignment/safe-rlhf",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/dd1577afd396928ed64216f3f1fd5556-Abstract-Conference.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.643,
+    "recency": 0.205,
+    "buzz": 0.811,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.704,
+    "influential": 0.745
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2310.12773"
+  },
+  "2204.05862": {
+   "arxiv": "2204.05862",
+   "version": 1,
+   "doi": "10.48550/arxiv.2204.05862",
+   "title": "Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback",
+   "authors": [
+    "Yuntao Bai",
+    "Andy Jones",
+    "Kamal Ndousse",
+    "Amanda Askell",
+    "et al."
+   ],
+   "year": 2022,
+   "date": "2022-04-12",
+   "abstract": "We apply preference modeling and reinforcement learning from human feedback (RLHF) to finetune language models to act as helpful and harmless assistants. We find this alignment training improves performance on almost all NLP evaluations, and is fully compatible with training for specialized skills such as python coding and summarization. We explore an iterated online mode of training, where preference models and RL policies are updated on a weekly cadence with fresh human feedback data, efficiently improving our datasets and models. Finally, we investigate the robustness of RLHF training, and identify a roughly linear relation between the RL reward and the square root of the KL divergence between the policy and its initialization. Alongside our main results, we perform peripheral analyses on calibration, competing objectives, and the use of OOD detection, compare our models with human…",
+   "tldr": "An iterated online mode of training, where preference models and RL policies are updated on a weekly cadence with fresh human feedback data, and a roughly linear relation between the RL reward and the square root of the KL divergence between the policy and its initialization is identified.",
+   "citations": 6465,
+   "influential": 544,
+   "cites_per_year": 1377.7,
+   "upvotes": 5,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2204.05862",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.814,
+    "recency": 0.096,
+    "buzz": 0.436,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6526,
+    "influential": 0.7961
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "huggingface",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "comment": "Data available at https://github.com/anthropics/hh-rlhf",
+   "id": "2204.05862"
+  },
+  "2504.12501": {
+   "arxiv": "2504.12501",
+   "version": 13,
+   "doi": "10.48550/arxiv.2504.12501",
+   "title": "Reinforcement Learning from Human Feedback",
+   "authors": [
+    "Nathan O. Lambert"
+   ],
+   "year": 2025,
+   "date": "2025-04-16",
+   "abstract": "Reinforcement learning from human feedback (RLHF) has become a crucial tool to build the latest machine learning systems at scale. The field grew around the core methods of RLHF into today's broader suite of post-training techniques. In this book, we give a comprehensive introduction to the core methods for post-training models for people with some level of quantitative background, organized around the canonical RLHF recipe. The book starts with what RLHF does and why it was created, with seminal technical milestones in its young history and a primer on reinforcement learning context needed to understand the book. The core of the book details every optimization stage in using RLHF, from starting with instruction tuning to training a reward model and finally all of rejection sampling, reinforcement learning, on-policy distillation, and direct alignment algorithms. The book also…",
+   "tldr": "This book gives a comprehensive introduction to the core methods for post-training models for people with some level of quantitative background, organized around the canonical RLHF recipe.",
+   "citations": 178,
+   "influential": 8,
+   "cites_per_year": 105.9,
+   "upvotes": 4,
+   "code": "https://github.com/natolambert/rlhf-book",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2504.12501",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.454,
+    "recency": 0.432,
+    "buzz": 0.392,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6472,
+    "influential": 0.6105
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "249 pages. Web-native version at https://rlhfbook.com/ Continually improving, latest version at website",
+   "id": "2504.12501"
+  },
+  "2305.03047": {
+   "arxiv": "2305.03047",
+   "version": 2,
+   "doi": "10.52202/075280-0115",
+   "title": "Principle-Driven Self-Alignment of Language Models from Scratch with Minimal Human Supervision",
+   "authors": [
+    "Zhiqing Sun",
+    "Yikang Shen",
+    "Qinhong Zhou",
+    "Hongxin Zhang",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Recent AI-assistant agents, such as ChatGPT, predominantly rely on supervised fine-tuning (SFT) with human annotations and reinforcement learning from human feedback (RLHF) to align the output of large language models (LLMs) with human intentions, ensuring they are helpful, ethical, and reliable. However, this dependence can significantly constrain the true potential of AI-assistant agents due to the high cost of obtaining human supervision and the related issues on quality, reliability, diversity, self-consistency, and undesirable biases. To address these challenges, we propose a novel approach called SELF-ALIGN, which combines principle-driven reasoning and the generative power of LLMs for the self-alignment of AI agents with minimal human supervision. Our approach encompasses four stages: first, we use an LLM to generate synthetic prompts, and a topic-guided method to augment the…",
+   "tldr": "An AI assistant named Dromedary is developed, which combines principle-driven reasoning and the generative power of LLMs for the self-alignment of AI agents with minimal human supervision and significantly surpasses the performance of several state-of-the-art AI systems on benchmark datasets with various settings.",
+   "citations": 547,
+   "influential": 37,
+   "cites_per_year": 137.8,
+   "upvotes": 1,
+   "code": "https://github.com/IBM/Dromedary",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-0115",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.53,
+    "recency": 0.137,
+    "buzz": 0.169,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6403,
+    "influential": 0.6153
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted at NeurIPS 2023 (Spotlight). Project page: https://github.com/IBM/Dromedary",
+   "id": "2305.03047"
+  },
+  "2307.12950": {
+   "arxiv": "2307.12950",
+   "version": 3,
+   "doi": "10.48550/arxiv.2307.12950",
+   "title": "RLCD: Reinforcement Learning from Contrastive Distillation for Language Model Alignment",
+   "authors": [
+    "Kevin Yang",
+    "Dan Klein",
+    "Aslı Çelikyılmaz",
+    "Nanyun Peng",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-07-24",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "We propose Reinforcement Learning from Contrastive Distillation (RLCD), a method for aligning language models to follow principles expressed in natural language (e.g., to be more harmless) without using human feedback. RLCD creates preference pairs from two contrasting model outputs, one using a positive prompt designed to encourage following the given principles, and one using a negative prompt designed to encourage violating them. Using two different prompts causes model outputs to be more differentiated on average, resulting in cleaner preference labels in the absence of human annotations. We then use the preference pairs to train a preference model, which is in turn used to improve a base unaligned language model via reinforcement learning. Empirically, RLCD outperforms RLAIF (Bai et al., 2022b) and context distillation (Huang et al., 2022) baselines across three diverse alignment…",
+   "tldr": "Reinforcement Learning from Contrastive Distillation (RLCD), a method for aligning language models to follow principles expressed in natural language without using human feedback, outperforms RLAIF and context distillation baselines across three diverse alignment tasks.",
+   "citations": 104,
+   "influential": 11,
+   "cites_per_year": 30.5,
+   "upvotes": 11,
+   "code": "https://github.com/facebookresearch/rlcd",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/5bd09a559a8c8e230697107b0f353d39-Abstract-Conference.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.368,
+    "recency": 0.182,
+    "buzz": 0.604,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6238,
+    "influential": 0.5719
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "ICLR 2024",
+   "id": "2307.12950"
+  },
+  "2605.27355": {
+   "arxiv": "2605.27355",
+   "version": 2,
+   "doi": "10.48550/arxiv.2605.27355",
+   "title": "Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases",
+   "authors": [
+    "Dongyoon Hahm",
+    "Dylan Hadfield-Menell",
+    "Kimin Lee"
+   ],
+   "year": 2026,
+   "date": "2026-05-26",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Reinforcement Learning from Human Feedback (RLHF) is the standard method to align Large Language Models (LLMs) with human preferences. In this work, we introduce alignment tampering, a potential vulnerability where the LLM undergoing alignment influences the preference dataset, causing RLHF to amplify undesired behaviors. This arises from core limitations of RLHF: (1) preference datasets are constructed from the LLM's own outputs, allowing it to influence them, and (2) pairwise comparisons only indicate which response is better, not why. These limitations can be exploited to cause alignment tampering. For example, if an LLM generates biased responses with higher quality, annotators will prefer them based on quality. However, preference labels do not distinguish quality from bias, and the reward model inherits this limitation. Optimizing such rewards through reinforcement learning or…",
+   "tldr": "This work introduces alignment tampering, a potential vulnerability where the LLM undergoing alignment influences the preference dataset, causing RLHF to amplify undesired behaviors and reveals structural vulnerabilities of current RLHF.",
+   "citations": 7,
+   "influential": 0,
+   "cites_per_year": 12.2,
+   "upvotes": 2,
+   "code": "https://github.com/alignment-tampering/alignment-tampering",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v306/hahm26a.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.293,
+    "recency": 0.752,
+    "buzz": 0.267,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6167,
+    "influential": 0.5254,
+    "trending": 0.6716
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted at ICML 2026, Source code: https://alignment-tampering.github.io/",
+   "noticed": true,
+   "id": "2605.27355"
+  },
+  "2305.18290": {
+   "arxiv": "2305.18290",
+   "version": 3,
+   "doi": "10.52202/075280-2338",
+   "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+   "authors": [
+    "Rafael Rafailov",
+    "Archit Sharma",
+    "Eric Mitchell",
+    "Christopher D. Manning",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "While large-scale unsupervised language models (LMs) learn broad world knowledge and some reasoning skills, achieving precise control of their behavior is difficult due to the completely unsupervised nature of their training. Existing methods for gaining such steerability collect human labels of the relative quality of model generations and fine-tune the unsupervised LM to align with these preferences, often with reinforcement learning from human feedback (RLHF). However, RLHF is a complex and often unstable procedure, first fitting a reward model that reflects the human preferences, and then fine-tuning the large unsupervised LM using reinforcement learning to maximize this estimated reward without drifting too far from the original model. In this paper we introduce a new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed…",
+   "tldr": "A new parameterization of the reward model in RLHF that enables extraction of the corresponding optimal policy in closed form is introduced, allowing us to solve the standard RLHF problem with only a simple classification loss.",
+   "citations": 13725,
+   "influential": 2464,
+   "cites_per_year": 3457.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-2338",
+   "signals": {
+    "relevance": 0.833,
+    "impact": 0.944,
+    "recency": 0.137,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6152,
+    "influential": 0.776
+   },
+   "sources": [
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "id": "2305.18290"
+  },
+  "2402.04792": {
+   "arxiv": "2402.04792",
+   "version": 2,
+   "doi": "10.48550/arxiv.2402.04792",
+   "title": "Direct Language Model Alignment from Online AI Feedback",
+   "authors": [
+    "Shangmin Guo",
+    "Biao Zhang",
+    "Tianlin Liu",
+    "Tianqi Liu",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-02-07",
+   "abstract": "Direct alignment from preferences (DAP) methods, such as DPO, have recently emerged as efficient alternatives to reinforcement learning from human feedback (RLHF), that do not require a separate reward model. However, the preference datasets used in DAP methods are usually collected ahead of training and never updated, thus the feedback is purely offline. Moreover, responses in these datasets are often sampled from a language model distinct from the one being aligned, and since the model evolves over training, the alignment phase is inevitably off-policy. In this study, we posit that online feedback is key and improves DAP methods. Our method, online AI feedback (OAIF), uses an LLM as annotator: on each training iteration, we sample two responses from the current model and prompt the LLM annotator to choose which one is preferred, thus providing online feedback. Despite its simplicity,…",
+   "tldr": "This study proposes and demonstrates via human evaluation in several tasks that OAIF outperforms both offline DAP and RLHF methods, and shows that the feedback leveraged in OAIF is easily controllable, via instruction prompts to the LLM annotator.",
+   "citations": 359,
+   "influential": 51,
+   "cites_per_year": 125.1,
+   "upvotes": 36,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2402.04792",
+   "signals": {
+    "relevance": 0.99,
+    "impact": 0.534,
+    "recency": 0.238,
+    "buzz": 0.878,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6088,
+    "influential": 0.6904
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "18 pages, 9 figures, 4 tables",
+   "id": "2402.04792"
+  },
+  "2212.08073": {
+   "arxiv": "2212.08073",
+   "version": 1,
+   "doi": "10.48550/arxiv.2212.08073",
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "authors": [
+    "Yuntao Bai",
+    "Saurav Kadavath",
+    "Sandipan Kundu",
+    "Amanda Askell",
+    "et al."
+   ],
+   "year": 2022,
+   "date": "2022-12-15",
+   "abstract": "As AI systems become more capable, we would like to enlist their help to supervise other AIs. We experiment with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs. The only human oversight is provided through a list of rules or principles, and so we refer to the method as 'Constitutional AI'. The process involves both a supervised learning and a reinforcement learning phase. In the supervised phase we sample from an initial model, then generate self-critiques and revisions, and then finetune the original model on revised responses. In the RL phase, we sample from the finetuned model, use a model to evaluate which of the two samples is better, and then train a preference model from this dataset of AI preferences. We then train with RL using the preference model as the reward signal, i.e. we use 'RL from AI…",
+   "tldr": "This work experiments with methods for training a harmless AI assistant through self-improvement, without any human labels identifying harmful outputs, and makes it possible to control AI behavior more precisely and with far fewer human labels.",
+   "citations": 7983,
+   "influential": 288,
+   "cites_per_year": 1987.6,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2212.08073",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.819,
+    "recency": 0.134,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5739,
+    "influential": 0.6972
+   },
+   "sources": [
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "id": "2212.08073"
+  },
+  "2408.10075": {
+   "arxiv": "2408.10075",
+   "version": 1,
+   "doi": "10.52202/079017-1664",
+   "title": "Personalizing Reinforcement Learning from Human Feedback with Variational Preference Learning",
+   "authors": [
+    "Sriyash Poddar",
+    "Yanming Wan",
+    "Hamish Ivison",
+    "Abhishek Gupta",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Reinforcement Learning from Human Feedback (RLHF) is a powerful paradigm for aligning foundation models to human values and preferences. However, current RLHF techniques cannot account for the naturally occurring differences in individual human preferences across a diverse population. When these differences arise, traditional RLHF frameworks simply average over them, leading to inaccurate rewards and poor performance for individual subgroups. To address the need for pluralistic alignment, we develop a class of multimodal RLHF methods. Our proposed techniques are based on a latent variable formulation - inferring a novel user-specific latent and learning reward models and policies conditioned on this latent without additional user-specific data. While conceptually simple, we show that in practice, this reward modeling requires careful algorithmic considerations around model architecture…",
+   "tldr": "A class of multimodal RLHF methods based on a latent variable formulation that enables learning from diverse populations of users with divergent preferences, an important challenge that naturally occurs in problems from robot learning to foundation model alignment.",
+   "citations": 260,
+   "influential": 24,
+   "cites_per_year": 87.5,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/079017-1664",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.478,
+    "recency": 0.227,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5534,
+    "influential": 0.5743
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "weirdlabuw.github.io/vpl",
+   "id": "2408.10075"
+  },
+  "2303.11366": {
+   "arxiv": "2303.11366",
+   "version": 4,
+   "doi": "10.52202/075280-0377",
+   "title": "Reflexion: language agents with verbal reinforcement learning",
+   "authors": [
+    "Noah Shinn",
+    "Federico Cassano",
+    "Ashwin Gopinath",
+    "Karthik R Narasimhan",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant…",
+   "tldr": "Reflexion is a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback, which obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning).",
+   "citations": 11941,
+   "influential": 508,
+   "cites_per_year": 3007.9,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-0377",
+   "signals": {
+    "relevance": 0.633,
+    "impact": 0.873,
+    "recency": 0.137,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5375,
+    "influential": 0.6769
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "comment": "v4 contains a few additional experiments",
+   "id": "2303.11366"
+  },
+  "2303.17651": {
+   "arxiv": "2303.17651",
+   "version": 2,
+   "doi": "10.52202/075280-2019",
+   "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+   "authors": [
+    "Aman Madaan",
+    "Niket Tandon",
+    "Prakhar Gupta",
+    "Skyler Hallinan",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Like humans, large language models (LLMs) do not always generate the best output on their first try. Motivated by how humans refine their written text, we introduce Self-Refine, an approach for improving initial outputs from LLMs through iterative feedback and refinement. The main idea is to generate an initial output using an LLMs; then, the same LLMs provides feedback for its output and uses it to refine itself, iteratively. Self-Refine does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider. We evaluate Self-Refine across 7 diverse tasks, ranging from dialog response generation to mathematical reasoning, using state-of-the-art (GPT-3.5, ChatGPT, and GPT-4) LLMs. Across all evaluated tasks, outputs generated with Self-Refine are preferred by humans and automatic…",
+   "tldr": "Self-Refine is introduced, an approach for improving initial outputs from LLMs through iterative feedback and refinement that demonstrates that even state-of-the-art LLMs like GPT-4 can be further improved at test time using this simple, standalone approach.",
+   "citations": 8106,
+   "influential": 370,
+   "cites_per_year": 2041.9,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-2019",
+   "signals": {
+    "relevance": 0.65,
+    "impact": 0.83,
+    "recency": 0.137,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5318,
+    "influential": 0.6583
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "comment": "Code, data, and demo at https://selfrefine.info/",
+   "id": "2303.17651"
+  },
+  "2309.16609": {
+   "arxiv": "2309.16609",
+   "version": 1,
+   "doi": "10.48550/arxiv.2309.16609",
+   "title": "Qwen Technical Report",
+   "authors": [
+    "Jinze Bai",
+    "Shuai Bai",
+    "Yunfei Chu",
+    "Zeyu Cui",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-09-28",
+   "abstract": "Large language models (LLMs) have revolutionized the field of artificial intelligence, enabling natural language processing tasks that were previously thought to be exclusive to humans. In this work, we introduce Qwen, the first installment of our large language model series. Qwen is a comprehensive language model series that encompasses distinct models with varying parameter counts. It includes Qwen, the base pretrained language models, and Qwen-Chat, the chat models finetuned with human alignment techniques. The base language models consistently demonstrate superior performance across a multitude of downstream tasks, and the chat models, particularly those trained using Reinforcement Learning from Human Feedback (RLHF), are highly competitive. The chat models possess advanced tool-use and planning capabilities for creating agent applications, showcasing impressive performance even…",
+   "tldr": "Qwen is a comprehensive language model series that encompasses distinct models with varying parameter counts, and includes Qwen, the base pretrained language models, and Qwen-Chat, the chat models finetuned with human alignment techniques.",
+   "citations": 7731,
+   "influential": 497,
+   "cites_per_year": 2393.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2309.16609",
+   "signals": {
+    "relevance": 0.45,
+    "impact": 0.854,
+    "recency": 0.199,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4809,
+    "influential": 0.6147
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "comment": "59 pages, 5 figures",
+   "id": "2309.16609"
+  },
+  "2607.03248": {
+   "arxiv": "2607.03248",
+   "version": 2,
+   "doi": "10.48550/arxiv.2607.03248",
+   "title": "Unbiased Alignment for Large Language Models with Noisy Preferences",
+   "authors": [
+    "Jialiang Wang",
+    "Xianming Liu",
+    "Xiong Zhou",
+    "Hui Liu",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-07-03",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "The alignment of large language models with human preferences is commonly achieved through Reinforcement Learning from Human Feedback or Direct Preference Optimization. However, these methods are vulnerable to the significant noise prevalent in real-world preference datasets. To address this critical issue, we present a theoretical framework for unbiased alignment, introducing the Unbiased Reward Model (URM) loss and the Unbiased Direct Preference Optimization (UDPO) loss. By mathematically correcting the distortion induced by preference noise, our novel objectives enable unbiased model training directly from noisy datasets, without requiring clean ground-truth supervision. We provide rigorous theoretical analyses demonstrating that our methods are noise-tolerant, parameter downward compatible, and classification-calibrated. Comprehensive experiments across diverse datasets demonstrate…",
+   "tldr": "A theoretical framework for unbiased alignment is presented, introducing the Unbiased Reward Model (URM) loss and the Unbiased Direct Preference Optimization (UDPO) loss, to enable unbiased model training directly from noisy datasets, without requiring clean ground-truth supervision.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 1,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v306/wang26fa.html",
+   "signals": {
+    "relevance": 0.725,
+    "impact": 0.0,
+    "recency": 0.791,
+    "buzz": 0.169,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.388,
+    "influential": 0.274,
+    "trending": 0.5333
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Accepted by ICML 2026",
+   "noticed": true,
+   "id": "2607.03248"
+  },
+  "2507.04453": {
+   "arxiv": "2507.04453",
+   "version": 4,
+   "doi": "10.18653/2026.emnlp-main.2204",
+   "title": "ESSA: Evolutionary Strategies for Scalable Alignment",
+   "authors": [
+    "Daria Korotyshova",
+    "Boris Shaposhnikov",
+    "Alexey Malakhov",
+    "Alexey Khokhulin",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-07-06",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "Alignment of Large Language Models (LLMs) typically relies on Reinforcement Learning from Human Feedback (RLHF) with gradient-based optimizers such as Proximal Policy Optimization (PPO) or Group Relative Policy Optimization (GRPO). While effective, these methods require complex distributed training, large memory budgets, and careful hyperparameter tuning, all of which become increasingly difficult at billion-parameter scale. We present ESSA, Evolutionary Strategies for Scalable Alignment, a gradient-free framework that aligns LLMs using only forward inference and black-box optimization. ESSA focuses optimization on Low-Rank Adapters (LoRA) and further compresses their parameter space by optimizing only the singular values from an SVD decomposition of each adapter matrix. This dimensionality reduction makes evolutionary search practical even for very large models and allows efficient…",
+   "tldr": "ESSA (Evolutionary Strategies for Scalable Alignment), a gradient-free online alignment stage that follows supervised fine-tuning (SFT) and replaces the gradient loop with inference-only black-box search, is presented.",
+   "citations": 16,
+   "influential": 0,
+   "cites_per_year": 11.0,
+   "upvotes": 5,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/2026.emnlp-main.2204",
+   "signals": {
+    "relevance": 0.475,
+    "impact": 0.282,
+    "recency": 0.482,
+    "buzz": 0.436,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3814,
+    "influential": 0.3653,
+    "trending": 0.448
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2507.04453"
+  },
+  "2602.01685": {
+   "arxiv": "2602.01685",
+   "version": 1,
+   "doi": "10.48550/arxiv.2602.01685",
+   "title": "Semantic-aware Wasserstein Policy Regularization for Large Language Model Alignment",
+   "authors": [
+    "Byeonghu Na",
+    "Hyungho Na",
+    "Yeongmin Kim",
+    "Suhyeon Jo",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-02-02",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Large language models (LLMs) are commonly aligned with human preferences using reinforcement learning from human feedback (RLHF). In this method, LLM policies are generally optimized through reward maximization with Kullback-Leibler (KL) divergence regularization of the reference policy. However, KL and its f-divergence variants only compare token probabilities at identical indices, failing to capture semantic similarity. We propose Wasserstein Policy Regularization (WPR), a semantic-aware regularization for the RLHF framework based on the entropy-regularized Wasserstein distance, which incorporates the geometry of the token space. The dual formulation of the distance expresses the regularization as penalty terms applied to the reward via optimal dual variables, which yield a tractable objective compatible with standard RL algorithms. Empirically, our method outperforms KL- and…",
+   "tldr": "This work proposes Wasserstein Policy Regularization (WPR), a semantic-aware regularization for the RLHF framework based on the entropy-regularized Wasserstein distance, which incorporates the geometry of the token space.",
+   "citations": 5,
+   "influential": 0,
+   "cites_per_year": 5.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/74e66700c6aec6b9947d92419cc4daac-Abstract-Conference.html",
+   "signals": {
+    "relevance": 0.6,
+    "impact": 0.216,
+    "recency": 0.644,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3887,
+    "influential": 0.331,
+    "trending": 0.4248
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Accepted at ICLR 2026",
+   "noticed": true,
+   "id": "2602.01685"
+  },
+  "2604.02507": {
+   "arxiv": "2604.02507",
+   "version": 2,
+   "doi": "10.1146/annurev-statistics-042925-123430",
+   "title": "Reinforcement Learning from Human Feedback: A Statistical Perspective",
+   "authors": [
+    "Pangpang Liu",
+    "Chengchun Shi",
+    "Will Wei Sun"
+   ],
+   "year": 2026,
+   "date": "2026-04-02",
+   "venue": "Annual Review of Statistics and Its Application",
+   "abstract": "Reinforcement learning from human feedback (RLHF) has emerged as a central framework for aligning large language models (LLMs) with human preferences. Despite its practical success, RLHF raises fundamental statistical questions because it relies on noisy, subjective, and heterogeneous feedback to learn reward models and optimize policies. This review provides a statistical perspective on RLHF, focusing primarily on LLM alignment. We introduce the main components of RLHF, including supervised fine-tuning, reward modeling, and policy optimization, and relate them to familiar statistical concepts such as the Bradley–Terry–Luce model, latent utility estimation, active learning, experimental design, and uncertainty quantification. We review methods for learning reward functions from pairwise preference data and for optimizing policies through both two-stage RLHF pipelines and emerging…",
+   "tldr": "A statistical perspective on RLHF is provided, focusing primarily on LLM alignment and methods for learning reward functions from pairwise preference data and for optimizing policies through both two-stage RLHF pipelines and emerging one-stage approaches such as direct preference optimization.",
+   "citations": 6,
+   "influential": 0,
+   "cites_per_year": 8.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2604.02507",
+   "signals": {
+    "relevance": 0.43,
+    "impact": 0.253,
+    "recency": 0.698,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3497,
+    "influential": 0.3031,
+    "trending": 0.3852
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "The paper has been accepted by Annual Review of Statistics and Its Application",
+   "noticed": true,
+   "id": "2604.02507"
+  },
+  "2508.01930": {
+   "arxiv": "2508.01930",
+   "version": 1,
+   "doi": "10.1007/978-3-032-19096-3_16",
+   "title": "Word Overuse and Alignment in Large Language Models: The Influence of Learning from Human Feedback",
+   "authors": [
+    "Thomas Stephan Juzek",
+    "Zina B. Ward"
+   ],
+   "year": 2025,
+   "date": "2025-08-03",
+   "venue": "Communications in computer and information science",
+   "abstract": "Large Language Models (LLMs) are known to overuse certain terms like \"delve\" and \"intricate.\" The exact reasons for these lexical choices, however, have been unclear. Using Meta's Llama model, this study investigates the contribution of Learning from Human Feedback (LHF), under which we subsume Reinforcement Learning from Human Feedback and Direct Preference Optimization. We present a straightforward procedure for detecting the lexical preferences of LLMs that are potentially LHF-induced. Next, we more conclusively link LHF to lexical overuse by experimentally emulating the LHF procedure and demonstrating that participants systematically prefer text variants that include certain words. This lexical overuse can be seen as a sort of misalignment, though our study highlights the potential divergence between the lexical expectations of different populations -- namely LHF workers versus LLM…",
+   "tldr": "This study investigates the contribution of Learning from Human Feedback (LHF), under which it subsume Reinforcement Learning from Human Feedback and Direct Preference Optimization, and presents a straightforward procedure for detecting the lexical preferences of LLMs that are potentially LHF-induced.",
+   "citations": 13,
+   "influential": 0,
+   "cites_per_year": 9.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2508.01930",
+   "signals": {
+    "relevance": 0.55,
+    "impact": 0.265,
+    "recency": 0.502,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3789,
+    "influential": 0.3359,
+    "trending": 0.3696
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted for publication in the Proceedings of the 5th Workshop on Bias and Fairness in AI (BIAS 2025) at ECML PKDD",
+   "noticed": true,
+   "id": "2508.01930"
+  },
+  "doi:10.1016/j.eswa.2025.130113": {
+   "doi": "10.1016/j.eswa.2025.130113",
+   "title": "CoRLHF: Reinforcement learning from human feedback with cooperative policy-reward optimization for LLMs",
+   "authors": [
+    "Qi Liu",
+    "Zhuoyang Song",
+    "Yuxin Liang",
+    "Zejian Xie",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-11-20",
+   "venue": "Expert Systems with Applications",
+   "citations": 64,
+   "cites_per_year": 59.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": false,
+   "has_guide": false,
+   "signals": {
+    "relevance": 0.35,
+    "impact": 0.464,
+    "recency": 0.583,
+    "buzz": 0.0,
+    "learner": 0.0
+   },
+   "scores": {
+    "start_here": 0.2501,
+    "influential": 0.3894,
+    "trending": 0.3438
+   },
+   "sources": [
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "doi:10.1016/j.eswa.2025.130113"
+  },
+  "2506.22578": {
+   "arxiv": "2506.22578",
+   "version": 2,
+   "doi": "10.48550/arxiv.2506.22578",
+   "title": "The Hidden Link Between RLHF and Contrastive Learning",
+   "authors": [
+    "Xufei Lv",
+    "Kehai Chen",
+    "Haoyuan Sun",
+    "Xuefeng Bai",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-06-27",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Alignment of large language models (LLMs) with human values has recently garnered significant attention, with prominent examples including the canonical yet costly Reinforcement Learning from Human Feedback (RLHF) and the simple Direct Preference Optimization (DPO). In this work, we demonstrate that both RLHF and DPO can be interpreted from the perspective of mutual information (MI) maximization, uncovering a profound connection to contrastive learning. Within this framework, both RLHF and DPO can be interpreted as methods that performing contrastive learning based on the positive and negative samples derived from base model, leveraging the Donsker-Varadhan (DV) lower bound on MI (equivalently, the MINE estimator). Such paradigm further illuminates why RLHF may not intrinsically incentivize reasoning capacities in LLMs beyond what is already present in the base model. Building on the…",
+   "tldr": "Comprehensive theoretical analysis and extensive empirical evaluations demonstrate that MIO mitigates the late-stage decline in chosen-likelihood observed in DPO, achieving competitive or superior performance across various challenging reasoning and mathematical benchmarks.",
+   "citations": 9,
+   "influential": 1,
+   "cites_per_year": 6.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v306/lv26a.html",
+   "signals": {
+    "relevance": 0.45,
+    "impact": 0.182,
+    "recency": 0.477,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3268,
+    "influential": 0.259,
+    "trending": 0.3188
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2506.22578"
+  },
+  "2507.04136": {
+   "arxiv": "2507.04136",
+   "version": 2,
+   "doi": "10.1145/3834858",
+   "title": "A Technical Survey of Reinforcement Learning Techniques for Large Language Models",
+   "authors": [
+    "Saksham Sahai Srivastava",
+    "Vaneet Aggarwal"
+   ],
+   "year": 2025,
+   "date": "2025-07-05",
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "abstract": "Reinforcement Learning (RL) has emerged as a transformative approach for aligning and enhancing Large Language Models (LLMs), addressing critical challenges in instruction following, ethical alignment, and reasoning capabilities. This survey offers a comprehensive foundation on the integration of RL with language models, highlighting prominent algorithms such as Proximal Policy Optimization (PPO), Q-Learning, and Actor–Critic methods. Additionally, it provides an extensive technical overview of RL techniques specifically tailored for LLMs, including foundational methods such as Reinforcement Learning from Human Feedback (RLHF) and AI Feedback (RLAIF), as well as advanced strategies such as Direct Preference Optimization (DPO) and Group Relative Policy Optimization (GRPO). We systematically analyze their applications across domains, i.e., from code generation to tool-augmented…",
+   "tldr": "This survey offers a comprehensive foundation on the integration of RL with language models, highlighting prominent algorithms such as Proximal Policy Optimization, Q-Learning, and Actor-Critic methods and presents a comparative taxonomy based on reward modeling, feedback mechanisms, and optimization strategies.",
+   "citations": 52,
+   "influential": 0,
+   "cites_per_year": 35.6,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1145/3834858",
+   "signals": {
+    "relevance": 0.34,
+    "impact": 0.408,
+    "recency": 0.482,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.5081,
+    "influential": 0.3505,
+    "trending": 0.3044
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted to ACM Transactions on Intelligent Systems and Technology, June 2026",
+   "noticed": true,
+   "id": "2507.04136"
+  },
+  "2612.24019": {
+   "arxiv": "2612.24019",
+   "version": 1,
+   "doi": "10.48550/arxiv.2612.24019",
+   "title": "Benchmarking Video Reward Models Against Human Preference",
+   "authors": [
+    "Xianpan Zhou"
+   ],
+   "year": 2026,
+   "date": "2026-12-15",
+   "abstract": "Reinforcement learning (RL) post-training for video generation relies heavily on automatic reward models, yet their ability to recover human preference rankings across modern generators and how they compare with frontier multimodal LLMs (MLLMs) remains poorly understood. We audit 15 open-source reward and quality models (7 video RL reward models, 5 image preference scorers, 2 MLLM quality models, and DOVER) alongside 3 frontier pairwise MLLM judges (GPT-6.3 Astra, Gemini 4 Neon, and vision-only Qwen4-Max) on 3,915 videos from 50 generators across 113 unique prompts against 6 Artificial Analysis (AA) human Elo leaderboards, using unified same-prompt Bradley--Terry maximum likelihood estimation (BT-MLE). Three findings emerge: (1)~Across the four primary generation tracks (Main-4), native video reward models (VideoScore-v1.1 and VisionReward-Video) outperform image scorers and perceptual…",
+   "tldr": "When quality gaps among generators narrow within the Top-15 frontier (Elo spread $44$--$56$ points), fine-grained ranking discrimination remains difficult and statistically uncertain for all evaluators, including frontier MLLMs.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2612.24019",
+   "signals": {
+    "relevance": 0.963,
+    "impact": 0.0,
+    "recency": 0.99,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4609,
+    "influential": 0.3384,
+    "trending": 0.6341
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "noticed": false,
+   "id": "2612.24019"
+  },
+  "2612.22550": {
+   "arxiv": "2612.22550",
+   "version": 1,
+   "doi": "10.48550/arxiv.2612.22550",
+   "title": "Agentic Controller Design from Quantitative and Natural-Language Feedback",
+   "authors": [
+    "Davide Risi",
+    "Cristian Brugnara",
+    "Manas Mejari",
+    "Marco Forgione",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-12-14",
+   "abstract": "Desired closed-loop behaviours are often easier to describe in words than to encode in a scalar cost function. For example, a driver may want a vehicle to overtake earlier without making the manoeuvre too aggressive, while a drone operator may accept longer arrival times in exchange for smoother trajectories and more reliable settling. We present ACTA (Autonomous Controller Tuning Agent), a framework in which a human expresses such preferences in natural language and a coding agent based on a large language model translates them into modifications of the controller configuration. At each iteration, the agent proposes a candidate based on the operator's feedback and the record of previous experiments, which is then evaluated in closed loop and inspected by the operator, whose feedback guides subsequent modifications. When closed-loop performance can be measured by a scalar cost, ACTA…",
+   "tldr": "ACTA (Autonomous Controller Tuning Agent) is presented, a framework in which a human expresses preferences in natural language and a coding agent based on a large language model translates them into modifications of the controller configuration.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2612.22550",
+   "signals": {
+    "relevance": 0.925,
+    "impact": 0.0,
+    "recency": 0.99,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4495,
+    "influential": 0.327,
+    "trending": 0.6207
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "32 pages, 10 figures. Code: https://github.com/my-rice/acta-agentic-control",
+   "noticed": false,
+   "id": "2612.22550"
+  },
+  "2610.23550": {
+   "arxiv": "2610.23550",
+   "version": 2,
+   "doi": "10.48550/arxiv.2610.23550",
+   "title": "Reason-guided Human Reward Modeling for Preference-based Reinforcement Learning",
+   "authors": [
+    "Anshul Nayak",
+    "Shahil Shaik",
+    "Jonathan Smereka",
+    "Yue Wang"
+   ],
+   "year": 2026,
+   "date": "2026-10-16",
+   "abstract": "Reinforcement learning (RL) policies optimized for task rewards may produce behaviors that are efficient but misaligned with human expectations, safety preferences, or intent. This paper presents a reason-guided preference-based reinforcement learning (PbRL) framework that learns a human reward model from trajectory-level feedback. In addition to preference labels, the framework incorporates reason tags explaining why a behavior is preferred, enabling the learned reward to capture both human choices and their underlying rationale. Compared with preference-only reward learning, the reason-guided formulation provides additional supervision for learning human-aligned rewards and improves the interpretability of the resulting policy. The learned human reward is combined with the environment reward during policy optimization, allowing the agent to improve task performance while producing…",
+   "tldr": "A reason-guided preference-based reinforcement learning framework that learns a human reward model from trajectory-level feedback that incorporates reason tags explaining why a behavior is preferred, enabling the learned reward to capture both human choices and their underlying rationale.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2610.23550",
+   "signals": {
+    "relevance": 0.975,
+    "impact": 0.0,
+    "recency": 0.914,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4607,
+    "influential": 0.3382,
+    "trending": 0.6155
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "noticed": false,
+   "id": "2610.23550"
+  }
+ },
+ "weights": {
+  "start_here": {
+   "relevance": 0.3,
+   "impact": 0.25,
+   "recency": 0.05,
+   "buzz": 0.05,
+   "learner": 0.35
+  },
+  "influential": {
+   "relevance": 0.3,
+   "impact": 0.55,
+   "recency": 0.05,
+   "buzz": 0.1,
+   "learner": 0.0
+  },
+  "trending": {
+   "relevance": 0.35,
+   "impact": 0.1,
+   "recency": 0.3,
+   "buzz": 0.25,
+   "learner": 0.0
+  }
+ },
+ "failed": []
+}

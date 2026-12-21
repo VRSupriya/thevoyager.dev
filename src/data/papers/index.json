@@ -1,0 +1,61 @@
+{
+ "topics": {
+  "rag": {
+   "generated": "2026-12-21",
+   "candidates": 153,
+   "failed": [
+    "rag/semantic-scholar: HTTPError: HTTP Error 429: "
+   ]
+  },
+  "transformers": {
+   "generated": "2026-12-21",
+   "candidates": 153,
+   "failed": [
+    "transformers/semantic-scholar: HTTPError: HTTP Error 429: "
+   ]
+  },
+  "agents": {
+   "generated": "2026-12-21",
+   "candidates": 143,
+   "failed": []
+  },
+  "reasoning": {
+   "generated": "2026-12-21",
+   "candidates": 162,
+   "failed": []
+  },
+  "fine-tuning": {
+   "generated": "2026-12-21",
+   "candidates": 151,
+   "failed": []
+  },
+  "alignment": {
+   "generated": "2026-12-21",
+   "candidates": 110,
+   "failed": []
+  },
+  "mixture-of-experts": {
+   "generated": "2026-12-21",
+   "candidates": 151,
+   "failed": []
+  },
+  "efficient-inference": {
+   "generated": "2026-12-21",
+   "candidates": 100,
+   "failed": [
+    "efficient-inference/semantic-scholar: HTTPError: HTTP Error 429: "
+   ]
+  },
+  "embeddings": {
+   "generated": "2026-12-21",
+   "candidates": 140,
+   "failed": []
+  },
+  "evaluation": {
+   "generated": "2026-12-21",
+   "candidates": 125,
+   "failed": []
+  }
+ },
+ "updated": "2026-12-21"
+}

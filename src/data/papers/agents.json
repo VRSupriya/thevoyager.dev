@@ -1,0 +1,1228 @@
+{
+ "slug": "agents",
+ "title": "LLM agents and tool use",
+ "blurb": "Models that plan, call tools and act in the world, step by step.",
+ "query": "large language model agents tool use reasoning acting",
+ "generated": "2026-12-21",
+ "candidates": 143,
+ "classic": "2302.04761",
+ "reading_path": [
+  {
+   "why": "The classic: where it started",
+   "id": "2302.04761"
+  },
+  {
+   "why": "The map: a survey of the field",
+   "id": "2402.01680"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2210.03629"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2303.11366"
+  },
+  {
+   "why": "Where it's going now",
+   "id": "2601.12538"
+  }
+ ],
+ "lists": {
+  "start_here": [
+   "2402.01680",
+   "2503.21460",
+   "2601.12538",
+   "2308.11432",
+   "2312.11970",
+   "2503.23037",
+   "2605.07358",
+   "2508.17281",
+   "2210.03629",
+   "2309.02427",
+   "2303.11366",
+   "2403.02691"
+  ],
+  "influential": [
+   "2210.03629",
+   "2303.11366",
+   "2302.04761",
+   "2308.11432",
+   "2402.01680",
+   "2309.16609",
+   "2503.21460",
+   "2403.02691",
+   "2309.02427",
+   "2310.04406",
+   "2308.08155",
+   "doi:10.1017/s0140525x12000477"
+  ],
+  "trending": [
+   "2601.12538",
+   "2601.09259",
+   "2606.09032",
+   "2605.07358",
+   "2609.23490",
+   "2509.06283",
+   "2609.18128",
+   "2508.17281",
+   "2511.15718",
+   "2601.15724",
+   "2507.23429",
+   "2604.00835"
+  ]
+ },
+ "papers": {
+  "2402.01680": {
+   "arxiv": "2402.01680",
+   "version": 2,
+   "doi": "10.24963/ijcai.2024/890",
+   "title": "Large Language Model Based Multi-agents: A Survey of Progress and Challenges",
+   "authors": [
+    "Taicheng Guo",
+    "Xiuying Chen",
+    "Yaqi Wang",
+    "Ruidi Chang",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-21",
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "abstract": "Large Language Models (LLMs) have achieved remarkable success across a wide array of tasks. Due to their notable capabilities in planning and reasoning, LLMs have been utilized as autonomous agents for the automatic execution of various tasks. Recently, LLM-based agent systems have rapidly evolved from single-agent planning or decision-making to operating as multi-agent systems, enhancing their ability in complex problem-solving and world simulation. To offer an overview of this dynamic field, we present this survey to offer an in-depth discussion on the essential aspects and challenges of LLM-based multi-agent (LLM-MA) systems. Our objective is to provide readers with an in-depth understanding of these key points: the domains and settings where LLM-MA systems operate or simulate; the profiling and communication methods of these agents; and the means by which these agents develop their…",
+   "tldr": "This survey is presented to offer an in-depth discussion on the essential aspects and challenges of LLM-based multi-agent (LLM-MA) systems, and provides readers with an in-depth understanding of the domains and settings where LLM-MA systems operate or simulate; the profiling and communication methods of these agents; and the means by which these agents develop their skills.",
+   "citations": 2897,
+   "influential": 69,
+   "cites_per_year": 993.5,
+   "upvotes": 2,
+   "code": "https://github.com/taichengguo/llm_multiagents_survey_papers",
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.24963/ijcai.2024/890",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.785,
+    "recency": 0.232,
+    "buzz": 0.206,
+    "learner": 1.0
+   },
+   "scores": {
+    "start_here": 0.8681,
+    "influential": 0.764
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "This work is ongoing and we welcome your contribution!",
+   "id": "2402.01680"
+  },
+  "2503.21460": {
+   "arxiv": "2503.21460",
+   "version": 1,
+   "doi": "10.48550/arxiv.2503.21460",
+   "title": "Large Language Model Agent: A Survey on Methodology, Applications and Challenges",
+   "authors": [
+    "Junyu Luo",
+    "Weizhi Zhang",
+    "Ye Yuan",
+    "Yusheng Zhao",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-03-27",
+   "abstract": "The era of intelligent agents is upon us, driven by revolutionary advancements in large language models. Large Language Model (LLM) agents, with goal-driven behaviors and dynamic adaptation capabilities, potentially represent a critical pathway toward artificial general intelligence. This survey systematically deconstructs LLM agent systems through a methodology-centered taxonomy, linking architectural foundations, collaboration mechanisms, and evolutionary pathways. We unify fragmented research threads by revealing fundamental connections between agent design principles and their emergent behaviors in complex environments. Our work provides a unified architectural perspective, examining how agents are constructed, how they collaborate, and how they evolve over time, while also addressing evaluation methodologies, tool applications, practical challenges, and diverse application…",
+   "tldr": "This survey systematically deconstructs LLM agent systems through a methodology-centered taxonomy, linking architectural foundations, collaboration mechanisms, and evolutionary pathways, and unify fragmented research threads by revealing fundamental connections between agent design principles and their emergent behaviors in complex environments.",
+   "citations": 565,
+   "influential": 16,
+   "cites_per_year": 325.5,
+   "upvotes": 62,
+   "code": "https://github.com/luo-junyu/Awesome-Agent-Papers",
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2503.21460",
+   "signals": {
+    "relevance": 0.99,
+    "impact": 0.623,
+    "recency": 0.419,
+    "buzz": 0.778,
+    "learner": 1.0
+   },
+   "scores": {
+    "start_here": 0.8626,
+    "influential": 0.7384
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "329 papers surveyed, resources are at https://github.com/luo-junyu/Awesome-Agent-Papers",
+   "id": "2503.21460"
+  },
+  "2601.12538": {
+   "arxiv": "2601.12538",
+   "version": 2,
+   "doi": "10.48550/arxiv.2601.12538",
+   "title": "A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents",
+   "authors": [
+    "Tianxin Wei",
+    "Ting-Wei Li",
+    "Zhining Liu",
+    "Xuying Ning",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-01-18",
+   "venue": "Transactions on machine learning research",
+   "abstract": "Reasoning is a fundamental cognitive process underlying inference, problem-solving, and decision-making. While large language models (LLMs) demonstrate strong reasoning capabilities in closed-world settings, they struggle in open-ended and dynamic environments. Agentic reasoning marks a paradigm shift by reframing LLMs as autonomous agents that plan, act, and learn through continual interaction. In this survey, we organize agentic reasoning along three complementary dimensions. First, we characterize environmental dynamics through three layers: foundational agentic reasoning, which establishes core single-agent capabilities including planning, tool use, and search in stable environments; self-evolving agentic reasoning, which studies how agents refine these capabilities through feedback, memory, and adaptation; and collective multi-agent reasoning, which extends intelligence to…",
+   "tldr": "This survey synthesizes agentic reasoning methods into a unified roadmap bridging thought and action, and outlines open challenges and future directions, including personalization, long-horizon interaction, world modeling, scalable multi-agent training, and governance for real-world deployment.",
+   "citations": 115,
+   "influential": 5,
+   "cites_per_year": 124.6,
+   "upvotes": 204,
+   "code": "https://github.com/weitianxin/Awesome-Agentic-Reasoning",
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://openreview.net/forum?id=2HIxxXIq2u",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.493,
+    "recency": 0.631,
+    "buzz": 1.0,
+    "learner": 1.0
+   },
+   "scores": {
+    "start_here": 0.8548,
+    "influential": 0.7027,
+    "trending": 0.8386
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted by TMLR. Project: https://github.com/weitianxin/Awesome-Agentic-Reasoning",
+   "noticed": true,
+   "id": "2601.12538"
+  },
+  "2308.11432": {
+   "arxiv": "2308.11432",
+   "version": 7,
+   "doi": "10.1007/s11704-024-40231-1",
+   "title": "A survey on large language model based autonomous agents",
+   "authors": [
+    "Lei Wang",
+    "Chen Ma",
+    "Xueyang Feng",
+    "Zeyu Zhang",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-08-22",
+   "venue": "Frontiers of Computer Science",
+   "abstract": "Autonomous agents have long been a research focus in academic and industry communities. Previous research often focuses on training agents with limited knowledge within isolated environments, which diverges significantly from human learning processes, and makes the agents hard to achieve human-like decisions. Recently, through the acquisition of vast amounts of Web knowledge, large language models (LLMs) have shown potential in human-level intelligence, leading to a surge in research on LLM-based autonomous agents. In this paper, we present a comprehensive survey of these studies, delivering a systematic review of LLM-based autonomous agents from a holistic perspective. We first discuss the construction of LLM-based autonomous agents, proposing a unified framework that encompasses much of previous work. Then, we present a overview of the diverse applications of LLM-based autonomous…",
+   "tldr": "This paper discusses the construction of LLM-based autonomous agents, proposing a unified framework that encompasses much of previous work, and presents a overview of the diverse applications of LLM-based autonomous agents in social science, natural science, and engineering.",
+   "citations": 6497,
+   "influential": 220,
+   "cites_per_year": 1949.9,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1007/s11704-024-40231-1",
+   "signals": {
+    "relevance": 0.91,
+    "impact": 0.897,
+    "recency": 0.189,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.7867,
+    "influential": 0.7758
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "pinned"
+   ],
+   "comment": "Correcting several typos, 35 pages, 5 figures, 3 tables",
+   "id": "2308.11432"
+  },
+  "2312.11970": {
+   "arxiv": "2312.11970",
+   "version": 1,
+   "doi": "10.1057/s41599-024-03611-3",
+   "title": "Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives",
+   "authors": [
+    "Chen Gao",
+    "Xiaochong Lan",
+    "Nian Li",
+    "Yuan Yuan",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-12-19",
+   "venue": "Humanities and Social Sciences Communications",
+   "abstract": "Agent-based modeling and simulation has evolved as a powerful tool for modeling complex systems, offering insights into emergent behaviors and interactions among diverse agents. Integrating large language models into agent-based modeling and simulation presents a promising avenue for enhancing simulation capabilities. This paper surveys the landscape of utilizing large language models in agent-based modeling and simulation, examining their challenges and promising future directions. In this survey, since this is an interdisciplinary field, we first introduce the background of agent-based modeling and simulation and large language model-empowered agents. We then discuss the motivation for applying large language models to agent-based simulation and systematically analyze the challenges in environment perception, human alignment, action generation, and evaluation. Most importantly, we…",
+   "tldr": "This paper surveys the landscape of utilizing large language models in agent-based modeling and simulation, discussing their challenges and promising future directions and provides a comprehensive overview of the recent works of large language model-empowered agent-based modeling and simulation in multiple scenarios.",
+   "citations": 873,
+   "influential": 20,
+   "cites_per_year": 290.4,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1057/s41599-024-03611-3",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.624,
+    "recency": 0.222,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.7471,
+    "influential": 0.6543
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "37 pages",
+   "id": "2312.11970"
+  },
+  "2503.23037": {
+   "arxiv": "2503.23037",
+   "version": 3,
+   "doi": "10.1613/jair.1.18675",
+   "title": "Agentic Large Language Models, a Survey",
+   "authors": [
+    "Aske Plaat",
+    "Max J. van Duijn",
+    "Bas van Stein",
+    "Mike Preuß",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-03-29",
+   "venue": "Journal of Artificial Intelligence Research",
+   "abstract": "Background: There is great interest in agentic LLMs, large language models that act as agents. Objectives: We review the growing body of work in this area and provide a research agenda. Methods: Agentic LLMs are LLMs that (1) reason, (2) act, and (3) interact. We organize the literature according to these three categories. Results: The research in the first category focuses on reasoning, reflection, and retrieval, aiming to improve decision making; the second category focuses on action models, robots, and tools, aiming for agents that act as useful assistants; the third category focuses on multi-agent systems, aiming for collaborative task solving and simulating interaction to study emergent social behavior. We find that works mutually benefit from results in other categories: retrieval enables tool use, reflection improves multi-agent collaboration, and reasoning benefits all…",
+   "tldr": "This work finds that agentic LLMs provide a solution for the problem of LLMs running out of training data: inference-time behavior generates new training states, such that LLMs can keep learning without needing ever larger datasets.",
+   "citations": 389,
+   "influential": 14,
+   "cites_per_year": 224.8,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1613/jair.1.18675",
+   "signals": {
+    "relevance": 0.98,
+    "impact": 0.586,
+    "recency": 0.421,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.7415,
+    "influential": 0.6373
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Website: https://askeplaat.github.io/agentic-llm-survey-site/",
+   "id": "2503.23037"
+  },
+  "2605.07358": {
+   "arxiv": "2605.07358",
+   "version": 4,
+   "doi": "10.2139/ssrn.6656500",
+   "title": "A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications",
+   "authors": [
+    "Yingli Zhou",
+    "Wang Shu",
+    "Yaodong Su",
+    "Wenchuan Du",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-05-08",
+   "venue": "SSRN Electronic Journal",
+   "abstract": "Large language model (LLM)-based agents that reason, plan, and act through tools, memory, and structured interaction are emerging as a promising paradigm for automating complex workflows. Recent systems such as OpenClaw and Claude Code exemplify a broader shift from passive response generation to action-oriented task execution. Yet as agents move toward open-ended, real-world deployment, relying on from-scratch reasoning and low-level tool calls for every task become increasingly inefficient, error-prone, and hard to maintain. This survey examines this challenge through the lens of agent skills, which we define as reusable procedural artifacts that coordinate tools, memory, and runtime context under task-specific constraints. Under this view, agents and skills play complementary roles: agents handle high-level reasoning and planning, while skills form the operational layer that enables…",
+   "tldr": "This survey examines the challenge of scalability, robustness, and maintainability of modern agent systems through the lens of agent skills, which are defined as reusable procedural artifacts that coordinate tools, memory, and runtime context under task-specific constraints.",
+   "citations": 62,
+   "influential": 3,
+   "cites_per_year": 99.8,
+   "upvotes": 1,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.2139/ssrn.6656500",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.455,
+    "recency": 0.733,
+    "buzz": 0.13,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.7369,
+    "influential": 0.5999,
+    "trending": 0.6479
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2605.07358"
+  },
+  "2508.17281": {
+   "arxiv": "2508.17281",
+   "version": 2,
+   "doi": "10.1007/s10462-025-11471-9",
+   "title": "From language to action: a review of large language models as autonomous agents and tool users",
+   "authors": [
+    "Sadia Sultana Chowa",
+    "Riasad Alvi",
+    "Subhey Sadi Rahman",
+    "Md. Abdur Rahman",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-08-24",
+   "venue": "Artificial Intelligence Review",
+   "abstract": "The pursuit of human-level artificial intelligence (AI) has significantly advanced the development of autonomous agents and Large Language Models (LLMs). LLMs are now widely utilized as decision-making agents for their ability to interpret instructions, manage sequential tasks, and adapt through feedback. This review examines recent developments in employing LLMs as autonomous agents and tool users and comprises seven research questions. We only used the papers published between 2023 and 2025 in conferences of the A* and A-ranked and Q1 journals. A structured analysis of the LLM agents’ architectural design principles, dividing their applications into single-agent and multi-agent systems, and strategies for integrating external tools is presented. In addition, the cognitive mechanisms of LLMs, including reasoning, planning, and memory, and the impact of prompting methods and…",
+   "tldr": "This review examines recent developments in employing LLMs as autonomous agents and tool users and identifies critical findings on verifiable reasoning of LLMs, the capacity for self-improvement, and the personalization of LLM-based agents.",
+   "citations": 192,
+   "influential": 6,
+   "cites_per_year": 144.9,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1007/s10462-025-11471-9",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.513,
+    "recency": 0.514,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.7339,
+    "influential": 0.6079,
+    "trending": 0.5555
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Submitted to Artificial Intelligence Review for peer review",
+   "noticed": true,
+   "id": "2508.17281"
+  },
+  "2210.03629": {
+   "arxiv": "2210.03629",
+   "version": 3,
+   "doi": "10.48550/arxiv.2210.03629",
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "authors": [
+    "Shunyu Yao",
+    "Jeffrey Zhao",
+    "Dian Yu",
+    "Nan Du",
+    "et al."
+   ],
+   "year": 2022,
+   "date": "2022-10-06",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "While large language models (LLMs) have demonstrated impressive capabilities across tasks in language understanding and interactive decision making, their abilities for reasoning (e.g. chain-of-thought prompting) and acting (e.g. action plan generation) have primarily been studied as separate topics. In this paper, we explore the use of LLMs to generate both reasoning traces and task-specific actions in an interleaved manner, allowing for greater synergy between the two: reasoning traces help the model induce, track, and update action plans as well as handle exceptions, while actions allow it to interface with external sources, such as knowledge bases or environments, to gather additional information. We apply our approach, named ReAct, to a diverse set of language and decision making tasks and demonstrate its effectiveness over state-of-the-art baselines, as well as improved human…",
+   "citations": 17317,
+   "cites_per_year": 4115.2,
+   "upvotes": 38,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": true,
+   "oa_url": "https://openreview.net/forum?id=WE_vluYUL-X",
+   "signals": {
+    "relevance": 0.975,
+    "impact": 1.0,
+    "recency": 0.122,
+    "buzz": 0.688,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.7055,
+    "influential": 0.9174
+   },
+   "sources": [
+    "huggingface",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "v3 is the ICLR camera ready version with some typos fixed. Project site with code: https://react-lm.github.io",
+   "id": "2210.03629"
+  },
+  "2309.02427": {
+   "arxiv": "2309.02427",
+   "version": 3,
+   "doi": "10.48550/arxiv.2309.02427",
+   "title": "Cognitive Architectures for Language Agents",
+   "authors": [
+    "Theodore R. Sumers",
+    "Shunyu Yao",
+    "Karthik Narasimhan",
+    "Thomas L. Griffiths"
+   ],
+   "year": 2023,
+   "date": "2023-09-05",
+   "venue": "Transactions on machine learning research",
+   "abstract": "Recent efforts have augmented large language models (LLMs) with external resources (e.g., the Internet) or internal control flows (e.g., prompt chaining) for tasks requiring grounding or reasoning, leading to a new class of language agents. While these agents have achieved substantial empirical success, we lack a systematic framework to organize existing agents and plan future developments. In this paper, we draw on the rich history of cognitive science and symbolic artificial intelligence to propose Cognitive Architectures for Language Agents (CoALA). CoALA describes a language agent with modular memory components, a structured action space to interact with internal memory and external environments, and a generalized decision-making process to choose actions. We use CoALA to retrospectively survey and organize a large body of recent work, and prospectively identify actionable…",
+   "tldr": "CoALA describes a language agent with modular memory components, a structured action space to interact with internal memory and external environments, and a generalized decision-making process to choose actions.",
+   "citations": 1320,
+   "influential": 48,
+   "cites_per_year": 400.8,
+   "upvotes": 8,
+   "code": "https://github.com/ysymyth/awesome-language-agents",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://openreview.net/forum?id=1i6ZCvflQJ",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.692,
+    "recency": 0.193,
+    "buzz": 0.413,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6958,
+    "influential": 0.7316
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "v3 is TMLR camera ready version. 19 pages of main content, 5 figures. The first two authors contributed equally, order decided by coin flip. A CoALA-based repo of recent work on language agents: https://github.com/ysymyth/awesome-language-agents",
+   "id": "2309.02427"
+  },
+  "2303.11366": {
+   "arxiv": "2303.11366",
+   "version": 4,
+   "doi": "10.52202/075280-0377",
+   "title": "Reflexion: language agents with verbal reinforcement learning",
+   "authors": [
+    "Noah Shinn",
+    "Federico Cassano",
+    "Ashwin Gopinath",
+    "Karthik R Narasimhan",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Large language models (LLMs) have been increasingly used to interact with external environments (e.g., games, compilers, APIs) as goal-driven agents. However, it remains challenging for these language agents to quickly and efficiently learn from trial-and-error as traditional reinforcement learning methods require extensive training samples and expensive model fine-tuning. We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback. Concretely, Reflexion agents verbally reflect on task feedback signals, then maintain their own reflective text in an episodic memory buffer to induce better decision-making in subsequent trials. Reflexion is flexible enough to incorporate various types (scalar values or free-form language) and sources (external or internally simulated) of feedback signals, and obtains significant…",
+   "tldr": "Reflexion is a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback, which obtains significant improvements over a baseline agent across diverse tasks (sequential decision-making, coding, language reasoning).",
+   "citations": 11941,
+   "influential": 508,
+   "cites_per_year": 3007.9,
+   "upvotes": 9,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-0377",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.974,
+    "recency": 0.137,
+    "buzz": 0.433,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6945,
+    "influential": 0.8859
+   },
+   "sources": [
+    "openalex-cited",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "comment": "v4 contains a few additional experiments",
+   "id": "2303.11366"
+  },
+  "2403.02691": {
+   "arxiv": "2403.02691",
+   "version": 3,
+   "doi": "10.18653/v1/2024.findings-acl.624",
+   "title": "InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents",
+   "authors": [
+    "Qiusi Zhan",
+    "Zhixiang Liang",
+    "Zifan Ying",
+    "Daniel D. Kang"
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "abstract": "Recent work has embodied LLMs as agents, allowing them to access tools, perform actions, and interact with external content (e.g., emails or websites). However, external content introduces the risk of indirect prompt injection (IPI) attacks, where malicious instructions are embedded within the content processed by LLMs, aiming to manipulate these agents into executing detrimental actions against users. Given the potentially severe consequences of such attacks, establishing benchmarks to assess and mitigate these risks is imperative. In this work, we introduce InjecAgent, a benchmark designed to assess the vulnerability of tool-integrated LLM agents to IPI attacks. InjecAgent comprises 1,054 test cases covering 17 different user tools and 62 attacker tools. We categorize attack intentions into two primary types: direct harm to users and exfiltration of private data. We conduct a…",
+   "tldr": "This work introduces InjecAgent, a benchmark designed to assess the vulnerability of tool-integrated LLM agents to IPI attacks, and shows that agents are vulnerable to IPI attacks, with ReAct-prompted GPT-4 vulnerable to attacks 24% of the time.",
+   "citations": 1823,
+   "influential": 107,
+   "cites_per_year": 613.7,
+   "upvotes": 2,
+   "code": "https://github.com/uiuc-kang-lab/injecagent",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2024.findings-acl.624",
+   "signals": {
+    "relevance": 0.95,
+    "impact": 0.765,
+    "recency": 0.227,
+    "buzz": 0.206,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6904,
+    "influential": 0.7377
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "36 pages, 6 figures, 13 tables (ACL 2024 Findings)",
+   "id": "2403.02691"
+  },
+  "2302.04761": {
+   "arxiv": "2302.04761",
+   "version": 1,
+   "doi": "10.52202/075280-2997",
+   "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+   "authors": [
+    "Timo Schick",
+    "Jane Dwivedi-Yu",
+    "Roberto Dessì",
+    "Roberta Răileanu",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions, especially at scale. They also, paradoxically, struggle with basic functionality, such as arithmetic or factual lookup, where much simpler and smaller models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring nothing more than a handful of demonstrations for each API. We incorporate a range of tools, including a calculator, a Q\\&A system, two different search engines, a translation system, and a calendar. Toolformer achieves substantially improved zero-shot…",
+   "tldr": "This paper introduces Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction, which achieves substantially improved zero-shot performance across a variety of downstream tasks.",
+   "citations": 9616,
+   "influential": 250,
+   "cites_per_year": 2422.2,
+   "upvotes": 12,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-2997",
+   "signals": {
+    "relevance": 0.983,
+    "impact": 0.921,
+    "recency": 0.137,
+    "buzz": 0.482,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6786,
+    "influential": 0.8565
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "id": "2302.04761"
+  },
+  "2309.16609": {
+   "arxiv": "2309.16609",
+   "version": 1,
+   "doi": "10.48550/arxiv.2309.16609",
+   "title": "Qwen Technical Report",
+   "authors": [
+    "Jinze Bai",
+    "Shuai Bai",
+    "Yunfei Chu",
+    "Zeyu Cui",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-09-28",
+   "abstract": "Large language models (LLMs) have revolutionized the field of artificial intelligence, enabling natural language processing tasks that were previously thought to be exclusive to humans. In this work, we introduce Qwen, the first installment of our large language model series. Qwen is a comprehensive language model series that encompasses distinct models with varying parameter counts. It includes Qwen, the base pretrained language models, and Qwen-Chat, the chat models finetuned with human alignment techniques. The base language models consistently demonstrate superior performance across a multitude of downstream tasks, and the chat models, particularly those trained using Reinforcement Learning from Human Feedback (RLHF), are highly competitive. The chat models possess advanced tool-use and planning capabilities for creating agent applications, showcasing impressive performance even…",
+   "tldr": "Qwen is a comprehensive language model series that encompasses distinct models with varying parameter counts, and includes Qwen, the base pretrained language models, and Qwen-Chat, the chat models finetuned with human alignment techniques.",
+   "citations": 7731,
+   "influential": 497,
+   "cites_per_year": 2393.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2309.16609",
+   "signals": {
+    "relevance": 0.75,
+    "impact": 0.953,
+    "recency": 0.199,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5957,
+    "influential": 0.7591
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "comment": "59 pages, 5 figures",
+   "id": "2309.16609"
+  },
+  "2310.04406": {
+   "arxiv": "2310.04406",
+   "version": 3,
+   "doi": "10.48550/arxiv.2310.04406",
+   "title": "Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models",
+   "authors": [
+    "Andy Zhou",
+    "Yan, Kai",
+    "Michal Shlapentokh-Rothman",
+    "Haohan Wang",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-10-06",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "While language models (LMs) have shown potential across a range of decision-making tasks, their reliance on simple acting processes limits their broad deployment as autonomous agents. In this paper, we introduce Language Agent Tree Search (LATS) -- the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning. By leveraging the in-context learning ability of LMs, we integrate Monte Carlo Tree Search into LATS to enable LMs as agents, along with LM-powered value functions and self-reflections for proficient exploration and enhanced decision-making. A key feature of our approach is the incorporation of an environment for external feedback, which offers a more deliberate and adaptive problem-solving mechanism that surpasses the constraints of existing techniques. Our experimental evaluation across diverse domains, including programming, interactive…",
+   "tldr": "Experimental evaluation across diverse domains, including programming, interactive question-answering (QA), web navigation, and math, validates the effectiveness and generality of LATS in decision-making while maintaining competitive or improved reasoning performance.",
+   "citations": 935,
+   "influential": 60,
+   "cites_per_year": 291.4,
+   "upvotes": 10,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v235/zhou24r.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.675,
+    "recency": 0.201,
+    "buzz": 0.45,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6238,
+    "influential": 0.7263
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Code at https://github.com/lapisrocks/LanguageAgentTreeSearch",
+   "id": "2310.04406"
+  },
+  "2308.08155": {
+   "arxiv": "2308.08155",
+   "version": 2,
+   "doi": "10.48550/arxiv.2308.08155",
+   "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+   "authors": [
+    "Qingyun Wu",
+    "Gagan Bansal",
+    "Jieyu Zhang",
+    "Yiran Wu",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-08-16",
+   "abstract": "AutoGen is an open-source framework that allows developers to build LLM applications via multiple agents that can converse with each other to accomplish tasks. AutoGen agents are customizable, conversable, and can operate in various modes that employ combinations of LLMs, human inputs, and tools. Using AutoGen, developers can also flexibly define agent interaction behaviors. Both natural language and computer code can be used to program flexible conversation patterns for different applications. AutoGen serves as a generic infrastructure to build diverse applications of various complexities and LLM capacities. Empirical studies demonstrate the effectiveness of the framework in many example applications, with domains ranging from mathematics, coding, question answering, operations research, online decision-making, entertainment, etc.",
+   "tldr": "Empirical studies demonstrate the effectiveness of the AutoGen framework in many example applications, with domains ranging from mathematics, coding, question answering, operations research, online decision-making, entertainment, etc.",
+   "citations": 5393,
+   "influential": 202,
+   "cites_per_year": 1610.6,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2308.08155",
+   "signals": {
+    "relevance": 0.733,
+    "impact": 0.877,
+    "recency": 0.187,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.571,
+    "influential": 0.7116
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "comment": "43 pages (10 pages for the main text, 3 pages for references, and 30 pages for appendices)",
+   "id": "2308.08155"
+  },
+  "doi:10.1017/s0140525x12000477": {
+   "doi": "10.1017/s0140525x12000477",
+   "title": "Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+   "authors": [
+    "Andy Clark"
+   ],
+   "year": 2013,
+   "date": "2013-05-10",
+   "venue": "Behavioral and Brain Sciences",
+   "abstract": "Brains, it has recently been argued, are essentially prediction machines. They are bundles of cells that support perception and action by constantly attempting to match incoming sensory inputs with top-down expectations or predictions. This is achieved using a hierarchical generative model that aims to minimize prediction error within a bidirectional cascade of cortical processing. Such accounts offer a unifying model of perception and action, illuminate the functional role of attention, and may neatly capture the special contribution of cortical processing to adaptive success. This target article critically examines this \"hierarchical prediction machine\" approach, concluding that it offers the best clue yet to the shape of a unified science of mind and action. Sections 1 and 2 lay out the key elements and implications of the approach. Section 3 explores a variety of pitfalls and…",
+   "citations": 8541,
+   "cites_per_year": 627.3,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": false,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1017/s0140525x12000477",
+   "signals": {
+    "relevance": 0.933,
+    "impact": 0.774,
+    "recency": 0.001,
+    "buzz": 0.0,
+    "learner": 0.45
+   },
+   "scores": {
+    "start_here": 0.631,
+    "influential": 0.7056
+   },
+   "sources": [
+    "openalex-cited"
+   ],
+   "id": "doi:10.1017/s0140525x12000477"
+  },
+  "2601.09259": {
+   "arxiv": "2601.09259",
+   "version": 1,
+   "doi": "10.18653/v1/2026.findings-acl.670",
+   "title": "MAXS: Meta-Adaptive Exploration with LLM Agents",
+   "authors": [
+    "Jian Zhang",
+    "Zhiyuan Wang",
+    "Zhangqi Wang",
+    "Yu He",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "abstract": "Large Language Model (LLM) Agents exhibit inherent reasoning abilities through the collaboration of multiple tools. However, during agent inference, existing methods often suffer from (i) locally myopic generation, due to the absence of lookahead, and (ii) trajectory instability, where minor early errors can escalate into divergent reasoning paths. These issues make it difficult to balance global effectiveness and computational efficiency. To address these two issues, we propose meta-adaptive exploration with LLM agents https://github.com/exoskeletonzj/MAXS, a meta-adaptive reasoning framework based on LLM Agents that flexibly integrates tool execution and reasoning planning. MAXS employs a lookahead strategy to extend reasoning paths a few steps ahead, estimating the advantage value of tool usage, and combines step consistency variance and inter-step trend slopes to jointly select…",
+   "tldr": "MAXS is proposed, a meta-adaptive reasoning framework based on LLM Agents that flexibly integrates tool execution and reasoning planning that consistently outperforms existing methods in both performance and inference efficiency.",
+   "citations": 4,
+   "influential": 0,
+   "cites_per_year": 4.1,
+   "upvotes": 94,
+   "code": "https://github.com/exoskeletonzj/MAXS",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2026.findings-acl.670",
+   "signals": {
+    "relevance": 0.825,
+    "impact": 0.196,
+    "recency": 0.616,
+    "buzz": 0.856,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5626,
+    "influential": 0.4717,
+    "trending": 0.7071
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2601.09259"
+  },
+  "2606.09032": {
+   "arxiv": "2606.09032",
+   "version": 2,
+   "doi": "10.1109/tsmc.2026.3756266",
+   "title": "Bridging the Agent-World Gap: Language World Models for LLM-based Agents",
+   "authors": [
+    "Yixia Li",
+    "Hongru Wang",
+    "Peng Lai",
+    "Zhiwen Ruan",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+   "abstract": "Large language model (LLM)-based agents are increasingly used for web navigation, code editing, tool use, and long-horizon dialogue. Yet many remain largely reactive, mapping observations to actions without an explicit model of environment structure and dynamics. This motivates language world models (LWMs), which use natural or formal language to represent world knowledge and predict the consequences of candidate actions given an agent-visible interaction history. Language serves as a modeling medium and can be combined with multimodal observations and outputs, including webpages, terminal outputs, API responses, user replies, and screenshots. These predictions support planning, efficient learning, and principled evaluation. This survey systematically reviews language world models for LLM-based agents through a formal framework organized around the agent lifecycle. It covers…",
+   "tldr": "This survey systematically reviews language world models for LLM-based agents through a formal framework organized around the agent lifecycle, aiming to consolidate this rapidly developing area, clarify its design space, and identify open challenges for future research.",
+   "citations": 9,
+   "influential": 0,
+   "cites_per_year": 9.3,
+   "upvotes": 7,
+   "code": "https://github.com/sustech-nlp/awesome-text-world-models",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2606.09032",
+   "signals": {
+    "relevance": 0.975,
+    "impact": 0.28,
+    "recency": 0.616,
+    "buzz": 0.391,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6053,
+    "influential": 0.5164,
+    "trending": 0.6518
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "Code: https://github.com/sustech-nlp/awesome-text-world-models Accepted by IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+   "noticed": true,
+   "id": "2606.09032"
+  },
+  "2609.23490": {
+   "arxiv": "2609.23490",
+   "version": 3,
+   "doi": "10.48550/arxiv.2609.23490",
+   "title": "BabelArena: A Large-Scale Multilingual Benchmark for LLM Agents",
+   "authors": [
+    "Peng Kuang",
+    "Yuchun Fan",
+    "Jiangnan Li",
+    "Minghao Wu",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-09-20",
+   "abstract": "Large language model (LLM) agents increasingly execute multi-step workflows through tool use and interaction with users and environments. However, current agent evaluations are largely English-centric, limiting our understanding of agent capabilities in multilingual settings. We introduce BabelFlow, a benchmark-general agentic workflow that adapts existing agent benchmarks to new languages by analyzing runtime dependencies, coordinating structure-preserving translation, and combining multi-layer verification with human review to preserve task and evaluation semantics. Using BabelFlow, we construct BabelArena, a task-aligned benchmark comprising 16,146 instances derived from 702 canonical tasks across four benchmark families, 13 domains, and 23 languages. Experiments with five frontier models show that no single model dominates across benchmark families and that cross-language…",
+   "tldr": "BabelFlow is introduced, a benchmark-general agentic workflow that adapts existing agent benchmarks to new languages by analyzing runtime dependencies, coordinating structure-preserving translation, and combining multi-layer verification with human review to preserve task and evaluation semantics.",
+   "citations": 4,
+   "influential": 0,
+   "cites_per_year": 8.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2609.23490",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.264,
+    "recency": 0.882,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5326,
+    "influential": 0.4893,
+    "trending": 0.641
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "20 pages, 11 tables, and 7 figures",
+   "noticed": true,
+   "id": "2609.23490"
+  },
+  "2509.06283": {
+   "arxiv": "2509.06283",
+   "version": 2,
+   "doi": "10.48550/arxiv.2509.06283",
+   "title": "SFR-DeepResearch: Towards Effective Reinforcement Learning for Autonomously Reasoning Single Agents",
+   "authors": [
+    "Xuan-Phi Nguyen",
+    "Shrey Pandit",
+    "Revanth Gangi Reddy",
+    "Austin Xu",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-09-08",
+   "abstract": "Equipping large language models (LLMs) with complex, interleaved reasoning and tool-use capabilities has become a key focus in agentic AI research, especially with recent advances in reasoning-oriented (``thinking'') models. Such capabilities are key to unlocking a number of important applications. One such application is Deep Research (DR), which requires extensive search and reasoning over many sources. Our work in this paper focuses on the development of native Autonomous Single-Agent models for DR featuring minimal web crawling and Python tool integration. Unlike multi-agent systems, where agents take up pre-defined roles and are told what to do at each step in a static workflow, an autonomous single-agent determines its next action dynamically based on context, without manual directive. While prior work has proposed training recipes for base or instruction-tuned LLMs, we focus on…",
+   "tldr": "This work focuses on the development of native Autonomous Single-Agent models for DR featuring minimal web crawling and Python tool integration, and focuses on continual reinforcement learning of reasoning-optimized models to further enhance agentic skills while preserving reasoning ability.",
+   "citations": 48,
+   "influential": 1,
+   "cites_per_year": 37.4,
+   "upvotes": 17,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2509.06283",
+   "signals": {
+    "relevance": 0.85,
+    "impact": 0.34,
+    "recency": 0.527,
+    "buzz": 0.543,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.516,
+    "influential": 0.5227,
+    "trending": 0.6253
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Technical Report",
+   "noticed": true,
+   "id": "2509.06283"
+  },
+  "2609.18128": {
+   "arxiv": "2609.18128",
+   "version": 2,
+   "doi": "10.48550/arxiv.2609.18128",
+   "title": "Symbolic Temporal Supervision of LLM Agents Using Contracts",
+   "authors": [
+    "Yifeng Xiao",
+    "Pierluigi Nuzzo"
+   ],
+   "year": 2026,
+   "date": "2026-09-16",
+   "abstract": "Large language model (LLM) agents augmented by tools can automate complex, multi-step tasks, such as web navigation, code generation, and workflow orchestration, by acting on external systems through tool calls. However, hallucinations, distributional instability, and adversarial manipulations in LLMs, and the irreversible consequences of certain tool calls can lead to harmful outcomes. Existing safeguards either grade recorded trajectories post hoc with stochastic LLM judges or block unsafe actions one call at a time, and no single deterministic artifact supports both roles. We present ContrAgent, a contract-based framework for symbolic temporal supervision of LLM agents. ContrAgent captures an agent's behavior as a sequence of tool calls and formalizes it as a trace over a fixed set of checkable predicates. It then specifies required behaviors using assume-guarantee contracts in…",
+   "tldr": "ContrAgent is presented, a contract-based framework for symbolic temporal supervision of LLM agents, where ContrAgent is competitive with LLM-judge, classifier, and guardrail baselines while producing deterministic, reproducible verdicts and, in the online mode, orders of magnitude lower per-call latency.",
+   "citations": 3,
+   "influential": 0,
+   "cites_per_year": 6.0,
+   "upvotes": 1,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2609.18128",
+   "signals": {
+    "relevance": 0.725,
+    "impact": 0.234,
+    "recency": 0.878,
+    "buzz": 0.13,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4489,
+    "influential": 0.4031,
+    "trending": 0.573
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2609.18128"
+  },
+  "2511.15718": {
+   "arxiv": "2511.15718",
+   "version": 2,
+   "doi": "10.48550/arxiv.2511.15718",
+   "title": "ToolMind Technical Report: A Large-Scale, Reasoning-Enhanced Tool-Use Dataset",
+   "authors": [
+    "Chen Yang",
+    "Ran Le",
+    "Yun Xing",
+    "Zhenwei An",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-11-12",
+   "abstract": "Large Language Model (LLM) agents have developed rapidly in recent years to solve complex real-world problems using external tools. However, the scarcity of high-quality trajectories still hinders the development of stronger LLM agents. Most existing works on multi-turn dialogue synthesis validate correctness only at the trajectory level, which may overlook turn-level errors that can propagate during training and degrade model performance. To address these limitations, we introduce ToolMind, a large-scale, high-quality tool-agentic dataset with 160k synthetic data instances generated using over 20k tools and 200k augmented open-source data instances. Our data synthesis pipeline first constructs a function graph based on parameter correlations and then uses a multi-agent framework to simulate realistic user-assistant-tool interactions. Beyond trajectory-level validation, we employ…",
+   "tldr": "This work introduces ToolMind, a large-scale, high-quality tool-agentic dataset with 160k synthetic data instances generated using over 20k tools and 200k augmented open-source data instances and employs fine-grained turn-level filtering to remove erroneous or suboptimal steps, ensuring that only high-quality reasoning traces are retained.",
+   "citations": 38,
+   "influential": 4,
+   "cites_per_year": 34.4,
+   "upvotes": 3,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2511.15718",
+   "signals": {
+    "relevance": 0.775,
+    "impact": 0.377,
+    "recency": 0.574,
+    "buzz": 0.26,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4909,
+    "influential": 0.4945,
+    "trending": 0.5462
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "15 pages",
+   "noticed": true,
+   "id": "2511.15718"
+  },
+  "2601.15724": {
+   "arxiv": "2601.15724",
+   "version": 2,
+   "doi": "10.1109/cvprf71909.2026.00790",
+   "title": "VideoThinker: Building Agentic VideoLLMs with LLM-Guided Tool Reasoning",
+   "authors": [
+    "Chenglin Li",
+    "Qianglong Chen",
+    "Feng Han",
+    "Yikun Wang",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-01-22",
+   "abstract": "Long-form video understanding remains a fundamental challenge for current Video Large Language Models. Most existing models rely on static reasoning over uniformly sampled frames, which weakens temporal localization and leads to substantial information loss in long videos. Agentic tools such as temporal retrieval, spatial zoom, and temporal zoom offer a natural way to overcome these limitations by enabling adaptive exploration of key moments. However, constructing agentic video understanding data requires models that already possess strong long-form video comprehension, creating a circular dependency. We address this challenge with VideoThinker, an agentic Video Large Language Model trained entirely on synthetic tool interaction trajectories. Our key idea is to convert videos into rich captions and employ a powerful agentic language model to generate multi-step tool use sequences in…",
+   "tldr": "VideoThinker is an agentic VideoLLM trained entirely on synthetic toolinteraction trajectories, which significantly outperforms both captiononly LLM agents and strong VideoLLM baselines across long-video benchmarks, demonstrating the effectiveness of tool-augmented synthetic data and adaptive retrieval-zoom reasoning for long-form video understanding.",
+   "citations": 21,
+   "influential": 0,
+   "cites_per_year": 23.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2601.15724",
+   "signals": {
+    "relevance": 0.6,
+    "impact": 0.382,
+    "recency": 0.634,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4297,
+    "influential": 0.4218,
+    "trending": 0.4384
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2601.15724"
+  },
+  "2507.23429": {
+   "arxiv": "2507.23429",
+   "version": 1,
+   "doi": "10.48550/arxiv.2507.23429",
+   "title": "Chatting with your ERP: A Recipe",
+   "authors": [
+    "Jorge Ruiz Gómez",
+    "Lidia Andrés Susinos",
+    "Jorge Alamo Olivé",
+    "Sonia Rey Osorno",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-07-31",
+   "abstract": "This paper presents the design, implementation, and evaluation behind a Large Language Model (LLM) agent that chats with an industrial production-grade ERP system. The agent is capable of interpreting natural language queries and translating them into executable SQL statements, leveraging open-weight LLMs. A novel dual-agent architecture combining reasoning and critique stages was proposed to improve query generation reliability.",
+   "citations": 4,
+   "influential": 0,
+   "cites_per_year": 2.9,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2507.23429",
+   "signals": {
+    "relevance": 0.775,
+    "impact": 0.164,
+    "recency": 0.499,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4209,
+    "influential": 0.3477,
+    "trending": 0.4374
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "11 pages, includes 3 tables summarizing schema and model performance. Submitted on July 31, 2025. Targets integration of LLM agents with ERP systems using open-weight models and Ollama deployment",
+   "noticed": true,
+   "id": "2507.23429"
+  },
+  "2604.00835": {
+   "arxiv": "2604.00835",
+   "version": 2,
+   "doi": "10.48550/arxiv.2604.00835",
+   "title": "Agentic Tool Use in Large Language Models",
+   "authors": [
+    "Jingyue Hu",
+    "Meizhi Zhong",
+    "Kehai Chen",
+    "Xuefeng Bai",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-04-01",
+   "abstract": "Large language models are increasingly being deployed as autonomous agents yet their real world effectiveness depends on reliable tools for information retrieval, computation and external action. Existing studies remain fragmented across tasks, tool types, and training settings, lacking a unified view of how tool-use methods differ and evolve. This paper organizes the literature into three paradigms: prompting as plug-and-play, supervised tool learning and reward-driven tool policy learning, analyzes their methods, strengths and failure modes, reviews the evaluation landscape and highlights key challenges, aiming to address this fragmentation and provide a more structured evolutionary view of agentic tool use.",
+   "tldr": "The literature is organized into three paradigms: prompting as plug-and-play, supervised tool learning and reward-driven tool policy learning, analyzes their methods, strengths and failure modes, and reviews the evaluation landscape and highlights key challenges.",
+   "citations": 16,
+   "influential": 0,
+   "cites_per_year": 22.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2604.00835",
+   "signals": {
+    "relevance": 0.53,
+    "impact": 0.377,
+    "recency": 0.698,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4106,
+    "influential": 0.4012,
+    "trending": 0.4326
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "noticed": true,
+   "id": "2604.00835"
+  }
+ },
+ "weights": {
+  "start_here": {
+   "relevance": 0.3,
+   "impact": 0.25,
+   "recency": 0.05,
+   "buzz": 0.05,
+   "learner": 0.35
+  },
+  "influential": {
+   "relevance": 0.3,
+   "impact": 0.55,
+   "recency": 0.05,
+   "buzz": 0.1,
+   "learner": 0.0
+  },
+  "trending": {
+   "relevance": 0.35,
+   "impact": 0.1,
+   "recency": 0.3,
+   "buzz": 0.25,
+   "learner": 0.0
+  }
+ },
+ "failed": []
+}

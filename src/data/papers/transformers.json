@@ -1,0 +1,1191 @@
+{
+ "slug": "transformers",
+ "title": "Transformers and attention",
+ "blurb": "The architecture behind every modern language model, and how attention lets a model look at everything at once.",
+ "query": "transformer self-attention language model architecture",
+ "generated": "2026-12-21",
+ "candidates": 153,
+ "classic": "1706.03762",
+ "reading_path": [
+  {
+   "why": "The classic: where it started",
+   "id": "1706.03762"
+  },
+  {
+   "why": "The map: a survey of the field",
+   "id": "2507.19595"
+  },
+  {
+   "why": "A key step forward",
+   "id": "1810.04805"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2010.11929"
+  },
+  {
+   "why": "Where it's going now",
+   "id": "2604.11321"
+  }
+ ],
+ "lists": {
+  "start_here": [
+   "1706.03762",
+   "1810.04805",
+   "2103.14030",
+   "2010.11929",
+   "2005.14165",
+   "2507.19595",
+   "2411.04996",
+   "1910.10683",
+   "2508.09834",
+   "2311.07621",
+   "2005.00743",
+   "1906.04284"
+  ],
+  "influential": [
+   "1706.03762",
+   "1810.04805",
+   "2010.11929",
+   "2103.14030",
+   "2005.14165",
+   "1910.10683",
+   "2005.12872",
+   "2411.04996",
+   "2312.00752",
+   "2006.04768",
+   "2310.01889",
+   "2005.00928"
+  ],
+  "trending": [
+   "2604.11321",
+   "2508.09834",
+   "2507.19595",
+   "2603.09078",
+   "2510.03561",
+   "2603.03318",
+   "2602.11852",
+   "doi:10.1016/j.cviu.2026.104791",
+   "2611.30690",
+   "2612.23088",
+   "2612.04435",
+   "2612.00288"
+  ]
+ },
+ "papers": {
+  "1706.03762": {
+   "arxiv": "1706.03762",
+   "version": 7,
+   "doi": "10.48550/arxiv.1706.03762",
+   "title": "Attention Is All You Need",
+   "authors": [
+    "Ashish Vaswani",
+    "Noam Shazeer",
+    "Niki Jitendra Parmar",
+    "Jakob Uszkoreit",
+    "et al."
+   ],
+   "year": 2017,
+   "date": "2017-06-12",
+   "venue": "neural information processing systems",
+   "abstract": "The dominant sequence transduction models are based on complex recurrent or convolutional neural networks in an encoder-decoder configuration. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a…",
+   "citations": 136771,
+   "cites_per_year": 14359.2,
+   "upvotes": 154,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": true,
+   "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.968,
+    "recency": 0.009,
+    "buzz": 1.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.7149,
+    "influential": 0.9328
+   },
+   "sources": [
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "15 pages, 5 figures",
+   "id": "1706.03762"
+  },
+  "1810.04805": {
+   "arxiv": "1810.04805",
+   "version": 2,
+   "doi": "10.18653/v1/n19-1423",
+   "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+   "authors": [
+    "Jacob Devlin",
+    "Ming-Wei Chang",
+    "Kenton Lee",
+    "Kristina Toutanova"
+   ],
+   "year": 2018,
+   "date": "2018-10-11",
+   "venue": "Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT)",
+   "abstract": "We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models (Peters et al., 2018a; Radford et al., 2018), BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks, such as question answering and language inference, without substantial task-specific architecture modifications. BERT is conceptually simple and empirically powerful. It obtains new state-of-the-art results on eleven natural language processing tasks, including pushing the GLUE score to 80.5 (7.7 point absolute improvement), MultiNLI accuracy to 86.7% (4.6%…",
+   "citations": 161926,
+   "cites_per_year": 19760.6,
+   "upvotes": 32,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/n19-1423",
+   "signals": {
+    "relevance": 0.917,
+    "impact": 1.0,
+    "recency": 0.017,
+    "buzz": 0.693,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6831,
+    "influential": 0.8953
+   },
+   "sources": [
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "id": "1810.04805"
+  },
+  "2103.14030": {
+   "arxiv": "2103.14030",
+   "version": 2,
+   "doi": "10.1109/iccv48922.2021.00986",
+   "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+   "authors": [
+    "Ze Liu",
+    "Yutong Lin",
+    "Yue Cao",
+    "Han Hu",
+    "et al."
+   ],
+   "year": 2021,
+   "date": "2021-03-25",
+   "venue": "IEEE/CVF International Conference on Computer Vision (ICCV)",
+   "abstract": "This paper presents a new vision Transformer, called Swin Transformer, that capably serves as a general-purpose backbone for computer vision. Challenges in adapting Transformer from language to vision arise from differences between the two domains, such as large variations in the scale of visual entities and the high resolution of pixels in images compared to words in text. To address these differences, we propose a hierarchical Transformer whose representation is computed with Shifted windows. The shifted windowing scheme brings greater efficiency by limiting self-attention computation to non-overlapping local windows while also allowing for cross-window connection. This hierarchical architecture has the flexibility to model at various scales and has linear computational complexity with respect to image size. These qualities of Swin Transformer make it compatible with a broad range of…",
+   "citations": 52222,
+   "cites_per_year": 9095.9,
+   "upvotes": 5,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2103.14030",
+   "signals": {
+    "relevance": 0.967,
+    "impact": 0.922,
+    "recency": 0.057,
+    "buzz": 0.355,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6637,
+    "influential": 0.8356
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "id": "2103.14030"
+  },
+  "2010.11929": {
+   "arxiv": "2010.11929",
+   "version": 2,
+   "doi": "10.48550/arxiv.2010.11929",
+   "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+   "authors": [
+    "Alexey Dosovitskiy",
+    "Lucas Beyer",
+    "Alexander Kolesnikov",
+    "Dirk Weissenborn",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-10-22",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "While the Transformer architecture has become the de-facto standard for natural language processing tasks, its applications to computer vision remain limited. In vision, attention is either applied in conjunction with convolutional networks, or used to replace certain components of convolutional networks while keeping their overall structure in place. We show that this reliance on CNNs is not necessary and a pure transformer applied directly to sequences of image patches can perform very well on image classification tasks. When pre-trained on large amounts of data and transferred to multiple mid-sized or small image recognition benchmarks (ImageNet, CIFAR-100, VTAB, etc.), Vision Transformer (ViT) attains excellent results compared to state-of-the-art convolutional networks while requiring substantially fewer computational resources to train.",
+   "citations": 74555,
+   "cites_per_year": 12097.4,
+   "upvotes": 26,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2010.11929",
+   "signals": {
+    "relevance": 0.883,
+    "impact": 0.95,
+    "recency": 0.046,
+    "buzz": 0.653,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6598,
+    "influential": 0.855
+   },
+   "sources": [
+    "openalex-cited",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "comment": "Fine-tuning code and pre-trained models are available at https://github.com/google-research/vision_transformer. ICLR camera-ready version with 2 small modifications: 1) Added a discussion of CLS vs GAP classifier in the appendix, 2) Fixed an error in exaFLOPs computation in Figure 5 and Table 6 (relative performance of models is basically not affected)",
+   "id": "2010.11929"
+  },
+  "2005.14165": {
+   "arxiv": "2005.14165",
+   "version": 4,
+   "doi": "10.48550/arxiv.2005.14165",
+   "title": "Language Models are Few-Shot Learners",
+   "authors": [
+    "Brown, Tom B.",
+    "Benjamin Mann",
+    "Nick Ryder",
+    "Melanie Subbiah",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-05-28",
+   "venue": "neural information processing systems",
+   "abstract": "Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples. By contrast, humans can generally perform a new language task from only a few examples or from simple instructions - something which current NLP systems still largely struggle to do. Here we show that scaling up language models greatly improves task-agnostic, few-shot performance, sometimes even reaching competitiveness with prior state-of-the-art fine-tuning approaches. Specifically, we train GPT-3, an autoregressive language model with 175 billion parameters, 10x more than any previous non-sparse language model, and test its performance in the few-shot setting. For…",
+   "citations": 66693,
+   "cites_per_year": 10158.3,
+   "upvotes": 21,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html",
+   "signals": {
+    "relevance": 0.85,
+    "impact": 0.933,
+    "recency": 0.037,
+    "buzz": 0.613,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6432,
+    "influential": 0.8313
+   },
+   "sources": [
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "40+32 pages",
+   "id": "2005.14165"
+  },
+  "2507.19595": {
+   "arxiv": "2507.19595",
+   "version": 3,
+   "doi": "10.1016/j.patter.2026.101594",
+   "title": "Efficient Attention Mechanisms for Large Language Models: A Survey",
+   "authors": [
+    "Yutao Sun",
+    "Zhenyu Li",
+    "Yike Zhang",
+    "Tengyu Pan",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-07-25",
+   "venue": "Patterns",
+   "abstract": "Transformer-based architectures have become the prevailing backbone of large language models. However, the quadratic time and memory complexity of self-attention remains a fundamental obstacle to efficient long-context modeling. To address this limitation, recent research has introduced two principal categories of efficient attention mechanisms. Linear attention methods achieve linear complexity through kernel approximations, recurrent formulations, or fastweight dynamics, thereby enabling scalable inference with reduced computational overhead. Sparse attention techniques, in contrast, limit attention computation to selected subsets of tokens based on fixed patterns, block-wise routing, or clustering strategies, enhancing efficiency while preserving contextual coverage. This survey provides a systematic and comprehensive overview of these developments, integrating both algorithmic…",
+   "citations": 53,
+   "cites_per_year": 37.7,
+   "upvotes": 7,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1016/j.patter.2026.101594",
+   "signals": {
+    "relevance": 0.7,
+    "impact": 0.37,
+    "recency": 0.494,
+    "buzz": 0.412,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.6278,
+    "influential": 0.4794,
+    "trending": 0.5332
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "work in progress",
+   "noticed": true,
+   "id": "2507.19595"
+  },
+  "2411.04996": {
+   "arxiv": "2411.04996",
+   "version": 2,
+   "doi": "10.48550/arxiv.2411.04996",
+   "title": "Mixture-of-Transformers: A Sparse and Scalable Architecture for Multi-Modal Foundation Models",
+   "authors": [
+    "Weixin Liang",
+    "Yu, Lili",
+    "Luo, Liang",
+    "Srinivasan V. Iyer",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-11-07",
+   "venue": "Transactions on machine learning research",
+   "abstract": "The development of large language models (LLMs) has expanded to multi-modal systems capable of processing text, images, and speech within a unified framework. Training these models demands significantly larger datasets and computational resources compared to text-only LLMs. To address the scaling challenges, we introduce Mixture-of-Transformers (MoT), a sparse multi-modal transformer architecture that significantly reduces pretraining computational costs. MoT decouples non-embedding parameters of the model by modality -- including feed-forward networks, attention matrices, and layer normalization -- enabling modality-specific processing with global self-attention over the full input sequence. We evaluate MoT across multiple settings and model scales. In the Chameleon 7B setting (autoregressive text-and-image generation), MoT matches the dense baseline's performance using only 55.8\\% of…",
+   "citations": 312,
+   "cites_per_year": 147.2,
+   "upvotes": 47,
+   "code": "https://github.com/allenzren/open-pi-zero",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://openreview.net/pdf?id=Nu6N69i8SB",
+   "signals": {
+    "relevance": 0.82,
+    "impact": 0.505,
+    "recency": 0.346,
+    "buzz": 0.768,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6204,
+    "influential": 0.6179
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted to TMLR 2025; 48 pages",
+   "id": "2411.04996"
+  },
+  "1910.10683": {
+   "arxiv": "1910.10683",
+   "version": 4,
+   "doi": "10.48550/arxiv.1910.10683",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "authors": [
+    "Colin Raffel",
+    "Noam Shazeer",
+    "Adam Roberts",
+    "Katherine Lee",
+    "et al."
+   ],
+   "year": 2019,
+   "date": "2019-10-23",
+   "venue": "Journal of Machine Learning Research",
+   "abstract": "Transfer learning, where a model is first pre-trained on a data-rich task before being fine-tuned on a downstream task, has emerged as a powerful technique in natural language processing (NLP). The effectiveness of transfer learning has given rise to a diversity of approaches, methodology, and practice. In this paper, we explore the landscape of transfer learning techniques for NLP by introducing a unified framework that converts all text-based language problems into a text-to-text format. Our systematic study compares pre-training objectives, architectures, unlabeled data sets, transfer approaches, and other factors on dozens of language understanding tasks. By combining the insights from our exploration with scale and our new ``Colossal Clean Crawled Corpus'', we achieve state-of-the-art results on many benchmarks covering summarization, question answering, text classification, and…",
+   "citations": 33877,
+   "cites_per_year": 4730.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://jmlr.org/papers/volume21/20-074/20-074.pdf",
+   "signals": {
+    "relevance": 0.867,
+    "impact": 0.855,
+    "recency": 0.028,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5978,
+    "influential": 0.7318
+   },
+   "sources": [
+    "openalex-cited",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "id": "1910.10683"
+  },
+  "2508.09834": {
+   "arxiv": "2508.09834",
+   "version": 1,
+   "title": "Speed Always Wins: A Survey on Efficient Architectures for Large Language Models",
+   "authors": [
+    "Weigao Sun",
+    "Jiaxi Hu",
+    "Yucheng Zhou",
+    "Jusen Du",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-08-13",
+   "abstract": "Large Language Models (LLMs) have delivered impressive results in language understanding, generation, reasoning, and pushes the ability boundary of multimodal models. Transformer models, as the foundation of modern LLMs, offer a strong baseline with excellent scaling properties. However, the traditional transformer architecture requires substantial computations and poses significant obstacles for large-scale training and practical deployment. In this survey, we offer a systematic examination of innovative LLM architectures that address the inherent limitations of transformers and boost the efficiency. Starting from language modeling, this survey covers the background and technical details of linear and sparse sequence modeling methods, efficient full attention variants, sparse mixture-of-experts, hybrid model architectures incorporating the above techniques, and emerging diffusion…",
+   "citations": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 53,
+   "code": "https://github.com/weigao266/Awesome-Efficient-Arch",
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "signals": {
+    "relevance": 0.525,
+    "impact": 0.0,
+    "recency": 0.507,
+    "buzz": 0.791,
+    "learner": 1.0
+   },
+   "scores": {
+    "start_here": 0.5724,
+    "influential": 0.262,
+    "trending": 0.5336
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Survey, 82 pages, GitHub: https://github.com/weigao266/Awesome-Efficient-Arch",
+   "noticed": true,
+   "id": "2508.09834"
+  },
+  "2311.07621": {
+   "arxiv": "2311.07621",
+   "version": 1,
+   "doi": "10.1038/s42256-025-01007-9",
+   "title": "Transformers and genome language models",
+   "authors": [
+    "Micaela Elisa Consens",
+    "Cameron Dufault",
+    "Michael Wainberg",
+    "Duncan Forster",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-11-13",
+   "venue": "Nature Machine Intelligence",
+   "abstract": "In the rapidly evolving landscape of genomics, deep learning has emerged as a useful tool for tackling complex computational challenges. This review focuses on the transformative role of Large Language Models (LLMs), which are mostly based on the transformer architecture, in genomics. Building on the foundation of traditional convolutional neural networks and recurrent neural networks, we explore both the strengths and limitations of transformers and other LLMs for genomics. Additionally, we contemplate the future of genomic modeling beyond the transformer architecture based on current trends in research. The paper aims to serve as a guide for computational biologists and computer scientists interested in LLMs for genomic data. We hope the paper can also serve as an educational introduction and discussion for biologists to a fundamental shift in how we will be analyzing genomic data in…",
+   "citations": 204,
+   "cites_per_year": 65.7,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2311.07621",
+   "signals": {
+    "relevance": 0.52,
+    "impact": 0.425,
+    "recency": 0.212,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.5528,
+    "influential": 0.4004
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2311.07621"
+  },
+  "2005.00743": {
+   "arxiv": "2005.00743",
+   "version": 3,
+   "doi": "10.48550/arxiv.2005.00743",
+   "title": "Synthesizer: Rethinking Self-Attention in Transformer Models",
+   "authors": [
+    "Yi Tay",
+    "Dara Bahri",
+    "Donald Metzler",
+    "Da-Cheng Juan",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-05-02",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "The dot product self-attention is known to be central and indispensable to state-of-the-art Transformer models. But is it really required? This paper investigates the true importance and contribution of the dot product-based self-attention mechanism on the performance of Transformer models. Via extensive experiments, we find that (1) random alignment matrices surprisingly perform quite competitively and (2) learning attention weights from token-token (query-key) interactions is useful but not that important after all. To this end, we propose \\textsc{Synthesizer}, a model that learns synthetic attention weights without token-token interactions. In our experiments, we first show that simple Synthesizers achieve highly competitive performance when compared against vanilla Transformer models across a range of tasks, including machine translation, language modeling, text generation and…",
+   "citations": 520,
+   "cites_per_year": 78.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v139/tay21a.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.442,
+    "recency": 0.036,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5348,
+    "influential": 0.5449
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "ICML 2021",
+   "id": "2005.00743"
+  },
+  "1906.04284": {
+   "arxiv": "1906.04284",
+   "version": 2,
+   "doi": "10.18653/v1/w19-4808",
+   "title": "Analyzing the Structure of Attention in a Transformer Language Model",
+   "authors": [
+    "Jesse Vig",
+    "Yonatan Belinkov"
+   ],
+   "year": 2019,
+   "date": "2019-01-01",
+   "venue": "BlackboxNLP Workshop on Analyzing and Interpreting Neural Networks for NLP (BlackboxNLP)",
+   "abstract": "The Transformer is a fully attention-based alternative to recurrent networks that has achieved state-of-the-art results across a range of NLP tasks. In this paper, we analyze the structure of attention in a Transformer language model, the GPT-2 small pretrained model. We visualize attention for individual instances and analyze the interaction between attention and syntax over a large corpus. We find that attention targets different parts of speech at different layer depths within the model, and that attention aligns with dependency relations most strongly in the middle layers. We also find that the deepest layers of the model capture the most distant relationships. Finally, we extract exemplar sentences that reveal highly specific patterns targeted by particular attention heads.",
+   "citations": 611,
+   "cites_per_year": 76.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/w19-4808",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.44,
+    "recency": 0.019,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5334,
+    "influential": 0.543
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "To appear in ACL BlackboxNLP workshop",
+   "id": "1906.04284"
+  },
+  "2005.12872": {
+   "arxiv": "2005.12872",
+   "version": 3,
+   "doi": "10.1007/978-3-030-58452-8_13",
+   "title": "End-to-End Object Detection with Transformers",
+   "authors": [
+    "Nicolas Carion",
+    "Francisco Massa",
+    "Gabriel Synnaeve",
+    "Nicolas Usunier",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-05-26",
+   "venue": "Lecture notes in computer science",
+   "abstract": "We present a new method that views object detection as a direct set prediction problem. Our approach streamlines the detection pipeline, effectively removing the need for many hand-designed components like a non-maximum suppression procedure or anchor generation that explicitly encode our prior knowledge about the task. The main ingredients of the new framework, called DEtection TRansformer or DETR, are a set-based global loss that forces unique predictions via bipartite matching, and a transformer encoder-decoder architecture. Given a fixed small set of learned object queries, DETR reasons about the relations of the objects and the global image context to directly output the final set of predictions in parallel. The new model is conceptually simple and does not require a specialized library, unlike many other modern detectors. DETR demonstrates accuracy and run-time performance on par…",
+   "citations": 27418,
+   "cites_per_year": 4172.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2005.12872",
+   "signals": {
+    "relevance": 0.65,
+    "impact": 0.843,
+    "recency": 0.037,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5301,
+    "influential": 0.6605
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "id": "2005.12872"
+  },
+  "2312.00752": {
+   "arxiv": "2312.00752",
+   "version": 2,
+   "doi": "10.48550/arxiv.2312.00752",
+   "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+   "authors": [
+    "Albert Gu",
+    "Tri Dao"
+   ],
+   "year": 2023,
+   "date": "2023-12-01",
+   "abstract": "Foundation models, now powering most of the exciting applications in deep learning, are almost universally based on the Transformer architecture and its core attention module. Many subquadratic-time architectures such as linear attention, gated convolution and recurrent models, and structured state space models (SSMs) have been developed to address Transformers' computational inefficiency on long sequences, but they have not performed as well as attention on important modalities such as language. We identify that a key weakness of such models is their inability to perform content-based reasoning, and make several improvements. First, simply letting the SSM parameters be functions of the input addresses their weakness with discrete modalities, allowing the model to selectively propagate or forget information along the sequence length dimension depending on the current token. Second,…",
+   "citations": 14826,
+   "cites_per_year": 4852.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2312.00752",
+   "signals": {
+    "relevance": 0.4,
+    "impact": 0.858,
+    "recency": 0.217,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4678,
+    "influential": 0.6028
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "id": "2312.00752"
+  },
+  "2006.04768": {
+   "arxiv": "2006.04768",
+   "version": 3,
+   "doi": "10.48550/arxiv.2006.04768",
+   "title": "Linformer: Self-Attention with Linear Complexity",
+   "authors": [
+    "Sinong Wang",
+    "Belinda Z. Li",
+    "Madian Khabsa",
+    "Han Fang",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-06-08",
+   "abstract": "Large transformer models have shown extraordinary success in achieving state-of-the-art results in many natural language processing applications. However, training and deploying these models can be prohibitively costly for long sequences, as the standard self-attention mechanism of the Transformer uses $O(n^2)$ time and space with respect to sequence length. In this paper, we demonstrate that the self-attention mechanism can be approximated by a low-rank matrix. We further exploit this finding to propose a new self-attention mechanism, which reduces the overall self-attention complexity from $O(n^2)$ to $O(n)$ in both time and space. The resulting linear transformer, the \\textit{Linformer}, performs on par with standard Transformer models, while being much more memory- and time-efficient.",
+   "citations": 2410,
+   "cites_per_year": 368.8,
+   "upvotes": 2,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2006.04768",
+   "signals": {
+    "relevance": 0.775,
+    "impact": 0.598,
+    "recency": 0.038,
+    "buzz": 0.218,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5173,
+    "influential": 0.5851
+   },
+   "sources": [
+    "arxiv",
+    "huggingface",
+    "openalex"
+   ],
+   "id": "2006.04768"
+  },
+  "2310.01889": {
+   "arxiv": "2310.01889",
+   "version": 4,
+   "doi": "10.48550/arxiv.2310.01889",
+   "title": "Ring Attention with Blockwise Transformers for Near-Infinite Context",
+   "authors": [
+    "Hao Liu",
+    "Matei Zaharia",
+    "Pieter Abbeel"
+   ],
+   "year": 2023,
+   "date": "2023-10-03",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Transformers have emerged as the architecture of choice for many state-of-the-art AI models, showcasing exceptional performance across a wide range of AI applications. However, the memory demands imposed by Transformers limit their ability to handle long sequences, thereby posing challenges in utilizing videos, actions, and other long-form sequences and modalities in complex environments. We present a novel approach, Ring Attention with Blockwise Transformers (Ring Attention), which leverages blockwise computation of self-attention and feedforward to distribute long sequences across multiple devices while fully overlapping the communication of key-value blocks with the computation of blockwise attention. Our approach enables training and inference of sequences that are up to device count times longer than those achievable by prior memory-efficient Transformers, without resorting to…",
+   "citations": 751,
+   "cites_per_year": 233.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1119587863e78451f080da2a768c4935-Abstract-Conference.html",
+   "signals": {
+    "relevance": 0.87,
+    "impact": 0.552,
+    "recency": 0.2,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5315,
+    "influential": 0.5746
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Code: https://github.com/lhao499/llm_large_context",
+   "id": "2310.01889"
+  },
+  "2005.00928": {
+   "arxiv": "2005.00928",
+   "version": 2,
+   "doi": "10.18653/v1/2020.acl-main.385",
+   "title": "Quantifying Attention Flow in Transformers",
+   "authors": [
+    "Samira Abnar",
+    "Willem H. Zuidema"
+   ],
+   "year": 2020,
+   "date": "2020-01-01",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "abstract": "In the Transformer model, “self-attention” combines information from attended embeddings into the representation of the focal embedding in the next layer. Thus, across layers of the Transformer, information originating from different tokens gets increasingly mixed. This makes attention weights unreliable as explanations probes. In this paper, we consider the problem of quantifying this flow of information through self-attention. We propose two methods for approximating the attention to input tokens given attention weights, attention rollout and attention flow, as post hoc methods when we use attention weights as the relative relevance of the input tokens. We show that these methods give complementary views on the flow of information, and compared to raw attention, both yield higher correlations with importance scores of input tokens obtained using an ablation method and input gradients.",
+   "citations": 2219,
+   "cites_per_year": 318.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2020.acl-main.385",
+   "signals": {
+    "relevance": 0.81,
+    "impact": 0.583,
+    "recency": 0.031,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5128,
+    "influential": 0.5652
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2005.00928"
+  },
+  "2604.11321": {
+   "arxiv": "2604.11321",
+   "version": 1,
+   "doi": "10.48550/arxiv.2604.11321",
+   "title": "Winner-Take-All Spiking Transformer for Language Modeling",
+   "authors": [
+    "Chenlin Zhou",
+    "Sihang Guo",
+    "Jiaqi Wang",
+    "Dongyang Ma",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-04-13",
+   "abstract": "Spiking Transformers, which combine the scalability of Transformers with the sparse, energy-efficient property of Spiking Neural Networks (SNNs), have achieved impressive results in neuromorphic and vision tasks and attracted increasing attention. However, existing directly trained spiking transformers primarily focus on vision tasks. For language modeling with spiking transformer, convergence relies heavily on softmax-based spiking self-attention, which incurs high energy costs and poses challenges for neuromorphic deployment. To address this issue, we introduce Winner-Take-All (WTA) mechanisms into spiking transformers and propose two novel softmax-free, spike-driven self-attention modules: WTA Spiking Self-Attention (WSSA) and Causal WTA Spiking Self-Attention (CWSSA). Based on them, we design WTA-based Encoder-only Spiking Transformer (WE-Spikingformer) for masked language modeling…",
+   "citations": 5,
+   "cites_per_year": 7.2,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2604.11321",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.213,
+    "recency": 0.708,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5111,
+    "influential": 0.4526,
+    "trending": 0.5837
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "15 pages",
+   "noticed": true,
+   "id": "2604.11321"
+  },
+  "2603.09078": {
+   "arxiv": "2603.09078",
+   "version": 1,
+   "doi": "10.48550/arxiv.2603.09078",
+   "title": "Exclusive Self Attention",
+   "authors": [
+    "Shuangfei Zhai"
+   ],
+   "year": 2026,
+   "date": "2026-03-10",
+   "abstract": "We introduce exclusive self attention (XSA), a simple modification of self attention (SA) that improves Transformer's sequence modeling performance. The key idea is to constrain attention to capture only information orthogonal to the token's own value vector (thus excluding information of self position), encouraging better context modeling. Evaluated on the standard language modeling task, XSA consistently outperforms SA across model sizes up to 2.7B parameters and shows increasingly larger gains as sequence length grows.",
+   "citations": 21,
+   "cites_per_year": 26.8,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2603.09078",
+   "signals": {
+    "relevance": 0.75,
+    "impact": 0.336,
+    "recency": 0.677,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4653,
+    "influential": 0.4436,
+    "trending": 0.4992
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2603.09078"
+  },
+  "2510.03561": {
+   "arxiv": "2510.03561",
+   "version": 1,
+   "doi": "10.48550/arxiv.2510.03561",
+   "title": "Reactive Transformer (RxT) -- Stateful Real-Time Processing for Event-Driven Reactive Language Models",
+   "authors": [
+    "Adam Filipek"
+   ],
+   "year": 2025,
+   "date": "2025-10-03",
+   "abstract": "The Transformer architecture has become the de facto standard for Large Language Models (LLMs), demonstrating remarkable capabilities in language understanding and generation. However, its application in conversational AI is fundamentally constrained by its stateless nature and the quadratic computational complexity (O(L^2)) with respect to sequence length L. Current models emulate memory by reprocessing an ever-expanding conversation history with each turn, leading to prohibitive costs and latency in long dialogues. This paper introduces the Reactive Transformer (RxT), a novel architecture designed to overcome these limitations by shifting from a data-driven to an event-driven paradigm. RxT processes each conversational turn as a discrete event in real-time, maintaining context in an integrated, fixed-size Short-Term Memory (STM) system. The architecture features a distinct…",
+   "citations": 3,
+   "cites_per_year": 2.5,
+   "upvotes": 25,
+   "code": "https://github.com/RxAI-dev/rxlm",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2510.03561",
+   "signals": {
+    "relevance": 0.35,
+    "impact": 0.127,
+    "recency": 0.543,
+    "buzz": 0.646,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.3887,
+    "influential": 0.2666,
+    "trending": 0.4596
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "25 pages, 13 figures",
+   "noticed": true,
+   "id": "2510.03561"
+  },
+  "2603.03318": {
+   "arxiv": "2603.03318",
+   "version": 1,
+   "doi": "10.48550/arxiv.2603.03318",
+   "title": "Quantum-Inspired Self-Attention in a Large Language Model",
+   "authors": [
+    "Nikita Kuznetsov",
+    "Niyaz Ismagilov",
+    "Ernesto Campos"
+   ],
+   "year": 2026,
+   "date": "2026-02-09",
+   "abstract": "Recent advances in Natural Language Processing have been predominantly driven by transformer-based architectures, which rely heavily on self-attention mechanisms to model relationships between tokens in a sequence. Similarly, the field of Quantum Natural Language Processing, which seeks to leverage quantum principles to address challenges in language understanding and generation tasks, has seen the recent development of quantum self-attention mechanisms. We propose a classical quantum-inspired self-attention (QISA) mechanism and integrate it into the full autoregressive language modeling pipeline of GPT-1. To the best of our knowledge, this is the first integration of this kind, as previous quantum self-attention mechanisms have been primarily tested on text classification. In our experiments, QISA achieves better performance when compared to standard self-attention on the metrics…",
+   "citations": 6,
+   "cites_per_year": 7.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2603.03318",
+   "signals": {
+    "relevance": 0.675,
+    "impact": 0.21,
+    "recency": 0.651,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4101,
+    "influential": 0.3506,
+    "trending": 0.4526
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "8 pages, 7 figures",
+   "noticed": true,
+   "id": "2603.03318"
+  },
+  "2602.11852": {
+   "arxiv": "2602.11852",
+   "version": 2,
+   "doi": "10.48550/arxiv.2602.11852",
+   "title": "Prototype Transformer: Towards Language Model Architectures Interpretable by Design",
+   "authors": [
+    "Yordan Yordanov",
+    "Matteo Forasassi",
+    "Bayar Menzat",
+    "Ruizhi Wang",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-02-12",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "While state-of-the-art language models (LMs) surpass most humans in certain domains, their reasoning remains largely opaque, reducing trust and increasing the risk of deception and hallucination. We introduce the Prototype Transformer (ProtoT), an autoregressive LM architecture that replaces the quadratic-cost self-attention module of the Transformer with a linear-cost module based on prototypes, which are learned parameter vectors. In ProtoT, prototypes create communication channels that aggregate contextual information at different time scales. We show that this structure leads prototypes to automatically capture nameable concepts, such as \"woman\", during training, offering a path toward interpreting model reasoning and making targeted edits to model behavior. Compared with baselines, ProtoT scales well with model and data size, is robust to input perturbations, and performs well on…",
+   "citations": 4,
+   "cites_per_year": 4.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v306/yordanov26a.html",
+   "signals": {
+    "relevance": 0.55,
+    "impact": 0.176,
+    "recency": 0.654,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3642,
+    "influential": 0.2945,
+    "trending": 0.4063
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted at ICML 2026. Equal contribution: Yordan Yordanov and Matteo Forasassi. 40 pages, 28 figures, 22 tables",
+   "noticed": true,
+   "id": "2602.11852"
+  },
+  "doi:10.1016/j.cviu.2026.104791": {
+   "doi": "10.1016/j.cviu.2026.104791",
+   "title": "Self-attention as the backbone: A survey on Vision Transformers",
+   "authors": [
+    "Ahmad Waseem",
+    "Pietro Ruiu",
+    "Seth Nixon",
+    "Andrea Lagorio",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-04-30",
+   "venue": "Computer Vision and Image Understanding",
+   "abstract": "The human cognitive system efficiently processes complex environments by focusing on salient regions, inspiring attention mechanisms that amplify critical information. Deep learning models integrate attention to enhance performance across tasks, with self-attention gaining prominence through its remarkable success in Transformer-based natural language processing. This success propelled its adoption in computer vision, where Transformer-based models surpass conventional deep networks on multiple benchmarks. Recently, large-scale pretraining has enabled vision foundation models, where self-attention acts as a scalable backbone for learning transferable visual representations across diverse tasks. By modeling global dependencies without heavy inductive biases, self-attention supports flexible and expressive representation learning. However, Vision Transformers (ViTs) rely on large…",
+   "citations": 10,
+   "cites_per_year": 15.5,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": false,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1016/j.cviu.2026.104791",
+   "signals": {
+    "relevance": 0.43,
+    "impact": 0.283,
+    "recency": 0.726,
+    "buzz": 0.0,
+    "learner": 0.45
+   },
+   "scores": {
+    "start_here": 0.3936,
+    "influential": 0.321,
+    "trending": 0.3966
+   },
+   "sources": [
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "doi:10.1016/j.cviu.2026.104791"
+  },
+  "2611.30690": {
+   "arxiv": "2611.30690",
+   "version": 1,
+   "doi": "10.48550/arxiv.2611.30690",
+   "title": "Learn the Effects, Not the Examples: Implicit ICL via Attention Patching",
+   "authors": [
+    "Seungwon Woo",
+    "Hyunseo Shin",
+    "Wonseok Hwang"
+   ],
+   "year": 2026,
+   "date": "2026-11-23",
+   "abstract": "In-context learning (ICL) enables language models to adapt to new tasks from demonstrations, but repeatedly including multiple examples increases context length and inference cost. Many existing implicit ICL methods encode demonstrations as fixed vectors, limiting adaptation of the intervention to individual queries and token positions. We propose Attention-Patching, an implicit ICL method that models contextual changes in self-attention outputs through task-specific updates to attention output projections. Using query-answer pairs processed with and without a fixed demonstration set, Attention-Patching fits layer-wise affine transformations from non-contextual attention representations to the demonstration-induced output changes. Across 12 classification benchmarks and four model families, Attention-Patching achieves higher average accuracy than the evaluated implicit ICL baselines…",
+   "citations": 1,
+   "cites_per_year": 2.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2611.30690",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.111,
+    "recency": 0.961,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4983,
+    "influential": 0.4091,
+    "trending": 0.6494
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "noticed": false,
+   "id": "2611.30690"
+  },
+  "2612.23088": {
+   "arxiv": "2612.23088",
+   "version": 1,
+   "doi": "10.48550/arxiv.2612.23088",
+   "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+   "authors": [
+    "Wei Zhuo",
+    "Siqiang Luo"
+   ],
+   "year": 2026,
+   "date": "2026-12-13",
+   "abstract": "Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures graph symmetries, self-attention is biased toward textual proximity instead of graph topology, and autoregressive decoding weakly constrains algorithmic traces. TRACER addresses these challenges at three coupled levels. At the input level, we introduce permutation-invariant graph encoding, which encourages the LLM to map different serialization variants of a graph to a shared internal graph representation, thereby preserving graph symmetries.…",
+   "citations": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2612.23088",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.0,
+    "recency": 0.99,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.472,
+    "influential": 0.3495,
+    "trending": 0.647
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "Accepted at NeurIPS 2026",
+   "noticed": false,
+   "id": "2612.23088"
+  },
+  "2612.04435": {
+   "arxiv": "2612.04435",
+   "version": 1,
+   "doi": "10.48550/arxiv.2612.04435",
+   "title": "Understanding the Effects of Hyper-Connections on Self-Attention Dynamics: A Bifurcation Analysis",
+   "authors": [
+    "Nhi Y. Pham",
+    "Dung V. Nguyen",
+    "Trinh T. Nguyen",
+    "Thieu N. Vo",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-12-02",
+   "abstract": "A central challenge in understanding deep sequence models is characterizing how token representations evolve across layers: whether they collapse, diverge, or converge to nontrivial structures. We study this question for Transformers with hyper-connections, whose learnable cross-layer coupling makes the stability of representation collapse analytically tractable. In contrast to standard residual connections, hyper-connections introduce additional parameters that directly control the hyperbolicity of the zero fixed point, where hyperbolicity allows the Jacobian to determine local stability, thereby enabling a rigorous and precise bifurcation analysis of the dynamical system underlying the model. In particular, we derive a continuous-depth ODE limit of self-attention with hyper-connections and use bifurcation theory to characterize its token dynamics. For the 1-stream case, we obtain a…",
+   "citations": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2612.04435",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.0,
+    "recency": 0.975,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4712,
+    "influential": 0.3488,
+    "trending": 0.6425
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "10 pages in the main text. NeurIPS2026 Poster",
+   "noticed": false,
+   "id": "2612.04435"
+  },
+  "2612.00288": {
+   "arxiv": "2612.00288",
+   "version": 1,
+   "doi": "10.48550/arxiv.2612.00288",
+   "title": "ULTRA: A Unified Lifted Transformer for 3D CT Vision-Language Pretraining with 2D X-rays",
+   "authors": [
+    "Yinghong Yu",
+    "Tianming Du",
+    "Simon Ging",
+    "Maximilian Henkel",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-11-30",
+   "abstract": "Medical vision-language models are limited by data, particularly for 3D CT: approximately 100K public CT-report pairs exist, compared with over 10 times as many for chest X-rays. Since chest CT and X-ray reports largely describe the same findings, we aim to train on both modalities with as many shared parameters as possible. We introduce the Unified Lifted Transformer (ULTRA), which uses a single transformer to encode both 2D X-ray images and 3D CT volumes. ULTRA builds on PlaneCycle, a training-free lifting operator that cycles 2D attention over the three orthogonal planes. Using this operator, ULTRA encodes the full CT volume at high resolution at the computational cost of 2D attention. It is initialized from DINOv3 and shares weights across modalities, allowing X-ray reports to supervise CT representations without paired CT and X-ray images. The design is simple: one encoder trained…",
+   "citations": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2612.00288",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.0,
+    "recency": 0.97,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.471,
+    "influential": 0.3485,
+    "trending": 0.641
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "noticed": false,
+   "id": "2612.00288"
+  }
+ },
+ "weights": {
+  "start_here": {
+   "relevance": 0.3,
+   "impact": 0.25,
+   "recency": 0.05,
+   "buzz": 0.05,
+   "learner": 0.35
+  },
+  "influential": {
+   "relevance": 0.3,
+   "impact": 0.55,
+   "recency": 0.05,
+   "buzz": 0.1,
+   "learner": 0.0
+  },
+  "trending": {
+   "relevance": 0.35,
+   "impact": 0.1,
+   "recency": 0.3,
+   "buzz": 0.25,
+   "learner": 0.0
+  }
+ },
+ "failed": [
+  "transformers/semantic-scholar: HTTPError: HTTP Error 429: "
+ ]
+}

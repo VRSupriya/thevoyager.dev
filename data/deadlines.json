@@ -35,6 +35,13 @@
   "added": "2026-11-09"
  },
  {
+  "date": "2027-01-11",
+  "what": "OpenAI removes EU data residency and priority/fast service_tier for GPT-5.2, GPT-5.4 and GPT-5.4 mini",
+  "who": "Teams using those models with EU residency or priority tier",
+  "url": "https://developers.openai.com/api/docs/deprecations",
+  "added": "2026-12-21"
+ },
+ {
   "date": "2027-01-12",
   "what": "Copilot targeted model rules end; GitHub migrates remaining rules and removes the feature",
   "who": "Enterprises using Copilot org model-targeting rules",
@@ -78,7 +85,7 @@
  },
  {
   "date": "2027-01-22",
-  "what": "Claude Opus 4.5 (claude-opus-4-5-20251101) retires on the Claude API; replacement claude-opus-5-5",
+  "what": "Claude Opus 4.5 (claude-opus-4-5-20251101) retires on the Claude API and Anthropic-operated platforms (Bedrock sets its own date)",
   "who": "Claude API users on Opus 4.5",
   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
   "added": "2026-11-30"
@@ -89,6 +96,13 @@
   "who": "Vertex AI users on gemini-3.7-flash",
   "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
   "added": "2026-11-02"
+ },
+ {
+  "date": "2027-01-30",
+  "what": "Gemini API earliest retirement of gemini-3.1-flash-tts-preview, gemini-2.5-flash-preview-tts and gemini-2.5-pro-preview-tts",
+  "who": "Gemini API TTS users",
+  "url": "https://aistudio.google.com/docs/deprecations",
+  "added": "2026-12-21"
  },
  {
   "date": "2027-02-01",
@@ -103,6 +117,13 @@
   "who": "Owners of OAuth and GitHub Apps, MCP servers using GitHub OAuth",
   "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
   "added": "2026-12-01"
+ },
+ {
+  "date": "2027-02-01",
+  "what": "OpenAI retires gpt-5.5-cyber-preview",
+  "who": "Users of that preview model",
+  "url": "https://developers.openai.com/api/docs/deprecations",
+  "added": "2026-12-21"
  },
  {
   "date": "2027-02-10",
@@ -124,5 +145,26 @@
   "who": "OpenAI API users on those transcription endpoints",
   "url": "https://developers.openai.com/api/docs/deprecations",
   "added": "2026-12-13"
+ },
+ {
+  "date": "2027-03-09",
+  "what": "Amazon Bedrock end-of-life for Writer Palmyra X4",
+  "who": "Bedrock Palmyra X4 users",
+  "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+  "added": "2026-12-21"
+ },
+ {
+  "date": "2027-03-15",
+  "what": "gemini-2.5-flash-image retires on Gemini API and Vertex AI (replacement gemini-3.1-flash-lite-image)",
+  "who": "Image generation callers",
+  "url": "https://aistudio.google.com/docs/deprecations",
+  "added": "2026-12-21"
+ },
+ {
+  "date": "2027-03-21",
+  "what": "Amazon Bedrock end-of-life for Writer Palmyra X5",
+  "who": "Bedrock Palmyra X5 users",
+  "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+  "added": "2026-12-21"
  }
 ]

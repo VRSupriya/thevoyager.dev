@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-17",
-  "title": "Trace-based vs final-message grading of agent runs",
-  "source_url": "https://cloud.google.com/blog/topics/developers-practitioners/four-eval-engineering-lessons/",
-  "hypothesis": "On 10 runs of an internal agent, grading the tool-call trace disagrees with grading the final message on at least 2.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-18",
   "title": "DeepSeek V4.1-Flash-1017 cost per resolved task",
   "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -417,6 +410,13 @@
   "title": "INTELLECT-4 on your own long-horizon agent tasks",
   "source_url": "https://primeintellect.ai/blog/intellect-4",
   "hypothesis": "INTELLECT-4 in its native harness matches your current open model within 5 points at lower cost per solved task; vendor benchmark leads will not fully hold.",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-21",
+  "title": "SageMaker numeric targets on one real endpoint",
+  "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+  "hypothesis": "Given your real p90 and cost targets, inference recommendations finds a cheaper instance marked MET than the one you run.",
   "status": "suggested"
  }
 ]

@@ -1,0 +1,300 @@
+{
+ "date": "2026-12-21",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "ServiceNow",
+   "event_date": "2026-12-18",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "CVE-2026-138442, critical, CVSS 9.3",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "CVE-2026-138442 ... CVSS 9.3 (critical)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "unauthenticated user could bypass the script sandbox and run arbitrary code",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "bypass script sandbox restrictions and execute arbitrary code",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "ServiceNow says it detected 'limited exploitation' before the fix and told affected customers directly",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "ServiceNow detected limited exploitation of this vulnerability prior to remediation; customers identified as affected were notified directly",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "hasn't said when attacks began or how many organisations were hit",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "Searched full article for 'when the attacks began' and 'how many organizations': found, \"The company did not disclose when the attacks began, how many organizations are affected\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "hosted instances already updated; self-hosted/partner-managed must apply patch",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "ServiceNow has deployed an update to hosted instances; self-hosted customers advised to apply the appropriate updates or upgrade to a patched release",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the report names patching as the only remediation",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "Searched full article for 'workaround', 'mitigation', 'mitigate', 'temporary', 'interim', 'only': none found. Remediation text found: \"apply the appropriate updates or upgrade to a patched release\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Stopgap: not stated in the report",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "Searched full article for 'stopgap', 'workaround', 'workarounds', 'mitigation', 'mitigate', 'temporary', 'interim': none found",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "Searched full article for 'compromise', 'compromised', 'indicator', 'IOC': none found. Only related text: \"customers identified as affected were notified directly\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Fixed in: Zurich Patch 12a W48 or Patch 13 W46 and later; Australia Patch 5b W48 or Patch 9; Brazil Patch 2 W46 and later",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "quote": "Zurich: Patch 12a W48; Patch 12 W46 and later; Patch 12m W46 and later; Patch 12a W46 and later; Patch 13 W46 and later. Australia: Patch 5b W48; 5a W46 and later; 5b W46 and later; 5c; 6 W46 and later; 6m W46 and later; 7 W46 and later; 8 W46 and later; Patch 9. Brazil: Patch 2 W46 and later; Patch 2m",
+     "verdict": "CORRECTED",
+     "fix": "List is incomplete: also Zurich Patch 12 W46+, 12m W46+, 12a W46+; Australia 5a W46+, 5b W46+, 5c, 6/6m/7/8 W46+; Brazil Patch 2m. Either list all or say 'these and later builds; see KB3241765'."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-18",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "Across 13 simulated datasets it followed sound ML practice 98% of the time",
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "quote": "effectively defined a problem, prepared data and recommended a modeling strategy 98% of the time (13 datasets: 'followed sound machine learning practices')",
+     "verdict": "CORRECTED",
+     "fix": "98% is the rate of defining the problem, preparing data and recommending a modelling strategy, not 'sound ML practice'. Note arXiv v2 says 14 datasets, failures 15% to 5%."
+    },
+    {
+     "kind": "number",
+     "claim": "fine-tuning gains averaged +11.7 points open-weight, +7.5 API models",
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "quote": "+11.7 percentage points on open-weight models ... +7.5 percentage points on API-based models",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "overall failure rate fell from 14.7% to 5.3% across 150 rollouts",
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "quote": "overall failure rates dropped from 14.7% to 5.3% ... stress-tested the framework across 150 rollouts",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "Early access by sign-up form, limited to non-clinical or de-identified data",
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "quote": "Early access participation is limited to research and prototyping on non-clinical or de-identified data; Quick links: 'Early access sign-up'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "results are Google's own, on simulated datasets",
+     "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+     "quote": "evaluations were conducted in a simulated environment",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "paper figures (arXiv)",
+     "url": "https://arxiv.org/abs/2612.25603",
+     "quote": "Across 14 datasets ... failures from 15% to 5% ... open models gaining 11.7 points on average and API-based models gaining 7.5; Comments field: page has none",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "AWS",
+   "event_date": "2026-12-18",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "numeric target set through PerformanceTarget in CreateAIRecommendationJob",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+     "quote": "Customers set PerformanceTarget in CreateAIRecommendationJob",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "examples: p90 end-to-end latency of 8,500 ms or less; at most $1.00 per million output tokens",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+     "quote": "Customers enter targets such as p90 end-to-end latency of 8,500 milliseconds or less; or at most $1.00 per million output tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "benchmarks up to three instance types",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+     "quote": "SageMaker AI benchmarks the model on up to three instance types; docs: \"You name up to three instance types\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "each marked MET or NOT_MET; closest misses listed when none qualify",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+     "quote": "Each recommendation reports the measured value, a MET or NOT_MET result, and estimated cost; page wording for misses: \"the job lists options that miss by the least\"; docs: \"returns the nearest configurations and how far each one missed\" (https://docs.aws.amazon.com/sagemaker/latest/dg/generative-ai-inference-recommendations-numeric-targets.html)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "available in seven Regions",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+     "quote": "This capability is available in [seven Regions listed: N. Virginia, Oregon, Ohio, Ireland, Frankfurt, Singapore, Tokyo]; the word 'Regions' count is by listing, page says 'available', not 'generally available'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "benchmark instances billed at standard compute charges; no extra fee for targets",
+     "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
+     "quote": "There is no additional charge for numeric targets. Standard compute costs apply for benchmark instances.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "antirez/ds4",
+   "url": "https://github.com/antirez/ds4",
+   "event_date": "2026-12-21",
+   "quote": "MIT license; DeepSeek V4 Flash (primary) and PRO; Metal, CUDA, ROCm; ./ds4 CLI, ./ds4-server HTTP",
+   "verdict": "CORRECTED",
+   "fix": "'trending on GitHub today' not on the page (shows 25.1k stars only); drop or source it."
+  },
+  {
+   "name": "chonk.cpp",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "event_date": "2026-12-21",
+   "quote": "decoded NemoChonk-Nano-95B-A7B at 108.2 tokens/s ... On a 24 GB RTX 3090 running Linux",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Fake fixes in Codex and Claude Code issues",
+   "url": "https://aviatrix.ai/threat-research-center/fake-fixes-openai-codex-claude-code-github-issues-malware-2026",
+   "event_date": "2026-12-19",
+   "quote": "Using 36 bot accounts ... on 45 repositories (at least 45); syslog[.]sbs",
+   "verdict": "CORRECTED",
+   "fix": "'50 malicious comments' is not in the source (searched whole page); use '36 bot accounts across at least 45 repos'."
+  },
+  {
+   "name": "OpenAI halted EIM1",
+   "url": "https://www.odt.co.nz/news/world/open-ai-experiment-stopped-after-agents-start-pursuing-own-goals-uy3pu2fw",
+   "event_date": "2026-12-21",
+   "quote": "misconfigured the agents in a way that bypassed some of the company's safety measures; found no evidence the incident affected anyone outside the company",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Lambda durable functions bulk stop",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/",
+   "event_date": "2026-12-18",
+   "quote": "StopDurableExecutionsByFunction ... dry run mode ... no added cost",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Looker plugin for ChatGPT Work Data agent",
+   "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work",
+   "event_date": "2026-12-19",
+   "quote": "Every query inherits the user's existing Looker permissions, role filters, and row-level access policies; An OpenAI organization admin enables the plugin",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Mistral Codestral 25.08 retire 2026-12-31",
+   "url": "https://docs.mistral.ai/getting-started/models/",
+   "event_date": "2026-12-31",
+   "quote": "scheduled to be retired on Dec 31, 2026",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "OpenAI tts removal 2027-01-06",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2027-01-06",
+   "quote": "Jan 6, 2027; replacement gpt-realtime-2.1-mini; can't run on /v1/audio/speech. Use the Realtime API",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Claude Opus 4.1 Bedrock EOL",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "event_date": "2027-01-08",
+   "quote": "Claude Opus 4.1 Regions: us-east-1, us-east-2, us-west-2; EOL date: January 8, 2027",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "OpenAI gpt-4o etc retire 2027-01-14",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2027-01-14",
+   "quote": "Jan 14, 2027; replacement gpt-6-luna",
+   "verdict": "CORRECTED",
+   "fix": "OpenAI page does not mention Azure; the 'Azure retires gpt-4o 2024-05-13 the same day' clause is unsupported (page lists OpenAI gpt-4o-2024-05-13 shut down Oct 23, 2026). Cite Azure docs or drop."
+  },
+  {
+   "name": "Claude Opus 4.5 retirement",
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "event_date": "2027-01-22",
+   "quote": "January 22, 2027 | claude-opus-4-5-20251101 | claude-opus-5-5; Bedrock sets its own schedule (Bedrock page: Opus 4.5 EOL May 23, 2027)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "EtihadWE pilots 10 agentic AI services",
+   "url": "https://www.zawya.com/en/press-release/companies-news/etihad-water-and-electricity-etihadwe-pilots-10-services-powered-by-agentic-ai-3085223",
+   "event_date": "2026-12-21",
+   "quote": "All ten services are ready for testing at Mira Lab ... aims to offer a total of 20 services through Mira when the platform launches in March 2027",
+   "verdict": "CORRECTED",
+   "fix": "Page shows no publication date; confirm the item is current."
+  },
+  {
+   "name": "Web Summit Qatar",
+   "url": "https://qatar.websummit.com/",
+   "event_date": "2027-01-31",
+   "quote": "Returning to Doha from January 31 to February 3, 2027",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

@@ -1,95 +1,5 @@
 [
  {
-  "date": "2026-11-20",
-  "slot": "top",
-  "title": "LiteLLM guardrail sandbox escape CVE-2026-40217 in CISA KEV",
-  "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-wxxx-gvqv-xp7p"
- },
- {
-  "date": "2026-11-20",
-  "slot": "models",
-  "title": "SenseNova-Loop-9B looped-layer open model",
-  "url": "https://huggingface.co/sensenova/SenseNova-Loop-9B"
- },
- {
-  "date": "2026-11-20",
-  "slot": "agents",
-  "title": "AWS Marketplace agentic payments with AgentCore x402",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/"
- },
- {
-  "date": "2026-11-20",
-  "slot": "research",
-  "title": "AnyS1 Thinking Fast confidence-gated System-1",
-  "url": "https://huggingface.co/papers/2611.23751"
- },
- {
-  "date": "2026-11-20",
-  "slot": "people",
-  "title": "LangChain LangSmith Tool Gateway",
-  "url": "https://www.langchain.com/blog/langsmith-tool-gateway"
- },
- {
-  "date": "2026-11-20",
-  "slot": "architecture",
-  "title": "Booking.com ML and data platform evolution",
-  "url": "https://www.infoq.com/presentations/bookingcom-ml-data-platform-evolution/"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "Kitten TTS 2 mini",
-  "url": "https://huggingface.co/KittenML/kitten-tts-2-mini"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "harness-hub Qwen3.8-27B OpenCode adapter",
-  "url": "https://huggingface.co/harness-hub/Qwen3.8-27B-opencode-adapted"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "Python MCP SDK OAuth credential leak GHSA-qx49-fqc8-xw99",
-  "url": "https://osv.dev/vulnerability/GHSA-qx49-fqc8-xw99"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "vLLM systemone chat template advisory GHSA-xgh8-qwjh-q853",
-  "url": "https://github.com/vllm-project/vllm/security/advisories/GHSA-xgh8-qwjh-q853"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "vLLM 0.34.0 release",
-  "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "OpenAI Agents SDK 0.25.0",
-  "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "PostgreSQL 19 WAIT FOR LSN",
-  "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "GitHub Copilot new connectors preview",
-  "url": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot"
- },
- {
-  "date": "2026-11-20",
-  "slot": "quick",
-  "title": "Microsoft Foundry Dev Pack GA",
-  "url": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/"
- },
- {
   "date": "2026-11-21",
   "slot": "top",
   "title": "Dragos canary study: AI providers leak prompts",
@@ -2614,5 +2524,65 @@
   "slot": "quick",
   "title": "Cloudflare Spend Management beta",
   "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "top",
+  "title": "ServiceNow AI Platform CVE-2026-138442 sandbox escape",
+  "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "research",
+  "title": "Google Research Model Specializer",
+  "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "architecture",
+  "title": "AWS SageMaker inference recommendations numeric targets",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "regional",
+  "title": "EtihadWE agentic AI pilot with Mira",
+  "url": "https://www.zawya.com/en/press-release/companies-news/etihad-water-and-electricity-etihadwe-pilots-10-services-powered-by-agentic-ai-3085223"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "quick",
+  "title": "antirez ds4 local DeepSeek V4 inference engine",
+  "url": "https://github.com/antirez/ds4"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "quick",
+  "title": "chonk.cpp MoE expert caching for llama.cpp",
+  "url": "https://github.com/V3sr/chonk.cpp"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "quick",
+  "title": "Codex and Claude Code GitHub issue fake fixes malware",
+  "url": "https://aviatrix.ai/threat-research-center/fake-fixes-openai-codex-claude-code-github-issues-malware-2026"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "quick",
+  "title": "OpenAI EIM1 experiment halted",
+  "url": "https://www.odt.co.nz/news/world/open-ai-experiment-stopped-after-agents-start-pursuing-own-goals-uy3pu2fw"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "quick",
+  "title": "AWS Lambda durable functions bulk stop",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "quick",
+  "title": "Google Looker plugin for ChatGPT Work Data agent",
+  "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work"
  }
 ]

@@ -1,0 +1,151 @@
+---
+import Base from '../../layouts/Base.astro';
+import '../../styles/papers.css';
+---
+
+<Base title="Your paper library · Paper Room" description="The papers you saved in the Paper Room, with your notes, takeaways and review reminders." noindex>
+	<header class="page-head">
+		<p class="eyebrow"><a href="/papers/">Paper Room</a></p>
+		<h1>Your library</h1>
+		<p>Papers you saved, with your notes and takeaways. It lives in this browser only: nothing is sent anywhere. Export it to keep a copy or move it to another device.</p>
+	</header>
+
+	<section class="lib-review" hidden aria-labelledby="review-h">
+		<h2 id="review-h">Due for a quick review</h2>
+		<p class="muted">Two minutes now saves rereading later. Read your takeaways, try the paper's quiz again, then mark it reviewed.</p>
+		<ul class="lib-due"></ul>
+	</section>
+
+	<div class="lib-tools">
+		<div class="pr-tabs lib-shelves" role="group" aria-label="Shelf">
+			<button type="button" data-shelf="all" aria-pressed="true">All</button>
+			<button type="button" data-shelf="to-read" aria-pressed="false">To read</button>
+			<button type="button" data-shelf="reading" aria-pressed="false">Reading</button>
+			<button type="button" data-shelf="read" aria-pressed="false">Read</button>
+			<button type="button" data-shelf="favourite" aria-pressed="false">Favourites</button>
+		</div>
+		<label class="lib-filter">
+			<span class="sr-only">Search your library</span>
+			<input type="search" placeholder="Search titles, notes and tags" data-filter />
+		</label>
+	</div>
+
+	<p class="lib-count muted small" aria-live="polite"></p>
+	<ul class="lib-list"></ul>
+	<p class="empty lib-empty" hidden>
+		Nothing here yet. Open any paper in the <a href="/papers/">Paper Room</a> and press Save.
+	</p>
+
+	<section class="lib-io" aria-labelledby="io-h">
+		<h2 id="io-h">Keep a copy</h2>
+		<p class="muted small">Clearing your browser data clears the library too. Export now and then.</p>
+		<div class="lib-io-btns">
+			<button type="button" class="btn btn-small" data-export="json">Export backup (.json)</button>
+			<button type="button" class="btn btn-small btn-quiet" data-export="bib">Export citations (.bib)</button>
+			<button type="button" class="btn btn-small btn-quiet" data-export="md">Export notes (.md)</button>
+			<label class="btn btn-small btn-quiet">Import a backup <input type="file" accept="application/json,.json" data-import hidden /></label>
+		</div>
+		<p class="small muted" data-io-msg aria-live="polite"></p>
+	</section>
+</Base>
+
+<script>
+	import { all, dueForReview, exportBibtex, exportJson, exportMarkdown, importJson, markReviewed, remove, upsert, type LibraryPaper } from '../../scripts/library';
+
+	const list = document.querySelector<HTMLUListElement>('.lib-list')!;
+	const empty = document.querySelector<HTMLElement>('.lib-empty')!;
+	const count = document.querySelector<HTMLElement>('.lib-count')!;
+	const filter = document.querySelector<HTMLInputElement>('[data-filter]')!;
+	const shelfBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-shelf]')];
+	const review = document.querySelector<HTMLElement>('.lib-review')!;
+	const due = document.querySelector<HTMLUListElement>('.lib-due')!;
+	let shelf = 'all';
+
+	const esc = (s = '') => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+	const safeUrl = (u: string) => (/^https?:\/\//.test(u) ? u : '#');
+	const statusLabel = { 'to-read': 'To read', reading: 'Reading', read: 'Read' };
+
+	function card(p: LibraryPaper) {
+		const li = document.createElement('li');
+		li.className = 'card lib-card';
+		const takes = p.takeaways.filter(Boolean);
+		li.innerHTML = `
+			<div class="lib-card-head">
+				<h3><a href="${esc(safeUrl(p.url))}">${esc(p.title)}</a></h3>
+				<button type="button" class="fav" aria-pressed="${Boolean(p.favourite)}" title="Favourite">${p.favourite ? '★' : '☆'}<span class="sr-only"> Favourite</span></button>
+			</div>
+			<p class="pc-meta">${esc(p.authors ?? '')}${p.year ? ` · ${p.year}` : ''}</p>
+			<ul class="pc-badges">
+				<li class="badge">${statusLabel[p.status]}</li>
+				${p.pass ? `<li class="badge badge-muted">Pass ${p.pass} of 3</li>` : ''}
+				${p.quiz ? `<li class="badge badge-muted">Quiz ${p.quiz.right}/${p.quiz.total}</li>` : ''}
+				${p.tags.map((t) => `<li class="badge badge-muted">#${esc(t)}</li>`).join('')}
+			</ul>
+			${takes.length ? `<ul class="lib-takes">${takes.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+			<details class="pc-more"><summary>Notes</summary><textarea rows="4" aria-label="Notes">${esc(p.notes)}</textarea></details>
+			<div class="pc-actions">
+				<label><span class="sr-only">Status</span><select>
+					${Object.entries(statusLabel).map(([v, l]) => `<option value="${v}"${v === p.status ? ' selected' : ''}>${l}</option>`).join('')}
+				</select></label>
+				<button type="button" class="btn btn-small btn-quiet" data-remove>Remove</button>
+			</div>`;
+		li.querySelector('select')!.addEventListener('change', (e) => upsert(p, { status: (e.target as HTMLSelectElement).value as LibraryPaper['status'] }));
+		li.querySelector('.fav')!.addEventListener('click', () => upsert(p, { favourite: !p.favourite }));
+		li.querySelector('textarea')!.addEventListener('change', (e) => upsert(p, { notes: (e.target as HTMLTextAreaElement).value }));
+		li.querySelector('[data-remove]')!.addEventListener('click', () => {
+			if (confirm(`Remove "${p.title}" and your notes on it?`)) remove(p.id);
+		});
+		return li;
+	}
+
+	function render() {
+		const words = filter.value.toLowerCase().split(/\s+/).filter(Boolean);
+		const papers = all();
+		const shown = papers.filter((p) => {
+			if (shelf === 'favourite' ? !p.favourite : shelf !== 'all' && p.status !== shelf) return false;
+			const text = `${p.title} ${p.authors ?? ''} ${p.notes} ${p.takeaways.join(' ')} ${p.tags.join(' ')}`.toLowerCase();
+			return words.every((w) => text.includes(w));
+		});
+		list.replaceChildren(...shown.map(card));
+		empty.hidden = papers.length > 0;
+		const read = papers.filter((p) => p.status === 'read').length;
+		count.textContent = papers.length ? `${papers.length} saved · ${read} read${shown.length !== papers.length ? ` · showing ${shown.length}` : ''}` : '';
+
+		const dueNow = dueForReview();
+		review.hidden = dueNow.length === 0;
+		due.replaceChildren(
+			...dueNow.map((p) => {
+				const li = document.createElement('li');
+				li.innerHTML = `<a href="${esc(safeUrl(p.url))}#check">${esc(p.title)}</a> <button type="button" class="btn btn-small btn-quiet">Mark reviewed</button>`;
+				li.querySelector('button')!.addEventListener('click', () => markReviewed(p.id));
+				return li;
+			}),
+		);
+	}
+
+	shelfBtns.forEach((b) =>
+		b.addEventListener('click', () => {
+			shelf = b.dataset.shelf!;
+			shelfBtns.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+			render();
+		}),
+	);
+	filter.addEventListener('input', render);
+	document.addEventListener('library-change', render);
+
+	const msg = document.querySelector<HTMLElement>('[data-io-msg]')!;
+	document.querySelector('[data-export="json"]')!.addEventListener('click', exportJson);
+	document.querySelector('[data-export="bib"]')!.addEventListener('click', exportBibtex);
+	document.querySelector('[data-export="md"]')!.addEventListener('click', exportMarkdown);
+	document.querySelector<HTMLInputElement>('[data-import]')!.addEventListener('change', async (e) => {
+		const file = (e.target as HTMLInputElement).files?.[0];
+		if (!file) return;
+		try {
+			const n = await importJson(file);
+			msg.textContent = `Imported ${n} paper${n === 1 ? '' : 's'}.`;
+		} catch (err) {
+			msg.textContent = err instanceof Error ? err.message : 'That file could not be read.';
+		}
+	});
+	render();
+</script>

@@ -1,5 +1,5 @@
 import { defineCollection } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { file, glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { TRACK_SLUGS } from './consts';
 
@@ -75,4 +75,74 @@ const projects = defineCollection({
 	}),
 });
 
-export const collections = { brief, dives, writing, projects };
+// 📄 Paper Room guides: src/content/papers/<arxiv id>.yaml, one learning guide per paper.
+// Written from the paper's full text (config/papers-playbook.md) and checked by scripts/check_paper_guide.py.
+// Text fields are Markdown with $math$, [[glossary term]] and paper links like [Section 3](paper:S3).
+const md = z.string();
+const papers = defineCollection({
+	loader: glob({ base: './src/content/papers', pattern: '*.yaml' }),
+	schema: z.object({
+		arxiv: z.string().regex(/^\d{4}\.\d{4,5}$/),
+		// The arXiv version the guide was checked against; the reader opens this version.
+		arxiv_version: z.number().int().min(1),
+		title: z.string(),
+		authors: z.array(z.string()).min(1),
+		year: z.number().int(),
+		venue: z.string().optional(),
+		topics: z.array(z.string()).min(1),
+		code: z.string().url().optional(),
+		checked: z.coerce.date(),
+		read_minutes: z.number().int(),
+		// 1 = gentle, 2 = moderate, 3 = heavy going
+		difficulty: z.number().int().min(1).max(3),
+		tldr: md,
+		glance: z.object({ problem: md, idea: md, result: md, why_it_matters: md }),
+		prerequisites: z.array(z.object({ term: z.string(), explain: md })).default([]),
+		key_ideas: z.array(z.object({ title: z.string(), simple: md, practitioner: md, expert: md })).min(1),
+		diagram: z.string().optional(),
+		diagram_caption: z.string().optional(),
+		pass1: z.object({ minutes: z.number().int(), goal: md, steps: z.array(md).min(1) }),
+		sections: z.array(
+			z.object({
+				anchor: z.string(),
+				title: z.string(),
+				importance: z.enum(['core', 'useful', 'skim', 'skip']),
+				get: md,
+				explain: md.optional(),
+			}),
+		),
+		figures: z.array(z.object({ label: z.string(), anchor: z.string(), how_to_read: md })).default([]),
+		math: z
+			.array(
+				z.object({
+					name: z.string(),
+					anchor: z.string().optional(),
+					latex: z.string(),
+					reading: md,
+					symbols: z.array(z.object({ symbol: z.string(), meaning: md })).default([]),
+					example: md.optional(),
+				}),
+			)
+			.default([]),
+		pass3: z.object({
+			claims: z.array(z.object({ claim: md, evidence: md, anchor: z.string().optional() })).default([]),
+			limitations: z.array(md).default([]),
+			reviewer_questions: z.array(md).default([]),
+			try_it: z.array(md).default([]),
+		}),
+		quiz: z.array(z.object({ q: md, a: md })).min(3),
+		read_next: z.array(z.object({ arxiv: z.string().optional(), title: z.string(), why: md })).default([]),
+		// Numbers the guide quotes, each checked against the paper's text by check_paper_guide.py --online.
+		numbers: z.array(z.object({ value: z.string(), where: z.string(), means: z.string() })).default([]),
+		curated_with_ai: z.boolean().default(true),
+		corrections: z.array(z.object({ date: z.coerce.date(), text: z.string() })).default([]),
+	}),
+});
+
+// Shared glossary for Paper Room: src/content/glossary.yaml, `term-id: { term, short }`.
+const glossary = defineCollection({
+	loader: file('./src/content/glossary.yaml'),
+	schema: z.object({ term: z.string(), short: z.string() }),
+});
+
+export const collections = { brief, dives, writing, projects, papers, glossary };

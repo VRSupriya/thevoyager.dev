@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import Post from '../../../layouts/Post.astro';
 import { getTrack } from '../../../consts';
 import { loadCurriculum } from '../../../lib/curriculum';
+import { getGuides, readerUrl } from '../../../lib/papers';
 import { type Dive, diveLink, diveTime, diveUrl, getDives, neighbours, relatedDives, seriesParts, slugOf } from '../../../lib/posts';
 
 export async function getStaticPaths() {
@@ -24,6 +25,11 @@ const { modules } = loadCurriculum();
 const cw = modules.flatMap((m) => m.weeks).find((w) => w.week === post.data.week);
 const courseTheme = cw?.theme ?? (cw?.review ? 'Review week' : undefined);
 const courseLink = courseTheme && post.data.track !== 'lab' ? { label: `Week ${post.data.week} · ${courseTheme}`, href: '/deep-dives/curriculum/' } : undefined;
+// Papers this dive links to that have a Paper Room guide.
+const guides = await getGuides();
+const guided = [...new Set([...(post.body ?? '').matchAll(/arxiv\.org\/(?:abs|pdf|html)\/(\d{4}\.\d{4,5})/g)].map((m) => m[1]))]
+	.map((id) => guides.get(id))
+	.filter((g) => g !== undefined);
 const related = relatedDives(post, all, 2).filter((d) => !parts.includes(d)).map((d) => diveLink(d));
 ---
 
@@ -58,5 +64,17 @@ const related = relatedDives(post, all, 2).filter((d) => !parts.includes(d)).map
 	image={`/og/dives/${post.id}.png`}
 	aiNote
 >
+	{
+		guided.length > 0 && (
+			<aside class="callout callout-note">
+				<p class="callout-title">Read the paper with a guide</p>
+				{guided.map((g) => (
+					<p>
+						<a href={readerUrl(g.data.arxiv)}>{g.data.title}</a>: the paper side by side with a step-by-step reading guide in the Paper Room.
+					</p>
+				))}
+			</aside>
+		)
+	}
 	<Content />
 </Post>

@@ -1,0 +1,75 @@
+# 📄 Paper Room topics. scripts/fetch_papers.py searches each topic, ranks the papers and writes
+# src/data/papers/<slug>.json. `query` goes to OpenAlex and arXiv; `must` are words a paper's title or
+# abstract needs at least one of (keeps off-topic papers out); `pin` lists arXiv ids that are always
+# considered (landmark papers search may miss).
+
+topics:
+  - slug: transformers
+    title: Transformers and attention
+    blurb: The architecture behind every modern language model, and how attention lets a model look at everything at once.
+    query: transformer self-attention language model architecture
+    must: [attention, transformer]
+    pin: ["1706.03762", "1810.04805", "2005.14165"]
+
+  - slug: rag
+    title: Retrieval-augmented generation
+    blurb: Giving models a search engine, so answers come from your documents instead of memory.
+    query: retrieval-augmented generation
+    must: [retrieval, retrieval-augmented, rag]
+    pin: ["2005.11401", "2312.10997", "2004.04906"]
+
+  - slug: agents
+    title: LLM agents and tool use
+    blurb: Models that plan, call tools and act in the world, step by step.
+    query: large language model agents tool use reasoning acting
+    must: [agent, agents, tool, tools]
+    pin: ["2210.03629", "2302.04761", "2308.11432"]
+
+  - slug: reasoning
+    title: Reasoning and chain-of-thought
+    blurb: How models think step by step, and how to make them reason better.
+    query: chain-of-thought reasoning large language models
+    must: [reasoning, chain-of-thought, thought]
+    pin: ["2201.11903", "2203.11171", "2305.10601"]
+
+  - slug: fine-tuning
+    title: Efficient fine-tuning (LoRA and friends)
+    blurb: Teaching a big model new tricks without retraining all of it.
+    query: parameter-efficient fine-tuning low-rank adaptation large language models
+    must: [lora, low-rank, parameter-efficient, adapter, adapters, peft, qlora, prefix-tuning, prompt tuning]
+    pin: ["2106.09685", "2305.14314"]
+
+  - slug: alignment
+    title: Alignment and RLHF
+    blurb: How models learn to be helpful and safe from human feedback.
+    query: reinforcement learning from human feedback alignment language models
+    must: [feedback, alignment, preference, rlhf]
+    pin: ["2203.02155", "2305.18290", "2212.08073"]
+
+  - slug: mixture-of-experts
+    title: Mixture of experts
+    blurb: Huge models that only wake up the parts they need for each token.
+    query: mixture of experts sparse language models
+    must: [experts, expert, moe, sparse]
+    pin: ["1701.06538", "2101.03961", "2401.04088"]
+
+  - slug: efficient-inference
+    title: Fast and cheap inference
+    blurb: Quantization, KV caches and speculative decoding, the tricks that make serving models affordable.
+    query: efficient large language model inference quantization speculative decoding
+    must: [inference, quantization, decoding, serving, kv cache]
+    pin: ["2211.17192", "2309.06180", "2208.07339"]
+
+  - slug: embeddings
+    title: Embeddings and vector search
+    blurb: Turning meaning into numbers, and finding the nearest ones fast.
+    query: text embeddings dense retrieval vector search
+    must: [embedding, embeddings, dense, vector]
+    pin: ["1908.10084", "2212.03533", "1603.09320"]
+
+  - slug: evaluation
+    title: Evaluating language models
+    blurb: How we measure what models can do, and why benchmarks can mislead.
+    query: evaluation benchmark large language models
+    must: [evaluation, benchmark, benchmarks]
+    pin: ["2009.03300", "2306.05685", "2211.09110"]

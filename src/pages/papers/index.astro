@@ -1,0 +1,124 @@
+---
+import Base from '../../layouts/Base.astro';
+import { authorLine, getGuides, getTopics, readerUrl, topicUrl } from '../../lib/papers';
+import '../../styles/papers.css';
+
+const topics = getTopics();
+const guides = await getGuides();
+const guideList = [...guides.values()].sort((a, b) => a.data.difficulty - b.data.difficulty || a.data.year - b.data.year);
+// Everything the search box can find: topics and every ranked paper.
+const index = [
+	...topics.map((t) => ({ kind: 'topic', title: t.title, sub: t.blurb, q: `${t.title} ${t.blurb} ${t.query}`, href: topicUrl(t.slug) })),
+	...Object.values(
+		Object.fromEntries(
+			topics.flatMap((t) =>
+				Object.values(t.papers).map((p) => [
+					p.id,
+					{ kind: guides.has(p.arxiv ?? '') ? 'guide' : 'paper', title: p.title, sub: `${authorLine(p.authors)}${p.year ? ` · ${p.year}` : ''} · ${t.title}`, q: `${p.title} ${(p.authors ?? []).join(' ')}`, href: p.arxiv ? readerUrl(p.arxiv) : topicUrl(t.slug) },
+				]),
+			),
+		),
+	),
+];
+const difficulty = ['', 'Gentle', 'Moderate', 'Heavy going'];
+---
+
+<Base title="Paper Room" description="Read research papers without the struggle: ranked papers on AI topics, and guides that walk you through each paper pass by pass.">
+	<header class="page-head pr-hero">
+		<p class="eyebrow">Paper Room</p>
+		<h1>Research papers, without the struggle</h1>
+		<p>
+			Pick a topic, start with the papers that are easiest to learn from, and read each one with a guide beside it: what to
+			read first, what to skip, the math in plain words, and a quick check at the end.
+		</p>
+		<form class="pr-search" role="search" onsubmit="return false">
+			<label for="pr-q" class="sr-only">Search topics and papers</label>
+			<input id="pr-q" type="search" placeholder="Search a topic or paper, e.g. retrieval, attention, LoRA" autocomplete="off" />
+		</form>
+		<ul id="pr-results" class="pr-results" hidden aria-live="polite"></ul>
+		<p class="pr-links"><a href="/papers/library/">Your library →</a> · <a href="#how">New to papers? How to read one →</a></p>
+	</header>
+
+	{
+		guideList.length > 0 && (
+			<section class="block" aria-labelledby="guides-h">
+				<div class="block-head">
+					<h2 id="guides-h">Papers with a full guide</h2>
+				</div>
+				<ul class="guide-grid">
+					{guideList.map((g) => (
+						<li class="card guide-card">
+							<p class="pc-meta">
+								{g.data.year} · {difficulty[g.data.difficulty]} · about {g.data.read_minutes} min
+							</p>
+							<h3>
+								<a href={readerUrl(g.data.arxiv)}>{g.data.title}</a>
+							</h3>
+							<p>{g.data.tldr.replace(/\[\[([a-z0-9-]+)(?:\|([^\]]+))?\]\]/g, (_, id, shown) => shown ?? id.replace(/-/g, ' ')).replace(/\$/g, '')}</p>
+						</li>
+					))}
+				</ul>
+			</section>
+		)
+	}
+
+	<section class="block" aria-labelledby="topics-h">
+		<div class="block-head">
+			<h2 id="topics-h">Topics</h2>
+		</div>
+		<ul class="topic-grid">
+			{
+				topics.map((t) => {
+					const ids = new Set(Object.values(t.lists).flat());
+					const withGuide = [...ids].filter((id) => guides.has(id)).length;
+					return (
+						<li class="card topic-card">
+							<h3>
+								<a href={topicUrl(t.slug)}>{t.title}</a>
+							</h3>
+							<p>{t.blurb}</p>
+							<p class="pc-meta">
+								{ids.size} ranked papers{withGuide > 0 && <> · {withGuide} with a full guide</>}
+							</p>
+						</li>
+					);
+				})
+			}
+		</ul>
+	</section>
+
+	<section class="block prose how" id="how" aria-labelledby="how-h">
+		<h2 id="how-h">How to read a paper (without reading every word)</h2>
+		<p>Nobody reads a paper from top to bottom in one go. Researchers read in three passes, and each guide here walks you through them.</p>
+		<ol>
+			<li><strong>Pass 1, about 5 minutes:</strong> title, abstract, the figures, the conclusion. You'll know what the paper claims and whether it's worth more of your time.</li>
+			<li><strong>Pass 2, about 30 minutes:</strong> the method and the results, section by section. Skip the proofs. You'll be able to explain the idea to a friend.</li>
+			<li><strong>Pass 3, when it matters:</strong> the details, the evidence and the limits. Ask what a sharp reviewer would ask. Try the code if there is some.</li>
+		</ol>
+		<p>
+			Lists are ranked from OpenAlex, arXiv, Hugging Face and Semantic Scholar data. Each card shows why it ranks where it does. Guides are written with AI from the paper's own text and checked against it; see the <a href="/disclosure/">disclosure</a>.
+		</p>
+	</section>
+</Base>
+
+<script is:inline define:vars={{ index }}>
+	const q = document.getElementById('pr-q');
+	const out = document.getElementById('pr-results');
+	const label = { topic: 'Topic', guide: 'Full guide', paper: 'Paper' };
+	const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+	q.addEventListener('input', () => {
+		const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+		if (!words.length) {
+			out.hidden = true;
+			return;
+		}
+		const hits = index
+			.filter((i) => words.every((w) => i.q.toLowerCase().includes(w)))
+			.sort((a, b) => ['topic', 'guide', 'paper'].indexOf(a.kind) - ['topic', 'guide', 'paper'].indexOf(b.kind))
+			.slice(0, 12);
+		out.innerHTML = hits.length
+			? hits.map((h) => `<li><a href="${h.href}"><span class="badge${h.kind === 'guide' ? ' badge-guide' : ''}">${label[h.kind]}</span> <b>${esc(h.title)}</b><small>${esc(h.sub)}</small></a></li>`).join('')
+			: '<li class="pr-none">Nothing yet. Topics grow over time; try a broader word.</li>';
+		out.hidden = false;
+	});
+</script>

@@ -1,0 +1,642 @@
+---
+// The Paper Room reader: the guide on the left, the paper itself (arXiv's HTML version) on the right.
+// Papers with a written guide get the full three-pass guide; every other ranked arXiv paper gets a quick guide.
+import Base from '../../../layouts/Base.astro';
+import Mermaid from '../../../components/Mermaid.astro';
+import { CONTACT_EMAIL } from '../../../consts';
+import {
+	arxivAbs,
+	arxivHtml,
+	arxivPdf,
+	authorLine,
+	getGlossary,
+	getGuides,
+	getTopics,
+	readerUrl,
+	renderLatex,
+	renderMd,
+	topicUrl,
+	type Guide,
+	type ListedPaper,
+} from '../../../lib/papers';
+import 'katex/dist/katex.min.css';
+import '../../../styles/papers.css';
+
+export async function getStaticPaths() {
+	const guides = await getGuides();
+	const listed = new Map<string, { paper: ListedPaper; topics: { slug: string; title: string }[] }>();
+	for (const t of getTopics()) {
+		for (const p of Object.values(t.papers)) {
+			if (!p.arxiv) continue;
+			const row = listed.get(p.arxiv) ?? { paper: p, topics: [] };
+			row.topics.push({ slug: t.slug, title: t.title });
+			listed.set(p.arxiv, row);
+		}
+	}
+	const ids = new Set([...guides.keys(), ...listed.keys()]);
+	return [...ids].map((arxiv) => ({
+		params: { arxiv },
+		props: { arxiv, guide: guides.get(arxiv), listed: listed.get(arxiv), known: [...ids] },
+	}));
+}
+
+interface Props {
+	arxiv: string;
+	guide?: Guide;
+	listed?: { paper: ListedPaper; topics: { slug: string; title: string }[] };
+	known: string[];
+}
+const { arxiv, guide, listed, known } = Astro.props;
+const g = guide?.data;
+const version = g?.arxiv_version ?? listed?.paper.version;
+const title = g?.title ?? listed?.paper.title ?? arxiv;
+const authors = authorLine(g?.authors ?? listed?.paper.authors);
+const year = g?.year ?? listed?.paper.year;
+const venue = g?.venue ?? listed?.paper.venue;
+const allTopics = getTopics();
+const topics = g ? allTopics.filter((t) => g.topics.includes(t.slug)).map((t) => ({ slug: t.slug, title: t.title })) : (listed?.topics ?? []);
+const glossary = await getGlossary();
+const ctx = { arxiv, version: version ?? 1, glossary };
+const md = (s?: string) => renderMd(s, ctx);
+const mdi = (s?: string) => renderMd(s, ctx, true);
+const difficulty = ['', 'Gentle', 'Moderate', 'Heavy going'];
+const knownSet = new Set(known);
+
+// Render every Markdown field once, up front.
+const R = g && {
+	tldr: await mdi(g.tldr),
+	glance: {
+		problem: await md(g.glance.problem),
+		idea: await md(g.glance.idea),
+		result: await md(g.glance.result),
+		why: await md(g.glance.why_it_matters),
+	},
+	prereqs: await Promise.all(g.prerequisites.map(async (p) => ({ term: p.term, explain: await md(p.explain) }))),
+	ideas: await Promise.all(
+		g.key_ideas.map(async (k) => ({ title: k.title, simple: await md(k.simple), practitioner: await md(k.practitioner), expert: await md(k.expert) })),
+	),
+	pass1: { goal: await md(g.pass1.goal), steps: await Promise.all(g.pass1.steps.map(mdi)) },
+	sections: await Promise.all(g.sections.map(async (s) => ({ ...s, get: await md(s.get), explain: await md(s.explain) }))),
+	figures: await Promise.all(g.figures.map(async (f) => ({ ...f, how: await md(f.how_to_read) }))),
+	math: await Promise.all(
+		g.math.map(async (m) => ({
+			name: m.name,
+			anchor: m.anchor,
+			formula: await renderLatex(m.latex),
+			reading: await md(m.reading),
+			symbols: await Promise.all(m.symbols.map(async (s) => ({ symbol: await mdi(s.symbol.includes('$') ? s.symbol : `$${s.symbol}$`), meaning: await mdi(s.meaning) }))),
+			example: await md(m.example),
+		})),
+	),
+	claims: await Promise.all(g.pass3.claims.map(async (c) => ({ claim: await mdi(c.claim), evidence: await md(c.evidence), anchor: c.anchor }))),
+	limitations: await Promise.all(g.pass3.limitations.map(mdi)),
+	reviewer: await Promise.all(g.pass3.reviewer_questions.map(mdi)),
+	tryit: await Promise.all(g.pass3.try_it.map(mdi)),
+	quiz: await Promise.all(g.quiz.map(async (q) => ({ q: await mdi(q.q), a: await md(q.a) }))),
+	next: await Promise.all(g.read_next.map(async (n) => ({ ...n, why: await mdi(n.why) }))),
+};
+const quick = !g && listed ? { tldr: listed.paper.tldr, abstract: listed.paper.abstract } : undefined;
+const anchorHref = (a: string) => `${arxivHtml(arxiv, version)}#${a}`;
+const save = JSON.stringify({
+	id: arxiv,
+	arxiv,
+	title,
+	authors,
+	year,
+	url: new URL(readerUrl(arxiv), Astro.site).href,
+	topic: topics[0]?.slug,
+});
+const mistake = (where: string) =>
+	`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Paper Room: mistake in ${arxiv} (${where})`)}&body=${encodeURIComponent(`Page: https://thevoyager.dev${readerUrl(arxiv)}\nWhere: ${where}\nWhat's wrong:\n`)}`;
+const importance = { core: 'Core: the main idea', useful: 'Useful', skim: 'Skim', skip: 'Safe to skip' };
+---
+
+<Base
+	title={`${g ? 'Guide' : 'Read'}: ${title}`}
+	description={g ? `A beginner-friendly guide to "${title}": the idea in plain words, what to read first, the math explained, and a quick check.` : `Read "${title}" with a three-pass reading guide.`}
+	noindex={!g}
+	wide
+>
+	<div class="reader" data-depth="simple" data-arxiv={arxiv}>
+		<div class="reader-switch" role="tablist" aria-label="Show">
+			<button type="button" role="tab" aria-selected="true" data-show="guide">Guide</button>
+			<button type="button" role="tab" aria-selected="false" data-show="paper">Paper</button>
+		</div>
+
+		<aside class="guide-pane" id="guide" aria-label="Reading guide" {...(g ? { 'data-pagefind-body': '', 'data-pagefind-filter': 'section:Paper Room' } : {})}>
+			<header class="g-head">
+				<p class="eyebrow">
+					<a href="/papers/">Paper Room</a>
+					{topics.map((t) => <> · <a href={topicUrl(t.slug)}>{t.title}</a></>)}
+				</p>
+				<h1>{title}</h1>
+				<p class="pc-meta">{authors}{year && <> · {year}</>}{venue && <> · {venue}</>}</p>
+				<ul class="pc-badges">
+					{g && <li class="badge">{difficulty[g.difficulty]}</li>}
+					{g && <li class="badge">About {g.read_minutes} min for all three passes</li>}
+					{g?.code && <li class="badge"><a href={g.code} rel="noopener">Code ↗</a></li>}
+					{!g && <li class="badge badge-muted">Quick guide</li>}
+				</ul>
+				<div class="g-save" hidden data-pagefind-ignore>
+					<button type="button" class="btn btn-small btn-quiet save-btn" data-paper={save}>Save</button>
+					<label class="g-status" hidden>
+						<span class="sr-only">Status</span>
+						<select data-status>
+							<option value="to-read">To read</option>
+							<option value="reading">Reading</option>
+							<option value="read">Read</option>
+						</select>
+					</label>
+					<a class="small" href="/papers/library/">Your library</a>
+				</div>
+			</header>
+
+			{
+				g && R && (
+					<>
+						<nav class="pass-nav" aria-label="Guide sections" data-pagefind-ignore>
+							<a href="#start">Start</a>
+							<a href="#pass1" data-pass="1">Pass 1</a>
+							<a href="#pass2" data-pass="2">Pass 2</a>
+							<a href="#pass3" data-pass="3">Pass 3</a>
+							<a href="#check">Check</a>
+							<a href="#notes">Notes</a>
+						</nav>
+
+						<section id="start" class="g-sec">
+							<p class="g-tldr" set:html={R.tldr} />
+							<dl class="glance">
+								<div><dt>The problem</dt><dd set:html={R.glance.problem} /></div>
+								<div><dt>The idea</dt><dd set:html={R.glance.idea} /></div>
+								<div><dt>The result</dt><dd set:html={R.glance.result} /></div>
+								<div><dt>Why it matters</dt><dd set:html={R.glance.why} /></div>
+							</dl>
+
+							{R.prereqs.length > 0 && (
+								<>
+									<h2>You'll need to know</h2>
+									<div class="prereqs">
+										{R.prereqs.map((p) => (
+											<details>
+												<summary>{p.term}</summary>
+												<div set:html={p.explain} />
+											</details>
+										))}
+									</div>
+								</>
+							)}
+
+							<div class="depth-bar" role="group" aria-label="Explanation depth">
+								<span>Explain it</span>
+								<button type="button" data-depth-btn="simple" aria-pressed="true">Simply</button>
+								<button type="button" data-depth-btn="practitioner" aria-pressed="false">For builders</button>
+								<button type="button" data-depth-btn="expert" aria-pressed="false">For experts</button>
+							</div>
+							<h2>The key ideas</h2>
+							<ol class="ideas">
+								{R.ideas.map((k) => (
+									<li class="idea">
+										<h3>{k.title}</h3>
+										<div class="depth depth-simple" set:html={k.simple} />
+										<div class="depth depth-practitioner" set:html={k.practitioner} />
+										<div class="depth depth-expert" set:html={k.expert} />
+									</li>
+								))}
+							</ol>
+							{g.diagram && (
+								<figure class="g-diagram">
+									<div class="mermaid-wrap">
+										<pre class="mermaid">{g.diagram}</pre>
+									</div>
+									{g.diagram_caption && <figcaption>{g.diagram_caption}</figcaption>}
+								</figure>
+							)}
+						</section>
+
+						<section id="pass1" class="g-sec pass" data-pass-section="1">
+							<p class="pass-label">Pass 1 · about {g.pass1.minutes} minutes</p>
+							<h2>Get the gist</h2>
+							<div class="muted" set:html={R.pass1.goal} />
+							<ol class="checklist">
+								{R.pass1.steps.map((s, i) => (
+									<li>
+										<label>
+											<input type="checkbox" data-step={`p1-${i}`} />
+											<span set:html={s} />
+										</label>
+									</li>
+								))}
+							</ol>
+							<button type="button" class="btn btn-small pass-done" data-done="1" hidden>I've done pass 1</button>
+						</section>
+
+						<section id="pass2" class="g-sec pass" data-pass-section="2">
+							<p class="pass-label">Pass 2 · the ideas, section by section</p>
+							<h2>Walk through the paper</h2>
+							<p class="muted">Tap a section's name to jump the paper there. "Core" sections hold the main idea; give them your best attention.</p>
+							<ol class="sections">
+								{R.sections.map((s) => (
+									<li class={`sec sec-${s.importance}`}>
+										<div class="sec-head">
+											<a href={anchorHref(s.anchor)} data-anchor={s.anchor} target="paper-frame">{s.title}</a>
+											<span class={`imp imp-${s.importance}`}>{importance[s.importance]}</span>
+										</div>
+										<div set:html={s.get} />
+										{s.explain && (
+											<details class="sec-explain">
+												<summary>Explain this part</summary>
+												<div set:html={s.explain} />
+											</details>
+										)}
+										<a class="small report" href={mistake(s.title)}>Spot a mistake?</a>
+									</li>
+								))}
+							</ol>
+
+							{R.figures.length > 0 && (
+								<>
+									<h3>How to read the figures</h3>
+									{R.figures.map((f) => (
+										<div class="fig-card">
+											<a href={anchorHref(f.anchor)} data-anchor={f.anchor} target="paper-frame" class="fig-link">{f.label} →</a>
+											<div set:html={f.how} />
+										</div>
+									))}
+								</>
+							)}
+
+							{R.math.length > 0 && (
+								<>
+									<h3>The math, in plain words</h3>
+									{R.math.map((m) => (
+										<div class="math-card">
+											<p class="math-name">
+												{m.name}
+												{m.anchor && <a href={anchorHref(m.anchor)} data-anchor={m.anchor} target="paper-frame" class="small">in the paper →</a>}
+											</p>
+											<div class="math-formula" set:html={m.formula} />
+											<div set:html={m.reading} />
+											{m.symbols.length > 0 && (
+												<table class="symbols">
+													<thead><tr><th scope="col">Symbol</th><th scope="col">Means</th></tr></thead>
+													<tbody>
+														{m.symbols.map((s) => (
+															<tr><td set:html={s.symbol} /><td set:html={s.meaning} /></tr>
+														))}
+													</tbody>
+												</table>
+											)}
+											{m.example && (
+												<details class="math-example">
+													<summary>Work through a tiny example</summary>
+													<div set:html={m.example} />
+												</details>
+											)}
+										</div>
+									))}
+								</>
+							)}
+							<button type="button" class="btn btn-small pass-done" data-done="2" hidden>I've done pass 2</button>
+						</section>
+
+						<section id="pass3" class="g-sec pass" data-pass-section="3">
+							<p class="pass-label">Pass 3 · when it matters</p>
+							<h2>Read it like a reviewer</h2>
+							{R.claims.length > 0 && (
+								<>
+									<h3>What it claims, and the evidence</h3>
+									<ul class="claims">
+										{R.claims.map((c) => (
+											<li>
+												<p class="claim" set:html={c.claim} />
+												<div class="evidence" set:html={c.evidence} />
+												{c.anchor && <a href={anchorHref(c.anchor)} data-anchor={c.anchor} target="paper-frame" class="small">See it in the paper →</a>}
+											</li>
+										))}
+									</ul>
+								</>
+							)}
+							{R.limitations.length > 0 && (
+								<>
+									<h3>Limits to keep in mind</h3>
+									<ul>{R.limitations.map((l) => <li set:html={l} />)}</ul>
+								</>
+							)}
+							{R.reviewer.length > 0 && (
+								<>
+									<h3>Questions a sharp reviewer would ask</h3>
+									<ul>{R.reviewer.map((l) => <li set:html={l} />)}</ul>
+								</>
+							)}
+							{R.tryit.length > 0 && (
+								<>
+									<h3>Try it yourself</h3>
+									<ul>{R.tryit.map((l) => <li set:html={l} />)}</ul>
+								</>
+							)}
+							<button type="button" class="btn btn-small pass-done" data-done="3" hidden>I've done pass 3</button>
+						</section>
+
+						<section id="check" class="g-sec">
+							<h2>Check yourself</h2>
+							<p class="muted">Answer in your head first, then open the answer and mark how you did.</p>
+							<div class="widget w-quiz g-quiz">
+								{R.quiz.map((q, i) => (
+									<details class="qz" data-q={i}>
+										<summary><span class="qz-n">{i + 1}</span> <span set:html={q.q} /></summary>
+										<div class="qz-a">
+											<div set:html={q.a} />
+											<p class="qz-mark" hidden>
+												<button type="button" class="btn btn-small btn-quiet" data-mark="1">I got it</button>
+												<button type="button" class="btn btn-small btn-quiet" data-mark="0">Not yet</button>
+											</p>
+										</div>
+									</details>
+								))}
+							</div>
+							<p class="qz-score muted" aria-live="polite"></p>
+						</section>
+
+						{R.next.length > 0 && (
+							<section class="g-sec">
+								<h2>Read next</h2>
+								<ul class="read-next">
+									{R.next.map((n) => (
+										<li>
+											{n.arxiv ? (
+												<a href={knownSet.has(n.arxiv) ? readerUrl(n.arxiv) : arxivAbs(n.arxiv)}>{n.title}</a>
+											) : (
+												<b>{n.title}</b>
+											)}
+											<span set:html={` ${n.why}`} />
+										</li>
+									))}
+								</ul>
+							</section>
+						)}
+					</>
+				)
+			}
+
+			{
+				quick && (
+					<>
+						<section class="g-sec">
+							{quick.tldr && <p class="g-tldr">{quick.tldr}</p>}
+							<p class="callout callout-note">
+								A full guide for this paper isn't written yet. Use this three-pass plan; it works for any paper.
+							</p>
+							{quick.abstract && (
+								<details class="prereqs">
+									<summary>The abstract</summary>
+									<p>{quick.abstract}</p>
+								</details>
+							)}
+						</section>
+						<section id="pass1" class="g-sec pass">
+							<p class="pass-label">Pass 1 · about 5 minutes</p>
+							<h2>Get the gist</h2>
+							<ol class="checklist">
+								{[
+									'Read the title and abstract slowly. Say in one sentence what problem it solves.',
+									'Read the section headings only, to see the shape of the paper.',
+									'Look at every figure and table, and read their captions.',
+									'Read the conclusion. Does it match what the abstract promised?',
+									'Decide: is this worth 30 more minutes for you right now? Skipping is a fine answer.',
+								].map((s, i) => (
+									<li><label><input type="checkbox" data-step={`p1-${i}`} /><span>{s}</span></label></li>
+								))}
+							</ol>
+							<button type="button" class="btn btn-small pass-done" data-done="1" hidden>I've done pass 1</button>
+						</section>
+						<section id="pass2" class="g-sec pass">
+							<p class="pass-label">Pass 2 · about 30 minutes</p>
+							<h2>Follow the idea</h2>
+							<ol class="checklist">
+								{[
+									'Read the introduction: what was missing before this paper, and what do they claim to add?',
+									'Read the method section. Skip proofs and dense math on this pass; look for the one picture or equation that captures the idea.',
+									'Read the results. Find the main table: what is compared, on what data, and by how much does the new method win?',
+									'Note words you do not know and look them up afterwards, not now.',
+									'Explain the paper to an imaginary friend in three sentences. Write them in your notes below.',
+								].map((s, i) => (
+									<li><label><input type="checkbox" data-step={`p2-${i}`} /><span>{s}</span></label></li>
+								))}
+							</ol>
+							<button type="button" class="btn btn-small pass-done" data-done="2" hidden>I've done pass 2</button>
+						</section>
+						<section id="pass3" class="g-sec pass">
+							<p class="pass-label">Pass 3 · when it matters</p>
+							<h2>Read it like a reviewer</h2>
+							<ol class="checklist">
+								{[
+									'For each claim, find the evidence. Is the comparison fair? Are the baselines strong?',
+									'Read the limitations, and add one the authors missed.',
+									'Look for code or data. Could you reproduce the main result?',
+									'Ask: what would I try next if this were my paper?',
+								].map((s, i) => (
+									<li><label><input type="checkbox" data-step={`p3-${i}`} /><span>{s}</span></label></li>
+								))}
+							</ol>
+							<button type="button" class="btn btn-small pass-done" data-done="3" hidden>I've done pass 3</button>
+						</section>
+					</>
+				)
+			}
+
+			<section id="notes" class="g-sec notes" hidden data-pagefind-ignore>
+				<h2>Your notes</h2>
+				<p class="muted">Saved in this browser with your library. Writing three takeaways in your own words is what makes a paper stick.</p>
+				<label class="field">My takeaway 1 <input type="text" data-take="0" maxlength="240" /></label>
+				<label class="field">My takeaway 2 <input type="text" data-take="1" maxlength="240" /></label>
+				<label class="field">My takeaway 3 <input type="text" data-take="2" maxlength="240" /></label>
+				<label class="field">Notes <textarea data-notes rows="5"></textarea></label>
+				<label class="field">Tags, separated by commas <input type="text" data-tags /></label>
+				<p class="small muted" data-saved aria-live="polite"></p>
+			</section>
+
+			<footer class="g-foot small muted">
+				{
+					g ? (
+						<p>
+							Guide written with AI from the paper's own text (arXiv version {g.arxiv_version}), checked against it on{' '}
+							{g.checked.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}. Every number was matched to the paper. Still, the paper is the source of truth. <a href={mistake('general')}>Report a mistake</a> · <a href="/disclosure/">How AI is used here</a>
+						</p>
+					) : (
+						<p>The paper's summary comes from arXiv{quick?.tldr ? ' and Semantic Scholar' : ''}. <a href="/papers/">More papers with full guides →</a></p>
+					)
+				}
+				{g?.corrections.map((c) => <p>Corrected {c.date.toISOString().slice(0, 10)}: {c.text}</p>)}
+			</footer>
+		</aside>
+
+		<section class="paper-pane" id="paper" aria-label="The paper">
+			<div class="paper-bar">
+				<div role="group" aria-label="Paper format">
+					<button type="button" data-format="html" aria-pressed="true">Web version</button>
+					<button type="button" data-format="pdf" aria-pressed="false">PDF</button>
+				</div>
+				<a href={arxivAbs(arxiv)} rel="noopener" class="small">Open on arXiv ↗</a>
+			</div>
+			<iframe
+				name="paper-frame"
+				title={`The paper: ${title}`}
+				src={arxivHtml(arxiv, version)}
+				data-html={arxivHtml(arxiv, version)}
+				data-pdf={arxivPdf(arxiv, version)}
+				loading="lazy"
+				referrerpolicy="no-referrer"></iframe>
+			<p class="paper-note small muted">The paper is shown from arXiv. If the web version doesn't load, switch to PDF.</p>
+		</section>
+	</div>
+	{g?.diagram && <Mermaid />}
+</Base>
+
+<script>
+	import { get, upsert, wireSaveButtons } from '../../../scripts/library';
+
+	const reader = document.querySelector<HTMLElement>('.reader')!;
+	const arxiv = reader.dataset.arxiv!;
+	const frame = document.querySelector<HTMLIFrameElement>('iframe[name="paper-frame"]')!;
+	const saveBtn = document.querySelector<HTMLButtonElement>('.save-btn')!;
+	const base = JSON.parse(saveBtn.dataset.paper!);
+
+	// Fit the reader under the sticky header.
+	const header = document.querySelector<HTMLElement>('.site-header');
+	const fit = () => reader.style.setProperty('--header-h', `${header?.offsetHeight ?? 0}px`);
+	fit();
+	addEventListener('resize', fit);
+
+	// Phone: switch between guide and paper.
+	const switches = [...document.querySelectorAll<HTMLButtonElement>('[data-show]')];
+	const show = (which: string) => {
+		reader.dataset.show = which;
+		switches.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.show === which)));
+	};
+	switches.forEach((b) => b.addEventListener('click', () => show(b.dataset.show!)));
+	show('guide');
+
+	// Links into the paper move the paper there instead of leaving the page.
+	let format = 'html';
+	document.addEventListener('click', (e) => {
+		const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[data-anchor]');
+		if (!a) return;
+		e.preventDefault();
+		if (format !== 'html') setFormat('html');
+		frame.src = `${frame.dataset.html}#${a.dataset.anchor}`;
+		if (matchMedia('(max-width: 899px)').matches) show('paper');
+	});
+	const formatBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-format]')];
+	const setFormat = (f: string) => {
+		format = f;
+		frame.src = f === 'pdf' ? frame.dataset.pdf! : frame.dataset.html!;
+		formatBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.format === f)));
+	};
+	formatBtns.forEach((b) => b.addEventListener('click', () => setFormat(b.dataset.format!)));
+
+	// Explanation depth, remembered across papers.
+	const depthBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-depth-btn]')];
+	const setDepth = (d: string) => {
+		reader.dataset.depth = d;
+		depthBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.depthBtn === d)));
+		try {
+			localStorage.setItem('voyager.paper-depth', d);
+		} catch {}
+	};
+	depthBtns.forEach((b) => b.addEventListener('click', () => setDepth(b.dataset.depthBtn!)));
+	try {
+		const d = localStorage.getItem('voyager.paper-depth');
+		if (d && ['simple', 'practitioner', 'expert'].includes(d)) setDepth(d);
+	} catch {}
+
+	// Library: save, status, passes, checklist, quiz and notes.
+	wireSaveButtons();
+	document.querySelector<HTMLElement>('.g-save')!.hidden = false;
+	const notes = document.querySelector<HTMLElement>('#notes')!;
+	notes.hidden = false;
+	const statusSel = document.querySelector<HTMLSelectElement>('[data-status]')!;
+	const statusWrap = statusSel.closest<HTMLElement>('.g-status')!;
+	const passNav = [...document.querySelectorAll<HTMLAnchorElement>('.pass-nav [data-pass]')];
+	const doneBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-done]')];
+	const stepKey = `voyager.paper-steps.${arxiv}`;
+	let steps: Record<string, boolean> = {};
+	try {
+		steps = JSON.parse(localStorage.getItem(stepKey) ?? '{}');
+	} catch {}
+
+	const paint = () => {
+		const p = get(arxiv);
+		statusWrap.hidden = !p;
+		if (p) statusSel.value = p.status;
+		const pass = p?.pass ?? 0;
+		passNav.forEach((a) => a.classList.toggle('done', Number(a.dataset.pass) <= pass));
+		doneBtns.forEach((b) => {
+			const n = Number(b.dataset.done);
+			b.hidden = false;
+			b.textContent = n <= pass ? `Pass ${n} done ✓` : `I've done pass ${n}`;
+			b.classList.toggle('btn-quiet', n <= pass);
+		});
+	};
+	statusSel.addEventListener('change', () => upsert(base, { status: statusSel.value as 'to-read' | 'reading' | 'read' }));
+	doneBtns.forEach((b) =>
+		b.addEventListener('click', () => {
+			const n = Number(b.dataset.done);
+			upsert(base, { pass: n, ...(n === 3 ? { status: 'read' as const } : {}) });
+		}),
+	);
+	for (const box of document.querySelectorAll<HTMLInputElement>('input[data-step]')) {
+		box.checked = Boolean(steps[box.dataset.step!]);
+		box.addEventListener('change', () => {
+			steps[box.dataset.step!] = box.checked;
+			try {
+				localStorage.setItem(stepKey, JSON.stringify(steps));
+			} catch {}
+		});
+	}
+
+	// Quiz self-marking.
+	const marks: Record<string, number> = {};
+	const score = document.querySelector<HTMLElement>('.qz-score');
+	const questions = document.querySelectorAll('.g-quiz .qz').length;
+	document.querySelectorAll<HTMLElement>('.qz-mark').forEach((m) => (m.hidden = false));
+	document.querySelectorAll<HTMLButtonElement>('[data-mark]').forEach((b) =>
+		b.addEventListener('click', () => {
+			const q = b.closest<HTMLElement>('.qz')!.dataset.q!;
+			marks[q] = Number(b.dataset.mark);
+			b.parentElement!.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+			const answered = Object.keys(marks).length;
+			const right = Object.values(marks).reduce((a, v) => a + v, 0);
+			if (score) score.textContent = `${right} of ${answered} so far${answered === questions ? '. Done! Saved to your library.' : '.'}`;
+			if (answered === questions) upsert(base, { quiz: { right, total: questions } });
+		}),
+	);
+
+	// Notes autosave.
+	const takes = [...notes.querySelectorAll<HTMLInputElement>('[data-take]')];
+	const notesBox = notes.querySelector<HTMLTextAreaElement>('[data-notes]')!;
+	const tags = notes.querySelector<HTMLInputElement>('[data-tags]')!;
+	const savedMsg = notes.querySelector<HTMLElement>('[data-saved]')!;
+	const fill = () => {
+		const p = get(arxiv);
+		takes.forEach((t, i) => (t.value = p?.takeaways[i] ?? ''));
+		notesBox.value = p?.notes ?? '';
+		tags.value = (p?.tags ?? []).join(', ');
+	};
+	let timer: number | undefined;
+	const saveNotes = () => {
+		clearTimeout(timer);
+		timer = window.setTimeout(() => {
+			upsert(base, {
+				takeaways: takes.map((t) => t.value.trim()),
+				notes: notesBox.value,
+				tags: tags.value.split(',').map((t) => t.trim()).filter(Boolean),
+			});
+			savedMsg.textContent = 'Saved to your library.';
+		}, 600);
+	};
+	[...takes, notesBox, tags].forEach((el) => el.addEventListener('input', saveNotes));
+
+	fill();
+	paint();
+	document.addEventListener('library-change', paint);
+</script>

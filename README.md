@@ -12,6 +12,7 @@ An Astro site on Cloudflare Pages. Cloudflare's Git integration builds every pus
 | Today (`/`) | Today's brief + deep dive, this week's strip, newsletter | `src/pages/index.astro` |
 | ☕ Daily Brief (`/brief/`) | Routine 1, curated with AI | `src/content/brief/YYYY-MM-DD.md` |
 | 🔭 Deep Dives (`/deep-dives/<track>/`) | Routine 2, curated with AI | `src/content/dives/<track>/YYYY-MM-DD.md` |
+| 📄 Paper Room (`/papers/`) | Ranked research papers per topic; a reader with the paper (from arXiv) beside a three-pass guide; a library kept in the visitor's browser | `config/paper-topics.yml`, `src/data/papers/<topic>.json`, `src/content/papers/<arxiv id>.yaml`, `src/content/glossary.yaml` |
 | ✍️ Writing (`/writing/`) | Your own posts (`draft: true` stays unpublished) | `src/content/writing/*.md` |
 | 🛰️ Projects (`/projects/`) | Finished builds | `src/content/projects/*.md` |
 
@@ -55,3 +56,7 @@ RSS: `/brief/rss.xml`, `/deep-dives/rss.xml`, `/writing/rss.xml`. Search: `/sear
 | `scripts/run_lab.py` | Runs a lab in a cached virtualenv, checks its gates; `--record --experiments` saves the evidence the post quotes |
 | `scripts/submit_lab.py` | `submit`: check your own run against the gates and save it to `labs/submissions/`; `review`: what the Sunday routine reads |
 | `scripts/check_dive.py` | Format and rule check for a Deep Dive: front matter, takeaways, visuals, widget JSON; for system posts every required section, both diagrams, the components table, ADRs, cost calculator and minimum length |
+| `config/paper-topics.yml` | Paper Room topics: search query, topic words and pinned landmark papers |
+| `scripts/fetch_papers.py` | Finds and ranks papers for each topic from OpenAlex, arXiv, Hugging Face and Semantic Scholar → `src/data/papers/<topic>.json`. Run it now and then to refresh the lists (`python3 scripts/fetch_papers.py`, or `--topic rag`); set `S2_API_KEY` for reliable Semantic Scholar data. No AI involved |
+| `config/papers-playbook.md` | How to write a Paper Room guide, and which papers get one next |
+| `scripts/check_paper_guide.py` | Checks a guide before publishing; `--online` confirms every anchor exists in the paper and every quoted number appears in it |

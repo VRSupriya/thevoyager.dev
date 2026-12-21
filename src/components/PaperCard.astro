@@ -1,0 +1,87 @@
+---
+// One paper in a Paper Room list: what it is, why it ranks here, and how to open or save it.
+import { authorLine, externalUrl, readerUrl, type ListKind, type ListedPaper } from '../lib/papers';
+
+interface Props {
+	paper: ListedPaper;
+	topic: string;
+	kind?: ListKind;
+	rank?: number;
+	hasGuide: boolean;
+	/** Label shown above the title, e.g. "The classic". */
+	label?: string;
+}
+const { paper: p, topic, kind, rank, hasGuide, label } = Astro.props;
+const reader = p.arxiv ? readerUrl(p.arxiv) : undefined;
+const external = externalUrl(p);
+const signals = [
+	['relevance', 'Matches the topic'],
+	['impact', 'Citations per year'],
+	['recency', 'How new'],
+	['buzz', 'Community upvotes'],
+	['learner', 'Easy to learn from'],
+] as const;
+const save = JSON.stringify({
+	id: p.id,
+	arxiv: p.arxiv,
+	title: p.title,
+	authors: authorLine(p.authors),
+	year: p.year,
+	url: reader ? new URL(reader, Astro.site).href : external,
+	topic,
+});
+const fmt = (n?: number) => (n ?? 0).toLocaleString('en-US');
+---
+
+<li class="paper-card" data-search={`${p.title} ${(p.authors ?? []).join(' ')}`.toLowerCase()}>
+	{label && <p class="pc-label">{label}</p>}
+	<div class="pc-head">
+		{rank !== undefined && <span class="pc-rank" aria-label={`Rank ${rank}`}>{rank}</span>}
+		<h3>
+			{reader ? <a href={reader}>{p.title}</a> : external ? <a href={external} rel="noopener">{p.title}</a> : p.title}
+		</h3>
+	</div>
+	<p class="pc-meta">
+		{authorLine(p.authors)}
+		{p.year && <> · {p.year}</>}
+		{p.venue && <> · {p.venue}</>}
+	</p>
+	<ul class="pc-badges" aria-label="About this paper">
+		{hasGuide && <li class="badge badge-guide">Full guide</li>}
+		{p.is_survey && <li class="badge">Survey</li>}
+		{p.code && <li class="badge">Code</li>}
+		{!p.arxiv && <li class="badge badge-muted">Opens outside</li>}
+		<li class="badge badge-muted">{fmt(p.citations)} citations</li>
+		{(p.upvotes ?? 0) > 0 && <li class="badge badge-muted">{fmt(p.upvotes)} upvotes</li>}
+	</ul>
+	{p.tldr && <p class="pc-tldr">{p.tldr}</p>}
+	{
+		p.abstract && (
+			<details class="pc-more">
+				<summary>Abstract</summary>
+				<p>{p.abstract}</p>
+			</details>
+		)
+	}
+	{
+		kind && (
+			<details class="pc-more">
+				<summary>Why it's here</summary>
+				<ul class="signals">
+					{signals.map(([k, name]) => (
+						<li>
+							<span>{name}</span>
+							<span class="bar" style={`--v:${p.signals[k]}`} aria-hidden="true" />
+							<span class="num">{Math.round(p.signals[k] * 100)}</span>
+						</li>
+					))}
+				</ul>
+			</details>
+		)
+	}
+	<div class="pc-actions">
+		{reader && <a class="btn btn-small" href={reader}>{hasGuide ? 'Read with the guide' : 'Read with quick guide'}</a>}
+		{!reader && external && <a class="btn btn-small btn-quiet" href={external} rel="noopener">Open paper ↗</a>}
+		{external && <button type="button" class="btn btn-small btn-quiet save-btn" data-paper={save} hidden>Save</button>}
+	</div>
+</li>

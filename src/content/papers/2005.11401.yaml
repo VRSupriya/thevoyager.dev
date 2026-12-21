@@ -1,0 +1,696 @@
+arxiv: '2005.11401'
+arxiv_version: 4
+title: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+authors: [Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, et al.]
+year: 2020
+venue: NeurIPS 2020
+topics: [rag]
+code: https://github.com/huggingface/transformers/blob/master/examples/rag/
+checked: 2026-12-21
+read_minutes: 80
+difficulty: 2
+
+tldr: |
+  The paper that named RAG: before a language model answers, let it look things up in Wikipedia, and train the
+  search and the writing together so each gets better at helping the other.
+
+glance:
+  problem: |
+    Language models keep facts inside their weights. You can't easily check where an answer came from, you
+    can't fix a stale fact without retraining, and they sometimes [[hallucination|make things up]].
+  idea: |
+    Pair a text generator (BART) with a search engine over 21M Wikipedia passages (DPR). For each question,
+    fetch the top passages, let the generator read each one, and blend the answers by how relevant each passage looked.
+  result: |
+    New best scores on three open-domain QA benchmarks, including 44.5 exact match on Natural Questions. Human
+    judges found its Jeopardy questions more factual than plain BART's in 42.7% of cases, versus 7.1% the other way.
+  why_it_matters: |
+    Almost every "chat with your documents" system today follows this shape: retrieve, then generate. This paper
+    shows why it works, where it breaks, and that you can update what the model knows by swapping the index.
+
+prerequisites:
+  - term: Language models and seq2seq
+    explain: |
+      A [[seq2seq]] model reads an input text and writes an output text one [[token]] at a time, each token
+      chosen from a probability over the vocabulary. BART, the generator here, is one of these.
+  - term: Embeddings and dot products
+    explain: |
+      An [[embedding]] turns text into a list of numbers. Multiply two embeddings number by number and add up the
+      results (a dot product): a bigger total means the two texts are more related.
+  - term: Probability basics
+    explain: |
+      You need two moves. Multiply probabilities to get "this AND that". Add up weighted probabilities to
+      average over choices you're unsure about. That second move is called [[marginalize|marginalizing]].
+  - term: Dense retrieval
+    explain: |
+      [[dense-retrieval|Dense retrieval]] finds documents by comparing embeddings rather than matching keywords.
+      RAG borrows its retriever, DPR, from an earlier paper by several of the same authors.
+  - term: Fine-tuning
+    explain: |
+      [[fine-tuning|Fine-tuning]] means taking a model that's already trained and training it a bit more on one
+      task. RAG fine-tunes both the search side and the writing side on each task's question-answer pairs.
+
+key_ideas:
+  - title: Two kinds of memory, working together
+    simple: |
+      Think of a student in an open-book exam. What they studied is in their head; the textbook is on the desk.
+      A student who only memorised can't check anything. A student with only the book can't write well. RAG gives
+      the model both: a trained brain for writing, plus a library it can flip through before answering.
+    practitioner: |
+      The [[parametric-memory|parametric memory]] is BART-large's weights. The [[non-parametric-memory|non-parametric memory]]
+      is a vector index of Wikipedia, split into 100-word passages. Because the second one is plain text, you can
+      read what was retrieved, and you can replace it. The paper swaps a 2016 index for a 2018 one and the model's
+      answers about world leaders change accordingly, with no retraining.
+    expert: |
+      Earlier hybrids (REALM, ORQA) paired a masked language model with a differentiable retriever but only for
+      extractive QA, where the answer is a span copied from a passage. RAG puts the same latent-retrieval idea under
+      a pre-trained seq2seq generator, so one architecture covers extraction-style QA, free-form generation and
+      classification. Both memories start pre-trained (DPR's encoders, BART), so retrieval works from step one rather
+      than having to be learned from scratch as in memory networks.
+  - title: The retrieved document is a hidden choice you average over
+    simple: |
+      Imagine asking five friends for directions. You don't know which one is right, so you weigh each answer by
+      how much you trust that friend. RAG does this with documents: it never decides "this passage is the one".
+      It lets each passage suggest an answer and blends the suggestions by how relevant each passage looked.
+    practitioner: |
+      The model retrieves the top K passages (5 or 10 in training), runs the generator once per passage with the
+      passage pasted in front of the question, and combines the outputs, weighted by the retriever's scores. That
+      also means cost grows with K: K generator passes instead of one. Figure 3 shows more passages helping
+      RAG-Sequence on NQ up to 50, while RAG-Token peaks around 10.
+    expert: |
+      The passage $z$ is a [[latent-variable|latent variable]]: $p(y|x)\approx\sum_{z\in\text{top-}k}p_\eta(z|x)\,p_\theta(y|x,z)$.
+      The top-K truncation makes the sum tractable but biased: passages outside the top K get zero weight and no
+      gradient. The retriever's prior is a softmax over inner products restricted to the retrieved set, so the
+      weights are normalised among the K candidates only.
+  - title: Two ways to blend, per answer or per word
+    simple: |
+      RAG-Sequence picks up one book and writes the whole answer from it, then repeats with each book and blends the
+      finished answers. RAG-Token can glance at a different book for every word. That helps when the answer
+      needs two facts from two places, like naming two novels by the same author.
+    practitioner: |
+      RAG-Token is a normal next-token model with a blended distribution, so ordinary [[beam-search|beam search]] works.
+      RAG-Sequence doesn't split into per-token steps, so the paper runs beam search per document and then rescores
+      the candidates ("Thorough Decoding"), or skips the rescoring ("Fast Decoding"). On the results, RAG-Token wins
+      on Jeopardy (22.2 vs 21.4 Q-BLEU-1), RAG-Sequence on MS-MARCO and Natural Questions.
+    expert: |
+      RAG-Sequence: sum over $z$ of a product over tokens. RAG-Token: product over tokens of a sum over $z$. The second
+      is a mixture at each step, so the per-step posterior over documents can shift as the output grows (Figure 2
+      shows this). The cost is that the token-level mixture can stitch together text no single document supports,
+      while RAG-Sequence enforces one-document coherence. Thorough Decoding is exact rescoring over the union of beams;
+      Fast Decoding assumes $p_\theta(y|x,z_i)\approx 0$ for hypotheses absent from beam $i$.
+  - title: The retriever learns without being told which passage is right
+    simple: |
+      Nobody labels which Wikipedia passage holds each answer. The model only sees the question and the right answer.
+      If an answer came out well after reading a passage, that passage gets a little more trust next time. Over
+      many questions, the search part learns what actually helps.
+    practitioner: |
+      Training only needs (input, output) pairs. Gradients flow into the query encoder because the retriever's
+      scores are the weights in the blend. The document encoder and the index stay frozen, which avoids re-embedding
+      21M passages during training. Table 6 shows freezing the query encoder too costs a lot: RAG-Token drops from
+      43.5 to 37.8 exact match on NQ (dev).
+    expert: |
+      The objective is the negative marginal log-likelihood $-\log\sum_z p_\eta(z|x)p_\theta(y|x,z)$. Its gradient
+      with respect to the retriever is weighted by the posterior over $z$ given $y$, so passages that make the target
+      likely get pushed up. Unlike REALM, the document encoder is not updated, so there is no asynchronous index
+      refresh; the paper reports this was not needed. Note the retriever was initialised from DPR, which was itself
+      trained with retrieval supervision on NQ and TriviaQA, so "no supervision" applies to RAG's fine-tuning only.
+  - title: Generating beats extracting, even on extraction tasks
+    simple: |
+      A copy-and-paste student can only answer with exact sentences from the book. A student who writes their own
+      answer can combine hints from several pages, and can sometimes answer even when no page states it outright.
+    practitioner: |
+      On Natural Questions, when the correct answer appears in none of the retrieved passages, RAG still gets 11.8%
+      right, where an extractive reader would score 0%. RAG also matched or beat DPR's pipeline without a re-ranker
+      or an extractive reader. For builders: a generator over retrieved text is a simpler system than retrieve,
+      re-rank, then extract.
+    expert: |
+      With an extractive reader, a passage that contains clues but not the answer string contributes nothing to the
+      answer's probability. With a generator, every passage contributes to $p(y|x,z)$, so marginalisation over
+      documents is more effective. The flip side is that generation can produce answers not grounded in any passage;
+      the 11.8% shows parametric knowledge filling gaps, which is good for accuracy and bad for provenance.
+
+diagram: |
+  flowchart LR
+    X["Input x: question or claim"] --> Q["Query encoder BERT_q"]
+    Q --> M["MIPS search over 21M passage vectors"]
+    I["Frozen index: Wikipedia, 100-word passages"] --> M
+    M --> Z1["Passage z1 with score"]
+    M --> Z2["Passage z2 with score"]
+    M --> ZK["... top K passages"]
+    Z1 --> G["BART generator reads x + passage"]
+    Z2 --> G
+    ZK --> G
+    G --> MG{"Blend by passage scores: per answer (RAG-Sequence) or per token (RAG-Token)"}
+    MG --> Y["Output y"]
+    Y -. "loss: -log p(y|x)" .-> Q
+    Y -. "loss: -log p(y|x)" .-> G
+diagram_caption: |
+  One pass through RAG. The query encoder and the generator are trained by the same loss; the passage index stays fixed.
+  The dotted arrows show where learning flows back.
+
+pass1:
+  minutes: 10
+  goal: |
+    You'll know what RAG is, the two variants, the headline results, and why being able to swap the index matters.
+    That's enough to explain the paper to a colleague.
+  steps:
+    - |
+      Read the [Abstract](paper:abstract1) slowly. Underline two phrases: "parametric and non-parametric memory" and
+      "two RAG formulations". The rest of the paper unpacks those.
+    - |
+      Look at [Figure 1](paper:S1.F1) for a full minute before reading its caption. Find the query encoder, the
+      document index, MIPS, the generator, and the word "Marginalize". Notice the three example tasks on the left.
+    - |
+      Read the last two paragraphs of the [Introduction](paper:S1). They list every result in the paper, so you'll
+      know what the tables are trying to prove.
+    - |
+      Skim [Table 1](paper:S4.T2.fig1). Compare the "Closed Book" rows (no retrieval) with the RAG rows. That gap is the
+      paper's pitch in numbers.
+    - |
+      Read "Index hot-swapping" in [Section 4.5](paper:S4.SS5.SSS0.Px3). Short, concrete, and the result
+      people quote most when they explain why RAG beats retraining.
+    - |
+      Finish with the [Discussion](paper:S6). Stop there. Don't open the equations yet.
+
+sections:
+  - anchor: S1
+    title: Introduction
+    importance: useful
+    get: |
+      The motivation: models that store knowledge in weights can't easily update it, explain it or avoid
+      hallucinating. RAG brings retrieval to the "workhorse of NLP", seq2seq models, using pre-trained parts so it
+      can access knowledge from the start.
+    explain: |
+      The key contrast is with REALM and ORQA, which already combined language models with retrieval but only
+      for extractive QA. "Extractive" means the answer must be a span copied from a passage. RAG's claim is
+      generality: one recipe for answering, writing and classifying.
+  - anchor: S2
+    title: Methods
+    importance: core
+    get: |
+      The whole method. Two parts, a retriever $p_\eta(z|x)$ and a generator $p_\theta(y_i|x,z,y_{1:i-1})$, plus
+      two ways to combine them. Read this section twice; everything else is evidence.
+    explain: |
+      Take it one subsection at a time. [2.1](paper:S2.SS1) gives the two formulas (see the math cards below,
+      which have worked examples). [2.2](paper:S2.SS2) says the retriever is DPR: two BERT encoders, a dot product,
+      and a fast nearest-vector search. [2.3](paper:S2.SS3) says the generator is BART-large; the question and the
+      passage are simply glued together as its input. [2.4](paper:S2.SS4) is the training trick: only the query encoder
+      and BART are trained, the document side is frozen. [2.5](paper:S2.SS5) explains decoding. That last part is
+      the most technical; on a first Pass 2 it's fine to take away only "RAG-Token decodes normally, RAG-Sequence
+      needs one search per document plus rescoring".
+  - anchor: S3
+    title: Experiments
+    importance: useful
+    get: |
+      The setup and the four task families: [[open-domain-qa|open-domain QA]], abstractive QA (MS-MARCO), Jeopardy
+      question generation, and fact verification (FEVER). One Wikipedia dump from December 2018, split into 21M
+      passages of 100 words.
+    explain: |
+      For each task, ask yourself "what is $x$ and what is $y$?" For QA, $x$ is the question and $y$ the answer.
+      For Jeopardy it's flipped: $x$ is the answer entity ("The Divine Comedy") and $y$ is a clue about it. For
+      FEVER, $y$ is a single token: supports, refutes or not enough info. Notice in [3.4](paper:S3.SS4) that RAG gets
+      no label for which evidence passage is correct, unlike most FEVER systems.
+  - anchor: S4
+    title: Results
+    importance: core
+    get: |
+      RAG sets the state of the art on NQ, WebQuestions and CuratedTrec, and on TriviaQA's Wiki test split. It
+      writes more factual and more varied text than BART. Learned retrieval beats frozen retrieval, and swapping
+      the index updates what it knows.
+    explain: |
+      Read [4.1](paper:S4.SS1) with [Table 1](paper:S4.T2.fig1) open. A small trap: in this HTML version, the text of
+      4.1 says "Table 2" but the numbers it describes are in Table 1, and 4.3 refers to "5" where the human evaluation
+      is Table 4. Trust the captions.
+
+      [4.3](paper:S4.SS3) has the paper's nicest moment: [Figure 2](paper:S4.F2) shows RAG-Token switching documents
+      mid-sentence, and the authors then show BART can finish "The Sun Also Rises" on its own once it has "The Sun".
+      Retrieval nudges; the weights complete.
+
+      In [4.5](paper:S4.SS5), [Table 6](paper:S4.T6) is the [[ablation]] table. Read rows in pairs: "-Frozen" vs the
+      normal row shows what training the retriever buys; "-BM25" vs normal shows dense vs keyword search. One honest
+      exception: [[bm25|BM25]] wins on FEVER (75.1 vs 74.5 on FEVER-3), which the authors attribute to claims being
+      full of entity names. [Figure 3](paper:S4.F3) shows how many passages to retrieve: on NQ, RAG-Sequence keeps
+      improving up to 50, while RAG-Token peaks around 10.
+  - anchor: S5
+    title: Related Work
+    importance: skim
+    get: |
+      Where RAG sits: retrieval had helped single tasks before; general-purpose models (GPT-2, BART, T5) worked without
+      retrieval. RAG claims to unite the two. The memory paragraph points out that a text index is both human-readable
+      and human-writable.
+  - anchor: S6
+    title: Discussion
+    importance: useful
+    get: |
+      A short wrap-up plus one open question: could the retriever and generator be pre-trained together from scratch,
+      instead of glued together from two pre-trained parts?
+  - anchor: Sx1
+    title: Broader Impact
+    importance: skim
+    get: |
+      The authors' own caveats: Wikipedia is never entirely factual or unbiased, and a better text generator can also
+      produce spam or misleading content. Worth a minute.
+  - anchor: A1
+    title: Implementation Details
+    importance: useful
+    get: |
+      The real test settings: 15 retrieved passages for RAG-Token and 50 for RAG-Sequence on open-domain QA, 10 for
+      the generation tasks. Greedy decoding for QA, beam size four otherwise. Read this before comparing RAG's cost
+      to a single-pass model.
+  - anchor: A2
+    title: Human Evaluation
+    importance: skip
+    get: |
+      The annotation interface, with randomised A/B positions and gold check sentences to filter weak annotators.
+  - anchor: A3
+    title: Training setup Details
+    importance: skim
+    get: |
+      Trained on 8 V100 GPUs. The index needs about 100 GB of CPU memory, cut to 36GB with FAISS compression. Useful
+      if you plan to run it yourself.
+  - anchor: A4
+    title: Further Details on Open-Domain QA
+    importance: skip
+    get: |
+      Dataset clean-up details, and why TriviaQA has two test sets with very different scores.
+  - anchor: A5
+    title: Further Details on FEVER
+    importance: skip
+    get: |
+      How classification is done with a generator, and why the evidence-extraction half of FEVER was not attempted.
+  - anchor: A6
+    title: Null Document Probabilities
+    importance: skim
+    get: |
+      An idea that didn't help: a "no useful document" option. Negative results like this are rare and worth noticing.
+  - anchor: A7
+    title: Parameters
+    importance: useful
+    get: |
+      The size comparison: 626M trainable parameters for RAG versus 11 Billion for T5-11B. T5-large (770M) gets 28.9 on
+      NQ, far below RAG-Sequence's 44.5.
+  - anchor: A8
+    title: Retrieval Collapse
+    importance: useful
+    get: |
+      The most useful failure in the paper. On story generation, the retriever learned to return the same documents
+      for every input, the generator learned to ignore them, and RAG became plain BART. If you build RAG for creative
+      or long outputs, watch for this.
+  - anchor: A9
+    title: Number of instances per dataset
+    importance: skip
+    get: |
+      Dataset sizes. Look it up only if you need it.
+
+figures:
+  - label: Figure 1
+    anchor: S1.F1
+    how_to_read: |
+      Read left to right. The coloured boxes on the far left are three example inputs ($x$) from three tasks. The big
+      green box is the retriever: the query encoder turns $x$ into a vector $q(x)$, MIPS finds the closest passage vectors
+      $d(z)$, and the stacked pages $z_1$ to $z_4$ are the retrieved passages. The blue box is the generator, which reads
+      each passage with the input and "Marginalizes". The dashed arrow across the top is the key detail: training signal
+      flows back through the generator and the query encoder, but not into the document index.
+  - label: Table 1
+    anchor: S4.T2.fig1
+    how_to_read: |
+      Rows are systems, columns are datasets, numbers are [[exact-match|exact match]] scores (higher is better). The top
+      block, "Closed Book", is models with no retrieval; "Open Book" models search. For TQA there are two numbers
+      separated by a slash, for two different test sets. Compare RAG-Seq. with DPR, its closest relative: RAG wins on
+      NQ (44.5 vs 41.5) but loses slightly on the standard TQA split (56.8 vs 57.9). The paper says so too.
+  - label: Table 2
+    anchor: S4.T2.fig2
+    how_to_read: |
+      Four tasks in one table. Jeopardy uses BLEU-1 and Q-BLEU-1, MS-MARCO uses [[rouge|ROUGE-L]] and [[bleu|BLEU-1]],
+      FEVER uses label accuracy. The SotA row marked with * used gold passages, so it isn't a fair fight. Look first at
+      BART vs RAG rows: on FEVER-3, BART gets 64.0 and RAG 72.5. FEVER has one RAG number per column because, for a
+      one-token label, both variants are the same model.
+  - label: Figure 2
+    anchor: S4.F2
+    how_to_read: |
+      A heatmap. Rows are the 5 retrieved documents, columns are the tokens RAG-Token generated, one by one. Darker
+      blue means the model is leaning on that document for that token. Find the two dark cells: document 2 at "Sun",
+      document 1 at "A" of "A Farewell to Arms". Then notice how pale everything is right after them: once the title
+      has started, the model finishes it from its own weights.
+
+math:
+  - name: RAG-Sequence
+    anchor: S2.Ex1
+    latex: 'p_{\text{RAG-Sequence}}(y|x)\;\approx\;\sum_{z\in\text{top-}k(p(\cdot|x))}p_{\eta}(z|x)p_{\theta}(y|x,z)\;=\;\sum_{z\in\text{top-}k(p(\cdot|x))}p_{\eta}(z|x)\prod_{i}^{N}p_{\theta}(y_{i}|x,z,y_{1:i-1})'
+    reading: |
+      The probability of the whole answer $y$ given the input $x$ is roughly: for each of the top-k retrieved documents,
+      take how relevant the retriever thinks it is, times how likely the generator is to write the whole answer after
+      reading that document; then add these up. The right-hand side just spells out "the whole answer" as the product
+      of the probabilities of each token in turn. One document per answer, swapped only between complete answers.
+    symbols:
+      - symbol: $x$
+        meaning: The input, e.g. a question.
+      - symbol: $y = y_1 \dots y_N$
+        meaning: The output, a sequence of $N$ tokens.
+      - symbol: $z$
+        meaning: One retrieved passage.
+      - symbol: $\text{top-}k(p(\cdot|x))$
+        meaning: The $k$ passages the retriever scores highest for $x$. Only these are summed over.
+      - symbol: $p_\eta(z|x)$
+        meaning: The retriever's probability that passage $z$ is relevant. $\eta$ are the retriever's parameters.
+      - symbol: $p_\theta(y_i|x,z,y_{1:i-1})$
+        meaning: The generator's probability of token $i$, given the input, the passage and the tokens written so far.
+    example: |
+      Two retrieved passages: $p_\eta(z_1|x)=0.7$, $p_\eta(z_2|x)=0.3$. The answer has two tokens.
+
+      Reading $z_1$, the generator gives the two tokens probabilities $0.9$ and $0.8$, so the whole answer gets
+      $0.9\times0.8=0.72$. Reading $z_2$, it gives $0.2$ and $0.5$, so $0.2\times0.5=0.10$.
+
+      Blend: $0.7\times0.72+0.3\times0.10=0.504+0.030=0.534$.
+
+      The weak passage barely hurts: it has little weight and contributes only $0.030$.
+  - name: RAG-Token
+    anchor: S2.Ex2
+    latex: 'p_{\text{RAG-Token}}(y|x)\;\approx\;\prod_{i}^{N}\;\sum_{z\in\text{top-}k(p(\cdot|x))}p_{\eta}(z|x)p_{\theta}(y_{i}|x,z,y_{1:i-1})'
+    reading: |
+      Same ingredients, different order. For each token of the answer, blend the generator's predictions across all
+      retrieved documents (weighted by relevance), and then multiply those blended token probabilities together. The sum
+      is inside the product, so every token can lean on a different document.
+    symbols:
+      - symbol: $\prod_i^N$
+        meaning: Multiply over the $N$ output tokens.
+      - symbol: $\sum_z$
+        meaning: Add over the top-k passages, done separately for each token.
+      - symbol: $p_\eta(z|x)\,p_\theta(y_i|x,z,y_{1:i-1})$
+        meaning: Relevance of passage $z$ times how likely token $i$ is after reading it.
+    example: |
+      Same numbers as the RAG-Sequence card: weights $0.7$ and $0.3$; token probabilities $0.9, 0.8$ with $z_1$ and
+      $0.2, 0.5$ with $z_2$.
+
+      Token 1: $0.7\times0.9+0.3\times0.2=0.63+0.06=0.69$. Token 2: $0.7\times0.8+0.3\times0.5=0.56+0.15=0.71$.
+      Answer: $0.69\times0.71=0.4899$, a little lower than RAG-Sequence's $0.534$ here.
+
+      Now a case where each passage knows half the answer. Weights $0.5$ and $0.5$; with $z_1$ the tokens get $0.9$
+      and $0.1$, with $z_2$ they get $0.1$ and $0.9$.
+      RAG-Sequence: $0.5\times(0.9\times0.1)+0.5\times(0.1\times0.9)=0.045+0.045=0.09$.
+      RAG-Token: each token gets $0.5\times0.9+0.5\times0.1=0.5$, so the answer gets $0.5\times0.5=0.25$.
+      That's the Hemingway example in miniature: per-token mixing rewards answers that combine passages.
+  - name: DPR retriever score
+    anchor: S2.Ex3
+    latex: 'p_{\eta}(z|x)\propto\exp\left(\mathbf{d}(z)^{\top}\mathbf{q}(x)\right)\;\;\;\;\mathbf{d}(z)=\text{BERT}_{d}(z),\;\;\mathbf{q}(x)=\text{BERT}_{q}(x)'
+    reading: |
+      Turn the passage into a vector with one BERT model and the question into a vector with another. Their dot product
+      is a relevance score. The probability of picking a passage is proportional to $e$ raised to that score, which is a
+      [[softmax]] once you divide by the total over the retrieved passages.
+    symbols:
+      - symbol: $\mathbf{d}(z)$
+        meaning: The passage's embedding, from the document encoder $\text{BERT}_d$ (frozen during RAG training).
+      - symbol: $\mathbf{q}(x)$
+        meaning: The question's embedding, from the query encoder $\text{BERT}_q$ (trained).
+      - symbol: $\mathbf{d}(z)^\top\mathbf{q}(x)$
+        meaning: The dot product, the raw relevance score.
+      - symbol: $\propto$
+        meaning: '"Proportional to": the scores still have to be divided by their total to become probabilities.'
+    example: |
+      Use tiny 2-number embeddings. Question $q=(1,2)$. Passage $z_1$ has $d=(2,1)$: score $1\times2+2\times1=4$.
+      Passage $z_2$ has $d=(0,1)$: score $1\times0+2\times1=2$.
+
+      $e^4\approx54.60$ and $e^2\approx7.39$, total $\approx61.99$. So $p(z_1|x)\approx54.60/61.99\approx0.88$ and
+      $p(z_2|x)\approx7.39/61.99\approx0.12$. A 2-point gap in score becomes a big gap in weight.
+  - name: Training loss
+    anchor: S2.SS4
+    latex: '\sum_{j}-\log p(y_{j}|x_{j})'
+    reading: |
+      For every training pair, take the model's blended probability of the correct output (from either formula above),
+      take its log, flip the sign, and add over the dataset. Minimising this pushes the correct outputs to be likely.
+      Because $p(y|x)$ contains the retriever's weights, the retriever learns too, without ever being told which passage
+      was right.
+    symbols:
+      - symbol: $(x_j, y_j)$
+        meaning: The $j$-th training input and its correct output.
+      - symbol: $p(y_j|x_j)$
+        meaning: The marginal probability from RAG-Sequence or RAG-Token.
+    example: |
+      In the RAG-Sequence example $p(y|x)=0.534$, so the loss for that pair is $-\ln 0.534\approx0.63$. If training moves
+      weight toward the helpful passage, say to $0.9$ and $0.1$, then $p=0.9\times0.72+0.1\times0.10=0.648+0.010=0.658$
+      and the loss drops to $-\ln0.658\approx0.42$. Raising the trust in useful passages is exactly what lowers the loss.
+
+pass3:
+  claims:
+    - claim: |
+        RAG beats both closed-book models and retrieve-and-extract pipelines on open-domain QA.
+      evidence: |
+        Table 1: RAG-Seq. gets 44.5 on NQ against 41.5 for DPR and 36.6 for T5-11B+SSM. On the standard TQA split it
+        does not beat DPR (56.8 vs 57.9); the paper limits its TQA claim to the T5-comparable split.
+      anchor: S4.T2.fig1
+    - claim: |
+        RAG generates more factual and more specific text than a BART baseline.
+      evidence: |
+        Table 4: over 452 pairs, judges found RAG more factual in 42.7% of cases and BART in 7.1%. Table 5: RAG's
+        Jeopardy generations have 53.8% distinct tri-grams (RAG-Seq.) vs 32.4% for BART.
+      anchor: S4.T5.fig1
+    - claim: |
+        Learning the retriever during fine-tuning helps on all tasks.
+      evidence: |
+        Table 6: "-Frozen" rows score below the trained rows on every dataset. The BM25 comparison is different: BM25
+        wins on FEVER.
+      anchor: S4.T6
+    - claim: |
+        You can update RAG's knowledge by replacing the index, without retraining.
+      evidence: |
+        With 82 world leaders who changed between 2016 and 2018: 70% correct with matched 2016 index and leaders, 68%
+        with matched 2018, but 12% and 4% when mismatched.
+      anchor: S4.SS5.SSS0.Px3
+  limitations:
+    - |
+      From the paper: the retriever can "collapse" on tasks like story generation, returning the same documents for every
+      input, after which RAG behaves like plain BART ([Appendix H](paper:A8)).
+    - |
+      From the paper: Wikipedia, or any knowledge source, is never entirely factual or free of bias, and RAG inherits that.
+    - |
+      The retriever is not trained from scratch. It starts from DPR, which was trained with passage labels on NQ and
+      TriviaQA, so the gains on those two datasets partly lean on that supervision. The paper says this in 4.1.
+    - |
+      My view: cost is underplayed. RAG-Sequence on QA is tested with 50 passages and Thorough Decoding, which means many
+      generator passes per question, and the index needs about 100 GB of CPU memory (36GB compressed).
+    - |
+      The "within 4.3%" and "within 2.7%" FEVER comparisons are differences in accuracy points (76.8 vs 72.5, 92.2 vs
+      89.5), not relative percentages.
+  reviewer_questions:
+    - |
+      Section 4.3 says both systems were factual in "a further 17%" of cases, but Table 4 lists "Both good" at 11.7%
+      for factuality. Which number is right?
+    - |
+      How often does RAG-Token produce an answer that mixes passages into something none of them supports? The paper
+      measures factuality with humans on Jeopardy only.
+    - |
+      How much of the QA gain comes from DPR's supervised initialisation versus RAG's end-to-end fine-tuning? A
+      retriever initialised without NQ/TriviaQA labels would answer this.
+    - |
+      What happens to the frozen document encoder when the domain shifts far from Wikipedia, say to medical or legal
+      text? The hot-swap experiment only changes the year, not the domain.
+  try_it:
+    - |
+      Redo both worked examples with three passages instead of two. Find numbers where RAG-Token beats RAG-Sequence and
+      numbers where the opposite holds. You'll feel the "sum inside or outside the product" difference.
+    - |
+      Use the RAG example in Hugging Face Transformers (the code link above) to load a pretrained RAG model and ask it a
+      few questions. Print the retrieved passages next to each answer and check whether the answer really comes from them.
+    - |
+      Repeat the hot-swap idea on a small scale: build a tiny index of a few paragraphs about your own project, ask a
+      question, then edit one paragraph and ask again.
+
+quiz:
+  - q: |
+      RAG-Sequence and RAG-Token use the same retriever and the same generator. What is the one structural difference
+      between their formulas, and what does it allow?
+    a: |
+      In RAG-Sequence the sum over documents sits outside the product over tokens, so each candidate answer is written
+      from one document. In RAG-Token the sum sits inside, so each token can draw on a different document. That lets
+      RAG-Token combine facts from several passages, which is why it does best on Jeopardy questions.
+  - q: |
+      The paper says RAG is trained "without any direct supervision on what document should be retrieved". How can the
+      retriever possibly improve, then?
+    a: |
+      Because the retriever's probabilities are the weights in the blended answer probability. When a passage leads the
+      generator to the correct answer, increasing that passage's weight raises $p(y|x)$ and lowers the loss, so the
+      gradient pushes the query encoder toward retrieving such passages. The correct answer is the only signal needed.
+  - q: |
+      Why do the authors freeze the document encoder but train the query encoder?
+    a: |
+      Changing the document encoder would change all 21M passage vectors, so the index would have to be rebuilt
+      periodically during training, which is expensive. Changing only the query encoder moves the question's vector,
+      which is cheap, and the paper found this was enough for strong results.
+  - q: |
+      On NQ, RAG answers 11.8% of questions correctly even when no retrieved passage contains the answer. Why is that
+      impossible for an extractive model, and is it good news?
+    a: |
+      An extractive model can only copy a span from the passages, so if the answer isn't there it can't produce it. RAG
+      generates, so it can use clues from passages plus knowledge in BART's weights. It's good for accuracy, but it also
+      means some answers aren't backed by the retrieved text, which weakens the "you can check the source" promise.
+  - q: |
+      In the hot-swap test, accuracy is 70% with the 2016 index on 2016 leaders but 4% with the 2016 index on 2018 leaders.
+      What does that gap show?
+    a: |
+      That the answers really come from the index and not from BART's weights. If the model ignored retrieval, swapping
+      the index wouldn't matter. Because accuracy collapses when the index is out of date and recovers when it matches,
+      you can update what the model knows by replacing documents instead of retraining.
+
+read_next:
+  - arxiv: '2004.04906'
+    title: Dense Passage Retrieval for Open-Domain Question Answering
+    why: |
+      RAG's retriever and its index come straight from this paper. Read it to understand how the query and document
+      encoders were trained in the first place.
+  - arxiv: '2002.08909'
+    title: 'REALM: Retrieval-Augmented Language Model Pre-Training'
+    why: |
+      The closest earlier work: latent retrieval during pre-training, with the index refreshed as the document encoder
+      changes. Comparing it with RAG shows why freezing the documents was such a practical choice.
+  - arxiv: '2007.01282'
+    title: Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering
+    why: |
+      Later work (Fusion-in-Decoder) that reads many retrieved passages together in one decoder instead of blending
+      separate generations. A useful contrast to RAG's marginalisation.
+  - arxiv: '2312.10997'
+    title: 'Retrieval-Augmented Generation for Large Language Models: A Survey'
+    why: |
+      Where the idea went next, once retrieval was paired with large prompted models instead of a fine-tuned BART.
+
+numbers:
+  - value: '44.5'
+    where: Table 1
+    means: RAG-Sequence exact match on Natural Questions (test).
+  - value: '44.1'
+    where: Table 1
+    means: RAG-Token exact match on Natural Questions (test).
+  - value: '41.5'
+    where: Table 1
+    means: DPR exact match on Natural Questions.
+  - value: '36.6'
+    where: Table 1
+    means: T5-11B+SSM exact match on Natural Questions.
+  - value: '56.8'
+    where: Table 1
+    means: RAG-Sequence on the standard TriviaQA open-domain test split.
+  - value: '57.9'
+    where: Table 1
+    means: DPR on the standard TriviaQA open-domain test split.
+  - value: '21M'
+    where: Section 3
+    means: Number of 100-word Wikipedia passages in the index.
+  - value: '100-word'
+    where: Section 3
+    means: Size of each Wikipedia passage.
+  - value: '42.7%'
+    where: Table 4 / Section 4.3
+    means: Share of Jeopardy pairs where judges found RAG more factual than BART.
+  - value: '7.1%'
+    where: Table 4 / Section 4.3
+    means: Share where BART was judged more factual.
+  - value: '452'
+    where: Section 4.3
+    means: Number of generation pairs in the human evaluation.
+  - value: '17%'
+    where: Section 4.3
+    means: Share the text says were factual for both systems.
+  - value: '11.7%'
+    where: Table 4
+    means: '"Both good" share for factuality in the table.'
+  - value: '22.2'
+    where: Table 2
+    means: RAG-Token Q-BLEU-1 on Jeopardy question generation.
+  - value: '21.4'
+    where: Table 2
+    means: RAG-Sequence Q-BLEU-1 on Jeopardy question generation.
+  - value: '64.0'
+    where: Table 2
+    means: BART label accuracy on FEVER-3.
+  - value: '72.5'
+    where: Table 2
+    means: RAG label accuracy on FEVER-3.
+  - value: '76.8'
+    where: Table 2
+    means: State-of-the-art FEVER-3 accuracy.
+  - value: '92.2'
+    where: Table 2
+    means: FEVER-2 state of the art, which uses gold evidence.
+  - value: '89.5'
+    where: Table 2
+    means: RAG label accuracy on FEVER-2.
+  - value: '4.3%'
+    where: Section 4.4
+    means: Gap to state of the art on FEVER-3, as the paper words it.
+  - value: '2.7%'
+    where: Section 4.4
+    means: Gap to the gold-evidence model on FEVER-2.
+  - value: '11.8%'
+    where: Section 4.1
+    means: NQ accuracy when the answer is in no retrieved passage.
+  - value: '53.8%'
+    where: Table 5
+    means: Distinct tri-gram ratio for RAG-Sequence on Jeopardy.
+  - value: '32.4%'
+    where: Table 5
+    means: Distinct tri-gram ratio for BART on Jeopardy.
+  - value: '43.5'
+    where: Table 6
+    means: RAG-Token NQ exact match (dev) with the trained retriever.
+  - value: '37.8'
+    where: Table 6
+    means: RAG-Token-Frozen NQ exact match (dev).
+  - value: '75.1'
+    where: Table 6
+    means: RAG-Token-BM25 on FEVER-3 (dev).
+  - value: '74.5'
+    where: Table 6
+    means: RAG-Token with the dense retriever on FEVER-3 (dev).
+  - value: '82'
+    where: Section 4.5, Index hot-swapping
+    means: Number of world leaders who changed between the 2016 and 2018 dumps.
+  - value: '70%'
+    where: Section 4.5, Index hot-swapping
+    means: Accuracy with the 2016 index on 2016 leaders.
+  - value: '68%'
+    where: Section 4.5, Index hot-swapping
+    means: Accuracy with the 2018 index on 2018 leaders.
+  - value: '12%'
+    where: Section 4.5, Index hot-swapping
+    means: Accuracy with the 2018 index on 2016 leaders.
+  - value: '4%'
+    where: Section 4.5, Index hot-swapping
+    means: Accuracy with the 2016 index on 2018 leaders.
+  - value: '15 retrieved documents'
+    where: Appendix A
+    means: Passages used at test time for RAG-Token on open-domain QA.
+  - value: '50 retrieved documents'
+    where: Appendix A
+    means: Passages used at test time for RAG-Sequence on open-domain QA.
+  - value: '8, 32GB NVIDIA V100 GPUs'
+    where: Appendix C
+    means: The training hardware.
+  - value: '5 or 10 retrieved latent documents'
+    where: Section 4.5, Effect of Retrieving more documents
+    means: Number of passages retrieved per input during training.
+  - value: '10 retrieved documents'
+    where: Section 4.5, Effect of Retrieving more documents
+    means: Where RAG-Token's NQ performance peaks.
+  - value: '5 retrieved documents'
+    where: Figure 2 caption
+    means: Passages retrieved in the Hemingway example.
+  - value: 'December 2018'
+    where: Section 3
+    means: The Wikipedia dump used for the main index.
+  - value: '36GB'
+    where: Appendix C
+    means: CPU memory for the compressed index.
+  - value: '100 GB'
+    where: Appendix C
+    means: CPU memory for the uncompressed index.
+  - value: '626M'
+    where: Appendix G
+    means: RAG's trainable parameters.
+  - value: '11 Billion'
+    where: Appendix G
+    means: T5-11B's trainable parameters.
+  - value: '770M'
+    where: Appendix G
+    means: T5-large's parameters.
+  - value: '28.9'
+    where: Appendix G
+    means: T5-large exact match on Natural Questions.

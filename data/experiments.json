@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-18",
-  "title": "DeepSeek V4.1-Flash-1017 cost per resolved task",
-  "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-  "hypothesis": "On 20 of your own agent traces, cost per resolved task drops versus your current model at pass rate within 3 points.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-19",
   "title": "Canary credential and default-deny egress test for agent runs",
   "source_url": "https://www.cert-in.org.in/s2cMainServlet?VLCODE=CIAD-2026-0049&pageid=PUBVLNOTES02",
@@ -417,6 +410,13 @@
   "title": "SageMaker numeric targets on one real endpoint",
   "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/",
   "hypothesis": "Given your real p90 and cost targets, inference recommendations finds a cheaper instance marked MET than the one you run.",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-22",
+  "title": "bf16 vs fp32 recurrent state on a hybrid reasoning model",
+  "source_url": "https://arxiv.org/abs/2612.29580",
+  "hypothesis": "On long-reasoning evals, fp32 (or stochastic-rounded) recurrent state cuts token-limit hits versus bf16 for hybrid models served in vLLM.",
   "status": "suggested"
  }
 ]

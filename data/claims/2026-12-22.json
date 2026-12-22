@@ -1,0 +1,380 @@
+{
+ "date": "2026-12-22",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "skills.sh",
+   "event_date": "2026-12-21",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "about 9,100 malicious agent skills listed on skills.sh",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "About 9,100 malicious skills in total (3,778 on surge.sh plus 5,327 on GitHub); a floor; loader confirmed in only 4,164 skills",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "JFrog reported on 21 December",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "21 Dec, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "many pushed up its Hot list with install counts JFrog calls artificial",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "counts that look artificial (about 101 million installs); cannot prove the numbers are fake",
+     "verdict": "CORRECTED",
+     "fix": "JFrog says the counts 'look artificial' and that it cannot prove they are fake; also only the surge.sh skills held the top of the Hot list. Reword to 'counts that look artificial'."
+    },
+    {
+     "kind": "other",
+     "claim": "two-stage Windows infostealer takes browser passwords, cookies and wallet data; does nothing on macOS and ordinary Linux",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "passwords and cookies; wallet extension data; On macOS and ordinary Linux it does nothing",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "one confirmed malicious skill rated Safe by all three skills.sh audits",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "rated safe by all three scanners (-kit skill)",
+     "verdict": "VERIFIED",
+     "fix": "Optional: source says 'scanners'."
+    },
+    {
+     "kind": "absence",
+     "claim": "the surge.sh-hosted wave had no audit results at all",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "none of the 3,778 skills we read has an audit result from any of the three scanners",
+     "verdict": "CORRECTED",
+     "fix": "True of the 3,778 skills JFrog read, not of every surge.sh skill. Say 'none of the 3,778 surge.sh skills JFrog read had an audit result'."
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: no patch; JFrog reported the campaign to skills.sh and surge.sh and doesn't know who removed what",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "The JFrog research team reported the campaign both to skills.sh and to surge.sh; page names no remover (surge.sh skills left Hot list for unknown reasons; 101 GitHub repos deleted or made private, by whom not stated)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "Searched page for severity/CVE/CVSS: no overall severity, no CVE or CVSS; only per-finding High/Medium/Low and 'malicious, 0.96 confidence' for one skill",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Affected: surge.sh hosts or GitHub -kit repos, Windows or Linux with a mounted C: drive",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "5,327 skills in 448 GitHub -kit repositories; on Linux if it can find a mounted Windows C: drive",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: remove skills from .agents, .claude, .cursor folders",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "tries the .agents, .claude and .cursor skill paths in turn; advises removing skills from those folders",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: isolate machine, change passwords from clean device, sign out sessions, treat wallets as compromised, rotate tokens, reinstall Windows",
+     "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+     "quote": "Isolate the machine; assume the stealer ran; change browser-saved passwords from a clean device, revoke sessions, move wallet funds, rotate tokens, reinstall Windows",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Anthropic",
+   "event_date": "2026-12-21",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "released both on 21 December",
+     "url": "https://www.anthropic.com/news/claude-opus-5-6",
+     "quote": "Dec 21, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "$4 input / $20 output for Opus; $2 / $10 for Sonnet; same as 5.5",
+     "url": "https://www.anthropic.com/news/claude-opus-5-6",
+     "quote": "Opus 5.6 $4 input and $20 output; Sonnet 5.6 $2 and $10; priced the same as their predecessors",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "thinking is always on; a request that turns it off returns an error",
+     "url": "https://www.anthropic.com/news/claude-opus-5-6",
+     "quote": "requests that turn it off will return an error",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Opus 5.6 at 65 on the Artificial Analysis Intelligence Index vs 55 for Opus 5.5 ('Anthropic's own numbers')",
+     "url": "https://www.anthropic.com/news/claude-opus-5-6",
+     "quote": "table labeled 'AA Intelligence Index v5.1': Opus 5.6 65, Opus 5.5 55",
+     "verdict": "CORRECTED",
+     "fix": "Figures are in a table on Anthropic's page labelled AA Intelligence Index v5.1; the page does not say who ran the index. Say 'a table on Anthropic's page shows'."
+    },
+    {
+     "kind": "number",
+     "claim": "Anthropic says Sonnet 5.6 costs about 10% more in Claude Code at default settings",
+     "url": "https://www.anthropic.com/news/claude-opus-5-6",
+     "quote": "costs around 10% more at default levels in Claude Code",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "classifier reroutes pretraining research to Opus 5.5; fewer than 0.1% of sessions",
+     "url": "https://www.anthropic.com/news/claude-opus-5-6",
+     "quote": "classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling; reroutes to Opus 5.5; fewer than 0.1% of sessions",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "In Copilot, Opus 5.6 off by default unless org has ZDR; needs retention for safety classifiers",
+     "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+     "quote": "Opus 5.6 is off by default for organizations outside the eligible ZDR group; requires data retention by default to operate Anthropic's safety classifiers",
+     "verdict": "CORRECTED",
+     "fix": "Eligible ZDR enterprises follow their normal default enablement policy (not automatically on); other orgs must review the retention notice and enable the policy. Say 'off by default for orgs without ZDR; ZDR orgs follow their normal model policy'."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "AWS",
+   "event_date": "2026-12-21",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": "must-act security advisory: fixed in 0.2.5",
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "CVE-2026-155803, bulletin 21 December",
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+     "quote": "CVE-2026-155803; 12/21/2026 11:30 AM PST",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "affected awslabs.aws-serverless-mcp-server before 0.2.5; fixed in 0.2.5",
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+     "quote": "Impacted versions: < 0.2.5; fixed 0.2.5",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "template injection in web application deployment tool; controller of content the agent processes could create resources",
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+     "quote": "might create resources, including IAM roles, in the user's AWS account (also possibly alter the CloudFront Function serving the site)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Severity: Important (requires attention), no CVSS",
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+     "quote": "Important (requires attention); page mentions no CVSS score or vector",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: start the server without --allow-write",
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+     "quote": "Start the server without --allow-write (also disables other account-modifying tools)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: upgrading doesn't change deployed resources; review CloudFormation stacks for unexpected resources especially IAM roles; patch forks",
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+     "quote": "Upgrading does not change resources that were already deployed; reviewing CloudFormation stacks deployed with the web application deployment tool; unexpected IAM roles; ensuring any forked or derivative code is patched",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: dependants not stated",
+     "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+     "quote": "Searched bulletin: only 'forked or derivative code' advice; no dependent packages or versions listed",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-17",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "preprint submitted on 17 December",
+     "url": "https://arxiv.org/abs/2612.29580",
+     "quote": "Submitted on 17 Dec 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "vLLM often stores recurrent state of hybrid models in bf16",
+     "url": "https://arxiv.org/abs/2612.29580",
+     "quote": "Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "ten reasoning models hit the token limit more often than with fp32",
+     "url": "https://arxiv.org/abs/2612.29580",
+     "quote": "all ten reasoning models we test hit the token limit more often with bf16 than with fp32",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "accuracy drops up to 9.2 points at budgets up to 32K tokens with vLLM's bf16 default",
+     "url": "https://arxiv.org/abs/2612.29580",
+     "quote": "accuracy drops by up to 9.2 points where vLLM defaults to bf16; At budgets up to 32K tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "bf16 with stochastic rounding matches fp32",
+     "url": "https://arxiv.org/abs/2612.29580",
+     "quote": "bf16 with stochastic rounding matches fp32",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Gated DeltaNet and Mamba-2 types",
+     "url": "https://arxiv.org/abs/2612.29580",
+     "quote": "Gated DeltaNet models lose state decay in their slowest heads, while Nemotron's Mamba-2 models lose small writes",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "heavy load can hide the failure because vLLM rebuilds state from tokens after preemption",
+     "url": "https://arxiv.org/abs/2612.29580",
+     "quote": "heavy load can mask the failure because vLLM rebuilds the state from tokens after preemption",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the arXiv page lists no code link",
+     "url": "https://arxiv.org/abs/2612.29580",
+     "quote": "Searched abstract page, Comments field ('28 pages, 6 figures, 30 tables') and links: no code/GitHub link, only generic tool links (alphaXiv, CatalyzeX, Hugging Face etc.)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Mistral 5 Nano and Flash",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "event_date": "2026-12-17",
+   "quote": "December 17, 2026: Initial release of Mistral 5 Nano (Preview); Mistral 5 Ecosystem Open-Weight License, a modified version of the MIT license; annual revenue above $1B / Model-as-a-Service need separate agreement; 95.2B total, 6.7B active; 1M-token context; 1x H100 or 1x H200 (FP8)",
+   "verdict": "CORRECTED",
+   "fix": "'and Flash' is not on the page (searched 'Flash': only competitor models GLM-5.3-Flash, Qwen3.8-Flash-Next; no sibling Mistral 5 models). Drop Flash or source it. Everything else verified."
+  },
+  {
+   "name": "GPT-6.2 Cyber (Daybreak Red)",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "event_date": "2026-12-21",
+   "quote": "making GPT-6.2 Cyber available to select customers, including through Amazon Bedrock; On ExploitBench Plus, GPT-6.2 Cyber achieved arbitrary code execution in 82.7% of cases",
+   "verdict": "CORRECTED",
+   "fix": "Page gives no Bedrock date and no 'enrolled' wording; it says 'select customers'. 82.7% is in OpenAI's own post but page does not say who ran ExploitBench Plus. Say 'available to select Daybreak Red customers, including via Bedrock' and drop 'from 21 December' (that is the post date)."
+  },
+  {
+   "name": "OpenAI Voyager",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
+   "event_date": "2026-12-21",
+   "quote": "Starting today, the Voyager program from OpenAI is available to AWS customers in gated preview; GPT-Ada is the first Voyager program model available on Amazon Bedrock",
+   "verdict": "CORRECTED",
+   "fix": "Linked AWS page does not mention the Copilot private preview. Add the GitHub source https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/ (search-confirmed: private preview, select Business and Enterprise customers) or drop the Copilot clause. AWS says 'earlier access ... eligible organizations'."
+  },
+  {
+   "name": "Storybook 11",
+   "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/",
+   "event_date": "2026-12-21",
+   "quote": "four official workflow skills for coding agents; headless CLI via storybook tools; 650 runs using Opus 5; up to 41% faster task completion; These are the team's own benchmark results",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Commontraces",
+   "url": "https://commontraces.org/",
+   "event_date": "2026-12-21",
+   "quote": "Everything published here is CC0 (public domain); crowdsourced collection of real coding agent traces; Each session you select is redacted on your machine. After you review and publish, the trace will be in the public domain",
+   "verdict": "VERIFIED",
+   "fix": "Page shows no date; confirm it is current."
+  },
+  {
+   "name": "AI IDE zero-click RCE CVE-2026-70094",
+   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+   "event_date": "2026-12-21",
+   "quote": "VS Code 1.145.3 (Nov 10); Devin Desktop Fixed in 3.17.16 (Dec 8); Antigravity Vulnerable in 2.8.0; Grok Build Vulnerable in 3.34.14; Positron Vulnerable in 2026.11.1-4",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "LiteLLM GHSA-w3rf-r5cc-8jcg",
+   "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg",
+   "event_date": "2026-12-18",
+   "quote": "High, CVSS 8.8; any valid virtual key could escalate to proxy_admin; patched 1.108.33, 1.112.9, 1.113.7, 1.114.1; disable_spend_logs: true and disable_error_logs: true",
+   "verdict": "VERIFIED",
+   "fix": "Page does not use 'second'; it links related advisory GHSA-pr9m-xfj5-j534. 'a second proxy advisory' is a fair gloss but event date is 18 Dec, not 21 Dec."
+  },
+  {
+   "name": "Meta Muse India",
+   "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+   "event_date": "2026-12-15",
+   "quote": "Muse is available in India on iOS and will be coming soon on Android; MakeMyTrip: find flights and hotels; BookMyShow: find movie showtimes",
+   "verdict": "CORRECTED",
+   "fix": "Post is dated December 15, 2026, not 'around 16 December'. No Android date given (verified)."
+  },
+  {
+   "name": "India AI rules",
+   "url": "https://analyticsindiamag.com/ai-features/india-ai-policy-2026-what-changed-for-builders",
+   "event_date": "2026-12-21",
+   "quote": "AI-generated content must carry labels, platforms must remove flagged deepfakes within three hours; RBI's draft on model risk; until May 13, 2027, to comply; India did not pass an AI law in 2026",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

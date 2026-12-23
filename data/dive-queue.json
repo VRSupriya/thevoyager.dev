@@ -27,5 +27,12 @@
   "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
   "url": "https://arxiv.org/abs/2612.27532",
   "why": "code linked from the arXiv Comments field; changes how long-context agent sessions are managed"
+ },
+ {
+  "date": "2026-12-23",
+  "kind": "repo",
+  "title": "NVIDIA NOCA sandboxed computer-use agent",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "why": "Major lab with code released; real architecture (Go CLI router, Pydantic AI agent, OpenShell sandbox, credentials kept outside)."
  }
 ]

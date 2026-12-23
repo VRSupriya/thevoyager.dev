@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-11-22",
-  "slot": "top",
-  "title": "OpenRouter off-boards three providers after prompt leaks (Together AI disclosure)",
-  "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/"
- },
- {
-  "date": "2026-11-22",
-  "slot": "models",
-  "title": "OpenAI GPT-Live-1.1 voice model",
-  "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1"
- },
- {
-  "date": "2026-11-22",
-  "slot": "agents",
-  "title": "Microsoft VS Code Copilot harness default",
-  "url": "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness"
- },
- {
-  "date": "2026-11-22",
-  "slot": "people",
-  "title": "Simon Willison: Graham Dumpleton Muru",
-  "url": "https://simonwillison.net/2026/Nov/21/muru/"
- },
- {
-  "date": "2026-11-22",
-  "slot": "architecture",
-  "title": "Valkey 9.2 distributed KV caching",
-  "url": "https://www.linuxfoundation.org/press/valkey-9.2-lowers-cost-of-ai-workloads-on-existing-infrastructure-alongside-new-distributed-kv-caching-capability"
- },
- {
-  "date": "2026-11-22",
-  "slot": "regional",
-  "title": "Soket AI EKA-1 model",
-  "url": "https://analyticsindiamag.com/ai-news/soket-ai-secures-usd-4-million-as-it-rolls-out-its-eka-1-model"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Google Stitch Loop",
-  "url": "https://www.producthunt.com/products/stitch-loop"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Microsoft Aion-1.0-Instruct-2.3B",
-  "url": "https://huggingface.co/microsoft/Aion-1.0-Instruct-2.3B"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "GitHub security advisory permissions",
-  "url": "https://github.blog/changelog/2026-11-20-security-advisory-permissions-are-now-generally-available"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Amazon SageMaker AI endpoint monitoring",
-  "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-detects-latency-drift-idle-gpus-and-missed-optimizations-on-your-inference-endpoints/"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Databricks Genie ZeroOps",
-  "url": "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer"
- },
- {
-  "date": "2026-11-22",
-  "slot": "quick",
-  "title": "Microsoft Foundry Managed Compute",
-  "url": "https://devblogs.microsoft.com/foundry/managed-compute-ga/"
- },
- {
   "date": "2026-11-23",
   "slot": "top",
   "title": "Sarvam-105B-1711 open checkpoint on one GPU",
@@ -2578,5 +2506,107 @@
   "slot": "quick",
   "title": "LiteLLM GHSA-w3rf-r5cc-8jcg proxy_admin escalation",
   "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "top",
+  "title": "pymilvus 3.0.6 PyPI compromise",
+  "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "models",
+  "title": "Anthropic Claude schema_enforcement_failed stop reason",
+  "url": "https://platform.claude.com/docs/en/release-notes/overview"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "agents",
+  "title": "Google DeepMind real-time security oversight for agents",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "research",
+  "title": "StrideKV periodic KV cache reuse",
+  "url": "https://arxiv.org/abs/2612.35527"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "architecture",
+  "title": "Sandswap tinyVM pooling for agent sandboxes",
+  "url": "https://arxiv.org/abs/2612.29884"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "regional",
+  "title": "Commercial Bank and Ooredoo Qatar sovereign AI platform",
+  "url": "http://thepeninsulaqatar.com/article/22/12/2026/commercial-bank-ooredoo-qatar-sign-strategic-partnership-to-launch-sovereign-ai-platform"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "regional",
+  "title": "Analytics India Magazine what Indian enterprises deployed in 2026",
+  "url": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "regional",
+  "title": "HCLTech AMD AI Factory Hub Chennai",
+  "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "NVIDIA NOCA computer-use agent",
+  "url": "https://github.com/NVIDIA/NOCA"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "NVIDIA Dynamo CVE-2026-67467",
+  "url": "https://github.com/NVIDIA/product-security/tree/main/2026/5916"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "Red Hat OpenShift AI CVE-2026-11599 and CVE-2026-134857",
+  "url": "https://access.redhat.com/errata/RHSA-2026:121471"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "OpenRouter Verified ZDR",
+  "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "Ivanti ITSM cloud suspension",
+  "url": "https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "OpenAI safety cases requirement",
+  "url": "https://openai.com/index/openai-safety-cases-update"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "Claude Code roadmaps Boris Cherny",
+  "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "LinTree fixed-prefix long-context adapter",
+  "url": "https://arxiv.org/abs/2612.34279"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "quick",
+  "title": "Anthropic active concealment of information",
+  "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
  }
 ]

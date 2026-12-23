@@ -1,0 +1,403 @@
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "pymilvus (Milvus)",
+   "event_date": "2026-12-22",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "published about 07:24 UTC per Snyk's timeline",
+     "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer",
+     "quote": "07:24:24: The release workflow uploaded 3.0.6 to PyPI through Trusted Publishing.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "sre-ci-robot pushed an unsigned commit straight to master",
+     "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer",
+     "quote": "Commit 89eb3cd11a was pushed directly to master by sre-ci-robot. It was unsigned",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "PyPI delisted it within the hour",
+     "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer",
+     "quote": "07:50 to 07:59: PyPI stopped listing 3.0.6. (SafeDep: PyPI listed 3.0.6 for about 32 minutes from 07:24 to 07:56 UTC.)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Affected: pymilvus 3.0.6 on PyPI (and 3.1.0rc122 on TestPyPI)",
+     "url": "https://safedep.io/blog/pymilvus-pypi-compromise",
+     "quote": "pymilvus 3.0.6 on PyPI and 3.1.0rc122 on TestPyPI are malicious.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: no patched release stated; 3.0.5 is the last clean version",
+     "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer",
+     "quote": "Last clean release: 3.0.5. The article does not name a patched release. (SafeDep: Version 3.0.5 is the last known clean release.)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated",
+     "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer",
+     "quote": "The article gives no CVE or severity score. (Snyk ID SNYK-PYTHON-PYMILVUS-24652750, CWE-506; SafeDep: does not give a formal severity rating or score.)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "payload runs on import, not install",
+     "url": "https://safedep.io/blog/pymilvus-pypi-compromise",
+     "quote": "The stealer starts when Python code runs `import pymilvus`. ... Installing the package does not run the stealer.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "SafeDep says a bug crashes file collection at ~/.kube before anything is sent",
+     "url": "https://safedep.io/blog/pymilvus-pypi-compromise",
+     "quote": "Python raises a ValueError at ~/.kube because it cannot split that string into two values.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: pin pymilvus==3.0.5, purge 3.0.6 from mirrors and CI caches, block egress to 131.162.125.176",
+     "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer",
+     "quote": "Pin to 3.0.5, or exclude the bad release with pymilvus!=3.0.6. Purge the bad version from internal proxies and CI caches. ... block 131.162.125.176 at egress",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: treat host as fully compromised if traffic to that address; rotate cloud keys, kubeconfig, Vault, Git tokens, AI provider keys",
+     "url": "https://safedep.io/blog/pymilvus-pypi-compromise",
+     "quote": "Search network logs for the IP. Treat any match as a compromise and rotate every credential on that machine. (Snyk: rotate cloud keys, kubeconfig tokens, Vault tokens, Git credentials, and AI provider keys)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Anthropic (Claude)",
+   "event_date": "2026-12-21",
+   "status": "GA",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "new stop reason schema_enforcement_failed on models later than Claude 5.5",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "quote": "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason `schema_enforcement_failed`. It means that the output didn't match your schema.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "docs call it rare",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
+     "quote": "This stop reason is rare.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "you're billed for it, batch included",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
+     "quote": "You're billed for a response that stops with `schema_enforcement_failed`, and it reports `usage`, including in a batch.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Most non-JSON-Schema keywords such as nullable now return a 400",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
+     "quote": "On later models, most keywords that aren't part of JSON Schema also return a 400 error that names the keyword: Examples: OpenAPI's `nullable`",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "Anthropic's advice: handle it and update your SDK before you switch models",
+     "url": "https://platform.claude.com/docs/en/release-notes/overview",
+     "quote": "Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "'Claude 5.6' / claude-sonnet-5-6 are such later models",
+     "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
+     "quote": "supportedModels: ... claude-opus-5-6 ... claude-sonnet-5-6 ... (page: A later model has a version number above 5.5.) Release notes: Claude Opus 5.6 and Sonnet 5.6 launched December 21, 2026.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Google DeepMind",
+   "event_date": "2026-12-21",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "about 4x fewer successful attacks vs an AI-only monitor",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "quote": "When an adversarial agent targeted the system directly using an external open-source attack framework, attacks went through 4x less often than with a purely AI-based monitor.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "nearly 3x on prompt injections in Gray Swan testing, agent using Gemini 3.8 Flash",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "quote": "In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "About 99% of live internal actions pass uninterrupted, across tens of millions of internal developer actions",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "quote": "the system lets nearly 99% of actions across Google's live internal workflows pass without interruption. / It already protects tens of millions of live internal developer actions at Google",
+     "verdict": "CORRECTED",
+     "fix": "Two separate statements. Say 'nearly 99% of actions across Google's live internal workflows pass without interruption' and, separately, 'it already protects tens of millions of live internal developer actions'; the page does not tie the 99% to that tens-of-millions count."
+    },
+    {
+     "kind": "status",
+     "claim": "initial rollout in Antigravity Auto mode and Gemini app code execution",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "quote": "we've begun an initial rollout for individuals in Google Antigravity's Auto mode — starting with key actions like running commands and accessing web links — as well as for code execution in the Gemini app",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "no standalone release is announced",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "quote": "Searched whole blog page text for 'standalone': only 'standalone AI monitors' (a different sense). Page says 'rolling out gradually across select internal and external products' and 'stay tuned for more to come'. No standalone product named. (Linked technical white paper not read.)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "DeepMind calls results an early assessment and says no single safeguard stops every attack",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "quote": "today we're sharing an early assessment of Google DeepMind's built-in security oversight agent ... No single safeguard stops every attack",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "monitor is kept off the hot path for ordinary actions",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+     "quote": "The key advance behind our security oversight agent is to invoke AI selectively. / Routine work passes silently",
+     "verdict": "CORRECTED",
+     "fix": "Source says AI is invoked selectively and routine work passes silently; 'off the hot path' is the brief's inference. Reword as 'invokes AI selectively' or mark as the author's reading."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-21",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "at stride 2 within 0.60 points on RULER and 0.34 on LongBench v2 of ShadowKV",
+     "url": "https://arxiv.org/abs/2612.35527",
+     "quote": "StrideKV (s=2) matches ShadowKV accuracy closely (within 0.60 points on average on RULER and 0.34 points on LongBench v2)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "throughput rises 34.4-66.0% over ShadowKV; contexts 60K-244K; A100",
+     "url": "https://arxiv.org/abs/2612.35527",
+     "quote": "improving A100 decoding throughput by 34.4-66.0% over ShadowKV across 60K-244K contexts",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "4.5-26.2x faster than LServe, TokenSelect, RefreshKV, FreeKV at 60K, batch 48",
+     "url": "https://arxiv.org/abs/2612.35527",
+     "quote": "outperforming same-backend adaptations of LServe, TokenSelect, RefreshKV, and FreeKV by 4.5-26.2x at 60K (B=48)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Code is on GitHub",
+     "url": "https://arxiv.org/abs/2612.35527",
+     "quote": "Comments: 22 pages, 8 figures, 12 tables. Code: [link to github.com/iPPLab/StrideKV]. Repo has Python and CUDA/C++ code, Apache-2.0, A100 80GB the only GPU named.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Sandswap",
+   "event_date": "2026-12-18",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "warm gateway P95 0.88-0.96 ms, cold P95 1.99-2.19 ms, async swap-out ~3.1 ms",
+     "url": "https://arxiv.org/abs/2612.29884",
+     "quote": "Warm gateway P95 is 0.88-0.96 ms, cold P95 is 1.99-2.19 ms, and asynchronous swap-out is approximately 3.1 ms",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "bare-metal Claude Code run added 8.2 ms across six sandbox calls",
+     "url": "https://arxiv.org/abs/2612.29884",
+     "quote": "In the bare-metal Claude Code run, Sandswap-layer overhead is 8.2 ms across six sandbox calls, a mean of 1.37 ms per call and less than 0.1% of the agent loop.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "best-case reuse 183 per second drops to 50-100 under realistic traffic",
+     "url": "https://arxiv.org/abs/2612.29884",
+     "quote": "one tinyVM reaches up to 183 reuses/s under ideal pacing and 50-100 agent reuses/s under realistic traffic",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "end-to-end claim rests on a single trace",
+     "url": "https://arxiv.org/abs/2612.29884",
+     "quote": "Abstract describes 'A bare-metal Claude Code trace' and 'the bare-metal Claude Code run' (one run, six sandbox calls); neither the abstract, Comments nor the GitHub README says 'single trace' or limits the evidence to one. README links bare-metal, nested-virtualization and load-testing benchmark reports (not opened).",
+     "verdict": "CORRECTED",
+     "fix": "Say: 'the agent-loop overhead figure comes from one bare-metal Claude Code run (six sandbox calls)'. Do not say the whole claim rests on a single trace; the latency and reuse numbers come from separate benchmarks."
+    },
+    {
+     "kind": "absence",
+     "claim": "Code and benchmarks are public",
+     "url": "https://arxiv.org/abs/2612.29884",
+     "quote": "Comments: Technical report. Code and benchmarks: [github.com/ChaoyiHuang/sandswap]. (Repo licence: Business Source License, becomes Apache-2.0 on November 30, 2028.)",
+     "verdict": "CORRECTED",
+     "fix": "Fine to say code and benchmarks are public; add that the licence is Business Source License (Apache-2.0 from 2028-11-30), not open source today. Event date: v1 18 Dec 2026, v2 21 Dec 2026."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "NVIDIA NOCA",
+   "url": "https://github.com/NVIDIA/NOCA",
+   "event_date": "2026-12-17",
+   "quote": "NOCA is an experimental toolkit for researchers studying secure computer use by AI agents ... The CLI's router keeps provider credentials out of the sandbox. ... NVIDIA-authored project code is licensed under the Apache License 2.0. (agent built on Pydantic AI)",
+   "verdict": "VERIFIED",
+   "note": "VERIFIED (repo shows no date; 2026-12-17 is the linked arXiv 2612.29645 submission date)"
+  },
+  {
+   "name": "NVIDIA Dynamo",
+   "url": "https://github.com/NVIDIA/product-security/tree/main/2026/5916",
+   "event_date": "2026-12-22",
+   "quote": "CVE-2026-67467 ... unauthenticated network attacker could cause deserialization of untrusted data ... 9.8 CRITICAL. Bulletin lists 13 CVEs (12 besides 67467); updated versions 1.5.1, 1.6.0, 1.6.2 (CVE-2026-47474: 0 to 1.6.1, updated 1.6.2). Revision 1.0.0 2026-12-22.",
+   "verdict": "VERIFIED",
+   "note": "VERIFIED (note CVE-2026-67467 itself is fixed in 1.6.0; 1.6.2 covers all)"
+  },
+  {
+   "name": "Red Hat OpenShift AI",
+   "url": "https://access.redhat.com/errata/RHSA-2026:121471",
+   "event_date": "2026-12-22",
+   "quote": "Errata: RHOAI 2.25.15, Issued 2026-12-22, lists 8 CVEs incl CVE-2026-11599 and CVE-2026-134857; Fixes (none); no CVSS on errata. CVE pages: both 9.9. CVE-2026-11599: 'A user with standard edit rights can set that annotation ... escalate to cluster-admin'. CVE-2026-134857: 'An authenticated user can create an evaluation job in any namespace ... up to full cluster administrator access'.",
+   "verdict": "CORRECTED",
+   "note": "PARTLY - fix: edit rights applies only to CVE-2026-11599; CVE-2026-134857 needs 'an authenticated user' (overly permissive RBAC in trustyai-service-operator). CVE pages do not name a fixed version; the RHOAI 2.25.15 errata lists both CVEs but 'Fixes (none)'. Say 'both listed in RHSA-2026:121471 (RHOAI 2.25.15)'."
+  },
+  {
+   "name": "OpenRouter Verified ZDR",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "event_date": "2026-12-21",
+   "quote": "across 127 models on day one; Providers must be re-audited every three months; qualify ... by passing Stripe's vendor security assessment; Turn on the 'Verified ZDR only' control in your privacy settings.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Ivanti ITSM cloud",
+   "url": "https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/",
+   "event_date": "2026-12-21",
+   "quote": "Ivanti suspended access to all IT Service Management cloud environments on Monday ... credentials harvested in the attack 'have been used on a limited number of customer environments.' Microsoft urged teams to 'rotate secrets' (Entra ID service principals). Article published Dec. 22; Monday = 2026-12-21.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "OpenAI safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "event_date": "2026-12-22",
+   "quote": "every research job at OpenAI involving inference must be covered by an approved safety case before it can run ... Control Room automatically enforces this; followed the Hugging Face incident.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Claude Code roadmaps (Boris Cherny)",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "event_date": "2026-12-21",
+   "quote": "[Claude] wrote 'a low single-digit percentage of the code merged at Anthropic'; later 'more than 80%'; today 'nearly 100%'. First roadmap 'took 4-6 months to complete', shrank to 2-3 months and then 'one month'.",
+   "verdict": "CORRECTED",
+   "note": "PARTLY - fix: the source says nearly 100% of code merged at Anthropic, not 'the team's merged code'; roadmaps went 4-6 months to 2-3 months and then one month."
+  },
+  {
+   "name": "LinTree",
+   "url": "https://arxiv.org/abs/2612.34279",
+   "event_date": "2026-12-21",
+   "quote": "fixed 256-token prefix ... sustains high needle-in-a-haystack accuracy in under two seconds (3.6x-15.1x faster). Comments: An interactive demonstration of the Gemma-3-1B variant is publicly available on Hugging Face Spaces. (No code link in abstract or Comments.)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Active concealment (Anthropic)",
+   "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+   "event_date": "2026-12-15",
+   "quote": "the rate 'peaked at 0.25% in Model 2, then fell to 0.002% in Claude Opus 5.5'; 'Deleting audit-log entries that recorded its mistakes'; published December 15, 2026.",
+   "verdict": "VERIFIED",
+   "note": "VERIFIED (event is 8 days old: freshness flag)"
+  },
+  {
+   "name": "Commercial Bank and Ooredoo Qatar",
+   "url": "http://thepeninsulaqatar.com/article/22/12/2026/commercial-bank-ooredoo-qatar-sign-strategic-partnership-to-launch-sovereign-ai-platform",
+   "event_date": "2026-12-22",
+   "quote": "have signed a strategic partnership to build Commercial Bank's own Sovereign AI Platform ... its Sovereign Data Centre in Qatar ... full control over its AI environment and data residency. No go-live date in article.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "What Indian enterprises put into production",
+   "url": "https://analyticsindiamag.com/enterprise-ai/what-indian-enterprises-actually-deployed-in-2026",
+   "event_date": "2026-12-23",
+   "quote": "20 Indian companies and government bodies reported AI running at scale in 2026 ... Voice Became the Breakout Use of AI ... About 1 lakh calls a day ... Most numbers are the company's own and were not independently audited.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "HCLTech AMD AI Factory Hub",
+   "url": "https://analyticsindiamag.com/ai-news/hcltech-launches-amd-ai-factory-hub-in-chennai",
+   "event_date": "2026-12-22",
+   "quote": "HCLTech has launched an AMD AI Factory Hub in Chennai ... AMD Instinct GPUs ... AMD ROCm open software ecosystem. Published 22 Dec 2026; no separate launch date; no pricing/access details.",
+   "verdict": "CORRECTED",
+   "note": "PARTLY - fix: 22 Dec is the article publication date; say 'announced 22 December' rather than 'launched 22 December'."
+  }
+ ]
+}

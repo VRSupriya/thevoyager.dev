@@ -1,0 +1,1210 @@
+{
+ "slug": "efficient-inference",
+ "title": "Fast and cheap inference",
+ "blurb": "Quantization, KV caches and speculative decoding, the tricks that make serving models affordable.",
+ "query": "efficient large language model inference quantization speculative decoding",
+ "generated": "2026-12-21",
+ "candidates": 100,
+ "classic": "2211.17192",
+ "reading_path": [
+  {
+   "why": "The classic: where it started",
+   "id": "2211.17192"
+  },
+  {
+   "why": "The map: a survey of the field",
+   "id": "2401.07851"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2309.06180"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2312.07104"
+  },
+  {
+   "why": "Where it's going now",
+   "id": "2604.07622"
+  }
+ ],
+ "lists": {
+  "start_here": [
+   "2401.07851",
+   "2404.14294",
+   "2211.17192",
+   "2411.13157",
+   "2406.02532",
+   "2302.01318",
+   "2312.07104",
+   "2403.09919",
+   "2309.06180",
+   "2501.19324",
+   "2305.13245",
+   "2308.04623"
+  ],
+  "influential": [
+   "2211.17192",
+   "2309.06180",
+   "2312.07104",
+   "2302.01318",
+   "2305.13245",
+   "2501.19324",
+   "2401.07851",
+   "2308.04623",
+   "2208.07339",
+   "2401.10774",
+   "2404.14294",
+   "2404.14469"
+  ],
+  "trending": [
+   "2604.07622",
+   "2601.11580",
+   "2604.09557",
+   "2607.26627",
+   "2510.20064",
+   "2603.01399",
+   "2602.16052",
+   "doi:10.4236/jcc.2026.144012",
+   "2510.02358",
+   "2605.02218",
+   "2512.23765",
+   "doi:10.26599/tst.2025.9010166"
+  ]
+ },
+ "papers": {
+  "2401.07851": {
+   "arxiv": "2401.07851",
+   "version": 3,
+   "doi": "10.18653/v1/2024.findings-acl.456",
+   "title": "Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding",
+   "authors": [
+    "Heming Xia",
+    "Zhe Yang",
+    "Qingxiu Dong",
+    "Peiyi Wang",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "abstract": "To mitigate the high inference latency stemming from autoregressive decoding in Large Language Models (LLMs), Speculative Decoding has emerged as a novel decoding paradigm for LLM inference. In each decoding step, this method first efficiently drafts several future tokens and then verifies them in parallel. Unlike autoregressive decoding, Speculative Decoding facilitates the simultaneous decoding of multiple tokens per step, thereby accelerating inference. This paper presents a comprehensive overview and analysis of this promising decoding paradigm. We begin by providing a formal definition and formulation of Speculative Decoding. Then, we organize in-depth discussions on its key facets, including current leading techniques, the challenges faced, and potential future directions in this field. We aim for this work to serve as a catalyst for further research on Speculative Decoding,…",
+   "citations": 467,
+   "cites_per_year": 157.2,
+   "upvotes": 3,
+   "code": "https://github.com/hemingkx/speculativedecodingpapers",
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2024.findings-acl.456",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.611,
+    "recency": 0.227,
+    "buzz": 0.376,
+    "learner": 1.0
+   },
+   "scores": {
+    "start_here": 0.8329,
+    "influential": 0.685
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "ACL 2024 Findings (Long Paper), camera-ready version",
+   "id": "2401.07851"
+  },
+  "2404.14294": {
+   "arxiv": "2404.14294",
+   "version": 3,
+   "doi": "10.48550/arxiv.2404.14294",
+   "title": "A Survey on Efficient Inference for Large Language Models",
+   "authors": [
+    "Zhou, Zixuan",
+    "Xuefei Ning",
+    "Ke Hong",
+    "Tianyu Fu",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-04-22",
+   "abstract": "Large Language Models (LLMs) have attracted extensive attention due to their remarkable performance across various tasks. However, the substantial computational and memory requirements of LLM inference pose challenges for deployment in resource-constrained scenarios. Efforts within the field have been directed towards developing techniques aimed at enhancing the efficiency of LLM inference. This paper presents a comprehensive survey of the existing literature on efficient LLM inference. We start by analyzing the primary causes of the inefficient LLM inference, i.e., the large model size, the quadratic-complexity attention operation, and the auto-regressive decoding approach. Then, we introduce a comprehensive taxonomy that organizes the current literature into data-level, model-level, and system-level optimization. Moreover, the paper includes comparative experiments on representative…",
+   "citations": 596,
+   "cites_per_year": 223.7,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2404.14294",
+   "signals": {
+    "relevance": 0.87,
+    "impact": 0.653,
+    "recency": 0.264,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.7175,
+    "influential": 0.6334
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "id": "2404.14294"
+  },
+  "2211.17192": {
+   "arxiv": "2211.17192",
+   "version": 2,
+   "doi": "10.48550/arxiv.2211.17192",
+   "title": "Fast Inference from Transformers via Speculative Decoding",
+   "authors": [
+    "Yaniv Leviathan",
+    "Matan Kalman",
+    "Yossi Matias"
+   ],
+   "year": 2022,
+   "date": "2022-11-30",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Inference from large autoregressive models like Transformers is slow - decoding K tokens takes K serial runs of the model. In this work we introduce speculative decoding - an algorithm to sample from autoregressive models faster without any changes to the outputs, by computing several tokens in parallel. At the heart of our approach lie the observations that (1) hard language-modeling tasks often include easier subtasks that can be approximated well by more efficient models, and (2) using speculative execution and a novel sampling method, we can make exact decoding from the large models faster, by running them in parallel on the outputs of the approximation models, potentially generating several tokens concurrently, and without changing the distribution. Our method can accelerate existing off-the-shelf models without retraining or architecture changes. We demonstrate it on T5-XXL and…",
+   "citations": 2803,
+   "cites_per_year": 690.8,
+   "upvotes": 11,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v202/leviathan23a.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.788,
+    "recency": 0.131,
+    "buzz": 0.674,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6597,
+    "influential": 0.8074
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "huggingface",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "ICML 2023 Oral",
+   "id": "2211.17192"
+  },
+  "2411.13157": {
+   "arxiv": "2411.13157",
+   "version": 2,
+   "doi": "10.48550/arxiv.2411.13157",
+   "title": "Closer Look at Efficient Inference Methods: A Survey of Speculative Decoding",
+   "authors": [
+    "Hyun Gon Ryu",
+    "Eric S. Kim"
+   ],
+   "year": 2024,
+   "date": "2024-11-20",
+   "abstract": "Efficient inference in large language models (LLMs) has become a critical focus as their scale and complexity grow. Traditional autoregressive decoding, while effective, suffers from computational inefficiencies due to its sequential token generation process. Speculative decoding addresses this bottleneck by introducing a two-stage framework: drafting and verification. A smaller, efficient model generates a preliminary draft, which is then refined by a larger, more sophisticated model. This paper provides a comprehensive survey of speculative decoding methods, categorizing them into draft-centric and model-centric approaches. We discuss key ideas associated with each method, highlighting their potential for scaling LLM inference. This survey aims to guide future research in optimizing speculative decoding and its integration into real-world LLM applications.",
+   "citations": 13,
+   "cites_per_year": 6.2,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2411.13157",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.238,
+    "recency": 0.353,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.6571,
+    "influential": 0.4486
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "id": "2411.13157"
+  },
+  "2406.02532": {
+   "arxiv": "2406.02532",
+   "version": 3,
+   "doi": "10.52202/079017-0522",
+   "title": "SpecExec: Massively Parallel Speculative Decoding For Interactive LLM Inference on Consumer Devices",
+   "authors": [
+    "Ruslan Svirschevski",
+    "Avner May",
+    "Zhuoming Chen",
+    "Beidi Chen",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "As large language models gain widespread adoption, running them efficiently becomes crucial. Recent works on LLM inference use speculative decoding to achieve extreme speedups. However, most of these works implicitly design their algorithms for high-end datacenter hardware. In this work, we ask the opposite question: how fast can we run LLMs on consumer machines? Consumer GPUs can no longer fit the largest available models (50B+ parameters) and must offload them to RAM or SSD. When running with offloaded parameters, the inference engine can process batches of hundreds or thousands of tokens at the same time as just one token, making it a natural fit for speculative decoding. We propose SpecExec (Speculative Execution), a simple parallel decoding method that can generate up to 20 tokens per target model iteration for popular LLM families. It utilizes the high spikiness of the token…",
+   "citations": 101,
+   "cites_per_year": 34.0,
+   "upvotes": 13,
+   "code": "https://github.com/yandex-research/specexec",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/079017-0522",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.429,
+    "recency": 0.227,
+    "buzz": 0.715,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6469,
+    "influential": 0.6188
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2406.02532"
+  },
+  "2302.01318": {
+   "arxiv": "2302.01318",
+   "version": 1,
+   "doi": "10.48550/arxiv.2302.01318",
+   "title": "Accelerating Large Language Model Decoding with Speculative Sampling",
+   "authors": [
+    "Charlie Chen",
+    "Sebastian Borgeaud",
+    "Geoffrey Irving",
+    "Jean-Baptiste Lespiau",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-02-02",
+   "abstract": "We present speculative sampling, an algorithm for accelerating transformer decoding by enabling the generation of multiple tokens from each transformer call. Our algorithm relies on the observation that the latency of parallel scoring of short continuations, generated by a faster but less powerful draft model, is comparable to that of sampling a single token from the larger target model. This is combined with a novel modified rejection sampling scheme which preserves the distribution of the target model within hardware numerics. We benchmark speculative sampling with Chinchilla, a 70 billion parameter language model, achieving a 2-2.5x decoding speedup in a distributed setup, without compromising the sample quality or making modifications to the model itself.",
+   "citations": 1709,
+   "cites_per_year": 440.2,
+   "upvotes": 5,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2302.01318",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.734,
+    "recency": 0.144,
+    "buzz": 0.486,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6375,
+    "influential": 0.7595
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "id": "2302.01318"
+  },
+  "2312.07104": {
+   "arxiv": "2312.07104",
+   "version": 2,
+   "doi": "10.52202/079017-2000",
+   "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+   "authors": [
+    "Lianmin Zheng",
+    "Liangsheng Yin",
+    "Zhiqiang Xie",
+    "Chuyue Sun",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-12-12",
+   "venue": "neural information processing systems",
+   "abstract": "Large language models (LLMs) are increasingly used for complex tasks that require multiple generation calls, advanced prompting techniques, control flow, and structured inputs/outputs. However, efficient systems are lacking for programming and executing these applications. We introduce SGLang, a system for efficient execution of complex language model programs. SGLang consists of a frontend language and a runtime. The frontend simplifies programming with primitives for generation and parallelism control. The runtime accelerates execution with novel optimizations like RadixAttention for KV cache reuse and compressed finite state machines for faster structured output decoding. Experiments show that SGLang achieves up to 6.4x higher throughput compared to state-of-the-art inference systems on various large language and multi-modal models on tasks including agent control, logical…",
+   "citations": 2875,
+   "cites_per_year": 950.3,
+   "upvotes": 8,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/079017-2000",
+   "signals": {
+    "relevance": 0.867,
+    "impact": 0.827,
+    "recency": 0.22,
+    "buzz": 0.596,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6301,
+    "influential": 0.7856
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "id": "2312.07104"
+  },
+  "2403.09919": {
+   "arxiv": "2403.09919",
+   "version": 5,
+   "doi": "10.48550/arxiv.2403.09919",
+   "title": "Recurrent Drafter for Fast Speculative Decoding in Large Language Models",
+   "authors": [
+    "Yunfei Cheng",
+    "Aonan Zhang",
+    "Xuanyu Zhang",
+    "Chong Wang",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-03-14",
+   "abstract": "We present Recurrent Drafter (ReDrafter), an advanced speculative decoding approach that achieves state-of-the-art speedup for large language models (LLMs) inference. The performance gains are driven by three key aspects: (1) leveraging a recurrent neural network (RNN) as the draft model conditioning on LLM's hidden states, (2) applying a dynamic tree attention algorithm over beam search results to eliminate duplicated prefixes in candidate sequences, and (3) training through knowledge distillation from the LLM. ReDrafter accelerates Vicuna inference in MT-Bench by up to 2.8x with a PyTorch implementation on Nvidia H100 GPUs. To demonstrate its practicality in real environments, we also validated its effectiveness for on-device applications by implementing the approach in MLX and benchmarking performance on Metal GPUs in Apple Silicon chips, achieving up to 2.3x speedup.",
+   "citations": 82,
+   "cites_per_year": 29.6,
+   "upvotes": 22,
+   "code": "https://github.com/apple/ml-recurrent-drafter",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2403.09919",
+   "signals": {
+    "relevance": 0.91,
+    "impact": 0.412,
+    "recency": 0.25,
+    "buzz": 0.85,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6235,
+    "influential": 0.5971
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "13 pages, 7 figures",
+   "id": "2403.09919"
+  },
+  "2309.06180": {
+   "arxiv": "2309.06180",
+   "version": 1,
+   "doi": "10.1145/3600006.3613165",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "authors": [
+    "Woosuk Kwon",
+    "Zhuohan Li",
+    "Siyuan Zhuang",
+    "Ying Sheng",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-09-12",
+   "venue": "ACM SIGOPS Symposium on Operating Systems Principles (SOSP)",
+   "abstract": "High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge and grows and shrinks dynamically. When managed inefficiently, this memory can be significantly wasted by fragmentation and redundant duplication, limiting the batch size. To address this problem, we propose PagedAttention, an attention algorithm inspired by the classical virtual memory and paging techniques in operating systems. On top of it, we build vLLM, an LLM serving system that achieves (1) near-zero waste in KV cache memory and (2) flexible sharing of KV cache within and across requests to further reduce memory usage. Our evaluations show that vLLM improves the throughput of popular LLMs by 2-4$\\times$ with the same level of latency compared to the…",
+   "citations": 13090,
+   "cites_per_year": 3997.6,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1145/3600006.3613165",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 1.0,
+    "recency": 0.195,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6222,
+    "influential": 0.7998
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "SOSP 2023",
+   "id": "2309.06180"
+  },
+  "2501.19324": {
+   "arxiv": "2501.19324",
+   "version": 3,
+   "doi": "10.48550/arxiv.2501.19324",
+   "title": "Reward-Guided Speculative Decoding for Efficient LLM Reasoning",
+   "authors": [
+    "Baohao Liao",
+    "Yuhui Xu",
+    "Hanze Dong",
+    "Junnan Li",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-01-31",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "We introduce Reward-Guided Speculative Decoding (RSD), a novel framework aimed at improving the efficiency of inference in large language models (LLMs). RSD synergistically combines a lightweight draft model with a more powerful target model, incorporating a controlled bias to prioritize high-reward outputs, in contrast to existing speculative decoding methods that enforce strict unbiasedness. RSD employs a process reward model to evaluate intermediate decoding steps and dynamically decide whether to invoke the target model, optimizing the trade-off between computational cost and output quality. We theoretically demonstrate that a threshold-based mixture strategy achieves an optimal balance between resource utilization and performance. Extensive evaluations on challenging reasoning benchmarks, including Olympiad-level tasks, show that RSD delivers significant efficiency gains against…",
+   "citations": 145,
+   "cites_per_year": 76.9,
+   "upvotes": 39,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v267/liao25f.html",
+   "signals": {
+    "relevance": 0.95,
+    "impact": 0.525,
+    "recency": 0.389,
+    "buzz": 1.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6082,
+    "influential": 0.6932
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "17 pages",
+   "id": "2501.19324"
+  },
+  "2305.13245": {
+   "arxiv": "2305.13245",
+   "version": 3,
+   "doi": "10.18653/v1/2023.emnlp-main.298",
+   "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+   "authors": [
+    "Joshua Ainslie",
+    "James Lee-Thorp",
+    "Michiel de Jong",
+    "Yury Zemlyanskiy",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "Multi-query attention (MQA), which only uses a single key-value head, drastically speeds up decoder inference. However, MQA can lead to quality degradation, and moreover it may not be desirable to train a separate model just for faster inference. We (1) propose a recipe for uptraining existing multi-head language model checkpoints into models with MQA using 5% of original pre-training compute, and (2) introduce grouped-query attention (GQA), a generalization of multi-query attention which uses an intermediate (more than one, less than number of query heads) number of key-value heads. We show that uptrained GQA achieves quality close to multi-head attention with comparable speed to MQA.",
+   "citations": 2847,
+   "cites_per_year": 717.1,
+   "upvotes": 6,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2023.emnlp-main.298",
+   "signals": {
+    "relevance": 0.833,
+    "impact": 0.793,
+    "recency": 0.137,
+    "buzz": 0.528,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6039,
+    "influential": 0.7457
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted at EMNLP 2023. Added to related work",
+   "id": "2305.13245"
+  },
+  "2308.04623": {
+   "arxiv": "2308.04623",
+   "version": 1,
+   "doi": "10.48550/arxiv.2308.04623",
+   "title": "Accelerating LLM Inference with Staged Speculative Decoding",
+   "authors": [
+    "Benjamin Spector",
+    "Christopher Ré"
+   ],
+   "year": 2023,
+   "date": "2023-08-08",
+   "abstract": "Recent advances with large language models (LLM) illustrate their diverse capabilities. We propose a novel algorithm, staged speculative decoding, to accelerate LLM inference in small-batch, on-device scenarios. We address the low arithmetic intensity of small-batch inference by improving upon previous work in speculative decoding. First, we restructure the speculative batch as a tree, which reduces generation costs and increases the expected tokens per batch. Second, we add a second stage of speculative decoding. Taken together, we reduce single-batch decoding latency by 3.16x with a 762M parameter GPT-2-L model while perfectly preserving output quality.",
+   "citations": 226,
+   "cites_per_year": 67.1,
+   "upvotes": 25,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2308.04623",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.509,
+    "recency": 0.185,
+    "buzz": 0.883,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6031,
+    "influential": 0.6775
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Published at ES-FOMO at ICML 2023",
+   "id": "2308.04623"
+  },
+  "2208.07339": {
+   "arxiv": "2208.07339",
+   "version": 2,
+   "doi": "10.52202/068431-2198",
+   "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+   "authors": [
+    "Tim Dettmers",
+    "Mike Lewis",
+    "Younes Belkada",
+    "Luke Zettlemoyer"
+   ],
+   "year": 2022,
+   "date": "2022-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Large language models have been widely adopted but require significant GPU memory for inference. We develop a procedure for Int8 matrix multiplication for feed-forward and attention projection layers in transformers, which cut the memory needed for inference by half while retaining full precision performance. With our method, a 175B parameter 16/32-bit checkpoint can be loaded, converted to Int8, and used immediately without performance degradation. This is made possible by understanding and working around properties of highly systematic emergent features in transformer language models that dominate attention and transformer predictive performance. To cope with these features, we develop a two-part quantization procedure, LLM.int8(). We first use vector-wise quantization with separate normalization constants for each inner product in the matrix multiplication, to quantize most of the…",
+   "citations": 3312,
+   "cites_per_year": 666.5,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/068431-2198",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.784,
+    "recency": 0.083,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5626,
+    "influential": 0.6754
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "Published at NeurIPS 2022. Camera-ready version",
+   "id": "2208.07339"
+  },
+  "2401.10774": {
+   "arxiv": "2401.10774",
+   "version": 3,
+   "doi": "10.48550/arxiv.2401.10774",
+   "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+   "authors": [
+    "Tianle Cai",
+    "Yuhong Li",
+    "Zhengyang Geng",
+    "Hongwu Peng",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-19",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Large Language Models (LLMs) employ auto-regressive decoding that requires sequential computation, with each step reliant on the previous one's output. This creates a bottleneck as each step necessitates moving the full model parameters from High-Bandwidth Memory (HBM) to the accelerator's cache. While methods such as speculative decoding have been suggested to address this issue, their implementation is impeded by the challenges associated with acquiring and maintaining a separate draft model. In this paper, we present Medusa, an efficient method that augments LLM inference by adding extra decoding heads to predict multiple subsequent tokens in parallel. Using a tree-based attention mechanism, Medusa constructs multiple candidate continuations and verifies them simultaneously in each decoding step. By leveraging parallel processing, Medusa substantially reduces the number of decoding…",
+   "citations": 1365,
+   "cites_per_year": 467.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v235/cai24b.html",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.741,
+    "recency": 0.232,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5594,
+    "influential": 0.6592
+   },
+   "sources": [
+    "openalex-cited",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "comment": "The code for this implementation is available at https://github.com/FasterDecoding/Medusa",
+   "id": "2401.10774"
+  },
+  "2404.14469": {
+   "arxiv": "2404.14469",
+   "version": 2,
+   "doi": "10.52202/079017-0722",
+   "title": "SnapKV: LLM Knows What You are Looking for Before Generation",
+   "authors": [
+    "Yuhong Li",
+    "Yingbing Huang",
+    "Bowen Yang",
+    "Bharat Venkitesh",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Large Language Models (LLMs) have made remarkable progress in processing extensive contexts, with the Key-Value (KV) cache playing a vital role in enhancing their performance. However, the growth of the KV cache in response to increasing input length poses challenges to memory and time efficiency. To address this problem, this paper introduces SnapKV, an innovative and fine-tuning-free approach that efficiently minimizes KV cache size while still delivering comparable performance in real-world applications. We discover that each attention head in the model consistently focuses on specific prompt attention features during generation. Meanwhile, this robust pattern can be obtained from an 'observation' window located at the end of the prompts. Drawing on this insight, SnapKV automatically compresses KV caches by selecting clustered important KV positions for each attention head. Our…",
+   "citations": 1551,
+   "cites_per_year": 522.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/079017-0722",
+   "signals": {
+    "relevance": 0.683,
+    "impact": 0.755,
+    "recency": 0.227,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5275,
+    "influential": 0.6315
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "id": "2404.14469"
+  },
+  "2604.07622": {
+   "arxiv": "2604.07622",
+   "version": 1,
+   "doi": "10.48550/arxiv.2604.07622",
+   "title": "DIVERSED: Relaxed Speculative Decoding via Dynamic Ensemble Verification",
+   "authors": [
+    "Ziyi Wang",
+    "Siva Rajesh Kasa",
+    "Ankith M S",
+    "Santhosh Kumar Kasa",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-04-08",
+   "venue": "International Conference on Artificial Intelligence and Statistics",
+   "abstract": "Speculative decoding is an effective technique for accelerating large language model inference by drafting multiple tokens in parallel. In practice, its speedup is often bottlenecked by a rigid verification step that strictly enforces the accepted token distribution to exactly match the target model. This constraint leads to the rejection of many plausible tokens, lowering the acceptance rate and limiting overall time speedup. To overcome this limitation, we propose Dynamic Verification Relaxed Speculative Decoding (DIVERSED), a relaxed verification framework that improves time efficiency while preserving generation quality. DIVERSED learns an ensemble-based verifier that blends the draft and target model distributions with a task-dependent and context-dependent weight. We provide theoretical justification for our approach and demonstrate empirically that DIVERSED achieves…",
+   "citations": 11,
+   "cites_per_year": 15.6,
+   "upvotes": 2,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v300/wang26d.html",
+   "signals": {
+    "relevance": 0.825,
+    "impact": 0.339,
+    "recency": 0.705,
+    "buzz": 0.298,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5049,
+    "influential": 0.499,
+    "trending": 0.6086
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "35 pages, 9 figures, accepted at AISTATS 2026",
+   "noticed": true,
+   "id": "2604.07622"
+  },
+  "2601.11580": {
+   "arxiv": "2601.11580",
+   "version": 2,
+   "doi": "10.48550/arxiv.2601.11580",
+   "title": "Speculative Decoding: Performance or Illusion?",
+   "authors": [
+    "Xiaoxuan Liu",
+    "Jiaxiang Yu",
+    "Jongseok Park",
+    "Ion Stoica",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-12-31",
+   "abstract": "Speculative decoding (SD) has become a popular technique to accelerate Large Language Model (LLM) inference, yet its real-world effectiveness remains unclear as prior evaluations rely on research prototypes and unrealistically small batch sizes. We present, to our knowledge, the first systematic study of SD on a production-grade and widely deployed inference engine (vLLM), covering multiple SD variants (n-gram, EAGLE/EAGLE-3, Draft-Model, Multi-Token Prediction) across diverse workloads, model scales, and batch sizes. We analyze key factors governing SD performance, and quantify a theoretical upper bound on SD speedup. Our results show that verification by the target model dominates the execution, while acceptance length varies markedly across output token positions, requests, and datasets. Comparing measured performance with theoretical bounds reveals substantial gaps between observed…",
+   "citations": 47,
+   "cites_per_year": 48.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2601.11580",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.47,
+    "recency": 0.616,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5708,
+    "influential": 0.5893,
+    "trending": 0.5818
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2601.11580"
+  },
+  "2604.09557": {
+   "arxiv": "2604.09557",
+   "version": 2,
+   "doi": "10.48550/arxiv.2604.09557",
+   "title": "SPEED-Bench: A Unified and Diverse Benchmark for Speculative Decoding",
+   "authors": [
+    "Talor Abramovich",
+    "Maor Ashkenazi",
+    "Carl",
+    "Putterman",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-02-10",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Speculative Decoding (SD) has emerged as a critical technique for accelerating Large Language Model (LLM) inference. Unlike deterministic system optimizations, SD performance is inherently data-dependent, meaning that diverse and representative workloads are essential for accurately measuring its effectiveness. Existing benchmarks suffer from limited task diversity, inadequate support for throughput-oriented evaluation, and a reliance on high-level implementations that fail to reflect production environments. To address this, we introduce SPEED-Bench, a comprehensive suite designed to standardize SD evaluation across diverse semantic domains and realistic serving regimes. SPEED-Bench offers a carefully curated Qualitative data split, selected by prioritizing semantic diversity across the data samples. Additionally, it includes a Throughput data split, allowing speedup evaluation across…",
+   "citations": 49,
+   "cites_per_year": 57.0,
+   "upvotes": 17,
+   "code": "https://github.com/NVIDIA/Model-Optimizer",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v306/abramovich26a.html",
+   "signals": {
+    "relevance": 0.4,
+    "impact": 0.49,
+    "recency": 0.651,
+    "buzz": 0.784,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5068,
+    "influential": 0.5005,
+    "trending": 0.5803
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "ICML 2026; Our data is available on https://huggingface.co/datasets/nvidia/SPEED-Bench",
+   "noticed": true,
+   "id": "2604.09557"
+  },
+  "2607.26627": {
+   "arxiv": "2607.26627",
+   "version": 2,
+   "doi": "10.48550/arxiv.2607.26627",
+   "title": "Revisiting Lossy Verification in Speculative Decoding: Mechanisms, Trade-offs, and Failure Modes",
+   "authors": [
+    "Tianyu Wang",
+    "Yuxuan Zhou",
+    "Wenbin Wang",
+    "Heng Li",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-07-29",
+   "abstract": "Speculative Decoding (SD) accelerates large language model inference by allowing a lightweight draft model to propose tokens that are subsequently verified in parallel by a larger target model. Recent approaches introduce lossy verification schemes to further improve efficiency by relaxing strict distributional matching. Yet such relaxation silently rewrites the decoding distribution, and the resulting acceleration can come at the cost of unstable, sometimes severely degraded generation quality. In this work, we present a principled analysis of the distributions induced by lossy verification methods. We show that many seemingly distinct approaches differ only superficially and can be classified into two categories: truncation-based verification and collaborative verification. We further construct a diagnostic evaluation framework across curated benchmarks. For truncation-based methods,…",
+   "citations": 4,
+   "cites_per_year": 8.0,
+   "upvotes": 7,
+   "code": "https://github.com/ZhouYuxuanYX/Fast-HSD",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2607.26627",
+   "signals": {
+    "relevance": 0.35,
+    "impact": 0.265,
+    "recency": 0.819,
+    "buzz": 0.564,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.4329,
+    "influential": 0.3481,
+    "trending": 0.5357
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2607.26627"
+  },
+  "2510.20064": {
+   "arxiv": "2510.20064",
+   "version": 2,
+   "doi": "10.48550/arxiv.2510.20064",
+   "title": "Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs",
+   "authors": [
+    "Hongyi Liu",
+    "Jiaji Huang",
+    "Zhen Jia",
+    "Youngsuk Park",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-10-22",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Speculative decoding is widely used in accelerating large language model (LLM) inference. In this work, we focus on the online draft model selection problem in speculative decoding. We design an algorithm that provably competes with the best draft model in hindsight for each query in terms of either the token acceptance probability or expected acceptance length. In particular, we show that we can accurately evaluate all draft models, instead of only the chosen model without incurring additional queries to the target model, which allows us to improve exponentially over the existing bandit-based approach as the number of draft models increases. Our approach is generically applicable with any speculative decoding methods (single draft, multi-drafts and draft-trees). Moreover, we design system-efficient versions of online learners and demonstrate that the overhead in computation and…",
+   "citations": 16,
+   "cites_per_year": 13.8,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/20563b8508ba42e1b688d922e926ee26-Abstract-Conference.html",
+   "signals": {
+    "relevance": 0.925,
+    "impact": 0.325,
+    "recency": 0.56,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5092,
+    "influential": 0.4843,
+    "trending": 0.5242
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "ICLR'26",
+   "noticed": true,
+   "id": "2510.20064"
+  },
+  "2603.01399": {
+   "arxiv": "2603.01399",
+   "version": 1,
+   "doi": "10.48550/arxiv.2603.01399",
+   "title": "Quasar: Quantized Self-Speculative Acceleration for Rapid Inference via Memory-Efficient Verification",
+   "authors": [
+    "Guang Shun Huang",
+    "Zeyi Wen"
+   ],
+   "year": 2026,
+   "date": "2026-03-02",
+   "abstract": "Speculative Decoding (SD) has emerged as a premier technique for accelerating Large Language Model (LLM) inference by decoupling token generation into rapid drafting and parallel verification. While recent advancements in self-speculation and lookahead decoding have successfully minimized drafting overhead, they have shifted the primary performance bottleneck to the verification phase. Since verification requires a full forward pass of the target model, it remains strictly memory-bandwidth bound, fundamentally limiting the maximum achievable speedup. In this paper, we introduce \\textbf{Quasar} (\\textbf{Qua}ntized \\textbf{S}elf-speculative \\textbf{A}cceleration for \\textbf{R}apid Inference), a novel, training-free framework designed to overcome this \"memory wall\" by employing low-bit quantization specifically for the verification stage. Our empirical analysis reveals that while…",
+   "citations": 3,
+   "cites_per_year": 3.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2603.01399",
+   "signals": {
+    "relevance": 0.83,
+    "impact": 0.187,
+    "recency": 0.67,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4517,
+    "influential": 0.3853,
+    "trending": 0.5102
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "10 pages",
+   "noticed": true,
+   "id": "2603.01399"
+  },
+  "2602.16052": {
+   "arxiv": "2602.16052",
+   "version": 1,
+   "doi": "10.48550/arxiv.2602.16052",
+   "title": "MoE-Spec: Expert Budgeting for Efficient Speculative Decoding",
+   "authors": [
+    "Bradley McDanel",
+    "Steven Li",
+    "Sruthikesh Surineni",
+    "Harshit Khaitan"
+   ],
+   "year": 2026,
+   "date": "2026-02-17",
+   "abstract": "Speculative decoding accelerates Large Language Model (LLM) inference by verifying multiple drafted tokens in parallel. However, for Mixture-of-Experts (MoE) models, this parallelism introduces a severe bottleneck: large draft trees activate many unique experts, significantly increasing memory pressure and diminishing speedups from speculative decoding relative to autoregressive decoding. Prior methods reduce speculation depth when MoE verification becomes expensive. We propose MoE-Spec, a training-free verification-time expert budgeting method that decouples speculation depth from memory cost by enforcing a fixed expert capacity limit at each layer, loading only the experts that contribute most to verification and dropping the long tail of rarely used experts that drive bandwidth overhead. Experiments across multiple model scales and datasets show that this method yields 10--30\\%…",
+   "citations": 25,
+   "cites_per_year": 29.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2602.16052",
+   "signals": {
+    "relevance": 0.75,
+    "impact": 0.413,
+    "recency": 0.657,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4836,
+    "influential": 0.485,
+    "trending": 0.5009
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "12 pages, 10 figures",
+   "noticed": true,
+   "id": "2602.16052"
+  },
+  "doi:10.4236/jcc.2026.144012": {
+   "doi": "10.4236/jcc.2026.144012",
+   "title": "Edge-Centric Generative AI: A Survey on Efficient Inference for Large Language Models in Resource-Constrained Environments",
+   "authors": [
+    "Rui Huang"
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue": "Journal of Computer and Communications",
+   "abstract": "The deployment of Large Language Models (LLMs) on edge devices represents a paradigm shift in artificial intelligence, transitioning from cloud-centric dependence to pervasive, privacy-preserving on-device intelligence. However, enabling multi-billion parameter models on battery-powered devices (e.g., AR glasses, mobile agents) faces severe bottlenecks in memory bandwidth, energy efficiency, and thermal dissipation. This survey presents a comprehensive taxonomy of efficient inference techniques, rigorously categorizing recent advancements in post-training quantization, structural pruning, speculative decoding, and heterogeneous system scheduling. Unlike prior reviews, we formalize the trade-offs between model fidelity and hardware constraints through the lens of the Roofline Model and thermodynamic limits. We further identify critical industrial challenges in enabling “always-on”…",
+   "citations": 31,
+   "cites_per_year": 32.0,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": false,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.4236/jcc.2026.144012",
+   "signals": {
+    "relevance": 0.63,
+    "impact": 0.422,
+    "recency": 0.616,
+    "buzz": 0.0,
+    "learner": 0.45
+   },
+   "scores": {
+    "start_here": 0.4828,
+    "influential": 0.4519,
+    "trending": 0.4475
+   },
+   "sources": [
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "doi:10.4236/jcc.2026.144012"
+  },
+  "2510.02358": {
+   "arxiv": "2510.02358",
+   "version": 1,
+   "doi": "10.18653/v1/2026.findings-acl.1048",
+   "title": "DiffuSpec: Unlocking Diffusion Language Models for Speculative Decoding",
+   "authors": [
+    "Guanghao Li",
+    "Z. F. Fu",
+    "Min Fang",
+    "Qibin Zhao",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-09-28",
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "abstract": "Autoregressive (AR) decoding in large language models (LLMs) is latency-bounded by strictly sequential token generation. Speculative decoding mitigates this bottleneck by letting a fast drafter propose multi-token candidates that are then verified in parallel by the target model; yet most existing systems still rely on AR drafters, limiting wall-clock gains. We present **DiffuSpec**, which repurposes a *diffusion language model* (DLM) as a *parallel* drafter to generate multi-token proposals in a single forward pass while remaining compatible with standard AR verifiers. However, DLM drafting presents unique challenges: 1) bidirectional conditioning produces a token lattice where locally optimal tokens may fail to form a valid causal sequence; 2) the mechanism requires tuning the draft length, which induces a speed–quality trade-off. To address these issues, we introduce (i)…",
+   "citations": 69,
+   "cites_per_year": 56.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2026.findings-acl.1048",
+   "signals": {
+    "relevance": 0.65,
+    "impact": 0.488,
+    "recency": 0.541,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4666,
+    "influential": 0.4905,
+    "trending": 0.4386
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "noticed": true,
+   "id": "2510.02358"
+  },
+  "2605.02218": {
+   "arxiv": "2605.02218",
+   "version": 1,
+   "doi": "10.48550/arxiv.2605.02218",
+   "title": "CoVSpec: Efficient Device-Edge Co-Inference for Vision-Language Models via Speculative Decoding",
+   "authors": [
+    "Yuanyuan Jia",
+    "Shunpu Tang",
+    "Qianqian Yang"
+   ],
+   "year": 2026,
+   "date": "2026-05-04",
+   "abstract": "Vision-language models (VLMs) have demonstrated strong capabilities in multimodal perception and reasoning. However, deploying large VLMs on mobile devices remains challenging due to their substantial computational and memory demands. A practical alternative is device-edge co-inference, where a lightweight draft VLM on the mobile device collaborates with a larger target VLM on the edge server via speculative decoding. Nevertheless, directly extending speculative decoding to VLMs suffers from severe inefficiency due to excessive visual-token computation and high communication overhead. To address these challenges, we propose CoVSpec, an efficient collaborative speculative decoding framework for VLM inference. Specifically, we first develop a training-free visual token reduction framework that prunes redundant visual tokens on the mobile device by jointly considering query relevance,…",
+   "citations": 5,
+   "cites_per_year": 7.9,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2605.02218",
+   "signals": {
+    "relevance": 0.43,
+    "impact": 0.264,
+    "recency": 0.73,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.354,
+    "influential": 0.3107,
+    "trending": 0.3959
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "6 pages, 2 tables, 1 figure. Submitted to IEEE Globecom 2026",
+   "noticed": true,
+   "id": "2605.02218"
+  },
+  "2512.23765": {
+   "arxiv": "2512.23765",
+   "version": 2,
+   "doi": "10.18653/2026.findings-emnlp.278",
+   "title": "Entropy-Aware Speculative Decoding Toward Improved LLM Reasoning",
+   "authors": [
+    "Tiancheng Su",
+    "Meicong Zhang",
+    "Guoxiu He"
+   ],
+   "year": 2025,
+   "date": "2025-12-29",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "abstract": "Speculative decoding (SD) accelerates large language model (LLM) reasoning by using a small draft model to generate candidate tokens, which the target LLM either accepts directly or regenerates upon rejection. However, excessive alignment between the draft and target models constrains SD to the performance of the target LLM. To address this limitation, we propose Entropy-Aware Speculative Decoding (EASD), a training-free enhancement. Building on standard SD, EASD incorporates a dynamic entropy-based penalty. At each decoding step, we employ the entropy of the sampling distribution to quantify model uncertainty. When both models exhibit high entropy with substantial overlap among their top-N predictions, the corresponding token is rejected and re-sampled by the target LLM. This penalty prevents low-confidence errors from propagating. By incorporating draft-model verification, EASD…",
+   "citations": 7,
+   "cites_per_year": 7.2,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/2026.findings-emnlp.278",
+   "signals": {
+    "relevance": 0.525,
+    "impact": 0.254,
+    "recency": 0.613,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3741,
+    "influential": 0.3279,
+    "trending": 0.393
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2512.23765"
+  },
+  "doi:10.26599/tst.2025.9010166": {
+   "doi": "10.26599/tst.2025.9010166",
+   "title": "Efficient Inference for Edge Large Language Models: A Survey",
+   "authors": [
+    "Guanyu Cai",
+    "Ruiming Tian",
+    "Lang Yang",
+    "Yunzhe Jia",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-12-19",
+   "venue": "Tsinghua Science & Technology",
+   "abstract": "Large language models (LLMs) have demonstrated remarkable capabilities in natural language processing. Their massive computational and memory requirements often necessitate cloud-based deployment, introducing challenges related to cost, latency, privacy, and network reliability. Deploying on-device LLMs alleviates these challenges, but is hindered by the severe resource constraints of edge hardware. This survey reviews efficient inference techniques for edge LLMs, with a focus on two key strategies of speculative decoding and model offloading. We categorize strategies into single-device and multi-device types, systematically analyzing the principles, recent advancements, implementations, and support within edge frameworks. Finally, we highlight the open challenges and future research directions that will advance the field of edge LLM inference.",
+   "citations": 53,
+   "cites_per_year": 52.7,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": false,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.26599/tst.2025.9010166",
+   "signals": {
+    "relevance": 0.45,
+    "impact": 0.48,
+    "recency": 0.607,
+    "buzz": 0.0,
+    "learner": 0.45
+   },
+   "scores": {
+    "start_here": 0.4429,
+    "influential": 0.4294,
+    "trending": 0.3876
+   },
+   "sources": [
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "doi:10.26599/tst.2025.9010166"
+  }
+ },
+ "weights": {
+  "start_here": {
+   "relevance": 0.3,
+   "impact": 0.25,
+   "recency": 0.05,
+   "buzz": 0.05,
+   "learner": 0.35
+  },
+  "influential": {
+   "relevance": 0.3,
+   "impact": 0.55,
+   "recency": 0.05,
+   "buzz": 0.1,
+   "learner": 0.0
+  },
+  "trending": {
+   "relevance": 0.35,
+   "impact": 0.1,
+   "recency": 0.3,
+   "buzz": 0.25,
+   "learner": 0.0
+  }
+ },
+ "failed": [
+  "efficient-inference/semantic-scholar: HTTPError: HTTP Error 429: "
+ ]
+}

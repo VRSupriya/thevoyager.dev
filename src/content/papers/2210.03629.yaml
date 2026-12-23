@@ -1,0 +1,495 @@
+arxiv: '2210.03629'
+arxiv_version: 3
+title: 'ReAct: Synergizing Reasoning and Acting in Language Models'
+authors: ['Shunyu Yao', 'Jeffrey Zhao', 'Dian Yu', 'Nan Du', 'et al.']
+year: 2022
+venue: ICLR 2023
+topics: [agents]
+code: https://react-lm.github.io/
+checked: 2026-12-21
+read_minutes: 60
+difficulty: 1
+
+tldr: |
+  Let a language model write down a short thought before each action, then look at what the action returned. Thinking and acting in turns beats doing either one alone.
+
+glance:
+  problem: |
+    Models that only reason in their head make up facts and can't check them. Models that only act (search, click, move) wander around without a plan and forget what they were doing.
+  idea: |
+    Let the model do both in one stream. It writes a **Thought**, then an **Action** like `Search[Front Row]`, reads the **Observation** that comes back, and thinks again. All of it is taught with a handful of examples in the prompt.
+  result: |
+    On two interactive tasks it beat systems trained on thousands of examples by 34% (a text household game) and 10% (an online shopping site) absolute success rate, with only one or two examples in the prompt.
+  why_it_matters: |
+    Almost every "agent" you build today runs some version of this loop: think, call a tool, read the result, repeat. This is the paper that named the pattern and showed why the thoughts matter, and where they still go wrong.
+
+prerequisites:
+  - term: Large language models and prompts
+    explain: |
+      An [[llm]] continues whatever text you give it. The text you give it is the [[prompt]]. Everything in this paper is done by writing clever prompts for a model that is never changed, except in one side experiment.
+  - term: Few-shot prompting
+    explain: |
+      [[few-shot|Few-shot prompting]] means pasting a few worked examples into the prompt so the model copies the pattern. Here each example is a full worked solution, with thoughts, actions and what came back.
+  - term: Chain-of-thought
+    explain: |
+      [[chain-of-thought|Chain-of-thought]] prompting asks the model to reason step by step before answering. It helps on hard questions, but the model reasons only from memory, so a wrong "fact" early on spoils the rest. ReAct is pitched as the fix for that.
+  - term: Agents, actions and observations
+    explain: |
+      An [[agent]] takes an action in some world (search Wikipedia, open a drawer, click "Buy"), and the world answers with an observation (a paragraph, "The drawer is closed", a product page). The full record of one attempt is a [[trajectory]].
+  - term: Reading a results table
+    explain: |
+      Each row is a method, each column a task, each cell a score where higher is better. The new method is compared against [[baseline|baselines]], and against itself with a part removed, which is called an [[ablation]].
+
+key_ideas:
+  - title: Thoughts are actions that don't touch the world
+    simple: |
+      Picture cooking from a recipe. Some steps change the kitchen: open the fridge, light the stove. Other steps happen only in your head: "No salt, I'll use soy sauce." ReAct gives the model both kinds of step. A thought changes nothing outside, so nothing comes back, but it changes what the model does next.
+    practitioner: |
+      In practice you add one more "tool" to your agent: free text. The prompt shows examples where lines start with `Thought:`, `Action:` and `Observation:`. The model writes the thought and the action; your code runs the action and pastes the observation back in. Thoughts cost [[token|tokens]] but no tool calls. On reasoning-heavy tasks the paper alternates thought and action every step; on long tasks with many actions it lets the model think only when it wants to.
+    expert: |
+      Formally ([Section 2](paper:S2)) the action space becomes $\hat{\mathcal{A}} = \mathcal{A} \cup \mathcal{L}$, where $\mathcal{L}$ is all of language. A thought $\hat{a}_t \in \mathcal{L}$ yields no observation and only extends the context: $c_{t+1} = (c_t, \hat{a}_t)$. Because $\mathcal{L}$ is unbounded, learning a [[policy]] over it is hard, so the authors lean on a frozen 540B-parameter model's language prior instead of training. The novelty is not reasoning or acting, both existing ([[chain-of-thought|CoT]]; WebGPT, SayCan), but putting them in one autoregressive stream so each conditions the other.
+  - title: Reason to act, act to reason
+    simple: |
+      A detective who only thinks, never visiting the crime scene, ends up inventing clues. A detective who only runs around checking doors, never thinking, forgets what they were looking for. The good detective does both, and each makes the other better. Thinking decides where to look next; looking gives the thinking real facts.
+    practitioner: |
+      The two failure modes are both visible in [Figure 1](paper:S1.F1). Reason-only (CoT) states a wrong fact and builds on it. Act-only finds the right page and then answers "yes" to a question that wasn't yes/no, because nothing in its stream tracks what it learned. When you debug an agent, these are the two things to look for: a thought not grounded by any observation, and a run of actions with no thought tying them to the goal.
+    expert: |
+      The paper's ablations are built by deleting parts of the same hand-written trajectories ([Section 3.2](paper:S3.SS2)): drop everything (Standard), drop actions and observations (CoT), drop thoughts (Act). That makes the comparison fairly controlled, since the examples are the same tasks. ReAct beats Act everywhere, which isolates the value of thoughts for acting. Against CoT the picture is mixed: ReAct wins on Fever and loses on HotpotQA ([Table 1](paper:S3.T1)), which is why the combination in the next idea exists.
+  - title: Neither alone is best, so switch between them
+    simple: |
+      If you know the answer cold, just answer. If you're unsure, go and look it up. If looking it up goes nowhere, fall back on your best guess. The paper's best results come from exactly this kind of switching between "answer from memory" and "go and check".
+    practitioner: |
+      Two simple rules ([Section 3.2](paper:S3.SS2)). ReAct then CoT-SC: if ReAct hasn't finished within 7 steps (HotpotQA) or 5 (Fever), ask the model many times without tools and take the majority answer. CoT-SC then ReAct: if that majority answer wins fewer than half the votes, the model is unsure, so run ReAct. These gave the best prompting scores, 35.1 on HotpotQA and 64.6 on Fever. A useful pattern for your own systems: use agreement between samples as a cheap confidence signal for when to reach for tools.
+    expert: |
+      [[self-consistency|CoT-SC]] samples 21 chains at temperature 0.7 and takes the mode. Using the vote share as a gate is a crude uncertainty estimate, but it works: [Figure 2](paper:S3.T1.fig2) shows both hybrids reach CoT-SC's 21-sample score with only 3-5 samples. Note the hybrids are hand-set heuristics, not learned; the step budgets were chosen because longer correct trajectories were rare (0.84% and 1.33% of correct ones). The deeper point is that internal (parametric) and external (retrieved) knowledge fail differently, so a router between them helps.
+  - title: Sparse thoughts for long tasks
+    simple: |
+      When you tidy a house you don't narrate every step. You think at the important moments: "First, find the pepper shaker. Probably a cabinet or a counter." Then later: "Got it, now the drawer." ReAct does the same on long tasks, thinking only at the moments that matter.
+    practitioner: |
+      In ALFWorld (a text household game) and WebShop (a shopping site), thoughts are written as a `Think[...]` action the model can choose to take. The prompts show thoughts that break the goal into subgoals, track which subgoal is done, pick the next one, and use common sense about where things usually are. The result on ALFWorld: 71% success for the best ReAct prompt against 45% for the best act-only prompt and 37% for a trained [[imitation-learning]] agent ([Table 3](paper:S4.T4.fig1)).
+    expert: |
+      The ReAct-IM ablation ([Section 4](paper:S4.SS0.SSS0.Px4), [Appendix B.2](paper:A2.SS2)) is the interesting one. It keeps dense thoughts but limits them to restating the current goal and subgoal, like Inner Monologue's environment feedback. It scores 53 to ReAct's 71 and loses on five of six task types. So it isn't the presence of text between actions that helps; it's reasoning about subgoal completion, the next subgoal, and commonsense priors.
+  - title: Thoughts you can read and edit
+    simple: |
+      Because the model writes down why it's doing something, you can read its reasoning like notes on a whiteboard. If one note is wrong, you can rub it out and write a better one, and the model carries on from your fix.
+    practitioner: |
+      This is a real operational benefit. When a ReAct agent fails, the trace usually tells you why: a bad search, a made-up fact, a loop. [Figure 5](paper:A1.F5) shows a human editing two thoughts in a failing ALFWorld run, after which the agent succeeds. For production agents this suggests logging thoughts, not only tool calls, and building review or override at the thought level.
+    expert: |
+      The paper argues this is hard for act-only agents or [[reinforcement-learning|RL]] policies, where changing a few actions doesn't change the rest of the behaviour and you can't edit [[parameters]] on the fly ([Appendix A.3](paper:A1.SS3)). This is a single qualitative example, not a study. Also worth saying: a written thought is not guaranteed to be the true cause of the action. The paper claims interpretability; it doesn't measure how faithful the thoughts are.
+
+diagram: |
+  flowchart TD
+    Q["Question or task"] --> P["Prompt: a few worked examples + the new task"]
+    P --> T["Thought: reason in plain words"]
+    T --> A{"Action"}
+    A -->|"search / lookup / go to / click"| E["Environment: Wikipedia, game, shop"]
+    E --> O["Observation: text that comes back"]
+    O --> C["Everything is added to the context"]
+    C --> T
+    A -->|"finish"| F["Answer"]
+    F -.->|"no answer in time, or low confidence"| S["Fallback: CoT with majority vote"]
+diagram_caption: |
+  The ReAct loop as used on HotpotQA and Fever. On long tasks like ALFWorld the model skips the Thought box on most steps and thinks only when it chooses to. The dotted fallback is the ReAct + CoT-SC combination from Section 3.2.
+
+pass1:
+  minutes: 8
+  goal: |
+    After this pass you'll know what ReAct is, which two failure modes it addresses, and the headline numbers, enough to explain it to a friend in two minutes.
+  steps:
+    - |
+      Read the [abstract](paper:abstract1). Look for two things: the problem (reasoning and acting were studied separately) and the two big numbers at the end.
+    - |
+      Spend most of your time on [Figure 1](paper:S1.F1). Read the HotpotQA question at the top, then each of the four boxes, and ask: where did this one go wrong? The figure is the whole paper in miniature. The how-to-read note under Figures helps.
+    - |
+      Read the last paragraph of the [Introduction](paper:S1), the numbered list of contributions. That's the authors telling you what to remember.
+    - |
+      Read [Section 2](paper:S2) up to the four features A) to D). Skip the symbols if they slow you down; the sentence "we augment the agent's action space" is the idea.
+    - |
+      Glance at [Table 1](paper:S3.T1) and [Table 3](paper:S4.T4.fig1). Don't study them; just find the ReAct row in each and compare it to the rows above.
+    - |
+      Read the [Conclusion](paper:S6). It's short and honest about the main limit: long tasks need more examples than fit in a prompt.
+
+sections:
+  - anchor: S1
+    title: Introduction
+    importance: core
+    get: |
+      The motivation (people mix inner speech with action, as in the cooking example) and the gap: chain-of-thought reasons without checking the world, and earlier language-model agents act without reasoning. The four contributions at the end are the paper's promise to you.
+    explain: |
+      The claim "34% and 10%" shows up here and in the abstract. Hold on to it; you'll see where it comes from in [Section 4](paper:S4). The 34% is ALFWorld: ReAct's best 71% against the trained BUTLER agent's best 37%.
+  - anchor: S2
+    title: 'ReAct: Synergizing Reasoning + Acting'
+    importance: core
+    get: |
+      The whole method in one page. An agent sees an observation, picks an action, and repeats. ReAct adds "language" as an extra kind of action: a thought that changes nothing outside but changes what the model knows it's doing.
+    explain: |
+      The notation looks heavier than it is. $c_t$ is just "everything so far" (all observations and actions). A [[policy]] $\pi(a_t \mid c_t)$ is "what you do next given everything so far". The one new line is $\hat{\mathcal{A}} = \mathcal{A} \cup \mathcal{L}$: the menu of actions now includes "write any sentence". See the Math part of this guide for a worked example.
+
+      Then two practical choices. For reasoning tasks, thoughts and actions alternate strictly. For long decision tasks, thoughts are sparse and the model decides when to think. Everything is done by prompting a frozen PaLM-540B with a few human-written examples.
+  - anchor: S3
+    title: Knowledge-Intensive Reasoning Tasks
+    importance: core
+    get: |
+      The first test bed: answering questions and checking claims using a deliberately simple Wikipedia tool. Read its three subsections in order.
+  - anchor: S3.SS1
+    title: Setup
+    importance: useful
+    get: |
+      Two [[benchmark|benchmarks]]. HotpotQA needs facts from two or more Wikipedia pages to answer one question ("multi-hop"). Fever gives a claim and asks: supported, refuted, or not enough info? The model gets only the question, no passages.
+    explain: |
+      The tool has just three actions: `search[entity]` returns the first 5 sentences of that page (or 5 similar titles if it doesn't exist), `lookup[string]` works like Ctrl+F, and `finish[answer]` ends. The authors say plainly that this is much weaker than real [[retrieval]] systems. That's on purpose: it forces the model to reason about what to look for, which is the point being tested.
+  - anchor: S3.SS2
+    title: Methods
+    importance: core
+    get: |
+      How the prompts are built (6 hand-written examples for HotpotQA, 3 for Fever), how the [[baseline|baselines]] are made by deleting parts of those same examples, the two switching rules between ReAct and CoT-SC, and the small [[fine-tuning]] experiment.
+    explain: |
+      The list of thought types is worth reading slowly, because it's a recipe you can reuse: break the question down, pull the key fact out of what you just read, do a small bit of common sense or arithmetic, rephrase a search that failed, and state the final answer.
+
+      For fine-tuning, they let ReAct solve questions, keep 3,000 runs that got the right answer, and train the smaller PaLM-8B and PaLM-62B models on them. No human writes those examples; the model teaches its smaller siblings.
+  - anchor: S3.SS3
+    title: Results and Observations
+    importance: core
+    get: |
+      ReAct always beats Act. Against chain-of-thought it wins on Fever (60.9 vs. 56.3) and loses a little on HotpotQA (27.4 vs. 29.4). The combinations win both. Fine-tuning favours ReAct strongly.
+    explain: |
+      The best paragraph in the paper is the error analysis ([Table 2](paper:S3.T2.fig1)). The authors hand-labelled 200 runs. CoT's biggest failure was [[hallucination]] (56% of its failures). ReAct had none of those, but more reasoning errors (47%), often looping by repeating the same thought and action, and 23% of its failures came from searches that returned nothing useful. Grounding costs flexibility.
+
+      [Figure 3](paper:S3.F3) is the surprise: with small models, prompted ReAct is the worst of the four methods, but after fine-tuning on 3,000 examples it's the best. Learning a skill (how to look things up) transfers better than memorising facts.
+
+      A small reading tip: the text says "Figure 1 shows how different methods perform with respect to the number of CoT-SC samples", but it means Figure 2. Papers have typos; trust the figure captions.
+  - anchor: S4
+    title: Decision Making Tasks
+    importance: core
+    get: |
+      The second test bed, and the strongest results. In ALFWorld (a text game where you do chores in a simulated house) and WebShop (buy the right product on a shopping site with 1.18M real products) ReAct beats both act-only prompting and agents trained with [[imitation-learning]] and [[reinforcement-learning]].
+    explain: |
+      ALFWorld: ReAct's best prompt reaches 71% success, its worst 48%, against Act's best 45% and BUTLER's 37%. Prompts were built from 2 of 3 hand-written examples in all 6 orderings, so you see averages and best-of-6, not one lucky prompt ([Table 3](paper:S4.T4.fig1)). Another typo to watch: the text calls this "Table 4".
+
+      WebShop: success rate goes from 30.1 (Act) to 40.0 (ReAct), with humans at 59.6 ([Table 4](paper:S4.T4.fig2)). The authors note experts explore far more products and rewrite their searches more than any prompted method does.
+
+      Then the ReAct-IM ablation, covered in the key ideas: thoughts that only restate the goal score 53 to ReAct's 71.
+  - anchor: S5
+    title: Related Work
+    importance: skim
+    get: |
+      Two families: language models for reasoning (CoT, self-consistency, Scratchpad, STaR) and language models for decision making (WebGPT, SayCan, Inner Monologue). Skim for names you'll meet again. The key distinction they draw: WebGPT and dialogue agents don't model reasoning explicitly, and Inner Monologue's "thoughts" are mostly environment feedback.
+  - anchor: S6
+    title: Conclusion
+    importance: useful
+    get: |
+      A short wrap-up with the real limitation: long, complex tasks need more examples than fit in a prompt. Also read the [Reproducibility Statement](paper:S6.SS0.SSSx2) (PaLM wasn't publicly available, so they added GPT-3 runs and all prompts) and the [Ethics Statement](paper:S6.SS0.SSSx3) (an LLM with real actions can do real harm; their environments can't buy anything or edit Wikipedia).
+  - anchor: A1
+    title: Additional Results
+    importance: useful
+    get: |
+      Three short, readable extras. GPT-3 does better than PaLM-540B with the same ReAct prompts ([Table 5](paper:A1.T5)). A HotpotQA question whose official answer had gone out of date, where only ReAct found the current one ([Figure 4](paper:A1.F4)). And the human-edits-two-thoughts example ([Figure 5](paper:A1.F5)).
+  - anchor: A2
+    title: Experiment Details
+    importance: skip
+    get: |
+      Fine-tuning settings and how the ReAct-IM prompts were written. Only needed if you want to reproduce the work.
+  - anchor: A3
+    title: Prompts
+    importance: useful
+    get: |
+      The full prompts. Not reading material, but scroll through one HotpotQA ReAct example in [C.1](paper:A3.SS1) and the ALFWorld ReAct prompt ([Table 8](paper:A3.T8.fig1)) next to the Act one ([Table 7](paper:A3.T7.fig1)). Seeing the exact text the model was given makes the method concrete in a way the main text can't.
+  - anchor: A4
+    title: Trajectories
+    importance: skim
+    get: |
+      Full example runs on Fever, ALFWorld (ReAct, Act and ReAct-IM on the same task) and WebShop. Pick one ALFWorld pair and compare where Act loses track.
+  - anchor: A5
+    title: More Analysis
+    importance: skim
+    get: |
+      One worked example for each success and failure type in Table 2. Read the CoT hallucination examples and the ReAct search-error one; they make the percentages feel real.
+
+figures:
+  - label: Figure 1
+    anchor: S1.F1
+    how_to_read: |
+      Two separate puzzles, split by the dashed line. Top half: one HotpotQA question, answered four ways. Bottom half: one ALFWorld chore, done two ways.
+
+      Start at the top with the question box, then read the boxes in this order: (1a) Standard, (1b) CoT, (1c) Act-only, (1d) ReAct. Each line is labelled. **Thought** lines are written by the model and change nothing outside. **Act** lines are written by the model and sent to Wikipedia. **Obs** lines are what Wikipedia sent back; the model didn't write them.
+
+      Colours carry the story. Red highlights mark where things went wrong: in (1b) the model states facts from memory that lead to the wrong answer; in (1c) it finds the right page, then answers "yes" because nothing kept track of the question. Green marks the facts that carry the right answer through ReAct's steps. Notice Thought 3 in (1d): the search failed, and the thought fixes the search. That's "reason to act".
+
+      In the bottom half, compare (2a) and (2b). Act-only keeps trying to take a pepper shaker that isn't there. ReAct's blue `Think[...]` lines appear only twice, at the start (where to look) and when the subgoal changes (now put it in the drawer).
+  - label: Table 1
+    anchor: S3.T1
+    how_to_read: |
+      Rows are prompting methods, columns are two tasks. HotpotQA is scored by [[exact-match]] (did the answer match exactly?), Fever by accuracy. Higher is better.
+
+      Read the rows in groups. Standard, CoT and CoT-SC use no tools. Act and ReAct use the Wikipedia tool. The two arrow rows are the hybrids. Then compare each group's best: the hybrids win both columns.
+
+      Look at the last row before you get excited: supervised systems trained for these tasks score 67.5 and 89.5, far above any prompting method here. The paper says so itself.
+  - label: Table 2
+    anchor: S3.T2.fig1
+    how_to_read: |
+      This one is about why, not how much. 200 hand-checked runs, split into successes and failures, for ReAct and CoT. Each percentage is a share within its group, so read the two columns against each other row by row.
+
+      Look first at the "Hallucination" failure row (0% vs. 56%), then the "False positive" success row (6% vs. 14%: right answer for the wrong reasons). Then the cost of grounding: "Reasoning error" (47% vs. 16%) and "Search result error" (23%, which CoT can't have because it never searches).
+  - label: Table 3
+    anchor: S4.T4.fig1
+    how_to_read: |
+      ALFWorld success rates in %, one column per chore type and "All" on the right. Start with the "All" column, then look across a row to see whether a method is good at everything or just some chores.
+
+      "Best of 6" means the best of six prompt variants; "avg" is their mean. Comparing ReAct (avg) at 57 with Act (best of 6) at 45 is the fair way to see that ReAct's win isn't a lucky prompt. BUTLER is a trained agent; its numbers come from another paper and use [[beam-search]], while everything else uses [[greedy-decoding]].
+
+math:
+  - name: The agent loop
+    anchor: S2
+    latex: '\pi(a_{t}|c_{t}), \quad c_{t}=(o_{1},a_{1},\cdots,o_{t-1},a_{t-1},o_{t})'
+    reading: |
+      At step $t$ the agent picks action $a_t$ using its policy $\pi$, which looks at the context $c_t$. The context is simply the whole history: the first observation, the first action, and so on, up to the latest observation. This is the standard agent set-up before ReAct changes anything.
+    symbols:
+      - symbol: '$\pi$'
+        meaning: The [[policy]]. Here, the language model plus its prompt.
+      - symbol: '$a_t$'
+        meaning: The action at step $t$, such as `Search[Apple Remote]`.
+      - symbol: '$o_t$'
+        meaning: The observation at step $t$, the text the environment sends back.
+      - symbol: '$c_t$'
+        meaning: The context, everything seen and done so far, in order.
+    example: |
+      In Figure 1 (1c), at step 3 the context is: the question, `Search[Apple Remote]`, its result, `Search[Front Row]`, and "Could not find [Front Row]". The policy reads all of that and outputs $a_3$ = `Search[Front Row (software)]`. The trouble comes at step 4, where the right final action needs reasoning over everything in $c_4$, and the policy gets it wrong.
+  - name: The augmented action space
+    anchor: S2
+    latex: '\mathcal{\hat{A}}=\mathcal{A}\cup\mathcal{L}'
+    reading: |
+      The new set of allowed actions, $\hat{\mathcal{A}}$, is the old set of actions $\mathcal{A}$ plus ($\cup$, "union") the set of all pieces of language $\mathcal{L}$. When the model picks an action from $\mathcal{L}$, a thought $\hat{a}_t$, the environment returns nothing, and the context just grows by that thought: $c_{t+1} = (c_t, \hat{a}_t)$.
+    symbols:
+      - symbol: '$\mathcal{A}$'
+        meaning: The environment's own actions, like search, lookup, finish, or "go to drawer 1".
+      - symbol: '$\mathcal{L}$'
+        meaning: The space of language, any sentence the model could write. Unlimited, which is why learning over it is hard.
+      - symbol: '$\hat{\mathcal{A}}$'
+        meaning: The enlarged action set ReAct uses.
+      - symbol: '$\hat{a}_t$'
+        meaning: A thought, an action taken from $\mathcal{L}$.
+    example: |
+      In Figure 1 (2b), ALFWorld's $\mathcal{A}$ holds actions like "go to cabinet 1" and "take pepper shaker 1 from countertop 3". At step 1 the model instead picks from $\mathcal{L}$: `Think[First I need to find a pepper shaker...]`. No observation comes back. The context goes from one item (the room description and task) to two (that, plus the thought). At step 2 it picks from $\mathcal{A}$ again ("go to cabinet 1") and gets "On the cabinet 1, you see a vase 2." Two actions taken, only one observation.
+
+pass3:
+  claims:
+    - claim: |
+        Reasoning makes acting better: ReAct beats act-only prompting on every task.
+      evidence: |
+        HotpotQA 27.4 vs. 25.7 and Fever 60.9 vs. 58.9 ([Table 1](paper:S3.T1)); ALFWorld 71 vs. 45 best-of-6; WebShop success 40.0 vs. 30.1. The ALFWorld gap holds in all six prompt variants, with relative gains from 33% to 90%.
+      anchor: S4.T4.fig1
+    - claim: |
+        Acting makes reasoning more factual: grounding in Wikipedia removes most hallucination.
+      evidence: |
+        In the hand-labelled sample, hallucination is 0% of ReAct's failures and 56% of CoT's, and ReAct's false-positive rate is 6% against 14% ([Table 2](paper:S3.T2.fig1)). But ReAct alone still trails CoT on HotpotQA, so better grounding didn't mean more right answers there.
+      anchor: S3.T2.fig1
+    - claim: |
+        A few examples in a prompt can beat agents trained on thousands of examples.
+      evidence: |
+        ALFWorld: 71 vs. BUTLER's 37, BUTLER being trained on $10^{5}$ expert trajectories per task type. WebShop: 40.0 vs. 28.7 for IL+RL ([Table 4](paper:S4.T4.fig2)).
+      anchor: S4.T4.fig2
+    - claim: |
+        Once fine-tuned, ReAct is the best of the four formats, even for smaller models.
+      evidence: |
+        [Figure 3](paper:S3.F3): fine-tuned on 3,000 self-generated examples, PaLM-8B ReAct beats every PaLM-62B prompting method, and PaLM-62B ReAct beats every 540B prompting method.
+      anchor: S3.F3
+  limitations:
+    - |
+      The paper's own: long, complex tasks need more examples than fit in the prompt, and prompting is still far below trained systems on HotpotQA and Fever (67.5 and 89.5 for supervised state of the art).
+    - |
+      The paper's own: ReAct often gets stuck repeating the same thought and action. The authors suspect [[greedy-decoding]] and suggest better decoding might help, but don't test it.
+    - |
+      The main model, PaLM-540B, wasn't publicly available, so most numbers can't be reproduced directly. The GPT-3 check ([Table 5](paper:A1.T5)) helps, but covers only HotpotQA and ALFWorld.
+    - |
+      My view: the error analysis rests on 200 hand-labelled examples, and the human-editing story on one example. Both are convincing illustrations, not measurements.
+    - |
+      My view: the paper claims the thoughts make the agent interpretable, but never checks whether the written thought is the real reason for the next action. A plausible-sounding thought can still sit next to an action it didn't cause.
+  reviewer_questions:
+    - |
+      ReAct alone loses to CoT on HotpotQA (27.4 vs. 29.4). Is the gain from tools, or mostly from the hybrid's extra CoT-SC samples?
+    - |
+      The Wikipedia tool is deliberately weak. Would the gap between ReAct and Act shrink or grow with a strong retriever that returns the right passage directly?
+    - |
+      Thoughts cost tokens and time. How do cost and latency compare between ReAct, Act and CoT-SC with 21 samples?
+    - |
+      How sensitive are results to who wrote the example thoughts? ALFWorld varies prompts, but HotpotQA and Fever use one hand-written set each.
+  try_it:
+    - |
+      Copy the HotpotQA ReAct prompt from [Appendix C.1](paper:A3.SS1) into any chat model and play the Wikipedia tool yourself: when it writes `Search[...]`, paste back the first few sentences of that Wikipedia page. You'll feel the loop in five minutes.
+    - |
+      Run the same question with the thoughts deleted from the examples (the Act prompt in the same appendix). Watch where the act-only run loses track.
+    - |
+      The project page linked as `code` has the GPT-3 notebooks. Swap in a current model and re-run a few HotpotQA questions; count how often it loops, which was the paper's most common ReAct failure.
+    - |
+      Build the CoT-SC-then-ReAct rule into a small agent of your own: sample the answer 5 times without tools, and only call tools when fewer than 3 agree.
+
+quiz:
+  - q: |
+      In ReAct, a thought is treated as an action. What is different about it compared with `Search[...]`?
+    a: |
+      A thought doesn't touch the environment, so no observation comes back. It only adds itself to the context, changing what the model does next. A search changes nothing in the world either, but it does return an observation. That's the whole formal trick of [Section 2](paper:S2).
+  - q: |
+      On HotpotQA, ReAct alone scored lower than chain-of-thought. Why do the authors still think acting helps reasoning?
+    a: |
+      Because the kind of errors changed. CoT's main failure was making up facts (56% of failures); ReAct had 0% hallucination failures and fewer right-for-wrong-reasons answers. ReAct lost points elsewhere, to looping and unhelpful searches. And combining the two beat both, which shows they fail on different questions.
+  - q: |
+      The CoT-SC-then-ReAct rule runs ReAct only when the majority answer gets fewer than half the votes. What is the vote share standing in for?
+    a: |
+      Confidence. If the model gives the same answer most times from memory, its internal knowledge probably supports it. If the answers scatter, it probably doesn't know, so it's worth paying for a lookup.
+  - q: |
+      ReAct-IM also writes text between actions in ALFWorld, but scores 53 to ReAct's 71. What's missing from its thoughts?
+    a: |
+      Its thoughts only restate the current goal and subgoal. They don't decide when a subgoal is done, what the next one should be, or use common sense about where items usually are. So the gain comes from the content of the reasoning, not from having text between actions.
+  - q: |
+      With small models, prompted ReAct was the worst method, yet after fine-tuning it was the best. Why does fine-tuning favour ReAct and Act over Standard and CoT?
+    a: |
+      Fine-tuning Standard or CoT teaches the model to memorise answers (which may be wrong), while fine-tuning ReAct or Act teaches it how to look things up, a skill that carries over to new questions. A small model also struggles to pick up a complex format from a few prompt examples, but learns it well from 3,000.
+
+read_next:
+  - arxiv: '2201.11903'
+    title: 'Chain-of-Thought Prompting Elicits Reasoning in Large Language Models'
+    why: |
+      The reason-only half of ReAct and its main baseline. Read it to see why "think step by step" worked so well, and why it can't check its own facts.
+  - arxiv: '2207.05608'
+    title: 'Inner Monologue: Embodied Reasoning through Planning with Language Models'
+    why: |
+      The closest earlier work, cited as the first closed-loop system ReAct builds on. Reading it makes the ReAct-IM ablation make much more sense.
+  - arxiv: '2302.04761'
+    title: 'Toolformer: Language Models Can Teach Themselves to Use Tools'
+    why: |
+      Later work that takes tool use from hand-written prompts to a model that learns when to call tools itself, close to the "fine-tune instead of prompt" direction this paper points at.
+  - arxiv: '2303.11366'
+    title: 'Reflexion: Language Agents with Verbal Reinforcement Learning'
+    why: |
+      Later work that builds on ReAct-style agents: after a failed attempt, the agent writes a reflection in words and tries again. A natural answer to ReAct's looping problem.
+
+numbers:
+  - value: '34%'
+    where: Abstract
+    means: Absolute success-rate gain of ReAct over imitation and RL methods on ALFWorld
+  - value: '10%'
+    where: Abstract
+    means: Absolute success-rate gain of ReAct over the previous best on WebShop
+  - value: '540B'
+    where: Section 2
+    means: Size of PaLM-540B, the frozen model used for the main experiments
+  - value: '5 sentences'
+    where: Section 3.1
+    means: The search action returns the first 5 sentences of a Wikipedia page
+  - value: '6 and 3'
+    where: Section 3.2
+    means: Number of hand-written example trajectories in the HotpotQA and Fever prompts
+  - value: '21'
+    where: Section 3.2
+    means: Number of CoT samples in the CoT-SC baseline
+  - value: '0.7'
+    where: Section 3.2
+    means: Sampling temperature for CoT-SC
+  - value: '7 and 5 steps'
+    where: Section 3.2
+    means: Step budget for ReAct before falling back to CoT-SC, on HotpotQA and Fever
+  - value: '0.84% and 1.33%'
+    where: Section 3.2, footnote 3
+    means: Share of correct trajectories that used the full 7 or 5 steps
+  - value: '3,000'
+    where: Section 3.2
+    means: Number of correct ReAct trajectories used for fine-tuning
+  - value: '8B'
+    where: Section 3.3
+    means: Smallest PaLM model used in the fine-tuning experiment
+  - value: '62B'
+    where: Section 3.3
+    means: Middle PaLM model used in the fine-tuning experiment
+  - value: '27.4'
+    where: Table 1
+    means: ReAct exact match on HotpotQA
+  - value: '29.4'
+    where: Table 1
+    means: CoT exact match on HotpotQA
+  - value: '25.7'
+    where: Table 1
+    means: Act exact match on HotpotQA
+  - value: '60.9'
+    where: Table 1
+    means: ReAct accuracy on Fever
+  - value: '56.3'
+    where: Table 1
+    means: CoT accuracy on Fever
+  - value: '58.9'
+    where: Table 1
+    means: Act accuracy on Fever
+  - value: '35.1'
+    where: Table 1
+    means: ReAct then CoT-SC exact match on HotpotQA, the best prompting result
+  - value: '64.6'
+    where: Table 1
+    means: CoT-SC then ReAct accuracy on Fever, the best prompting result
+  - value: '67.5'
+    where: Table 1
+    means: Supervised state of the art on HotpotQA
+  - value: '89.5'
+    where: Table 1
+    means: Supervised state of the art on Fever
+  - value: '3-5 samples'
+    where: Section 3.3
+    means: Samples the hybrids need to match CoT-SC with 21 samples
+  - value: '200 examples'
+    where: Section 3.3
+    means: Number of hand-labelled runs in the error analysis
+  - value: '14% vs. 6%'
+    where: Section 3.3 and Table 2
+    means: False-positive rate of CoT vs. ReAct among successes
+  - value: '56%'
+    where: Table 2
+    means: Share of CoT failures caused by hallucination
+  - value: '0%'
+    where: Table 2
+    means: Share of ReAct failures caused by hallucination
+  - value: '47%'
+    where: Table 2
+    means: Share of ReAct failures that were reasoning errors
+  - value: '16%'
+    where: Table 2
+    means: Share of CoT failures that were reasoning errors
+  - value: '23%'
+    where: Section 3.3 and Table 2
+    means: Share of ReAct failures caused by uninformative search results
+  - value: '1.18M'
+    where: Section 4
+    means: Number of real products in the WebShop environment
+  - value: '71%'
+    where: Section 4
+    means: ALFWorld success rate of the best ReAct prompt
+  - value: '45%'
+    where: Section 4
+    means: ALFWorld success rate of the best Act prompt
+  - value: '37%'
+    where: Section 4
+    means: ALFWorld success rate of the best BUTLER run
+  - value: '48%'
+    where: Section 4
+    means: ALFWorld success rate of the worst ReAct prompt
+  - value: '57'
+    where: Table 3
+    means: Average ALFWorld success rate across the six ReAct prompts
+  - value: '33% to 90%'
+    where: Section 4
+    means: Range of ReAct's relative gain over Act across the six ALFWorld prompt variants
+  - value: '71 vs. 53'
+    where: Section 4
+    means: ALFWorld success rate of ReAct vs. the ReAct-IM ablation
+  - value: '40.0'
+    where: Table 4
+    means: ReAct success rate on WebShop
+  - value: '30.1'
+    where: Table 4
+    means: Act success rate on WebShop
+  - value: '28.7'
+    where: Table 4
+    means: IL+RL success rate on WebShop
+  - value: '59.6'
+    where: Table 4
+    means: Human expert success rate on WebShop
+  - value: '10^{5}'
+    where: Section 4
+    means: Number of expert trajectories per task type that BUTLER was trained on

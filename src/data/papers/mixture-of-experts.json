@@ -1,0 +1,1252 @@
+{
+ "slug": "mixture-of-experts",
+ "title": "Mixture of experts",
+ "blurb": "Huge models that only wake up the parts they need for each token.",
+ "query": "mixture of experts sparse language models",
+ "generated": "2026-12-21",
+ "candidates": 151,
+ "classic": "1701.06538",
+ "reading_path": [
+  {
+   "why": "The classic: where it started",
+   "id": "1701.06538"
+  },
+  {
+   "why": "The map: a survey of the field",
+   "id": "2407.06204"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2412.19437"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2401.15947"
+  },
+  {
+   "why": "Where it's going now",
+   "id": "2611.40926"
+  }
+ ],
+ "lists": {
+  "start_here": [
+   "2312.17238",
+   "2401.15947",
+   "2407.06204",
+   "2412.04139",
+   "2407.01906",
+   "2508.18672",
+   "2412.19437",
+   "2409.02060",
+   "2401.04088",
+   "2209.01667",
+   "2405.04434",
+   "2101.03961"
+  ],
+  "influential": [
+   "2412.19437",
+   "2401.15947",
+   "2401.04088",
+   "2409.02060",
+   "2101.03961",
+   "1701.06538",
+   "2405.04434",
+   "2312.17238",
+   "2501.12370",
+   "2112.06905",
+   "2401.06066",
+   "2507.13575"
+  ],
+  "trending": [
+   "2611.40926",
+   "2612.12933",
+   "2611.41781",
+   "2612.04520",
+   "2508.18672",
+   "2507.20984",
+   "2611.11533",
+   "2608.24763",
+   "2610.30732",
+   "2511.04805",
+   "2601.17616",
+   "2507.13575"
+  ]
+ },
+ "papers": {
+  "2312.17238": {
+   "arxiv": "2312.17238",
+   "version": 1,
+   "doi": "10.48550/arxiv.2312.17238",
+   "title": "Fast Inference of Mixture-of-Experts Language Models with Offloading",
+   "authors": [
+    "Artyom Eliseev",
+    "Denis Mazur"
+   ],
+   "year": 2023,
+   "date": "2023-12-28",
+   "abstract": "With the widespread adoption of Large Language Models (LLMs), many deep learning practitioners are looking for strategies of running these models more efficiently. One such strategy is to use sparse Mixture-of-Experts (MoE) - a type of model architectures where only a fraction of model layers are active for any given input. This property allows MoE-based language models to generate tokens faster than their dense counterparts, but it also increases model size due to having multiple experts. Unfortunately, this makes state-of-the-art MoE language models difficult to run without high-end GPUs. In this work, we study the problem of running large MoE language models on consumer hardware with limited accelerator memory. We build upon parameter offloading algorithms and propose a novel strategy that accelerates offloading by taking advantage of innate properties of MoE LLMs. Using this…",
+   "tldr": "This work builds upon parameter offloading algorithms and proposes a novel strategy that accelerates offloading by taking advantage of innate properties of MoE LLMs.",
+   "citations": 200,
+   "influential": 49,
+   "cites_per_year": 67.1,
+   "upvotes": 7,
+   "code": "https://github.com/dvmazur/mixtral-offloading",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2312.17238",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.526,
+    "recency": 0.225,
+    "buzz": 0.471,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6588,
+    "influential": 0.6477
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Technical report",
+   "id": "2312.17238"
+  },
+  "2401.15947": {
+   "arxiv": "2401.15947",
+   "version": 5,
+   "doi": "10.1109/tmm.2026.3654458",
+   "title": "MoE-LLaVA: Mixture of Experts for Large Vision-Language Models",
+   "authors": [
+    "Bin Lin",
+    "Zhenyu Tang",
+    "Yang Ye",
+    "Jinfa Huang",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-29",
+   "venue": "IEEE Transactions on Multimedia",
+   "abstract": "Recently, remarkable progress has been made in scaling up Large Language Models (LLMs) through the use of the sparse Mixture-of-Expert (MoE) layers without significantly increasing computational cost. However, the transition from a pre-trained LLM to a sparse Large Vision-Language Model (LVLM) with MoE remains an open challenge. Directly fine-tuning an LLM to a sparse LVLM often leads to training collapse, characterized by (1) a large modality feature distribution gap and (2) expert load imbalance. This paper proposes a three-stage decoupled weight training process. In the first two stages, the model learns to adapt the LLM to an LVLM. In the third stage, the FFN weights from the second stage are used as lossless initialization for expert weights, effectively constructing a sparse model with a vast number of parameters while maintaining constant computational cost. Through extensive…",
+   "tldr": "A baseline for sparse LVLMs is established and empirical guidelines for exploring the sparse LVLMs are provided, which uniquely activates only the top-$k$ experts through routers during deployment, keeping the remaining experts inactive.",
+   "citations": 586,
+   "influential": 38,
+   "cites_per_year": 202.5,
+   "upvotes": 54,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1109/tmm.2026.3654458",
+   "signals": {
+    "relevance": 0.975,
+    "impact": 0.604,
+    "recency": 0.236,
+    "buzz": 0.907,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6231,
+    "influential": 0.7272
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "update author",
+   "id": "2401.15947"
+  },
+  "2407.06204": {
+   "arxiv": "2407.06204",
+   "version": 3,
+   "doi": "10.1109/tkde.2025.3554028",
+   "title": "A Survey on Mixture of Experts in Large Language Models",
+   "authors": [
+    "Weilin Cai",
+    "Juyong Jiang",
+    "Fan Wang",
+    "Jing Tang",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-06-26",
+   "venue": "IEEE Transactions on Knowledge and Data Engineering",
+   "abstract": "Large language models (LLMs) have garnered unprecedented advancements across diverse fields, ranging from natural language processing to computer vision and beyond. The prowess of LLMs is underpinned by their substantial model size, extensive and diverse datasets, and the vast computational power harnessed during training, all of which contribute to the emergent abilities of LLMs (e.g., in-context learning) that are not present in small models. Within this context, the mixture of experts (MoE) has emerged as an effective method for substantially scaling up model capacity with minimal computation overhead, gaining significant attention from academia and industry. Despite its growing prevalence, there lacks a systematic and comprehensive review of the literature on MoE. This survey seeks to bridge that gap, serving as an essential resource for researchers delving into the intricacies of…",
+   "tldr": "The structure of the MoE layer is introduced, followed by proposing a new taxonomy of MoE, and the core designs for various MoE models including both algorithmic and systemic aspects are overviewed, alongside collections of available open-source implementations, hyperparameter configurations and empirical evaluations.",
+   "citations": 883,
+   "influential": 19,
+   "cites_per_year": 355.2,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.36227/techrxiv.172055626.64129172/v1",
+   "signals": {
+    "relevance": 0.57,
+    "impact": 0.619,
+    "recency": 0.288,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.6201,
+    "influential": 0.5259
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "The first three authors contributed equally to this work; Accepted by TKDE",
+   "id": "2407.06204"
+  },
+  "2412.04139": {
+   "arxiv": "2412.04139",
+   "version": 4,
+   "doi": "10.48550/arxiv.2412.04139",
+   "title": "Monet: Mixture of Monosemantic Experts for Transformers",
+   "authors": [
+    "Jungwoo Park",
+    "Young Jin Ahn",
+    "Kee-Eung Kim",
+    "Jaewoo Kang"
+   ],
+   "year": 2024,
+   "date": "2024-12-05",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Understanding the internal computations of large language models (LLMs) is crucial for aligning them with human values and preventing undesirable behaviors like toxic content generation. However, mechanistic interpretability is hindered by polysemanticity -- where individual neurons respond to multiple, unrelated concepts. While Sparse Autoencoders (SAEs) have attempted to disentangle these features through sparse dictionary learning, they have compromised LLM performance due to reliance on post-hoc reconstruction loss. To address this issue, we introduce Mixture of Monosemantic Experts for Transformers (Monet) architecture, which incorporates sparse dictionary learning directly into end-to-end Mixture-of-Experts pretraining. Our novel expert decomposition method enables scaling the expert count to 262,144 per layer while total parameters scale proportionally to the square root of the…",
+   "tldr": "Mixture of Monosemantic Experts for Transformers (Monet) architecture is introduced, which incorporates sparse dictionary learning directly into end-to-end Mixture-of-Experts pretraining and enables scaling the expert count to 262,144 per layer while total parameters scale proportionally to the square root of the number of experts.",
+   "citations": 27,
+   "influential": 0,
+   "cites_per_year": 13.2,
+   "upvotes": 13,
+   "code": "https://github.com/dmis-lab/monet",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/382c35d1a57c07055dfcba58dd39e012-Abstract-Conference.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.309,
+    "recency": 0.361,
+    "buzz": 0.597,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6177,
+    "influential": 0.5477
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "id": "2412.04139"
+  },
+  "2407.01906": {
+   "arxiv": "2407.01906",
+   "version": 2,
+   "doi": "10.18653/v1/2024.emnlp-main.46",
+   "title": "Let the Expert Stick to His Last: Expert-Specialized Fine-Tuning for Sparse Architectural Large Language Models",
+   "authors": [
+    "Zihan Wang",
+    "Deli Chen",
+    "Damai Dai",
+    "Runxin Xu",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "Parameter-efficient fine-tuning ( PEFT ) is crucial for customizing Large Language Models (LLMs) with constrained resource. Although there have been various PEFT methods for dense-architecture LLMs, PEFT for sparse-architecture LLMs is still underexplored. In this work, we study the PEFT method for LLMs with the Mixture-of-Experts (MoE) architecture and the contents of this work are mainly threefold: (1) We investigate the dispersion degree of the activated experts in customized tasks, and found that the routing distribution for specific task tend to be highly concentrated, while the distribution of activated experts varies significantly across different tasks. (2) We propose the expert-specialized fine-tuning method, which tunes the experts most relevant to downstream tasks while freezing the other experts; experimental results demonstrate that our method not only improves the tuning…",
+   "tldr": "This work proposes the expert-specialized fine-tuning method, which tunes the experts most relevant to downstream tasks while freezing the other experts; experimental results demonstrate that this method not only improves the tuning efficiency, but also matches or even surpasses the performance of full-parameter fine-tuning.",
+   "citations": 65,
+   "influential": 4,
+   "cites_per_year": 21.9,
+   "upvotes": 44,
+   "code": "https://github.com/deepseek-ai/esft",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://dx.doi.org/10.18653/v1/2024.emnlp-main.46",
+   "signals": {
+    "relevance": 0.9,
+    "impact": 0.33,
+    "recency": 0.227,
+    "buzz": 0.861,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5994,
+    "influential": 0.549
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "id": "2407.01906"
+  },
+  "2508.18672": {
+   "arxiv": "2508.18672",
+   "version": 3,
+   "doi": "10.48550/arxiv.2508.18672",
+   "title": "Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks",
+   "authors": [
+    "Nakamura, Taishi",
+    "Satoki Ishikawa",
+    "Kawamura, Masaki",
+    "Okamoto, Takumi",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-08-26",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Empirical scaling laws have driven the evolution of large language models (LLMs), yet their coefficients shift whenever the model architecture or data pipeline changes. Mixture-of-Experts (MoE) models, now standard in state-of-the-art systems, introduce a new sparsity dimension that current dense-model frontiers overlook. We investigate how MoE sparsity influences two distinct capability regimes: memorization skills and reasoning skills. By training MoE families that vary total parameters, active parameters, and top-$k$ routing under fixed compute budgets, we disentangle pre-training loss from downstream accuracy. Our results reveal two principles. First, Active FLOPs: models with identical training loss but greater active compute achieve higher reasoning accuracy. Second, Total tokens per parameter (TPP): memorization tasks improve with more parameters, while reasoning tasks benefit…",
+   "tldr": "It is argued that optimal MoE sparsity must be determined jointly by active FLOPs and TPP, revising the classical picture of compute-optimal scaling.",
+   "citations": 7,
+   "influential": 0,
+   "cites_per_year": 5.3,
+   "upvotes": 10,
+   "code": "https://github.com/rioyokotalab/optimal-sparsity",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/ab5492f57995409351cbf1a1cdf5f1a4-Abstract-Conference.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.215,
+    "recency": 0.517,
+    "buzz": 0.543,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5992,
+    "influential": 0.4984,
+    "trending": 0.6623
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted as an oral at ICLR 2026",
+   "noticed": true,
+   "id": "2508.18672"
+  },
+  "2412.19437": {
+   "arxiv": "2412.19437",
+   "version": 2,
+   "doi": "10.48550/arxiv.2412.19437",
+   "title": "DeepSeek-V3 Technical Report",
+   "authors": [
+    "DeepSeek-AI",
+    "Aixin Liu",
+    "Bei Feng",
+    "Bing Xue",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-12-27",
+   "abstract": "We present DeepSeek-V3, a strong Mixture-of-Experts (MoE) language model with 671B total parameters with 37B activated for each token. To achieve efficient inference and cost-effective training, DeepSeek-V3 adopts Multi-head Latent Attention (MLA) and DeepSeekMoE architectures, which were thoroughly validated in DeepSeek-V2. Furthermore, DeepSeek-V3 pioneers an auxiliary-loss-free strategy for load balancing and sets a multi-token prediction training objective for stronger performance. We pre-train DeepSeek-V3 on 14.8 trillion diverse and high-quality tokens, followed by Supervised Fine-Tuning and Reinforcement Learning stages to fully harness its capabilities. Comprehensive evaluations reveal that DeepSeek-V3 outperforms other open-source models and achieves performance comparable to leading closed-source models. Despite its excellent performance, DeepSeek-V3 requires only 2.788M H800…",
+   "tldr": "Comprehensive evaluations reveal that DeepSeek-V3 outperforms other open-source models and achieves performance comparable to leading closed-source models.",
+   "citations": 10523,
+   "influential": 0,
+   "cites_per_year": 5308.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2412.19437",
+   "signals": {
+    "relevance": 0.683,
+    "impact": 1.0,
+    "recency": 0.372,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.596,
+    "influential": 0.7735
+   },
+   "sources": [
+    "openalex-cited",
+    "arxiv-meta"
+   ],
+   "id": "2412.19437"
+  },
+  "2409.02060": {
+   "arxiv": "2409.02060",
+   "version": 2,
+   "doi": "10.48550/arxiv.2409.02060",
+   "title": "OLMoE: Open Mixture-of-Experts Language Models",
+   "authors": [
+    "Niklas Muennighoff",
+    "Luca Soldaini",
+    "Dirk Groeneveld",
+    "Kyle Lo",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-09-03",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "We introduce OLMoE, a fully open, state-of-the-art language model leveraging sparse Mixture-of-Experts (MoE). OLMoE-1B-7B has 7 billion (B) parameters but uses only 1B per input token. We pretrain it on 5 trillion tokens and further adapt it to create OLMoE-1B-7B-Instruct. Our models outperform all available models with similar active parameters, even surpassing larger ones like Llama2-13B-Chat and DeepSeekMoE-16B. We present various experiments on MoE training, analyze routing in our model showing high specialization, and open-source all aspects of our work: model weights, training data, code, and logs.",
+   "tldr": "This work introduces OLMoE, a fully open, state-of-the-art language model leveraging sparse Mixture-of-Experts (MoE), and presents various experiments on MoE training, analyzes routing in the model showing high specialization, and open-source all aspects of the work: model weights, training data, code, and logs.",
+   "citations": 604,
+   "influential": 75,
+   "cites_per_year": 262.9,
+   "upvotes": 82,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/9b224ace8963c9385ad5e2b5c9039b97-Abstract-Conference.html",
+   "signals": {
+    "relevance": 0.81,
+    "impact": 0.656,
+    "recency": 0.317,
+    "buzz": 1.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5953,
+    "influential": 0.7197
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "63 pages (24 main), 36 figures, 17 tables",
+   "id": "2409.02060"
+  },
+  "2401.04088": {
+   "arxiv": "2401.04088",
+   "version": 1,
+   "doi": "10.48550/arxiv.2401.04088",
+   "title": "Mixtral of Experts",
+   "authors": [
+    "Albert Q. Jiang",
+    "Alexandre Sablayrolles",
+    "Antoine Roux",
+    "Arthur Mensch",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-08",
+   "abstract": "We introduce Mixtral 8x7B, a Sparse Mixture of Experts (SMoE) language model. Mixtral has the same architecture as Mistral 7B, with the difference that each layer is composed of 8 feedforward blocks (i.e. experts). For every token, at each layer, a router network selects two experts to process the current state and combine their outputs. Even though each token only sees two experts, the selected experts can be different at each timestep. As a result, each token has access to 47B parameters, but only uses 13B active parameters during inference. Mixtral was trained with a context size of 32k tokens and it outperforms or matches Llama 2 70B and GPT-3.5 across all evaluated benchmarks. In particular, Mixtral vastly outperforms Llama 2 70B on mathematics, code generation, and multilingual benchmarks. We also provide a model fine-tuned to follow instructions, Mixtral 8x7B - Instruct, that…",
+   "tldr": "This work introduces Mixtral 8x7B, a Sparse Mixture of Experts (SMoE) language model that vastly outperforms Llama 2 70B on mathematics, code generation, and multilingual benchmarks and provides a model fine-tuned to follow instructions, Mixtral 8x7B - Instruct, that surpasses GPT-3.5 Turbo, Claude-2.1, Gemini Pro, and Llama 2 70B - chat model on human benchmarks.",
+   "citations": 5289,
+   "influential": 228,
+   "cites_per_year": 1792.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2401.04088",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.864,
+    "recency": 0.229,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5899,
+    "influential": 0.7267
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "See more details at https://mistral.ai/news/mixtral-of-experts/",
+   "id": "2401.04088"
+  },
+  "2209.01667": {
+   "arxiv": "2209.01667",
+   "version": 1,
+   "doi": "10.48550/arxiv.2209.01667",
+   "title": "A Review of Sparse Expert Models in Deep Learning",
+   "authors": [
+    "William Fedus",
+    "Jeff Dean",
+    "Barret Zoph"
+   ],
+   "year": 2022,
+   "date": "2022-09-04",
+   "abstract": "Sparse expert models are a thirty-year old concept re-emerging as a popular architecture in deep learning. This class of architecture encompasses Mixture-of-Experts, Switch Transformers, Routing Networks, BASE layers, and others, all with the unifying idea that each example is acted on by a subset of the parameters. By doing so, the degree of sparsity decouples the parameter count from the compute per example allowing for extremely large, but efficient models. The resulting models have demonstrated significant improvements across diverse domains such as natural language processing, computer vision, and speech recognition. We review the concept of sparse expert models, provide a basic description of the common algorithms, contextualize the advances in the deep learning era, and conclude by highlighting areas for future work.",
+   "tldr": "The concept of sparse expert models is reviewed, a basic description of the common algorithms is provided, the advances in the deep learning era are contextualized, and areas for future work are highlighted.",
+   "citations": 264,
+   "influential": 13,
+   "cites_per_year": 61.5,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2209.01667",
+   "signals": {
+    "relevance": 0.63,
+    "impact": 0.46,
+    "recency": 0.116,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.5898,
+    "influential": 0.4478
+   },
+   "sources": [
+    "openalex",
+    "arxiv"
+   ],
+   "comment": "23 pages",
+   "id": "2209.01667"
+  },
+  "2405.04434": {
+   "arxiv": "2405.04434",
+   "version": 5,
+   "doi": "10.48550/arxiv.2405.04434",
+   "title": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+   "authors": [
+    "DeepSeek-AI",
+    "Aixin Liu",
+    "Bei Feng",
+    "Bin Wang",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-05-07",
+   "abstract": "We present DeepSeek-V2, a strong Mixture-of-Experts (MoE) language model characterized by economical training and efficient inference. It comprises 236B total parameters, of which 21B are activated for each token, and supports a context length of 128K tokens. DeepSeek-V2 adopts innovative architectures including Multi-head Latent Attention (MLA) and DeepSeekMoE. MLA guarantees efficient inference through significantly compressing the Key-Value (KV) cache into a latent vector, while DeepSeekMoE enables training strong models at an economical cost through sparse computation. Compared with DeepSeek 67B, DeepSeek-V2 achieves significantly stronger performance, and meanwhile saves 42.5% of training costs, reduces the KV cache by 93.3%, and boosts the maximum generation throughput to 5.76 times. We pretrain DeepSeek-V2 on a high-quality and multi-source corpus consisting of 8.1T tokens, and…",
+   "tldr": "Evaluation results show that, even with only 21B activated parameters, DeepSeek-V2 and its chat versions still achieve top-tier performance among open-source models.",
+   "citations": 2311,
+   "influential": 169,
+   "cites_per_year": 881.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2405.04434",
+   "signals": {
+    "relevance": 0.83,
+    "impact": 0.792,
+    "recency": 0.27,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.583,
+    "influential": 0.6981
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2405.04434"
+  },
+  "2101.03961": {
+   "arxiv": "2101.03961",
+   "version": 3,
+   "doi": "10.48550/arxiv.2101.03961",
+   "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+   "authors": [
+    "William Fedus",
+    "Barret Zoph",
+    "Noam Shazeer"
+   ],
+   "year": 2021,
+   "date": "2021-01-11",
+   "abstract": "In deep learning, models typically reuse the same parameters for all inputs. Mixture of Experts (MoE) defies this and instead selects different parameters for each incoming example. The result is a sparsely-activated model -- with outrageous numbers of parameters -- but a constant computational cost. However, despite several notable successes of MoE, widespread adoption has been hindered by complexity, communication costs and training instability -- we address these with the Switch Transformer. We simplify the MoE routing algorithm and design intuitive improved models with reduced communication and computational costs. Our proposed training techniques help wrangle the instabilities and we show large sparse models may be trained, for the first time, with lower precision (bfloat16) formats. We design models based off T5-Base and T5-Large to obtain up to 7x increases in pre-training speed…",
+   "tldr": "This work simplifies the MoE routing algorithm and design intuitive improved models with reduced communication and computational costs and shows large sparse models may be trained, for the first time, with lower precision formats.",
+   "citations": 5834,
+   "influential": 641,
+   "cites_per_year": 982.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2101.03961",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.862,
+    "recency": 0.051,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5806,
+    "influential": 0.7167
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "JMLR",
+   "id": "2101.03961"
+  },
+  "1701.06538": {
+   "arxiv": "1701.06538",
+   "version": 1,
+   "doi": "10.48550/arxiv.1701.06538",
+   "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+   "authors": [
+    "Noam Shazeer",
+    "Azalia Mirhoseini",
+    "Krzysztof Maziarz",
+    "Andy Davis",
+    "et al."
+   ],
+   "year": 2017,
+   "date": "2017-01-23",
+   "abstract": "The capacity of a neural network to absorb information is limited by its number of parameters. Conditional computation, where parts of the network are active on a per-example basis, has been proposed in theory as a way of dramatically increasing model capacity without a proportional increase in computation. In practice, however, there are significant algorithmic and performance challenges. In this work, we address these challenges and finally realize the promise of conditional computation, achieving greater than 1000x improvements in model capacity with only minor losses in computational efficiency on modern GPU clusters. We introduce a Sparsely-Gated Mixture-of-Experts layer (MoE), consisting of up to thousands of feed-forward sub-networks. A trainable gating network determines a sparse combination of these experts to use for each example. We apply the MoE to the tasks of language…",
+   "tldr": "This work introduces a Sparsely-Gated Mixture-of-Experts layer (MoE), consisting of up to thousands of feed-forward sub-networks, and applies the MoE to the tasks of language modeling and machine translation, where model capacity is critical for absorbing the vast quantities of knowledge available in the training corpora.",
+   "citations": 8195,
+   "influential": 605,
+   "cites_per_year": 827.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/1701.06538",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.846,
+    "recency": 0.007,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5743,
+    "influential": 0.7056
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "id": "1701.06538"
+  },
+  "2501.12370": {
+   "arxiv": "2501.12370",
+   "version": 3,
+   "doi": "10.48550/arxiv.2501.12370",
+   "title": "Parameters vs FLOPs: Scaling Laws for Optimal Sparsity for Mixture-of-Experts Language Models",
+   "authors": [
+    "Samira Abnar",
+    "Harshay Shah",
+    "Dan Busbridge",
+    "Ali, Alaaeldin Mohamed Elnouby",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-01-21",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Scaling the capacity of language models has consistently proven to be a reliable approach for improving performance and unlocking new capabilities. Capacity can be primarily defined by two dimensions: the number of model parameters and the compute per example. While scaling typically involves increasing both, the precise interplay between these factors and their combined contribution to overall capacity remains not fully understood. We explore this relationship in the context of sparse Mixture-of-Experts (MoEs), which allow scaling the number of parameters without proportionally increasing the FLOPs per example. We investigate how varying the sparsity level, i.e., the fraction of inactive parameters, impacts model's performance during pretraining and downstream few-shot evaluation. We find that under different constraints (e.g., parameter size and total training compute), there is an…",
+   "tldr": "This work investigates how varying the sparsity level, i.e., the fraction of inactive parameters, impacts model's performance during pretraining and downstream few-shot evaluation and finds that under different constraints, there is an optimal level of sparsity that improves both training efficiency and model performance.",
+   "citations": 96,
+   "influential": 8,
+   "cites_per_year": 50.2,
+   "upvotes": 11,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v267/abnar25a.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.423,
+    "recency": 0.385,
+    "buzz": 0.562,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5756,
+    "influential": 0.6081
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "id": "2501.12370"
+  },
+  "2112.06905": {
+   "arxiv": "2112.06905",
+   "version": 2,
+   "doi": "10.48550/arxiv.2112.06905",
+   "title": "GLaM: Efficient Scaling of Language Models with Mixture-of-Experts",
+   "authors": [
+    "Nan Du",
+    "Yanping Huang",
+    "Andrew M. Dai",
+    "Simon Tong",
+    "et al."
+   ],
+   "year": 2021,
+   "date": "2021-12-13",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Scaling language models with more data, compute and parameters has driven significant progress in natural language processing. For example, thanks to scaling, GPT-3 was able to achieve strong results on in-context learning tasks. However, training these large dense models requires significant amounts of computing resources. In this paper, we propose and develop a family of language models named GLaM (Generalist Language Model), which uses a sparsely activated mixture-of-experts architecture to scale the model capacity while also incurring substantially less training cost compared to dense variants. The largest GLaM has 1.2 trillion parameters, which is approximately 7x larger than GPT-3. It consumes only 1/3 of the energy used to train GPT-3 and requires half of the computation flops for inference, while still achieving better overall zero-shot and one-shot performance across 29 NLP…",
+   "tldr": "This paper proposes and develops a family of language models named GLaM (Generalist Language Model), which uses a sparsely activated mixture-of-experts architecture to scale the model capacity while also incurring substantially less training cost compared to dense variants.",
+   "citations": 1452,
+   "influential": 86,
+   "cites_per_year": 289.2,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v162/du22c.html",
+   "signals": {
+    "relevance": 0.77,
+    "impact": 0.67,
+    "recency": 0.081,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5251,
+    "influential": 0.6036
+   },
+   "sources": [
+    "openalex",
+    "cited-by-topic",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted to ICML 2022",
+   "id": "2112.06905"
+  },
+  "2401.06066": {
+   "arxiv": "2401.06066",
+   "version": 1,
+   "doi": "10.18653/v1/2024.acl-long.70",
+   "title": "DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models",
+   "authors": [
+    "Damai Dai",
+    "Chengqi Deng",
+    "Chenggang Zhao",
+    "R.x. Xu",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "abstract": "In the era of large language models, Mixture-of-Experts (MoE) is a promising architecture for managing computational costs when scaling up model parameters. However, conventional MoE architectures like GShard, which activate the top- K out of N experts, face challenges in ensuring expert specialization, i.e. each expert acquires non-overlapping and focused knowledge. In response, we propose the DeepSeekMoE architecture towards ultimate expert specialization. It involves two principal strategies: (1) finely segmenting the experts into mN ones and activating mK from them, allowing for a more flexible combination of activated experts; (2) isolating K s experts as shared ones, aiming at capturing common knowledge and mitigating redundancy in routed experts. Starting from a modest scale with 2B parameters, we demonstrate that DeepSeekMoE 2B achieves comparable performance with GShard 2.9B,…",
+   "tldr": "Preliminary efforts to scale up DeepSeekMoE to 145B parameters consistently validate its substantial advantages over the GShard architecture, and show its performance comparable with DeepSeek 67B, using only 28.5% (maybe even 18.2%) of computations.",
+   "citations": 1839,
+   "influential": 152,
+   "cites_per_year": 619.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2024.acl-long.70",
+   "signals": {
+    "relevance": 0.51,
+    "impact": 0.758,
+    "recency": 0.227,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4763,
+    "influential": 0.5813
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2401.06066"
+  },
+  "2507.13575": {
+   "arxiv": "2507.13575",
+   "version": 3,
+   "doi": "10.48550/arxiv.2507.13575",
+   "title": "Apple Intelligence Foundation Language Models: Tech Report 2025",
+   "authors": [
+    "Ethan Li",
+    "Anders Boesen Lindbo Larsen",
+    "Chen Zhang",
+    "Xiyou Zhou",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-07-17",
+   "abstract": "We introduce two multilingual, multimodal foundation language models that power Apple Intelligence features across Apple devices and services: i a 3B-parameter on-device model optimized for Apple silicon through architectural innovations such as KV-cache sharing and 2-bit quantization-aware training; and ii a scalable server model built on a novel Parallel-Track Mixture-of-Experts PT-MoE transformer that combines track parallelism, mixture-of-experts sparse computation, and interleaved global-local attention to deliver high quality with competitive cost on Apple's Private Cloud Compute platform. Both models are trained on large-scale multilingual and multimodal datasets sourced via responsible web crawling, licensed corpora, and high-quality synthetic data, then further refined with supervised fine-tuning and reinforcement learning on a new asynchronous platform. The resulting models…",
+   "tldr": "Two multilingual, multimodal foundation language models that power Apple Intelligence features across Apple devices and services are introduced, including a 3B-parameter on-device model optimized for Apple silicon through architectural innovations and a scalable server model built on a novel Parallel-Track Mixture-of-Experts PT-MoE transformer.",
+   "citations": 90,
+   "influential": 9,
+   "cites_per_year": 63.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2507.13575",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.446,
+    "recency": 0.489,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5585,
+    "influential": 0.5697,
+    "trending": 0.5413
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2507.13575"
+  },
+  "2611.40926": {
+   "arxiv": "2611.40926",
+   "version": 1,
+   "doi": "10.48550/arxiv.2611.40926",
+   "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+   "authors": [
+    "Qinglong Zhang",
+    "Yun Liu",
+    "Yunjia Xi",
+    "Junru Lu",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-11-30",
+   "abstract": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurrent states with sparsely attended, latent-compressed key-value caches, and four-stream Gated Residual connections regulate information flow across depth. To balance cross-modal fusion with modality-specific specialization, a single token-level modality label coordinates three mechanisms. Specifically, MMoE partitions always-active shared experts by modality while preserving a common routed pool, modality-aware Quantile Balancing regulates routed capacity using independent text and vision bias states without auxiliary losses, and text-selective Engram provides lexical N-gram…",
+   "tldr": "Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, is introduced, and a co-designed training stack fuses routing, shared-expert packing, and node-local memory lookups, complemented by continuous telemetry and event-triggered loss-spike attribution achieves strong performance.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 45,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2611.40926",
+   "signals": {
+    "relevance": 0.838,
+    "impact": 0.0,
+    "recency": 0.97,
+    "buzz": 0.866,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4657,
+    "influential": 0.3865,
+    "trending": 0.8008
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "42 pages, 9 figures, 6 tables",
+   "noticed": true,
+   "id": "2611.40926"
+  },
+  "2612.12933": {
+   "arxiv": "2612.12933",
+   "version": 3,
+   "doi": "10.48550/arxiv.2612.12933",
+   "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+   "authors": [
+    "Jiang Wu",
+    "Yutong Song",
+    "Hongbo Wang",
+    "Guanghe Cao",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-12-08",
+   "abstract": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We address this issue with a simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel. Given standard rotary attention, our method initializes rotary query-key biases via RoPE's frequency hierarchy into local-to-global lookback windows across heads, and rescales each head's output projection to match the initial variance of uniform attention. On a 5B-parameter MoE activating 8 of 512 routed experts per token, our initialization reaches the 20k-step validation loss of standard, local-convolution, and auxiliary-loss baselines using 39%, 26%, and 18% fewer tokens, respectively. It also activates attention across all layers and…",
+   "tldr": "A simple, hyperparameter-free multi-scale attention initialization based on the Poisson kernel that activates attention across all layers and keeps shallow experts actively learning without altering the model architecture or training objective.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 10,
+   "code": "https://github.com/jiangLLM/Poisson-Init",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2612.12933",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.0,
+    "recency": 0.98,
+    "buzz": 0.543,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5686,
+    "influential": 0.4033,
+    "trending": 0.7797
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2612.12933"
+  },
+  "2611.41781": {
+   "arxiv": "2611.41781",
+   "version": 1,
+   "doi": "10.48550/arxiv.2611.41781",
+   "title": "Scaling Mixture-of-Experts Image Generators with Better Representations",
+   "authors": [
+    "Junchen Liu",
+    "Wei Xiong",
+    "Ruofan Liang",
+    "Xuanchi Ren",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-11-30",
+   "abstract": "Sparse mixture-of-experts (MoE) architectures let language models grow to trillions of parameters while activating only 3-10% of them per token. Visual generators have not followed: most state-of-the-art models remain dense, and when experts are added while each token activates the same number of them, the gains eventually plateau. We call this the Sparsity Ceiling. The experts remain utilized, so routing collapse does not explain this plateau; instead, we argue that it stems from the semantically weak representations learned from reconstruction or denoising alone, which leave the experts little to specialize on. We introduce Repr-MoE, which grounds the generator in pretrained visual knowledge, either by aligning the denoiser's intermediate features with a frozen vision encoder or by generating in a semantic latent space, while retaining standard top-K routing. With stronger…",
+   "tldr": "Repr-MoE is introduced, which grounds the generator in pretrained visual knowledge, either by aligning the denoiser's intermediate features with a frozen vision encoder or by generating in a semantic latent space, while retaining standard top-K routing.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 5,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2611.41781",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.0,
+    "recency": 0.97,
+    "buzz": 0.405,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4912,
+    "influential": 0.389,
+    "trending": 0.7422
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "Project page: https://research.nvidia.com/labs/amri/projects/repr-moe/",
+   "noticed": true,
+   "id": "2611.41781"
+  },
+  "2612.04520": {
+   "arxiv": "2612.04520",
+   "version": 1,
+   "doi": "10.48550/arxiv.2612.04520",
+   "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+   "authors": [
+    "Mark Marosi"
+   ],
+   "year": 2026,
+   "date": "2026-12-02",
+   "abstract": "Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs exclusively inside calibration-cold experts while keeping every tensor shape, the parameter count, every attention layer, every shared expert, and both vocabulary matrices bit-identical. Triggered by an orthogonal router beacon, these cold-expert circuits execute multi-tenant arithmetic, continuous quantum simulation, in-weight backpropagation, cellular automata, three-dimensional ray casting, and a stateful three-map game engine across distinct MoE architectures. Across three representative compiled builds screened on five capability benchmarks and…",
+   "tldr": "Dominant-Beacon Orthogonal Preemption is introduced, a closed-form, zero-gradient compilation method that embeds stateful deterministic and continuous programs exclusively inside calibration-cold experts while keeping every tensor shape, the parameter count, every attention layer, every shared expert, and both vocabulary matrices bit-identical.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 2,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2612.04520",
+   "signals": {
+    "relevance": 0.925,
+    "impact": 0.0,
+    "recency": 0.975,
+    "buzz": 0.249,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4612,
+    "influential": 0.3512,
+    "trending": 0.6785
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2612.04520"
+  },
+  "2507.20984": {
+   "arxiv": "2507.20984",
+   "version": 2,
+   "title": "SmallThinker: A Family of Efficient Large Language Models Natively Trained for Local Deployment",
+   "authors": [
+    "Yixin Song",
+    "Zhenliang Xue",
+    "Dongliang Wei",
+    "Feiyang Chen",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-07-28",
+   "abstract": "While frontier large language models (LLMs) continue to push capability boundaries, their deployment remains confined to GPU-powered cloud infrastructure. We challenge this paradigm with SmallThinker, a family of LLMs natively designed - not adapted - for the unique constraints of local devices: weak computational power, limited memory, and slow storage. Unlike traditional approaches that mainly compress existing models built for clouds, we architect SmallThinker from the ground up to thrive within these limitations. Our innovation lies in a deployment-aware architecture that transforms constraints into design principles. First, We introduce a two-level sparse structure combining fine-grained Mixture-of-Experts (MoE) with sparse feed-forward networks, drastically reducing computational demands without sacrificing model capacity. Second, to conquer the I/O bottleneck of slow storage, we…",
+   "tldr": "This work introduces a two-level sparse structure combining fine-grained Mixture-of-Experts (MoE) with sparse feed-forward networks, drastically reducing computational demands without sacrificing model capacity, and designs a pre-attention router that enables the co-designed inference engine to prefetch expert parameters from storage while computing attention.",
+   "citations": 13,
+   "influential": 1,
+   "cites_per_year": 9.3,
+   "upvotes": 59,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "signals": {
+    "relevance": 0.725,
+    "impact": 0.222,
+    "recency": 0.497,
+    "buzz": 0.927,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4667,
+    "influential": 0.4572,
+    "trending": 0.6568
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "noticed": true,
+   "id": "2507.20984"
+  },
+  "2611.11533": {
+   "arxiv": "2611.11533",
+   "version": 2,
+   "doi": "10.48550/arxiv.2611.11533",
+   "title": "Ostinato: Low-Latency CPU-GPU MoE Inference for Local Agents",
+   "authors": [
+    "Junning Zhu",
+    "Jianxiong Guo"
+   ],
+   "year": 2026,
+   "date": "2026-11-08",
+   "abstract": "Language-model agents increasingly run on local workstations with consumer GPUs, where quantized mixture-of-experts (MoE) models split routed experts between GPU and host memory. Prefix-cached agent sessions alternate single-token decode with short tool-return prefills, typically up to a few hundred tokens. Short tool turns touch more experts than consumer GPUs can hold, yet direct roughly 85% of DeepSeek-V4-Flash's routes to a static GPU pool while leaving 3.3-5.5 tokens per cold expert. Widely used local engines such as llama.cpp and KTransformers either copy tens of gigabytes over PCIe per turn, compute every route on the CPU while idling resident GPU experts, or budget GPU memory by whole layers and uniform per-layer quotas. We present Ostinato, a CPU-GPU MoE engine that reuses one static cross-layer GPU pool in place across every forward pass. During decode and short tool turns,…",
+   "tldr": "Olinato is presented, a CPU-GPU MoE engine that reuses one static cross-layer GPU pool in place across every forward pass and finishes sessions fastest across seven agent workloads, one to four GPUs, and up to eight concurrent sessions, while its cross-layer pool speeds up 335 GB DeepSeek-V4.1-Flash.",
+   "citations": 5,
+   "influential": 2,
+   "cites_per_year": 10.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2611.11533",
+   "signals": {
+    "relevance": 0.85,
+    "impact": 0.247,
+    "recency": 0.942,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4864,
+    "influential": 0.438,
+    "trending": 0.6048
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2611.11533"
+  },
+  "2608.24763": {
+   "arxiv": "2608.24763",
+   "version": 2,
+   "doi": "10.5244/c.40.343",
+   "title": "MoTE: Mixture of Task Experts for Multi-Task Video Understanding",
+   "authors": [
+    "Muhammad Asad Ali",
+    "Umar Khan",
+    "Nadia Robertini",
+    "Didier Stricker"
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue": "British Machine Vision Conference (BMVC)",
+   "abstract": "Procedural video-language models must solve heterogeneous tasks from the same visual evidence, including action recognition, forecasting, and procedure prediction. Dense transformer decoders share the same feed-forward networks across tasks, which can entangle task behavior and make controlled capability expansion difficult. Sparse Mixture-of-Experts (MoE) decoders provide conditional computation, but token-level learned routing is not naturally aligned with task-level procedural objectives. We propose MoTE (Mixture of Task Experts), a decoder architecture that converts large language model feed-forward networks into task-specific experts while keeping the multimodal backbone shared. Each example follows one sample-level task route, so active task-expert computation remains independent of the number of stored task experts. We instantiate this design as VideoLLM-MoTE and evaluate it on…",
+   "tldr": "This work proposes MoTE (Mixture of Task Experts), a decoder architecture that converts large language model feed-forward networks into task-specific experts while keeping the multimodal backbone shared and evaluates it on five COIN benchmarks using explicit task routes.",
+   "citations": 0,
+   "influential": 0,
+   "cites_per_year": 0.0,
+   "upvotes": 2,
+   "code": "https://github.com/pyxploiter/videollm-mote",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2608.24763",
+   "signals": {
+    "relevance": 0.95,
+    "impact": 0.0,
+    "recency": 0.616,
+    "buzz": 0.249,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5207,
+    "influential": 0.3407,
+    "trending": 0.5796
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "Accepted at BMVC 2026. 32 pages, 4 figures, 15 tables, including supplementary material",
+   "noticed": true,
+   "id": "2608.24763"
+  },
+  "2610.30732": {
+   "arxiv": "2610.30732",
+   "version": 1,
+   "doi": "10.48550/arxiv.2610.30732",
+   "title": "SmolVLA-MoE: Sparse Mixture-of-Experts for Efficient Multi-Task Robotic Manipulation",
+   "authors": [
+    "Shiyang Zhang",
+    "Miao Yang",
+    "Zhengda Li",
+    "Yang Shao",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-10-22",
+   "abstract": "Vision-Language-Action (VLA) models have shown promising results in multi-task robotic manipulation by leveraging visual and language understanding for action generation. However, existing lightweight VLA models employ a single dense action expert to handle all tasks, which limits their multi-task capability under constrained computational budgets. To address this issue, we propose SmolVLA-MoE, a novel framework that introduces sparse Mixture-of-Experts (MoE) into the FFN layers of the action expert in VLA models. SmolVLA-MoE replaces dense FFN layers with multiple parallel expert FFNs and a token-level router, enabling each token to adaptively select the most suitable expert for action generation. We further introduce a shared expert with a tunable weight parameter to balance the inheritance of pre-trained capabilities and task-specific expert specialization. Through sparse…",
+   "tldr": "SmolVLA-MoE is proposed, a novel framework that introduces sparse Mixture-of-Experts (MoE) into the FFN layers of the action expert in VLA models, and introduces a shared expert with a tunable weight parameter to balance the inheritance of pre-trained capabilities and task-specific expert specialization.",
+   "citations": 3,
+   "influential": 0,
+   "cites_per_year": 6.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2610.30732",
+   "signals": {
+    "relevance": 0.738,
+    "impact": 0.227,
+    "recency": 0.923,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4468,
+    "influential": 0.3924,
+    "trending": 0.5579
+   },
+   "sources": [
+    "arxiv-new",
+    "openalex"
+   ],
+   "comment": "16 pages, 5 figures, 4 tables; conference paper prepared for IROS2027",
+   "noticed": true,
+   "id": "2610.30732"
+  },
+  "2511.04805": {
+   "arxiv": "2511.04805",
+   "version": 2,
+   "doi": "10.48550/arxiv.2511.04805",
+   "title": "PuzzleMoE: Efficient Compression of Large Mixture-of-Experts Models via Sparse Expert Merging and Bit-packed inference",
+   "authors": [
+    "Yushu Zhao",
+    "Zheng Wang",
+    "Minjia Zhang"
+   ],
+   "year": 2025,
+   "date": "2025-11-06",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Mixture-of-Experts (MoE) models have shown strong potential in scaling language models efficiently by activating only a small subset of experts per input. However, their widespread deployment remains limited due to the high memory overhead associated with storing all expert parameters, particularly as the number of experts increases. To address this challenge, prior works have explored expert dropping and merging strategies, yet they often suffer from performance drop at high compression ratios. In this paper, we introduce PuzzleMoE, a training-free MoE compression method that achieves both high accuracy and efficient inference through two key innovations: First, PuzzleMoE performs sparse expert merging by identifying element-wise weight redundancy and specialization. It uses a dual-mask to capture both shared and expert-specific parameters. Second, to avoid the overhead of storing…",
+   "tldr": "P PuzzleMoE is introduced, a training-free MoE compression method that achieves both high accuracy and efficient inference through two key innovations: first, PuzzleMoE performs sparse expert merging by identifying element-wise weight redundancy and specialization, and second, it introduces a bit-packed encoding scheme that reuses underutilized exponent bits, enabling efficient MoE inference on GPUs.",
+   "citations": 11,
+   "influential": 1,
+   "cites_per_year": 9.8,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v306/zhao26ay.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.226,
+    "recency": 0.571,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5075,
+    "influential": 0.4528,
+    "trending": 0.5439
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2511.04805"
+  },
+  "2601.17616": {
+   "arxiv": "2601.17616",
+   "version": 3,
+   "doi": "10.48550/arxiv.2601.17616",
+   "title": "Split-on-Share: Mixture of Sparse Experts for Task-Agnostic Continual Learning",
+   "authors": [
+    "Fatema Siddika",
+    "Md Anwar Hossen",
+    "Tanwi Mallick",
+    "Ali Jannesari"
+   ],
+   "year": 2026,
+   "date": "2026-01-24",
+   "abstract": "Continual learning in Large Language Models (LLMs) is hindered by the plasticity-stability dilemma, where acquiring new capabilities often leads to catastrophic forgetting of previous knowledge. Existing methods typically treat parameters uniformly, failing to distinguish between specific task knowledge and shared capabilities. We introduce Mixture of Sparse Experts for Task-Agnostic Continual Learning, referred to as SETA, a framework that resolves the plasticity-stability conflict by decomposing the model into modular subspaces. Unlike standard updates, where tasks compete for the same parameters, SETA separates knowledge into unique experts, designed to isolate task-specific patterns, and shared experts, responsible for capturing common features. This structure is maintained through elastic weight anchoring, which protects critical shared knowledge and enables a unified gating…",
+   "citations": 4,
+   "cites_per_year": 4.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2601.17616",
+   "signals": {
+    "relevance": 0.95,
+    "impact": 0.197,
+    "recency": 0.634,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4884,
+    "influential": 0.425,
+    "trending": 0.5424
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "we are updating the paper with code base",
+   "noticed": true,
+   "id": "2601.17616"
+  }
+ },
+ "weights": {
+  "start_here": {
+   "relevance": 0.3,
+   "impact": 0.25,
+   "recency": 0.05,
+   "buzz": 0.05,
+   "learner": 0.35
+  },
+  "influential": {
+   "relevance": 0.3,
+   "impact": 0.55,
+   "recency": 0.05,
+   "buzz": 0.1,
+   "learner": 0.0
+  },
+  "trending": {
+   "relevance": 0.35,
+   "impact": 0.1,
+   "recency": 0.3,
+   "buzz": 0.25,
+   "learner": 0.0
+  }
+ },
+ "failed": []
+}

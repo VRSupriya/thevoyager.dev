@@ -1,0 +1,1282 @@
+{
+ "slug": "evaluation",
+ "title": "Evaluating language models",
+ "blurb": "How we measure what models can do, and why benchmarks can mislead.",
+ "query": "evaluating large language models benchmark",
+ "generated": "2026-12-21",
+ "candidates": 125,
+ "classic": "2211.09110",
+ "reading_path": [
+  {
+   "why": "The classic: where it started",
+   "id": "2211.09110"
+  },
+  {
+   "why": "The map: a survey of the field",
+   "id": "2307.03109"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2306.05685"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2009.03300"
+  },
+  {
+   "why": "Where it's going now",
+   "id": "2508.18124"
+  }
+ ],
+ "lists": {
+  "start_here": [
+   "2307.03109",
+   "2308.15363",
+   "2309.17012",
+   "2306.13394",
+   "2305.12474",
+   "2306.05685",
+   "2310.14542",
+   "2009.03300",
+   "2305.11747",
+   "2505.13220",
+   "2410.18902",
+   "2411.00640"
+  ],
+  "influential": [
+   "2306.05685",
+   "2009.03300",
+   "2306.13394",
+   "2307.03109",
+   "2308.15363",
+   "2305.11747",
+   "2411.00640",
+   "2206.10498",
+   "2309.17012",
+   "2311.17600",
+   "2211.09110",
+   "2305.12474"
+  ],
+  "trending": [
+   "2508.18124",
+   "2610.26185",
+   "2507.10216",
+   "2607.01829",
+   "2603.01343",
+   "2509.17677",
+   "2509.20374",
+   "2605.29170",
+   "2601.07020",
+   "2512.23565",
+   "2601.06193",
+   "2511.20697"
+  ]
+ },
+ "papers": {
+  "2307.03109": {
+   "arxiv": "2307.03109",
+   "version": 9,
+   "doi": "10.1145/3641289",
+   "title": "A Survey on Evaluation of Large Language Models",
+   "authors": [
+    "Yupeng Chang",
+    "Xu Wang",
+    "Jindong Wang",
+    "Yuan Wu",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-07-06",
+   "venue": "ACM Transactions on Intelligent Systems and Technology",
+   "abstract": "Large language models (LLMs) are gaining increasing popularity in both academia and industry, owing to their unprecedented performance in various applications. As LLMs continue to play a vital role in both research and daily use, their evaluation becomes increasingly critical, not only at the task level, but also at the society level for better understanding of their potential risks. Over the past years, significant efforts have been made to examine LLMs from various perspectives. This paper presents a comprehensive review of these evaluation methods for LLMs, focusing on three key dimensions: what to evaluate, where to evaluate, and how to evaluate. Firstly, we provide an overview from the perspective of evaluation tasks, encompassing general natural language processing tasks, reasoning, medical usage, ethics, educations, natural and social sciences, agent applications, and other…",
+   "tldr": "This paper presents a comprehensive review of these evaluation methods for LLMs, focusing on three key dimensions: what to evaluate, where to evaluate, and how to evaluate, and offers invaluable insights to researchers in the realm of LLMs evaluation.",
+   "citations": 6736,
+   "influential": 165,
+   "cites_per_year": 1946.5,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2307.03109",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.832,
+    "recency": 0.177,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.7369,
+    "influential": 0.7065
+   },
+   "sources": [
+    "pinned",
+    "openalex"
+   ],
+   "comment": "Accepted by ACM Transactions on Intelligent Systems and Technology (TIST); 45 pages; More recent works; https://llm-eval.github.io/",
+   "id": "2307.03109"
+  },
+  "2308.15363": {
+   "arxiv": "2308.15363",
+   "version": 4,
+   "doi": "10.14778/3641204.3641221",
+   "title": "Text-to-SQL Empowered by Large Language Models: A Benchmark Evaluation",
+   "authors": [
+    "Dawei Gao",
+    "Haibin Wang",
+    "Yaliang Li",
+    "Xiuyu Sun",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-08-29",
+   "venue": "Proceedings of the VLDB Endowment",
+   "abstract": "Large language models (LLMs) have emerged as a new paradigm for Text-to-SQL task. However, the absence of a systematical benchmark inhibits the development of designing effective, efficient and economic LLM-based Text-to-SQL solutions. To address this challenge, in this paper, we first conduct a systematical and extensive comparison over existing prompt engineering methods, including question representation, example selection and example organization, and with these experimental results, we elaborate their pros and cons. Based on these findings, we propose a new integrated solution, named DAIL-SQL, which refreshes the Spider leaderboard with 86.6% execution accuracy and sets a new bar. To explore the potential of open-source LLM, we investigate them in various scenarios, and further enhance their performance with supervised fine-tuning. Our explorations highlight open-source LLMs'…",
+   "tldr": "A systematical and extensive comparison over existing prompt engineering methods, including question representation, example selection and example organization, are conducted, and with these experimental results, their pros and cons are elaborated.",
+   "citations": 1124,
+   "influential": 173,
+   "cites_per_year": 339.3,
+   "upvotes": 0,
+   "code": "https://github.com/beachwang/dail-sql",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2308.15363",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.689,
+    "recency": 0.191,
+    "buzz": 0.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6743,
+    "influential": 0.6885
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "We have released code on https://github.com/BeachWang/DAIL-SQL",
+   "id": "2308.15363"
+  },
+  "2309.17012": {
+   "arxiv": "2309.17012",
+   "version": 3,
+   "doi": "10.18653/v1/2024.findings-acl.29",
+   "title": "Benchmarking Cognitive Biases in Large Language Models as Evaluators",
+   "authors": [
+    "Ryan Koo",
+    "Minhwa Lee",
+    "Vipul Raheja",
+    "Jong Inn Park",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-09-29",
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "abstract": "Large Language Models (LLMs) have recently been shown to be effective as automatic evaluators with simple prompting and in-context learning. In this work, we assemble 16 LLMs encompassing four different size ranges and evaluate their output responses by preference ranking from the other LLMs as evaluators, such as System Star is better than System Square. We then evaluate the quality of ranking outputs introducing the Cognitive Bias Benchmark for LLMs as Evaluators (CoBBLer), a benchmark to measure six different cognitive biases in LLM evaluation outputs, such as the Egocentric bias where a model prefers to rank its own outputs highly in evaluation. We find that LLMs are biased text quality evaluators, exhibiting strong indications on our bias benchmark (40% of comparisons made by all models) within each of their evaluations that question their robustness as evaluators. Furthermore, we…",
+   "tldr": "This work assembles 15 LLMs of four different size ranges and evaluates their output responses by preference ranking from the other LLMs as evaluators, finding that LLMs are biased text quality evaluators.",
+   "citations": 436,
+   "influential": 17,
+   "cites_per_year": 135.1,
+   "upvotes": 3,
+   "code": "https://github.com/minnesotanlp/cobbler",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2024.findings-acl.29",
+   "signals": {
+    "relevance": 0.96,
+    "impact": 0.523,
+    "recency": 0.199,
+    "buzz": 0.354,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6389,
+    "influential": 0.621
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Publishsed at ACL 2024. 29 pages, 9 figures, 14 tables",
+   "id": "2309.17012"
+  },
+  "2306.13394": {
+   "arxiv": "2306.13394",
+   "version": 5,
+   "doi": "10.52202/085713-4899",
+   "title": "MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models",
+   "authors": [
+    "Chaoyou Fu",
+    "Peixian Chen",
+    "Yunhang Shen",
+    "Yulei Qin",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-06-23",
+   "venue": "neural information processing systems",
+   "abstract": "Multimodal Large Language Model (MLLM) relies on the powerful LLM to perform multimodal tasks, showing amazing emergent abilities in recent studies, such as writing poems based on an image. However, it is difficult for these case studies to fully reflect the performance of MLLM, lacking a comprehensive evaluation. In this paper, we fill in this blank, presenting the first comprehensive MLLM Evaluation benchmark MME. It measures both perception and cognition abilities on a total of 14 subtasks. In order to avoid data leakage that may arise from direct use of public datasets for evaluation, the annotations of instruction-answer pairs are all manually designed. The concise instruction design allows us to fairly compare MLLMs, instead of struggling in prompt engineering. Besides, with such an instruction, we can also easily carry out quantitative statistics. A total of 30 advanced MLLMs…",
+   "tldr": "A total of 30 advanced MLLMs are comprehensively evaluated on the first comprehensive MLLM Evaluation benchmark MME, which suggests that existing MLLMs still have a large room for improvement, but also reveals the potential directions for the subsequent model optimization.",
+   "citations": 2352,
+   "influential": 276,
+   "cites_per_year": 672.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/085713-4899",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.764,
+    "recency": 0.174,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6222,
+    "influential": 0.7289
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "NeurIPS DB 2025 Spotlight, Project Page: https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models/tree/Evaluation",
+   "id": "2306.13394"
+  },
+  "2305.12474": {
+   "arxiv": "2305.12474",
+   "version": 4,
+   "doi": "10.48550/arxiv.2305.12474",
+   "title": "Evaluating the Performance of Large Language Models on GAOKAO Benchmark",
+   "authors": [
+    "Xiaotian Zhang",
+    "Chunyang Li",
+    "Yi Zong",
+    "Zhengyu Ying",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-05-21",
+   "abstract": "Large Language Models(LLMs) have demonstrated remarkable performance across various natural language processing tasks; however, how to comprehensively and accurately assess their performance becomes an urgent issue to be addressed. This paper introduces GAOKAO-Bench, an intuitive benchmark that employs questions from the Chinese GAOKAO examination as test samples, including both subjective and objective questions. To align with human examination methods, we design a method based on zero-shot settings to evaluate the performance of LLMs. With human evaluation, we obtain the converted total score of LLMs, including GPT-4, ChatGPT and ERNIE-Bot. Our findings reveal that LLMs have achieved competitive scores in Chinese GAOKAO examination, while they exhibit significant performance disparities across various subjects. We also use LLMs to grade the subjective questions, and find that model…",
+   "tldr": "GAOKAO-Bench is introduced, an intuitive benchmark that employs questions from the Chinese GAOKAO examination as test samples, including both subjective and objective questions that contribute a robust evaluation benchmark for future large language models and offers valuable insights into the advantages and limitations of such models.",
+   "citations": 269,
+   "influential": 18,
+   "cites_per_year": 75.0,
+   "upvotes": 0,
+   "code": "https://github.com/openlmlab/gaokao-bench",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2305.12474",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.477,
+    "recency": 0.166,
+    "buzz": 0.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.62,
+    "influential": 0.5706
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Updated the author metadata to match the manuscript and added Qixiang Wang in recognition of his contribution to data collection and curation. Results and conclusions are unchanged",
+   "id": "2305.12474"
+  },
+  "2306.05685": {
+   "arxiv": "2306.05685",
+   "version": 4,
+   "doi": "10.52202/075280-2020",
+   "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+   "authors": [
+    "Lianmin Zheng",
+    "Wei-Lin Chiang",
+    "Ying Sheng",
+    "Siyuan Zhuang",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Evaluating large language model (LLM) based chat assistants is challenging due to their broad capabilities and the inadequacy of existing benchmarks in measuring human preferences. To address this, we explore using strong LLMs as judges to evaluate these models on more open-ended questions. We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability, and propose solutions to mitigate some of them. We then verify the agreement between LLM judges and human preferences by introducing two benchmarks: MT-bench, a multi-turn question set; and Chatbot Arena, a crowdsourced battle platform. Our results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans. Hence, LLM-as-a-judge…",
+   "tldr": "The results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans, and LLM-as-a-judge is a scalable and explainable way to approximate human preferences, which are otherwise very expensive to obtain.",
+   "citations": 17486,
+   "influential": 1648,
+   "cites_per_year": 4404.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-2020",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.991,
+    "recency": 0.137,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.6171,
+    "influential": 0.7919
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "NeurIPS 2023 Datasets and Benchmarks Track",
+   "id": "2306.05685"
+  },
+  "2310.14542": {
+   "arxiv": "2310.14542",
+   "version": 1,
+   "doi": "10.18653/v1/2023.emnlp-main.190",
+   "title": "Evaluating Large Language Models on Controlled Generation Tasks",
+   "authors": [
+    "Jiao Sun",
+    "Yufei Tian",
+    "Wangchunshu Zhou",
+    "Nan Xu",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "While recent studies have looked into the abilities of large language models in various benchmark tasks, including question generation, reading comprehension, multilingual and etc, there have been few studies looking into the controllability of large language models on generation tasks. We present an extensive analysis of various benchmarks including a sentence planning benchmark with different granularities. After comparing large language models against state-of-the-start finetuned smaller models, we present a spectrum showing large language models falling behind, are comparable, or exceed the ability of smaller models. We conclude that **large language models struggle at meeting fine-grained hard constraints**.",
+   "tldr": "An extensive analysis of various benchmarks including a sentence planning benchmark with different granularities concludes that **large language models struggle at meeting fine-grained hard constraints**.",
+   "citations": 132,
+   "influential": 18,
+   "cites_per_year": 33.3,
+   "upvotes": 0,
+   "code": "https://github.com/sunjiao123sun/llm-controlgen",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2023.emnlp-main.190",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.41,
+    "recency": 0.137,
+    "buzz": 0.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6018,
+    "influential": 0.5323
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "EMNLP 2023",
+   "id": "2310.14542"
+  },
+  "2009.03300": {
+   "arxiv": "2009.03300",
+   "version": 3,
+   "title": "Measuring Massive Multitask Language Understanding",
+   "authors": [
+    "Dan Hendrycks",
+    "Collin Burns",
+    "Steven Basart",
+    "Andy Zou",
+    "et al."
+   ],
+   "year": 2020,
+   "date": "2020-09-07",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "We propose a new test to measure a text model's multitask accuracy. The test covers 57 tasks including elementary mathematics, US history, computer science, law, and more. To attain high accuracy on this test, models must possess extensive world knowledge and problem solving ability. We find that while most recent models have near random-chance accuracy, the very largest GPT-3 model improves over random chance by almost 20 percentage points on average. However, on every one of the 57 tasks, the best models still need substantial improvements before they can reach expert-level accuracy. Models also have lopsided performance and frequently do not know when they are wrong. Worse, they still have near-random accuracy on some socially important subjects such as morality and law. By comprehensively evaluating the breadth and depth of a model's academic and professional understanding, our…",
+   "tldr": "While most recent models have near random-chance accuracy, the very largest GPT-3 model improves over random chance by almost 20 percentage points on average, however, on every one of the 57 tasks, the best models still need substantial improvements before they can reach expert-level accuracy.",
+   "citations": 11088,
+   "influential": 2089,
+   "cites_per_year": 1763.9,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://openreview.net/pdf?id=d7KBjmI3GmQ",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.924,
+    "recency": 0.043,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5957,
+    "influential": 0.7504
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "ICLR 2021; the test and code is available at https://github.com/hendrycks/test",
+   "id": "2009.03300"
+  },
+  "2305.11747": {
+   "arxiv": "2305.11747",
+   "version": 3,
+   "doi": "10.18653/v1/2023.emnlp-main.397",
+   "title": "HaluEval: A Large-Scale Hallucination Evaluation Benchmark for Large Language Models",
+   "authors": [
+    "Junyi Li",
+    "Xiaoxue Cheng",
+    "Xin Zhao",
+    "Jian‐Yun Nie",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "Large language models (LLMs), such as ChatGPT, are prone to generate hallucinations, i.e., content that conflicts with the source or cannot be verified by the factual knowledge. To understand what types of content and to which extent LLMs are apt to hallucinate, we introduce the Hallucination Evaluation for Large Language Models (HaluEval) benchmark, a large collection of generated and human-annotated hallucinated samples for evaluating the performance of LLMs in recognizing hallucination. To generate these samples, we propose a ChatGPT-based two-step framework, i.e., sampling-then-filtering. Besides, we also hire some human labelers to annotate the hallucinations in ChatGPT responses. The empirical results suggest that ChatGPT is likely to generate hallucinated content in specific topics by fabricating unverifiable information (i.e., about 19.5% user queries). Moreover, existing LLMs…",
+   "tldr": "The Hallucination Evaluation benchmark for Large Language Models (HaluEval), a large collection of generated and human-annotated hallucinated samples for evaluating the performance of LLMs in recognizing hallucination, is introduced and it is proved that providing external knowledge or adding reasoning steps can help LLMs recognize hallucinations.",
+   "citations": 1597,
+   "influential": 53,
+   "cites_per_year": 402.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2023.emnlp-main.397",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.657,
+    "recency": 0.137,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5936,
+    "influential": 0.6682
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted to EMNLP 2023 Main Conference (Long Paper)",
+   "id": "2305.11747"
+  },
+  "2505.13220": {
+   "arxiv": "2505.13220",
+   "version": 1,
+   "doi": "10.48550/arxiv.2505.13220",
+   "title": "SeedBench: A Multi-task Benchmark for Evaluating Large Language Models in Seed Science",
+   "authors": [
+    "Jie Ying",
+    "Zihong Chen",
+    "Zhefan Wang",
+    "Wanli Jiang",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-05-19",
+   "abstract": "Seed science is essential for modern agriculture, directly influencing crop yields and global food security. However, challenges such as interdisciplinary complexity and high costs with limited returns hinder progress, leading to a shortage of experts and insufficient technological support. While large language models (LLMs) have shown promise across various fields, their application in seed science remains limited due to the scarcity of digital resources, complex gene-trait relationships, and the lack of standardized benchmarks. To address this gap, we introduce SeedBench -- the first multi-task benchmark specifically designed for seed science. Developed in collaboration with domain experts, SeedBench focuses on seed breeding and simulates key aspects of modern breeding processes. We conduct a comprehensive evaluation of 26 leading LLMs, encompassing proprietary, open-source, and…",
+   "tldr": "This work conducts a comprehensive evaluation of 26 leading LLMs, encompassing proprietary, open-source, and domain-specific fine-tuned models, and introduces SeedBench -- the first multi-task benchmark specifically designed for seed science.",
+   "citations": 12,
+   "influential": 0,
+   "cites_per_year": 7.5,
+   "upvotes": 4,
+   "code": "https://github.com/open-sciencelab/SeedBench",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2505.13220",
+   "signals": {
+    "relevance": 0.975,
+    "impact": 0.255,
+    "recency": 0.452,
+    "buzz": 0.411,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5919,
+    "influential": 0.4965
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Accepted by ACL 2025",
+   "id": "2505.13220"
+  },
+  "2410.18902": {
+   "arxiv": "2410.18902",
+   "version": 2,
+   "doi": "10.18653/v1/2025.findings-naacl.373",
+   "title": "LLMs for Extremely Low-Resource Finno-Ugric Languages",
+   "authors": [
+    "Taido Purason",
+    "Hele-Andra Kuulmets",
+    "Mark Fishel"
+   ],
+   "year": 2024,
+   "date": "2024-10-24",
+   "venue": "Findings of the Association for Computational Linguistics: NAACL",
+   "abstract": "The advancement of large language models (LLMs) has predominantly focused on high-resource languages, leaving low-resource languages, such as those in the Finno-Ugric family, significantly underrepresented. This paper addresses this gap by focusing on V\\~oro, Livonian, and Komi. We cover almost the entire cycle of LLM creation, from data collection to instruction tuning and evaluation. Our contributions include developing multilingual base and instruction-tuned models; creating evaluation benchmarks, including the smugri-MT-bench multi-turn conversational benchmark; and conducting human evaluation. We intend for this work to promote linguistic diversity, ensuring that lesser-resourced languages can benefit from advancements in NLP.",
+   "tldr": "This work aims to promote linguistic diversity, ensuring that lesser-resourced languages can benefit from advancements in NLP, and covers almost the entire cycle of LLM creation, from data collection to instruction tuning and evaluation.",
+   "citations": 16,
+   "influential": 0,
+   "cites_per_year": 7.4,
+   "upvotes": 3,
+   "code": "https://github.com/tartunlp/smugri-llm",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2025.findings-naacl.373",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.254,
+    "recency": 0.34,
+    "buzz": 0.354,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5907,
+    "influential": 0.4921
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "id": "2410.18902"
+  },
+  "2411.00640": {
+   "arxiv": "2411.00640",
+   "version": 1,
+   "doi": "10.48550/arxiv.2411.00640",
+   "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+   "authors": [
+    "Evan Miller"
+   ],
+   "year": 2024,
+   "date": "2024-11-01",
+   "abstract": "Evaluations are critical for understanding the capabilities of large language models (LLMs). Fundamentally, evaluations are experiments; but the literature on evaluations has largely ignored the literature from other sciences on experiment analysis and planning. This article shows researchers with some training in statistics how to think about and analyze data from language model evaluations. Conceptualizing evaluation questions as having been drawn from an unseen super-population, we present formulas for analyzing evaluation data, measuring differences between two models, and planning an evaluation experiment. We make a number of specific recommendations for running language model evaluations and reporting experiment results in a way that minimizes statistical noise and maximizes informativeness.",
+   "tldr": "This article shows researchers with some training in statistics how to think about and analyze data from language model evaluations, and makes a number of specific recommendations for running language model evaluations and reporting experiment results in a way that minimizes statistical noise and maximizes informativeness.",
+   "citations": 463,
+   "influential": 22,
+   "cites_per_year": 216.8,
+   "upvotes": 5,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2411.00640",
+   "signals": {
+    "relevance": 0.95,
+    "impact": 0.572,
+    "recency": 0.343,
+    "buzz": 0.458,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5905,
+    "influential": 0.6625
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "14 pages",
+   "id": "2411.00640"
+  },
+  "2206.10498": {
+   "arxiv": "2206.10498",
+   "version": 4,
+   "doi": "10.52202/075280-1693",
+   "title": "PlanBench: An Extensible Benchmark for Evaluating Large Language Models on Planning and Reasoning about Change",
+   "authors": [
+    "Karthik Valmeekam",
+    "Matthew Marquez",
+    "Alberto Olmo",
+    "Sarath Sreedharan",
+    "et al."
+   ],
+   "year": 2022,
+   "date": "2022-06-21",
+   "venue": "neural information processing systems",
+   "abstract": "Generating plans of action, and reasoning about change have long been considered a core competence of intelligent agents. It is thus no surprise that evaluating the planning and reasoning capabilities of large language models (LLMs) has become a hot topic of research. Most claims about LLM planning capabilities are however based on common sense tasks-where it becomes hard to tell whether LLMs are planning or merely retrieving from their vast world knowledge. There is a strong need for systematic and extensible planning benchmarks with sufficient diversity to evaluate whether LLMs have innate planning capabilities. Motivated by this, we propose PlanBench, an extensible benchmark suite based on the kinds of domains used in the automated planning community, especially in the International Planning Competition, to test the capabilities of LLMs in planning or reasoning about actions and…",
+   "tldr": "This work proposes PlanBench, an extensible benchmark suite based on the kinds of domains used in the automated planning community, especially in the International Planning Competition, to test the capabilities of LLMs in planning or reasoning about actions and change.",
+   "citations": 852,
+   "influential": 50,
+   "cites_per_year": 189.3,
+   "upvotes": 1,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-1693",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.592,
+    "recency": 0.105,
+    "buzz": 0.177,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5846,
+    "influential": 0.6485
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "NeurIPS 2023 Track on Datasets and Benchmarks",
+   "id": "2206.10498"
+  },
+  "2311.17600": {
+   "arxiv": "2311.17600",
+   "version": 5,
+   "doi": "10.1007/978-3-031-72992-8_22",
+   "title": "MM-SafetyBench: A Benchmark for Safety Evaluation of Multimodal Large Language Models",
+   "authors": [
+    "Xin Liu",
+    "Yichen Zhu",
+    "Jindong Gu",
+    "Yunshi Lan",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-11-29",
+   "venue": "Lecture notes in computer science",
+   "abstract": "The security concerns surrounding Large Language Models (LLMs) have been extensively explored, yet the safety of Multimodal Large Language Models (MLLMs) remains understudied. In this paper, we observe that Multimodal Large Language Models (MLLMs) can be easily compromised by query-relevant images, as if the text query itself were malicious. To address this, we introduce MM-SafetyBench, a comprehensive framework designed for conducting safety-critical evaluations of MLLMs against such image-based manipulations. We have compiled a dataset comprising 13 scenarios, resulting in a total of 5,040 text-image pairs. Our analysis across 12 state-of-the-art models reveals that MLLMs are susceptible to breaches instigated by our approach, even when the equipped LLMs have been safety-aligned. In response, we propose a straightforward yet effective prompting strategy to enhance the resilience of…",
+   "tldr": "Analysis across 12 state-of-the-art models reveals that MLLMs are susceptible to breaches instigated by the approach, even when the equipped LLMs have been safety-aligned, and proposes a straightforward yet effective prompting strategy to enhance the resilience of MLLMs against these types of attacks.",
+   "citations": 640,
+   "influential": 91,
+   "cites_per_year": 209.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2311.17600",
+   "signals": {
+    "relevance": 0.83,
+    "impact": 0.624,
+    "recency": 0.217,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5383,
+    "influential": 0.603
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2311.17600"
+  },
+  "2211.09110": {
+   "arxiv": "2211.09110",
+   "version": 2,
+   "doi": "10.1111/nyas.15007",
+   "title": "Holistic Evaluation of Language Models",
+   "authors": [
+    "Percy Liang",
+    "Rishi Bommasani",
+    "Tony Lee",
+    "Dimitris Tsipras",
+    "et al."
+   ],
+   "year": 2022,
+   "date": "2022-11-16",
+   "venue": "Annals of the New York Academy of Sciences",
+   "abstract": "Language models (LMs) are becoming the foundation for almost all major language technologies, but their capabilities, limitations, and risks are not well understood. We present Holistic Evaluation of Language Models (HELM) to improve the transparency of language models. First, we taxonomize the vast space of potential scenarios (i.e. use cases) and metrics (i.e. desiderata) that are of interest for LMs. Then we select a broad subset based on coverage and feasibility, noting what's missing or underrepresented (e.g. question answering for neglected English dialects, metrics for trustworthiness). Second, we adopt a multi-metric approach: We measure 7 metrics (accuracy, calibration, robustness, fairness, bias, toxicity, and efficiency) for each of 16 core scenarios when possible (87.5% of the time). This ensures metrics beyond accuracy don't fall to the wayside, and that trade-offs are…",
+   "tldr": "Holistic Evaluation of Language Models (HELM) is presented to improve the transparency of language models and intends for HELM to be a living benchmark for the community, continuously updated with new scenarios, metrics, and models.",
+   "citations": 4141,
+   "influential": 1,
+   "cites_per_year": 1011.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2211.09110",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.604,
+    "recency": 0.129,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.52,
+    "influential": 0.5786
+   },
+   "sources": [
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "Authored by the Center for Research on Foundation Models (CRFM) at the Stanford Institute for Human-Centered Artificial Intelligence (HAI). Project page: https://crfm.stanford.edu/helm/v1.0",
+   "id": "2211.09110"
+  },
+  "2508.18124": {
+   "arxiv": "2508.18124",
+   "version": 3,
+   "doi": "10.48550/arxiv.2508.18124",
+   "title": "CMPhysBench: A Benchmark for Evaluating Large Language Models in Condensed Matter Physics",
+   "authors": [
+    "Weida Wang",
+    "Dongchen Huang",
+    "Jiatong Li",
+    "Tengchao Yang",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-08-25",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "We introduce CMPhysBench, designed to assess the proficiency of Large Language Models (LLMs) in Condensed Matter Physics, as a novel Benchmark. CMPhysBench is composed of more than 520 graduate-level meticulously curated questions covering both representative subfields and foundational theoretical frameworks of condensed matter physics, such as magnetism, superconductivity, strongly correlated systems, etc. To ensure a deep understanding of the problem-solving process,we focus exclusively on calculation problems, requiring LLMs to independently generate comprehensive solutions. Meanwhile, leveraging tree-based representations of expressions, we introduce the Scalable Expression Edit Distance (SEED) score, which provides fine-grained (non-binary) partial credit and yields a more accurate assessment of similarity between prediction and ground-truth. Our results show that even the best…",
+   "tldr": "This work introduces CMPhysBench, designed to assess the proficiency of Large Language Models in Condensed Matter Physics, as a novel Benchmark, and introduces the Scalable Expression Edit Distance (SEED) score, which provides fine-grained partial credit and yields a more accurate assessment of similarity between prediction and ground-truth.",
+   "citations": 21,
+   "influential": 0,
+   "cites_per_year": 15.9,
+   "upvotes": 49,
+   "code": "https://github.com/CMPhysBench/CMPhysBench",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/06e1da559a7227d7cce7364f92976a0e-Abstract-Conference.html",
+   "signals": {
+    "relevance": 0.225,
+    "impact": 0.337,
+    "recency": 0.517,
+    "buzz": 1.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.4201,
+    "influential": 0.3787,
+    "trending": 0.5175
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "29 pages, 7 figures",
+   "noticed": true,
+   "id": "2508.18124"
+  },
+  "2610.26185": {
+   "arxiv": "2610.26185",
+   "version": 4,
+   "doi": "10.48550/arxiv.2610.26185",
+   "title": "MoveBench: A Rubric-Based Benchmark for Evaluating Large Language Models in Sports and Health Coaching",
+   "authors": [
+    "Yitong Li",
+    "Jiang Bian",
+    "Jingling Wang",
+    "Pan Ding",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-10-19",
+   "abstract": "Despite rapid advances in large language models (LLMs), their deployment in the sports and health domain remains high-risk due to the absence of domain-specific evaluation benchmarks. Existing general-purpose benchmarks (e.g., MMLU and HELM) primarily assess broad knowledge and reasoning capabilities, but fail to capture critical domain requirements such as exercise safety, physiological appropriateness, personalization, and actionable coaching quality. This gap is particularly concerning in fitness and health applications, where incorrect or unsafe recommendations can lead to physical harm. To address this limitation, we introduce MoveBench, the first comprehensive benchmarking framework specifically designed for evaluating LLMs in sports and health coaching. The proposed benchmark integrates heterogeneous task formats, including multiple-choice questions (MCQs) and open-ended…",
+   "tldr": "MoveBench is introduced, the first comprehensive benchmarking framework specifically designed for evaluating LLMs in sports and health coaching, and provides a reproducible framework for advancing safe, reliable, and context-aware AI-driven coaching systems.",
+   "citations": 1,
+   "influential": 0,
+   "cites_per_year": 2.0,
+   "upvotes": 5,
+   "code": "https://github.com/Keep-Tech/MoveBench",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2610.26185",
+   "signals": {
+    "relevance": 0.3,
+    "impact": 0.131,
+    "recency": 0.919,
+    "buzz": 0.458,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.3841,
+    "influential": 0.2538,
+    "trending": 0.5083
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "2 figures. 80 open questions resources: https://github.com/Keep-Tech/MoveBench",
+   "noticed": true,
+   "id": "2610.26185"
+  },
+  "2507.10216": {
+   "arxiv": "2507.10216",
+   "version": 2,
+   "doi": "10.1016/j.aej.2025.12.066",
+   "title": "Absher: A Benchmark for Evaluating Large Language Models Understanding of Saudi Dialects",
+   "authors": [
+    "Renad Al-Monef",
+    "Hassan Alhuzali",
+    "Nora Alturayeif",
+    "Ashwag Alasmari"
+   ],
+   "year": 2025,
+   "date": "2025-07-14",
+   "venue": "Alexandria Engineering Journal",
+   "abstract": "As large language models (LLMs) become increasingly central to Arabic NLP applications, evaluating their understanding of regional dialects and cultural nuances is essential, particularly in linguistically diverse settings like Saudi Arabia. This paper introduces Absher, a comprehensive benchmark specifically designed to assess LLMs performance across major Saudi dialects. Absher comprises over 18,000 multiple-choice questions spanning six distinct categories: Meaning, True/False, Fill-in-the-Blank, Contextual Usage, Cultural Interpretation, and Location Recognition. These questions are derived from a curated dataset of dialectal words, phrases, and proverbs sourced from various regions of Saudi Arabia. We evaluate several state-of-the-art LLMs, including multilingual and Arabic-specific models. We also provide detailed insights into their capabilities and limitations. Our results…",
+   "tldr": "This paper introduces Absher, a comprehensive benchmark specifically designed to assess LLMs performance across major Saudi dialects, and evaluates several state-of-the-art LLMs, including multilingual and Arabic-specific models.",
+   "citations": 14,
+   "influential": 0,
+   "cites_per_year": 9.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1016/j.aej.2025.12.066",
+   "signals": {
+    "relevance": 0.925,
+    "impact": 0.282,
+    "recency": 0.487,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4949,
+    "influential": 0.457,
+    "trending": 0.498
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2507.10216"
+  },
+  "2607.01829": {
+   "arxiv": "2607.01829",
+   "version": 1,
+   "doi": "10.48550/arxiv.2607.01829",
+   "title": "Pre-Flight: A Benchmark for Evaluating Large Language Models on Aviation Operational Knowledge",
+   "authors": [
+    "Alex Brooker",
+    "Tim Hughes"
+   ],
+   "year": 2026,
+   "date": "2026-07-02",
+   "abstract": "Large language models (LLMs) are increasingly proposed for aviation business operations, from documentation and training generation to customer facing assistants. General purpose benchmarks do not measure whether a model reasons safely and correctly about aviation specific operational knowledge, and the high stakes, regulated nature of the domain makes that gap consequential. We present Pre-Flight, an open source benchmark of 300 multiple choice questions drawn from international standards and airport ground operations material, covering international airport ground operations, ICAO and US FAA regulations, aviation general knowledge and complex operational scenarios. Questions were authored and reviewed by practitioners with experience in air traffic management, ground operations and commercial flying. We evaluate a range of contemporary commercial and open weight models using the…",
+   "tldr": "It is argued that domain specific evaluation of this kind is a necessary precondition for responsible deployment of generative AI in non safety critical aviation operations.",
+   "citations": 4,
+   "influential": 0,
+   "cites_per_year": 8.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2607.01829",
+   "signals": {
+    "relevance": 0.625,
+    "impact": 0.262,
+    "recency": 0.791,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.415,
+    "influential": 0.3711,
+    "trending": 0.4823
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "9 pages, 1 figure, 2 tables. Benchmark available in inspect_evals (UKGovernmentBEIS/inspect_evals)",
+   "noticed": true,
+   "id": "2607.01829"
+  },
+  "2603.01343": {
+   "arxiv": "2603.01343",
+   "version": 1,
+   "doi": "10.48550/arxiv.2603.01343",
+   "title": "PanCanBench: A Comprehensive Benchmark for Evaluating Large Language Models in Pancreatic Oncology",
+   "authors": [
+    "Yimin Zhao",
+    "Sheela R. Damle",
+    "Simone E. Dekker",
+    "Scott Geng",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-03-02",
+   "abstract": "Large language models (LLMs) have achieved expert-level performance on standardized examinations, yet multiple-choice accuracy poorly reflects real-world clinical utility and safety. As patients and clinicians increasingly use LLMs for guidance on complex conditions such as pancreatic cancer, evaluation must extend beyond general medical knowledge. Existing frameworks, such as HealthBench, rely on simulated queries and lack disease-specific depth. Moreover, high rubric-based scores do not ensure factual correctness, underscoring the need to assess hallucinations. We developed a human-in-the-loop pipeline to create expert rubrics for de-identified patient questions from the Pancreatic Cancer Action Network (PanCAN). The resulting benchmark, PanCanBench, includes 3,130 question-specific criteria across 282 authentic patient questions. We evaluated 22 proprietary and open-source LLMs…",
+   "tldr": "A human-in-the-loop pipeline is developed to create expert rubrics for de-identified patient questions from the Pancreatic Cancer Action Network, and 22 proprietary and open-source LLMs using an LLM-as-a-judge framework are evaluated, measuring clinical completeness, factual accuracy, and web-search integration.",
+   "citations": 3,
+   "influential": 0,
+   "cites_per_year": 3.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2603.01343",
+   "signals": {
+    "relevance": 0.6,
+    "impact": 0.184,
+    "recency": 0.67,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.382,
+    "influential": 0.3147,
+    "trending": 0.4294
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2603.01343"
+  },
+  "2509.17677": {
+   "arxiv": "2509.17677",
+   "version": 2,
+   "doi": "10.18653/v1/2026.findings-acl.1810",
+   "title": "EngiBench: A Benchmark for Evaluating Large Language Models on Engineering Problem Solving",
+   "authors": [
+    "Xiyuan Zhou",
+    "Xinlei Wang",
+    "Yirui He",
+    "Yang Wu",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-09-22",
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "abstract": "Large language models (LLMs) have shown strong performance on mathematical reasoning under well-posed conditions. However, real-world engineering problems require more than mathematical symbolic computation -- they need to deal with uncertainty, context, and open-ended scenarios. Existing benchmarks fail to capture these complexities. We introduce EngiBench, a hierarchical benchmark designed to evaluate LLMs on solving engineering problems. It spans three levels of increasing difficulty (foundational knowledge retrieval, multi-step contextual reasoning, and open-ended modeling) and covers diverse engineering subfields. To facilitate a deeper understanding of model performance, we systematically rewrite each problem into three controlled variants (perturbed, knowledge-enhanced, and math abstraction), enabling us to separately evaluate the model's robustness, domain-specific knowledge,…",
+   "tldr": "EngiBench is introduced, a hierarchical benchmark designed to evaluate LLMs on solving engineering problems and shows clear performance stratification across difficulty levels: model accuracy declines with task complexity, degrades under minor perturbations, and remains substantially below human performance on high-level engineering tasks.",
+   "citations": 37,
+   "influential": 2,
+   "cites_per_year": 29.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2026.findings-acl.1810",
+   "signals": {
+    "relevance": 0.65,
+    "impact": 0.329,
+    "recency": 0.535,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4265,
+    "influential": 0.4027,
+    "trending": 0.4209
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Accepted at ACL 2026 Findings",
+   "noticed": true,
+   "id": "2509.17677"
+  },
+  "2509.20374": {
+   "arxiv": "2509.20374",
+   "version": 3,
+   "doi": "10.48550/arxiv.2509.20374",
+   "title": "CFDLLMBench: A Benchmark Suite for Evaluating Large Language Models in Computational Fluid Dynamics",
+   "authors": [
+    "Nithin Somasekharan",
+    "Ling Yue",
+    "Yadi Cao",
+    "Weichao Li",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-09-19",
+   "abstract": "Large Language Models (LLMs) have demonstrated strong performance across general NLP tasks, but their utility in automating numerical experiments of complex physical system -- a critical and labor-intensive component -- remains underexplored. As the major workhorse of computational science over the past decades, Computational Fluid Dynamics (CFD) offers a uniquely challenging testbed for evaluating the scientific capabilities of LLMs. We introduce CFDLLMBench, a benchmark suite comprising three complementary components -- CFDQuery, CFDCodeBench, and FoamBench -- designed to holistically evaluate LLM performance across three key competencies: graduate-level CFD knowledge, numerical and physical reasoning of CFD, and context-dependent implementation of CFD workflows. Grounded in real-world CFD practices, our benchmark combines a detailed task taxonomy with a rigorous evaluation framework…",
+   "tldr": "CFDLLMBench is introduced, a benchmark suite comprising three complementary components -- CFDQuery, CFDCodeBench, and FoamBench -- designed to holistically evaluate LLM performance across three key competencies: graduate-level CFD knowledge, numerical and physical reasoning of CFD, and context-dependent implementation of CFD workflows.",
+   "citations": 43,
+   "influential": 1,
+   "cites_per_year": 34.3,
+   "upvotes": 0,
+   "code": "https://github.com/NREL-Theseus/cfdllmbench",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2509.20374",
+   "signals": {
+    "relevance": 0.5,
+    "impact": 0.325,
+    "recency": 0.535,
+    "buzz": 0.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.4505,
+    "influential": 0.3555,
+    "trending": 0.368
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "40 pages",
+   "noticed": true,
+   "id": "2509.20374"
+  },
+  "2605.29170": {
+   "arxiv": "2605.29170",
+   "version": 1,
+   "doi": "10.48550/arxiv.2605.29170",
+   "title": "UA-Legal-Bench: A Benchmark for Evaluating Large Language Models on Ukrainian Legal Reasoning",
+   "authors": [
+    "Volodymyr Ovcharov"
+   ],
+   "year": 2026,
+   "date": "2026-05-27",
+   "abstract": "Legal NLP benchmarks are overwhelmingly English-centric, leaving failure modes in morphologically rich, non-Latin-script languages undetected. We introduce UA-Legal-Bench, a five-task benchmark for evaluating large language models on Ukrainian legal reasoning, built from the Unified State Register of Court Decisions (EDRSR) -- one of the world's largest open judicial corpora (99.5 million decisions). The benchmark comprises: (1) case-type classification (4 classes, n=2,000), (2) judgment form classification (4 classes, n=2,000), (3) case-outcome prediction (6 classes, n=800), (4) legal norm extraction (n=1,794), and (5) cause category prediction (22 classes, n=1,871). We evaluate 11 LLMs (3B--675B) from five families under zero-shot and 3-shot prompting via AWS Bedrock with 158K API calls. Our results reveal sharply task-dependent few-shot effects: few-shot prompting improves judgment…",
+   "tldr": "Within-family scaling analysis reveals that 8B models can match frontier performance on surface-level tasks but scaling thresholds vary dramatically across families, and shows that accuracy is misleading on imbalanced legal tasks.",
+   "citations": 5,
+   "influential": 0,
+   "cites_per_year": 8.8,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2605.29170",
+   "signals": {
+    "relevance": 0.325,
+    "impact": 0.272,
+    "recency": 0.752,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3256,
+    "influential": 0.2847,
+    "trending": 0.3665
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "13 pages, 5 figures, 4 tables. Data: https://huggingface.co/datasets/overthelex/ua-legal-bench",
+   "noticed": true,
+   "id": "2605.29170"
+  },
+  "2601.07020": {
+   "arxiv": "2601.07020",
+   "version": 2,
+   "doi": "10.18653/v1/2026.sigturk-1.12",
+   "title": "TurkBench: A Benchmark for Evaluating Turkish Large Language Models",
+   "authors": [
+    "Çağrı Toraman",
+    "Ahmet Sever",
+    "Ayşe CENGİZ",
+    "Elif Ecem Arslan",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue": "Workshop on Natural Language Processing for Turkic Languages (SIGTURK)",
+   "abstract": "Cagri Toraman, Ahmet Kaan Sever, Ayşe Aysu Cengiz, Elif Ecem Arslan, Görkem Sevinç, Sarp Kantar, Mete Mert Birdal, Yusuf Faruk Güldemir, Ali Buğra Kanburoğlu, Sezen Felekoğlu, Birsen Şahin Kütük, Büşra Tufan, Elif Genç, Serkan Coşkun, Gupse Ekin Demir, Muhammed Emin Arayıcı, Olgun Dursun, Onur Gungor, Susan Üsküdarlı, Abdullah Topraksoy, Esra Darıcı. Proceedings of the Second Workshop Natural Language Processing for Turkic Languages (SIGTURK 2026). 2026.",
+   "tldr": "TurkBench is introduced, a comprehensive benchmark designed to assess the capabilities of generative large language models in the Turkish language and provides researchers and developers with a valuable tool for evaluating their models and identifying areas for improvement.",
+   "citations": 17,
+   "influential": 0,
+   "cites_per_year": 17.5,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2026.sigturk-1.12",
+   "signals": {
+    "relevance": 0.41,
+    "impact": 0.348,
+    "recency": 0.616,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3633,
+    "influential": 0.3452,
+    "trending": 0.3631
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted by EACL 2026 SIGTURK",
+   "noticed": true,
+   "id": "2601.07020"
+  },
+  "2512.23565": {
+   "arxiv": "2512.23565",
+   "version": 5,
+   "doi": "10.1021/acs.jcim.6c00286",
+   "title": "RxnBench: A Multimodal Benchmark for Evaluating Large Language Models on Chemical Reaction Understanding from Scientific Literature",
+   "authors": [
+    "Hanzheng Li",
+    "Xi Fang",
+    "Yixuan Li",
+    "Chaozheng Huang",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-12-29",
+   "venue": "Journal of Chemical Information and Modeling",
+   "abstract": "The integration of Multimodal Large Language Models (MLLMs) into chemistry promises to revolutionize scientific discovery, yet their ability to comprehend the dense, graphical language of reactions within authentic literature remains underexplored. Here, we introduce RxnBench, a multi-tiered benchmark designed to rigorously evaluate MLLMs on chemical reaction understanding from scientific PDFs. RxnBench comprises two tasks: Single-Figure QA (SF-QA), which tests fine-grained visual perception and mechanistic reasoning using 1,525 questions derived from 305 curated reaction schemes, and Full-Document QA (FD-QA), which challenges models to synthesize information from 108 articles, requiring cross-modal integration of text, schemes, and tables. Our evaluation of MLLMs reveals a critical capability gap: while models excel at extracting explicit text, they struggle with deep chemical logic…",
+   "tldr": "Evaluation of MLLMs reveals a critical capability gap: while models excel at extracting explicit text, they struggle with deep chemical logic and precise structural recognition, underscoring the urgent need for domain-specific visual encoders and stronger reasoning engines to advance autonomous AI chemists.",
+   "citations": 20,
+   "influential": 0,
+   "cites_per_year": 20.5,
+   "upvotes": 1,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2512.23565",
+   "signals": {
+    "relevance": 0.2,
+    "impact": 0.366,
+    "recency": 0.613,
+    "buzz": 0.177,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3135,
+    "influential": 0.3096,
+    "trending": 0.3347
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2512.23565"
+  },
+  "2601.06193": {
+   "arxiv": "2601.06193",
+   "version": 1,
+   "doi": "10.1145/3770855.3817448",
+   "title": "MLB: A Scenario-Driven Benchmark for Evaluating Large Language Models in Clinical Applications",
+   "authors": [
+    "Qing He",
+    "Dongsheng Bi",
+    "Jianrong Lu",
+    "Minghui Yang",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-01-08",
+   "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+   "abstract": "The proliferation of Large Language Models (LLMs) presents transformative potential for healthcare, yet practical deployment is hindered by the absence of frameworks that assess real-world clinical utility. Existing benchmarks test static knowledge, failing to capture the dynamic, application-oriented capabilities required in clinical practice. To bridge this gap, we introduce a Medical LLM Benchmark MLB, a comprehensive benchmark evaluating LLMs on both foundational knowledge and scenario-based reasoning. MLB is structured around five core dimensions: Medical Knowledge (MedKQA), Safety and Ethics (MedSE), Medical Record Understanding (MedRU), Smart Services (SmartServ), and Smart Healthcare (SmartCare). The benchmark integrates 22 datasets (17 newly curated) from diverse Chinese clinical sources, covering 64 clinical specialties. Its design features a rigorous curation pipeline…",
+   "tldr": "MLB is introduced, a comprehensive Medical LLM Benchmark that characterizes model capability from foundational knowledge to complex, scenario-driven clinical reasoning and provides the community with a robust framework and a practical foundation for developing clinically effective and safer medical LLMs.",
+   "citations": 3,
+   "influential": 1,
+   "cites_per_year": 3.2,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1145/3770855.3817448",
+   "signals": {
+    "relevance": 0.375,
+    "impact": 0.147,
+    "recency": 0.622,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3028,
+    "influential": 0.2244,
+    "trending": 0.3325
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "11 pages, 4 figures, 5 tables",
+   "noticed": true,
+   "id": "2601.06193"
+  },
+  "2511.20697": {
+   "arxiv": "2511.20697",
+   "version": 4,
+   "doi": "10.18653/v1/2026.acl-long.493",
+   "title": "Musical Score Understanding Benchmark: Evaluating Large Language Models' Comprehension of Complete Musical Scores",
+   "authors": [
+    "Congren Dai",
+    "Yue Yang",
+    "Krinos Li",
+    "Huichi Zhou",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-11-24",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "abstract": "Understanding complete musical scores entails integrated reasoning over pitch, rhythm, harmony, and large-scale structure, yet the ability of Large Language Models and Vision--Language Models to interpret full musical notation remains insufficiently examined. We introduce Musical Score Understanding Benchmark (MSU-Bench), a human-curated benchmark for score-level musical understanding across textual (ABC notation) and visual (PDF) modalities. MSU-Bench contains 1,800 generative question-answer pairs from works by Bach, Beethoven, Chopin, Debussy, and others, organised into four levels of increasing difficulty, ranging from onset information to texture and form. Evaluations of more than fifteen state-of-the-art models, in both zero-shot and fine-tuned settings, reveal pronounced modality gaps, unstable level-wise performance, and challenges in maintaining multilevel correctness.…",
+   "tldr": "Fine-tuning substantially improves results across modalities while preserving general knowledge, positioning MSU-Bench as a robust foundation for future research in multimodal reasoning.",
+   "citations": 12,
+   "influential": 1,
+   "cites_per_year": 11.2,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2026.acl-long.493",
+   "signals": {
+    "relevance": 0.35,
+    "impact": 0.236,
+    "recency": 0.586,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3158,
+    "influential": 0.2641,
+    "trending": 0.3219
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Accepted to ACL 2026 Main Conference",
+   "noticed": true,
+   "id": "2511.20697"
+  }
+ },
+ "weights": {
+  "start_here": {
+   "relevance": 0.3,
+   "impact": 0.25,
+   "recency": 0.05,
+   "buzz": 0.05,
+   "learner": 0.35
+  },
+  "influential": {
+   "relevance": 0.3,
+   "impact": 0.55,
+   "recency": 0.05,
+   "buzz": 0.1,
+   "learner": 0.0
+  },
+  "trending": {
+   "relevance": 0.35,
+   "impact": 0.1,
+   "recency": 0.3,
+   "buzz": 0.25,
+   "learner": 0.0
+  }
+ },
+ "failed": []
+}

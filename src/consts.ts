@@ -29,8 +29,9 @@ export const NAV = [
 	{ href: '/', label: 'Today' },
 	{ href: '/brief/', label: 'Brief' },
 	{ href: '/deep-dives/', label: 'Deep Dives', short: 'Dives' },
-	{ href: '/writing/', label: 'Writing' },
-	// On phones these two move under "More" (G2).
+	{ href: '/papers/', label: 'Papers' },
+	// On phones these move under "More" (G2).
+	{ href: '/writing/', label: 'Writing', more: true },
 	{ href: '/projects/', label: 'Projects', more: true },
 	{ href: '/about/', label: 'About', more: true },
 ] as { href: string; label: string; short?: string; more?: boolean }[];

@@ -3,7 +3,17 @@
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
+import fs from 'node:fs';
 import remarkVoyager from './src/plugins/remark-voyager.mjs';
+
+// Paper Room reader pages are in the sitemap only when the paper has a full guide (quick guides are noindex).
+const guided = new Set(fs.readdirSync('./src/content/papers').filter((f) => f.endsWith('.yaml')).map((f) => f.replace('.yaml', '')));
+const keepInSitemap = (page) => {
+	const path = new URL(page).pathname;
+	if (path.endsWith('/search/') || /\/brief\/[^/]+\/$/.test(path) || path === '/papers/library/') return false;
+	const reader = path.match(/^\/papers\/read\/([^/]+)\/$/);
+	return !reader || guided.has(reader[1]);
+};
 
 // https://astro.build/config
 export default defineConfig({
@@ -11,7 +21,7 @@ export default defineConfig({
 	integrations: [
 		mdx(),
 		// Daily Brief posts are noindex (D2), so they stay out of the sitemap; the Brief archive page stays in.
-		sitemap({ filter: (page) => !page.endsWith('/search/') && !/\/brief\/[^/]+\/$/.test(new URL(page).pathname) }),
+		sitemap({ filter: keepInSitemap }),
 	],
 	markdown: {
 		remarkPlugins: [remarkVoyager],

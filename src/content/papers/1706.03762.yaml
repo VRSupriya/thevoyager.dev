@@ -1,0 +1,470 @@
+arxiv: '1706.03762'
+arxiv_version: 7
+title: Attention Is All You Need
+authors: [Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, et al.]
+year: 2017
+venue: NeurIPS 2017
+topics: [transformers]
+code: https://github.com/tensorflow/tensor2tensor
+checked: 2026-12-21
+read_minutes: 80
+difficulty: 2
+
+tldr: |
+  Translation models used to read a sentence one word at a time. This paper throws that out and lets every word look at every other word at once, which trains faster and translates better.
+
+glance:
+  problem: |
+    The best translation models in 2017 were [[rnn|recurrent networks]]: they read a sentence word by word, each step waiting for the last. That waiting makes training slow, because you can't spread one sentence's work across a GPU, and words far apart in a sentence struggle to influence each other.
+  idea: |
+    Build the whole [[encoder-decoder]] out of [[attention]] alone. Every word computes how relevant every other word is and mixes in their information directly, in one parallel step. Add position signals so word order isn't lost, run several attention "heads" side by side, and stack six layers.
+  result: |
+    A new best of 28.4 [[bleu|BLEU]] on WMT 2014 English-to-German, more than 2.0 BLEU above earlier results including ensembles, and 41.8 on English-to-French after 3.5 days on eight GPUs. The smaller base model trained in about 12 hours.
+  why_it_matters: |
+    This is the [[transformer]], the block inside essentially every modern [[llm|large language model]]. If you build with LLMs today, the context window cost, the "attention heads" people talk about, and why long prompts get expensive all trace back to the design choices in this paper.
+
+prerequisites:
+  - term: Vectors and the dot product
+    explain: |
+      A vector is just a list of numbers, like `[2, 0]`. The dot product of two vectors multiplies them position by position and adds up: `[2, 0] · [1, 0] = 2·1 + 0·0 = 2`. A bigger dot product roughly means "these two point the same way", which is how attention measures relevance.
+  - term: Matrix multiplication
+    explain: |
+      A matrix is a grid of numbers, a stack of vectors. Multiplying matrices does many dot products at once, and GPUs are extremely good at it. The paper's speed argument rests on turning everything into a few big matrix multiplications.
+  - term: Embeddings and softmax
+    explain: |
+      An [[embedding]] turns each [[token]] into a vector the network can compute with. [[softmax|Softmax]] turns a list of scores into weights that are positive and add up to 1. You'll see both in nearly every line of the method.
+  - term: Encoder-decoder translation
+    explain: |
+      Translation models usually have two halves: an encoder reads the source sentence, and a decoder writes the translation one token at a time, each new token conditioned on the ones already written. The Transformer keeps this shape and only changes what's inside each half.
+  - term: How a network is trained
+    explain: |
+      A network starts with random [[parameters]], makes predictions, measures how wrong they are, and nudges the parameters to be less wrong, many thousands of times. You don't need the calculus. You need the idea that "gradients" are the nudges, and if they get tiny, learning stalls.
+
+key_ideas:
+  - title: Drop recurrence, keep only attention
+    simple: |
+      Imagine reading a sentence through a keyhole, one word at a time, trying to remember everything you've seen. That's how older translation models worked. Now imagine laying the whole sentence on a table and letting every word glance at every other word at the same moment. That's the Transformer. Nothing waits for anything else, so the work can be split across many workers, and a word at the end can see the word at the start just as easily as its neighbour.
+    practitioner: |
+      An [[rnn|RNN]] computes hidden state $h_t$ from $h_{t-1}$, so a sentence of $n$ tokens needs $n$ sequential steps, and training can't parallelise within a sentence. A self-attention layer relates all positions with a constant number of sequential operations, so a whole sentence goes through as a few matrix multiplications. The trade-off you inherit today: compute per layer grows with $n^2$, which is why long contexts cost more and why "context length" is a headline spec for every LLM.
+    expert: |
+      The argument in [Section 4](paper:S4) compares layer types on three axes: complexity per layer, minimum sequential operations, and maximum path length between positions. Self-attention is $O(n^2 \cdot d)$, $O(1)$, $O(1)$; recurrent is $O(n \cdot d^2)$, $O(n)$, $O(n)$; convolutions need $O(n/k)$ or $O(\log_k n)$ stacked layers to connect all pairs. Earlier parallel models (ByteNet, ConvS2S, Extended Neural GPU) attacked sequential computation with convolutions, and memory networks used recurrent attention; the claim here is the first transduction model with no recurrence or convolution at all. The short-path argument for learning long-range dependencies is cited, not proven here, and the $n < d$ condition for self-attention being cheaper holds for sentences, not for long documents.
+  - title: Scaled dot-product attention (queries, keys, values)
+    simple: |
+      Think of a library. You walk in with a question (the query). Every book has a label on its spine (the key) and pages inside (the value). You compare your question with every label, decide how much each book is worth reading, and come away with a blend of the pages, mostly from the best matches. Attention does exactly that for every word, using numbers instead of labels.
+    practitioner: |
+      Each token produces three vectors: a query, a key and a value, all from learned projections. Scores are dot products of one token's query with every key, divided by $\sqrt{d_k}$, then turned into weights with [[softmax]]. The output is the weighted sum of the values. Packed into matrices, it's one line: $\mathrm{softmax}(QK^T/\sqrt{d_k})V$. Almost everything else in the paper is plumbing around this one line, so it's worth knowing by heart.
+    expert: |
+      The paper contrasts this with additive attention (Bahdanau-style, a one-hidden-layer network as the compatibility function). They're similar in theoretical complexity, but dot-product attention maps onto optimised matrix multiplication. Without scaling, additive attention beats dot-product for large $d_k$; the authors suspect large dot products push softmax into regions with tiny gradients. Footnote 1 gives the reason: if $q$ and $k$ have independent components with mean 0 and variance 1, $q \cdot k$ has variance $d_k$, so dividing by $\sqrt{d_k}$ restores unit variance. Note that this is a hypothesis with a variance argument, not an ablation; Table 3 never removes the scaling.
+  - title: Many heads instead of one
+    simple: |
+      One reader can only focus on one thing at a time: grammar, or who "it" refers to, or the meaning of a verb. So hire eight readers, give each a smaller notebook, let them read the same sentence with different questions in mind, then pool their notes. That's multi-head attention.
+    practitioner: |
+      The model projects queries, keys and values $h = 8$ times into smaller spaces ($d_k = d_v = 64$ when $d_{model} = 512$), runs attention in each, concatenates the results and projects back. Because each head is smaller, total compute is about the same as one big head. Table 3 rows (A) show one head is 0.9 BLEU worse than the best setting, and too many heads hurts too. When you read about "attention heads" in interpretability work or in model configs, this is the knob.
+    expert: |
+      The stated motivation is that a single head averages over positions, which reduces effective resolution; separate learned projections let the model attend to "different representation subspaces at different positions". With $W^Q_i, W^K_i \in \mathbb{R}^{d_{model} \times d_k}$, $W^V_i \in \mathbb{R}^{d_{model} \times d_v}$ and $W^O \in \mathbb{R}^{hd_v \times d_{model}}$, parameter count stays fixed as $h$ varies with $d_k = d_{model}/h$. Rows (B) show shrinking $d_k$ alone hurts, which the authors read as "compatibility is not easy" to determine with a plain dot product. The appendix visualisations ([Attention Visualizations](paper:Sx1)) suggest heads specialise, but they're a few hand-picked examples, not a measurement.
+  - title: Giving the model a sense of order
+    simple: |
+      If everyone looks at everyone at once, "dog bites man" and "man bites dog" contain the same words, so they'd look identical. The fix is to stamp each word with its seat number before the reading starts. The stamp is made of waves of different lengths, a bit like the hands of a clock moving at different speeds, so every position gets its own pattern.
+    practitioner: |
+      Attention by itself ignores order. The paper adds a positional encoding vector to each token embedding at the bottom of the encoder and decoder. Each dimension is a sine or cosine with a different wavelength, from $2\pi$ up to $10000 \cdot 2\pi$. A learned position embedding worked about as well (Table 3 row (E): 25.7 vs 25.8 BLEU). Positional schemes are still an active design choice, and they're a big part of why some models handle longer contexts than they were trained on and others don't.
+    expert: |
+      $PE_{(pos,2i)} = \sin(pos/10000^{2i/d_{model}})$ and the cosine on odd dimensions. The authors chose it because for a fixed offset $k$, $PE_{pos+k}$ is a linear function of $PE_{pos}$ (a rotation in each sine-cosine pair), which they hypothesised would make relative attention easy to learn. They also hoped it would extrapolate to sequence lengths longer than those seen in training. The paper states both as hypotheses and tests neither; the only evidence is that learned embeddings give nearly identical dev scores.
+  - title: One block, used three ways, with a mask
+    simple: |
+      The same attention trick is used in three places. The reader of the source sentence looks at itself. The writer of the translation looks at what it has written so far. And the writer looks back at the source to decide what to say next. While writing, it wears blinkers that hide the future words, so it can't cheat by peeking at the answer.
+    practitioner: |
+      Encoder self-attention lets each source token attend to all source tokens. Decoder self-attention is masked: scores for future positions are set to $-\infty$ before softmax, so their weight becomes 0. Encoder-decoder attention takes queries from the decoder and keys and values from the encoder output. Every sub-layer is wrapped in a [[residual-connection]] plus [[layer-normalization]]. The mask is what lets the decoder train on a whole sentence in one parallel pass while still writing one token at a time when it's used.
+    expert: |
+      Each layer computes $\mathrm{LayerNorm}(x + \mathrm{Sublayer}(x))$ (post-norm), with $N = 6$ layers per stack, $d_{model} = 512$, and a position-wise feed-forward network with $d_{ff} = 2048$ after attention. The mask plus the one-position offset of output embeddings keeps the decoder [[autoregressive]] while still training all positions in parallel (teacher forcing in one pass). Input and output embeddings share weights with the pre-softmax projection, scaled by $\sqrt{d_{model}}$. The paper doesn't discuss the stability trade-offs of post-norm; it just works with its warmup schedule (Equation 3).
+
+diagram: |
+  flowchart TB
+    SRC["Source tokens"] --> EMB1["Embedding + positional encoding"]
+    EMB1 --> ENC["Encoder layer x6: self-attention, then feed-forward"]
+    TGT["Translation so far, shifted right"] --> EMB2["Embedding + positional encoding"]
+    EMB2 --> DSA["Masked self-attention: look only at earlier words"]
+    DSA --> XATT["Encoder-decoder attention: look at the source"]
+    ENC --> XATT
+    XATT --> FF["Feed-forward"]
+    FF -->|"repeat x6"| DSA
+    FF --> OUT["Linear + softmax"]
+    OUT --> NEXT["Probabilities for the next token"]
+diagram_caption: |
+  Our sketch of the model in Figure 1. The encoder reads the whole source at once. The decoder writes one token at a time, looking at its own earlier output (masked) and at the encoder's output. Each box is also wrapped in a residual connection and layer normalisation, left out here to keep it readable.
+
+pass1:
+  minutes: 10
+  goal: |
+    You'll know what problem the paper attacks (slow, sequential translation models), the one idea it proposes (attention only), and what it achieved (better translation for much less training). That's enough to hold your own in a conversation about it.
+  steps:
+    - |
+      Read the title and the [abstract](paper:abstract1). The title is the whole argument in four words. In the abstract, look for the two BLEU numbers and "3.5 days on eight GPUs": the paper claims better quality and lower cost at the same time.
+    - |
+      Read the last paragraph of the [Introduction](paper:S1). It says the Transformer drops recurrence and reaches a new best "after being trained for as little as twelve hours". That sentence is the pitch.
+    - |
+      Look at [Figure 1](paper:S3.F1) for a minute without reading the text. Notice the left tower (encoder) and right tower (decoder), the "Nx" next to each, and that almost every box says attention. Don't decode it yet.
+    - |
+      Jump to [Table 2](paper:S6.T2). Compare the bottom two rows with the rows above: higher BLEU, and the training cost column is smaller. Ignore the model names you don't know.
+    - |
+      Read the [Conclusion](paper:S7). Note the future work: other modalities like images and audio, and restricted attention for long inputs. Both turned out to matter a lot.
+
+sections:
+  - anchor: S1
+    title: Introduction
+    importance: useful
+    get: |
+      The motivation in three moves: recurrent models are the state of the art; they're inherently sequential, which blocks parallel training; attention already helps them, so why not use attention alone?
+    explain: |
+      The key sentence is in the second paragraph: an RNN produces $h_t$ from $h_{t-1}$, and "this inherently sequential nature precludes parallelization within training examples". Everything else in the paper is the answer to that one complaint.
+  - anchor: S2
+    title: Background
+    importance: skim
+    get: |
+      Others tried to escape sequential computation with convolutions (ByteNet, ConvS2S), but distant words then need many layers to connect. Self-attention connects any two positions in a constant number of steps. The paper claims to be the first transduction model built on self-attention alone.
+  - anchor: S3
+    title: Model Architecture
+    importance: core
+    get: |
+      The overall shape: an encoder of 6 identical layers and a decoder of 6 identical layers ([Section 3.1](paper:S3.SS1)), each sub-layer wrapped in a residual connection and layer normalisation, with $d_{model} = 512$ everywhere so the pieces fit together.
+    explain: |
+      Keep [Figure 1](paper:S3.F1) open while you read 3.1. The encoder layer has two parts (self-attention, then a small feed-forward network). The decoder layer has three: masked self-attention, attention over the encoder output, then the feed-forward network. "Masked" just means a position can't see the positions after it, so the model can't cheat during training.
+  - anchor: S3.SS2
+    title: Attention
+    importance: core
+    get: |
+      The heart of the paper. Attention maps a query and a set of key-value pairs to a weighted sum of the values. [3.2.1](paper:S3.SS2.SSS1) gives the formula, [3.2.2](paper:S3.SS2.SSS2) splits it into 8 heads, and [3.2.3](paper:S3.SS2.SSS3) lists the three places it's used.
+    explain: |
+      Read [Equation 1](paper:S3.E1) slowly, then work the tiny example in the Math section of this guide by hand. It takes five minutes and it's the single most useful thing you can do with this paper.
+
+      The footnote about variance explains the $\sqrt{d_k}$: dot products of long random vectors get large, and large inputs make softmax nearly one-hot, where gradients vanish. Dividing by $\sqrt{d_k}$ keeps the scores in a sensible range.
+
+      For multi-head attention, the formula looks heavy but says something simple: do attention 8 times with different learned projections, glue the 8 results side by side, and multiply by one more matrix.
+  - anchor: S3.SS3
+    title: Position-wise Feed-Forward Networks
+    importance: useful
+    get: |
+      After attention mixes information across positions, a small two-layer network processes each position on its own ([Equation 2](paper:S3.E2)): expand from 512 to 2048 dimensions, apply ReLU, shrink back to 512.
+  - anchor: S3.SS4
+    title: Embeddings and Softmax
+    importance: skim
+    get: |
+      Standard plumbing: learned embeddings in, linear layer and softmax out. One detail worth noticing: the input embeddings, output embeddings and final linear layer share one weight matrix.
+  - anchor: S3.SS5
+    title: Positional Encoding
+    importance: core
+    get: |
+      Attention ignores word order, so the model adds a position signal to each embedding, built from sines and cosines of different wavelengths. A learned alternative gave nearly identical results.
+    explain: |
+      Don't try to picture 512 sine waves. Picture a row of clocks, each hand turning at a different speed. Read all the hands together and you know the exact time; read the positional encoding and you know the exact position. The fast "hands" tell neighbours apart; the slow ones tell distant positions apart.
+  - anchor: S4
+    title: Why Self-Attention
+    importance: useful
+    get: |
+      The theoretical case, summarised in [Table 1](paper:S4.T1): self-attention needs only $O(1)$ sequential steps and has $O(1)$ path length between any two positions, at a per-layer cost of $O(n^2 \cdot d)$. That's cheaper than recurrence when the sentence length $n$ is smaller than the vector size $d$.
+    explain: |
+      "Path length" means how many steps a signal travels between two words. In an RNN, word 1 reaches word 50 after 49 steps, losing detail along the way. In self-attention it's one step. Shorter paths make long-range patterns easier to learn.
+
+      Notice the $n^2$. For a sentence it's fine. For a book it's painful, and the paper already proposes restricting attention to a neighbourhood for very long inputs. That cost is the root of today's long-context engineering.
+  - anchor: S5
+    title: Training
+    importance: skim
+    get: |
+      The recipe: WMT 2014 data, batches of about 25000 source and 25000 target tokens, one machine with 8 P100 GPUs, the Adam optimiser with a warmup-then-decay learning rate ([Equation 3](paper:S5.E3)), [[dropout]] and [[label-smoothing|label smoothing]].
+    explain: |
+      Skim unless you plan to train one yourself. The learning-rate schedule is the part people copied for years: rise linearly for 4000 steps, then fall with the inverse square root of the step number. I'd also note label smoothing "hurts perplexity" but improves BLEU, a nice reminder that the metric you optimise and the metric you report can disagree.
+  - anchor: S6.SS1
+    title: Machine Translation
+    importance: core
+    get: |
+      The headline results: 28.4 BLEU on English-to-German and a new single-model best on English-to-French, with training costs far below the competition ([Table 2](paper:S6.T2)). Even the base model beats all earlier models and ensembles on English-to-German.
+    explain: |
+      One small puzzle, and a useful lesson about papers: the abstract and Table 2 give 41.8 BLEU for English-to-French, while this section's text says 41.0. Papers get revised and small inconsistencies survive. When numbers disagree, trust the table, and note it.
+  - anchor: S6.SS2
+    title: Model Variations
+    importance: useful
+    get: |
+      [Table 3](paper:S6.T3) is the paper's [[ablation]] study: change one thing at a time and watch dev BLEU. One head is worse, smaller keys are worse, bigger models are better, dropout matters, and learned positions are about as good as sinusoids.
+  - anchor: S6.SS3
+    title: English Constituency Parsing
+    importance: skim
+    get: |
+      A test outside translation: parsing sentences into grammar trees. With little tuning, a 4-layer Transformer scores 91.3 F1 on WSJ alone and 92.7 with extra data ([Table 4](paper:S6.T4)), beating most earlier parsers. The point is generality, not parsing.
+  - anchor: S7
+    title: Conclusion
+    importance: useful
+    get: |
+      A short recap and a future-work list: apply attention to images, audio and video, study local restricted attention for large inputs, and make generation less sequential. Reading this with hindsight is half the fun.
+  - anchor: Sx1
+    title: Attention Visualizations
+    importance: skim
+    get: |
+      Three figures showing what individual heads attend to: one follows a long-distance dependency ("making ... more difficult"), two seem to resolve what "its" refers to. Fun to look at, and the first hint that heads specialise. Treat them as illustrations, not proof.
+
+figures:
+  - label: Figure 1
+    anchor: S3.F1
+    how_to_read: |
+      Read it bottom to top. Left tower is the encoder, right tower the decoder; "Nx" means the boxed layer repeats ($N = 6$). Start at "Inputs" on the left, follow the arrows up through attention and feed-forward. Then do the same on the right from "Outputs (shifted right)". The arrow crossing from the top of the left tower into the middle of the right tower is encoder-decoder attention. The "Add & Norm" boxes are the residual connections and layer normalisation.
+  - label: Figure 2
+    anchor: S3.F2
+    how_to_read: |
+      Two diagrams. The left one is Equation 1 drawn as a pipeline, read bottom to top: multiply Q by K, scale, optionally mask, softmax, multiply by V. The right one shows multi-head attention: Q, K and V each go through $h$ linear projections, $h$ attention blocks run in parallel (the stacked boxes), then the outputs are concatenated and projected once more.
+  - label: Table 2
+    anchor: S6.T2
+    how_to_read: |
+      Rows are models; the two Transformers are at the bottom. Columns come in pairs: BLEU (higher is better) for English-to-German and English-to-French, then training cost in floating-point operations (lower is cheaper). Look first at the EN-DE BLEU column, then across to the cost column. The base model's cost, $3.3 \cdot 10^{18}$, is the smallest number in that column, while ensembles like ConvS2S cost $7.7 \cdot 10^{19}$ on EN-DE.
+  - label: Table 3
+    anchor: S6.T3
+    how_to_read: |
+      The top row "base" is the reference. Each lettered group (A) to (E) changes only the columns that have values; blank cells mean "same as base". Compare each row's BLEU (dev) with the base's 25.8. Group (A) varies heads, (B) key size, (C) model size, (D) dropout and label smoothing, (E) the positional encoding. The "big" row at the bottom is the model behind the headline results. PPL is [[perplexity]]: lower is better.
+
+math:
+  - name: Scaled dot-product attention
+    anchor: S3.E1
+    latex: '\mathrm{Attention}(Q,K,V)=\mathrm{softmax}\left(\frac{QK^{T}}{\sqrt{d_{k}}}\right)V'
+    reading: |
+      Take every query and dot it with every key ($QK^T$) to get a table of relevance scores. Divide all scores by the square root of the key size so they don't get too big. Run softmax along each row so each query's scores become weights that add up to 1. Multiply by $V$: each output is a weighted mix of the value vectors.
+    symbols:
+      - symbol: '$Q$'
+        meaning: Queries, one row per token. "What am I looking for?"
+      - symbol: '$K$'
+        meaning: Keys, one row per token. "What do I contain?" Compared against queries.
+      - symbol: '$V$'
+        meaning: Values, one row per token. The information that actually gets mixed into the output.
+      - symbol: '$d_k$'
+        meaning: The length of each query and key vector (64 in the base model).
+      - symbol: '$K^T$'
+        meaning: $K$ transposed (rows turned into columns), so $QK^T$ computes every query-key dot product at once.
+    example: |
+      Two tokens, $d_k = 2$. Let the keys be $k_1 = [1, 0]$ and $k_2 = [0, 1]$, the values $v_1 = [10, 0]$ and $v_2 = [0, 10]$, and token 1's query $q_1 = [2, 0]$.
+
+      1. Scores: $q_1 \cdot k_1 = 2 \cdot 1 + 0 \cdot 0 = 2$ and $q_1 \cdot k_2 = 2 \cdot 0 + 0 \cdot 1 = 0$.
+      2. Scale by $\sqrt{2} \approx 1.414$: the scores become $1.414$ and $0$.
+      3. Softmax: $e^{1.414} \approx 4.113$ and $e^0 = 1$, so the weights are $4.113 / 5.113 \approx 0.80$ and $1 / 5.113 \approx 0.20$.
+      4. Output: $0.80 \cdot [10, 0] + 0.20 \cdot [0, 10] = [8.0, 2.0]$.
+
+      Token 1 mostly "reads" token 1's value, with a little of token 2. Now try token 2 with $q_2 = [1, 1]$: both scores are 1, the weights are $0.5$ and $0.5$, and the output is $[5, 5]$, an even blend.
+
+      Why scale? Without it, token 1's scores stay 2 and 0, and softmax gives $7.389 / 8.389 \approx 0.88$ and $0.12$. Already sharper. With 64-dimensional vectors the scores grow much bigger and softmax snaps to nearly 1 and 0, where learning slows to a crawl.
+  - name: Multi-head attention
+    anchor: S3.EGx1
+    latex: '\mathrm{MultiHead}(Q,K,V)=\mathrm{Concat}(\mathrm{head}_{1},\ldots,\mathrm{head}_{h})W^{O},\quad \mathrm{head}_{i}=\mathrm{Attention}(QW^{Q}_{i},KW^{K}_{i},VW^{V}_{i})'
+    reading: |
+      For each head $i$, first project the queries, keys and values with that head's own matrices, then run ordinary attention. Line up the $h$ head outputs side by side, and multiply by one final matrix $W^O$ to mix them back into a single vector per token.
+    symbols:
+      - symbol: '$h$'
+        meaning: Number of heads (8 in the base model).
+      - symbol: '$W^Q_i, W^K_i, W^V_i$'
+        meaning: Head $i$'s learned projections, each shrinking a 512-long vector to 64.
+      - symbol: '$W^O$'
+        meaning: The output projection, from $h \cdot d_v = 512$ back to $d_{model} = 512$.
+      - symbol: '$\mathrm{Concat}$'
+        meaning: Glue vectors end to end.
+    example: |
+      In the base model, $d_{model} = 512$ and $h = 8$, so each head works with $512 / 8 = 64$-dimensional queries, keys and values. Eight heads each output 64 numbers per token; concatenated, that's $8 \cdot 64 = 512$ numbers, and $W^O$ (a $512 \times 512$ matrix) mixes them into the final 512. Same size in, same size out, which is what lets layers stack.
+  - name: Sinusoidal positional encoding
+    anchor: S3.EGx2
+    latex: 'PE_{(pos,2i)}=\sin(pos/10000^{2i/d_{model}}),\quad PE_{(pos,2i+1)}=\cos(pos/10000^{2i/d_{model}})'
+    reading: |
+      For position $pos$, each pair of dimensions gets a sine and a cosine of the position divided by a number. That number starts at 1 for the first pair and grows towards 10000 for the last, so early dimensions wiggle fast as position changes and later ones wiggle slowly.
+    symbols:
+      - symbol: '$pos$'
+        meaning: The token's position in the sequence (0, 1, 2, ...).
+      - symbol: '$i$'
+        meaning: Which sine-cosine pair of dimensions we're computing.
+      - symbol: '$d_{model}$'
+        meaning: The embedding size, 512 in the base model.
+    example: |
+      Position $pos = 1$, first pair ($i = 0$): the divisor is $10000^0 = 1$, so dimension 0 is $\sin(1) \approx 0.841$ and dimension 1 is $\cos(1) \approx 0.540$. For $pos = 0$ they'd be $\sin(0) = 0$ and $\cos(0) = 1$. Next pair ($i = 1$): the divisor is $10000^{2/512} \approx 1.037$, so this pair turns only slightly slower. By the last pairs the divisor is close to 10000, and those dimensions barely move between neighbouring positions.
+  - name: Learning-rate schedule
+    anchor: S5.E3
+    latex: 'lrate=d_{model}^{-0.5}\cdot\min(step\_num^{-0.5},\ step\_num\cdot warmup\_steps^{-1.5})'
+    reading: |
+      The learning rate is scaled by one over the square root of the model size. Early on, the second term is smaller, so the rate climbs in a straight line. At step $warmup\_steps$ the two terms are equal, and after that the first term takes over, so the rate falls with one over the square root of the step.
+    symbols:
+      - symbol: '$d_{model}$'
+        meaning: Model width, 512 for the base model.
+      - symbol: '$step\_num$'
+        meaning: The current training step.
+      - symbol: '$warmup\_steps$'
+        meaning: How long the warmup lasts; 4000 in the paper.
+    example: |
+      With $d_{model} = 512$: $512^{-0.5} \approx 0.0442$. At step 1000: $\min(1000^{-0.5}, 1000 \cdot 4000^{-1.5}) = \min(0.0316, 0.00395) = 0.00395$, so the rate is $0.0442 \cdot 0.00395 \approx 0.000175$. At step 4000 both terms equal $4000^{-0.5} \approx 0.0158$, giving the peak, about $0.000699$. At step 16000: $16000^{-0.5} \approx 0.00791$, so the rate is about $0.000349$, half the peak.
+
+pass3:
+  claims:
+    - claim: |
+        The Transformer beats the best earlier English-to-German results, including ensembles, by more than 2.0 BLEU.
+      evidence: |
+        Table 2: Transformer (big) 28.4 vs the best ensemble, ConvS2S Ensemble, at 26.36. Single runs on newstest2014, with checkpoint averaging and beam search; no variance across seeds is reported.
+      anchor: S6.T2
+    - claim: |
+        It reaches these results at a fraction of the training cost.
+      evidence: |
+        Table 2's cost column: the base model at $3.3 \cdot 10^{18}$ FLOPs and the big model at $2.3 \cdot 10^{19}$, against $7.7 \cdot 10^{19}$ for the ConvS2S ensemble on English-to-German. The costs are estimates (training time times GPU count times an assumed sustained TFLOPS per GPU), not measured operation counts.
+      anchor: S6.T2
+    - claim: |
+        Multiple heads help, and so does model size and dropout.
+      evidence: |
+        Table 3: one head scores 24.9 vs 25.8 for 8 heads; $N = 2$ layers drops to 23.7; removing dropout ($P_{drop} = 0.0$) drops to 24.6. These are dev-set numbers without checkpoint averaging.
+      anchor: S6.T3
+    - claim: |
+        The architecture generalises beyond translation.
+      evidence: |
+        Table 4: 91.3 F1 trained on WSJ only and 92.7 semi-supervised, with only a small amount of tuning. One extra task, so "generalises" is a fair hint, not a proof.
+      anchor: S6.T4
+  limitations:
+    - |
+      Self-attention costs $O(n^2 \cdot d)$ per layer. The paper says so in [Table 1](paper:S4.T1) and proposes restricted attention for long inputs, but doesn't test it.
+    - |
+      Two of its design reasons are hypotheses left untested: that sinusoids extrapolate to longer sequences, and that scaling by $\sqrt{d_k}$ fixes vanishing gradients (no ablation removes the scaling).
+    - |
+      Results are single runs with no error bars, so a gap like 25.7 vs 25.8 in Table 3 is within what I'd expect from noise. (My opinion; the paper calls them "nearly identical".)
+    - |
+      The text of [Section 6.1](paper:S6.SS1) says 41.0 BLEU for English-to-French while the abstract and Table 2 say 41.8.
+    - |
+      Interpretability is shown with a few chosen examples in the [appendix](paper:Sx1), not measured.
+  reviewer_questions:
+    - |
+      How much of the gain comes from attention itself, and how much from the training recipe (label smoothing, checkpoint averaging, large batches, the warmup schedule)? Would the RNN baselines improve with the same recipe?
+    - |
+      What's the run-to-run variance? Several Table 3 differences are 0.1 to 0.3 BLEU.
+    - |
+      Does the sinusoidal encoding actually extrapolate to sentences longer than training ones? A length-bucketed evaluation would show it.
+    - |
+      Why is the scaling factor justified only by a variance argument? An ablation without $1/\sqrt{d_k}$ would settle it.
+  try_it:
+    - |
+      Do the worked example above in NumPy, then make $d_k = 64$ with random vectors and compare the softmax weights with and without the $\sqrt{d_k}$ scaling. You'll see unscaled weights collapse to nearly one-hot.
+    - |
+      Plot the positional encoding for positions 0 to 100 and $d_{model} = 512$ as a heatmap. The pattern of fast and slow waves makes the formula click.
+    - |
+      Write a tiny masked self-attention and print the attention weights for a 4-token input. Check that every weight above the diagonal is exactly 0.
+    - |
+      The paper's own code is in the tensor2tensor repository. For a weekend experiment, a few hundred lines in any modern framework is easier to read; train it to reverse short sequences of digits.
+
+quiz:
+  - q: |
+      Why can a Transformer train faster than an RNN on the same sentence, even though attention does more arithmetic per layer?
+    a: |
+      Because the work isn't sequential. An RNN must finish step $t-1$ before step $t$, so a sentence of $n$ tokens is $n$ steps in a row. Self-attention handles all positions at once with matrix multiplications, so a GPU can do it in parallel. More total arithmetic, far less waiting.
+  - q: |
+      If you removed the positional encoding, what would the encoder fail to notice?
+    a: |
+      Word order. Attention compares every token with every other token regardless of where they sit, so "dog bites man" and "man bites dog" would produce the same set of outputs, just in different slots. The positional encoding is the only place order enters the model.
+  - q: |
+      In the worked example, token 2's query $[1, 1]$ gave weights of 0.5 and 0.5. What does that tell you about what token 2 "wants"?
+    a: |
+      Its query matches both keys equally (both dot products are 1), so it has no preference and takes an even blend of both values. Attention weights are only as sharp as the differences between scores.
+  - q: |
+      Why does the decoder's self-attention need a mask, while the encoder's doesn't?
+    a: |
+      The decoder generates one token at a time, so at prediction time it can't know future words. During training the whole target sentence is fed in at once; without the mask, position $i$ could just look at word $i$ and copy it. The encoder reads a sentence that's fully known, so there's nothing to hide.
+  - q: |
+      Table 3 shows one head scores lower than eight, but 32 heads also score lower than eight. Why might more heads stop helping?
+    a: |
+      Total compute is held fixed, so more heads means each head gets smaller keys ($d_k = 16$ with 32 heads). Rows (B) show that small $d_k$ hurts on its own: with fewer dimensions, a dot product can't judge relevance as well. It's a trade-off between more perspectives and sharper ones.
+
+read_next:
+  - arxiv: '1409.0473'
+    title: Neural Machine Translation by Jointly Learning to Align and Translate
+    why: |
+      The earlier work. Bahdanau, Cho and Bengio added attention to a recurrent translation model; this is the "additive attention" the Transformer paper compares against. Reading it shows what was kept and what was thrown away.
+  - arxiv: '1810.04805'
+    title: 'BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding'
+    why: |
+      Takes just the encoder half, pre-trains it on lots of unlabelled text, then fine-tunes it for many tasks. The first big sign that this architecture was about more than translation.
+  - arxiv: '2005.14165'
+    title: Language Models are Few-Shot Learners
+    why: |
+      GPT-3. Keeps only the masked decoder stack and scales it up enormously, then shows it can do tasks from a few examples in the prompt. The line from this paper to today's chat models runs straight through it.
+  - arxiv: '2010.11929'
+    title: 'An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale'
+    why: |
+      The Vision Transformer cuts images into patches and treats them like tokens. It's one answer to this paper's future-work line about applying attention to images.
+
+numbers:
+  - value: '28.4'
+    where: Abstract, Table 2, Section 6.1
+    means: BLEU of Transformer (big) on WMT 2014 English-to-German
+  - value: '41.8'
+    where: Abstract, Table 2
+    means: BLEU of Transformer (big) on WMT 2014 English-to-French
+  - value: '41.0'
+    where: Section 6.1
+    means: English-to-French BLEU as stated in the Section 6.1 text (disagrees with the abstract and Table 2)
+  - value: '2.0'
+    where: Section 6.1
+    means: Margin in BLEU over the best earlier English-to-German results, including ensembles
+  - value: '3.5 days'
+    where: Abstract, Section 5.2
+    means: Training time of the big model
+  - value: '12 hours'
+    where: Section 5.2
+    means: Training time of the base model (100,000 steps)
+  - value: twelve hours
+    where: Section 1
+    means: Training time quoted in the introduction
+  - value: '8 NVIDIA P100 GPUs'
+    where: Section 5.2
+    means: The training hardware, one machine
+  - value: '26.36'
+    where: Table 2
+    means: BLEU of the ConvS2S ensemble on English-to-German, the best earlier result
+  - value: '3.3\cdot 10^{18}'
+    where: Table 2
+    means: Estimated training cost (FLOPs) of the base model
+  - value: '2.3\cdot 10^{19}'
+    where: Table 2
+    means: Estimated training cost (FLOPs) of the big model
+  - value: '7.7\cdot 10^{19}'
+    where: Table 2
+    means: Estimated English-to-German training cost of the ConvS2S ensemble
+  - value: '512'
+    where: Section 3.1, Table 3
+    means: Model width d_model of the base model
+  - value: '2048'
+    where: Section 3.3
+    means: Inner size d_ff of the feed-forward network
+  - value: '64'
+    where: Section 3.2.2
+    means: Size of each head's keys and values, d_k = d_v
+  - value: h=8
+    where: Section 3.2.2
+    means: Number of attention heads in the base model
+  - value: N=6
+    where: Section 3.1
+    means: Layers in each of the encoder and decoder stacks
+  - value: '25000'
+    where: Section 5.1
+    means: Approximate source tokens (and target tokens) per training batch
+  - value: '4000'
+    where: Section 5.3
+    means: Number of warmup steps in the learning-rate schedule
+  - value: '10000'
+    where: Section 3.5
+    means: Base of the positional-encoding wavelengths
+  - value: '0.9 BLEU'
+    where: Section 6.2
+    means: How much worse single-head attention is than the best head setting
+  - value: '25.8'
+    where: Table 3
+    means: Dev BLEU of the base model
+  - value: '24.9'
+    where: Table 3
+    means: Dev BLEU with a single attention head
+  - value: '25.7'
+    where: Table 3
+    means: Dev BLEU with learned positional embeddings, row (E)
+  - value: '23.7'
+    where: Table 3
+    means: Dev BLEU with only 2 layers, row (C)
+  - value: '24.6'
+    where: Table 3
+    means: Dev BLEU without dropout, row (D)
+  - value: '91.3'
+    where: Table 4
+    means: F1 of the 4-layer Transformer parser trained on WSJ only
+  - value: '92.7'
+    where: Table 4
+    means: F1 of the 4-layer Transformer parser in the semi-supervised setting

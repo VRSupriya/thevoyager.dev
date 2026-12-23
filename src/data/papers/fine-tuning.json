@@ -1,0 +1,1283 @@
+{
+ "slug": "fine-tuning",
+ "title": "Efficient fine-tuning (LoRA and friends)",
+ "blurb": "Teaching a big model new tricks without retraining all of it.",
+ "query": "parameter-efficient fine-tuning low-rank adaptation large language models",
+ "generated": "2026-12-21",
+ "candidates": 151,
+ "classic": "2106.09685",
+ "reading_path": [
+  {
+   "why": "The classic: where it started",
+   "id": "2106.09685"
+  },
+  {
+   "why": "The map: a survey of the field",
+   "id": "2410.19878"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2305.14314"
+  },
+  {
+   "why": "A key step forward",
+   "id": "2405.12130"
+  },
+  {
+   "why": "Where it's going now",
+   "id": "2509.17428"
+  }
+ ],
+ "lists": {
+  "start_here": [
+   "2106.09685",
+   "2405.12130",
+   "2409.05976",
+   "2402.16842",
+   "2311.11696",
+   "2406.00132",
+   "2305.14314",
+   "2502.14482",
+   "2308.03303",
+   "2405.13952",
+   "2410.19878",
+   "2308.13111"
+  ],
+  "influential": [
+   "2106.09685",
+   "2305.14314",
+   "2405.12130",
+   "2308.03303",
+   "2502.07374",
+   "2409.05976",
+   "doi:10.1038/s42256-023-00626-4",
+   "2312.03732",
+   "2402.16842",
+   "2311.11696",
+   "2308.13111",
+   "t:hira parameter efficient hadamard high rank adaptation for l"
+  ],
+  "trending": [
+   "2509.17428",
+   "2602.19111",
+   "2510.15962",
+   "2509.03234",
+   "2605.15916",
+   "2510.22747",
+   "2508.21810",
+   "doi:10.1109/icecai66283.2025.11170527",
+   "2509.09119",
+   "2510.13003",
+   "2604.15351",
+   "2510.00192"
+  ]
+ },
+ "papers": {
+  "2106.09685": {
+   "arxiv": "2106.09685",
+   "version": 2,
+   "doi": "10.48550/arxiv.2106.09685",
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "authors": [
+    "J. Edward Hu",
+    "Yelong Shen",
+    "Phillip Wallis",
+    "Zeyuan Allen-Zhu",
+    "et al."
+   ],
+   "year": 2021,
+   "date": "2021-06-17",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "An important paradigm of natural language processing consists of large-scale pre-training on general domain data and adaptation to particular tasks or domains. As we pre-train larger models, full fine-tuning, which retrains all model parameters, becomes less feasible. Using GPT-3 175B as an example -- deploying independent instances of fine-tuned models, each with 175B parameters, is prohibitively expensive. We propose Low-Rank Adaptation, or LoRA, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks. Compared to GPT-3 175B fine-tuned with Adam, LoRA can reduce the number of trainable parameters by 10,000 times and the GPU memory requirement by 3 times. LoRA performs on-par or better than fine-tuning in model quality on…",
+   "tldr": "Low-Rank Adaptation, or LoRA, is proposed, which freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, greatly reducing the number of trainable parameters for downstream tasks.",
+   "citations": 43796,
+   "influential": 3845,
+   "cites_per_year": 7946.6,
+   "upvotes": 69,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://openreview.net/forum?id=nZeVKeeFYf9",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 1.0,
+    "recency": 0.064,
+    "buzz": 1.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.7257,
+    "influential": 0.9532
+   },
+   "sources": [
+    "openalex",
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "Draft V2 includes better baselines, experiments on GLUE, and more on adapter latency",
+   "id": "2106.09685"
+  },
+  "2405.12130": {
+   "arxiv": "2405.12130",
+   "version": 1,
+   "doi": "10.48550/arxiv.2405.12130",
+   "title": "MoRA: High-Rank Updating for Parameter-Efficient Fine-Tuning",
+   "authors": [
+    "Ting Jiang",
+    "Shaohan Huang",
+    "Shengyue Luo",
+    "Zihan Zhang",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-05-20",
+   "abstract": "Low-rank adaptation is a popular parameter-efficient fine-tuning method for large language models. In this paper, we analyze the impact of low-rank updating, as implemented in LoRA. Our findings suggest that the low-rank updating mechanism may limit the ability of LLMs to effectively learn and memorize new knowledge. Inspired by this observation, we propose a new method called MoRA, which employs a square matrix to achieve high-rank updating while maintaining the same number of trainable parameters. To achieve it, we introduce the corresponding non-parameter operators to reduce the input dimension and increase the output dimension for the square matrix. Furthermore, these operators ensure that the weight can be merged back into LLMs, which makes our method can be deployed like LoRA. We perform a comprehensive evaluation of our method across five tasks: instruction tuning, mathematical…",
+   "tldr": "A new method is proposed called MoRA, which employs a square matrix to achieve high-rank updating while maintaining the same number of trainable parameters, and introduces the corresponding non-parameter operators to reduce the input dimension and increase the output dimension for the square matrix.",
+   "citations": 142,
+   "influential": 5,
+   "cites_per_year": 54.9,
+   "upvotes": 47,
+   "code": "https://github.com/kongds/mora",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2405.12130",
+   "signals": {
+    "relevance": 0.95,
+    "impact": 0.379,
+    "recency": 0.274,
+    "buzz": 0.911,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6315,
+    "influential": 0.5983
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Work in Progress",
+   "id": "2405.12130"
+  },
+  "2409.05976": {
+   "arxiv": "2409.05976",
+   "version": 1,
+   "doi": "10.52202/079017-0708",
+   "title": "FLoRA: Federated Fine-Tuning Large Language Models with Heterogeneous Low-Rank Adaptations",
+   "authors": [
+    "Ziyao Wang",
+    "Zheyu Shen",
+    "Yexiao He",
+    "Guoheng Sun",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "The rapid development of Large Language Models (LLMs) has been pivotal in advancing AI, with pre-trained LLMs being adaptable to diverse downstream tasks through fine-tuning. Federated learning (FL) further enhances fine-tuning in a privacy-aware manner by utilizing clients' local data through in-situ computation, eliminating the need for data movement. However, fine-tuning LLMs, given their massive scale of parameters, poses challenges for clients with constrained and heterogeneous resources in FL. Previous methods employed low-rank adaptation (LoRA) for efficient federated fine-tuning but utilized traditional FL aggregation strategies on LoRA adapters. These approaches led to mathematically inaccurate aggregation noise, reducing fine-tuning effectiveness and failing to address heterogeneous LoRAs. In this work, we first highlight the mathematical incorrectness of LoRA aggregation in…",
+   "tldr": "A new approach called FLORA is introduced that enables federated fine-tuning on heterogeneous LoRA adapters across clients through a novel stacking-based aggregation method that is noise-free and seamlessly supports heterogeneous LoRA adapters.",
+   "citations": 331,
+   "influential": 42,
+   "cites_per_year": 111.4,
+   "upvotes": 0,
+   "code": "https://github.com/atp-1010/federatedllm",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/079017-0708",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.505,
+    "recency": 0.227,
+    "buzz": 0.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6301,
+    "influential": 0.5891
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2409.05976"
+  },
+  "2402.16842": {
+   "arxiv": "2402.16842",
+   "version": 2,
+   "doi": "10.48550/arxiv.2402.16842",
+   "title": "Asymmetry in Low-Rank Adapters of Foundation Models",
+   "authors": [
+    "Jiacheng Zhu",
+    "Kristjan Greenewald",
+    "Kimia Nadjahi",
+    "Haitz Sáez de Ocáriz Borde",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-02-26",
+   "venue": "International Conference on Machine Learning",
+   "abstract": "Parameter-efficient fine-tuning optimizes large, pre-trained foundation models by updating a subset of parameters; in this class, Low-Rank Adaptation (LoRA) is particularly effective. Inspired by an effort to investigate the different roles of LoRA matrices during fine-tuning, this paper characterizes and leverages unexpected asymmetry in the importance of low-rank adapter matrices. Specifically, when updating the parameter matrices of a neural network by adding a product $BA$, we observe that the $B$ and $A$ matrices have distinct functions: $A$ extracts features from the input, while $B$ uses these features to create the desired output. Based on this observation, we demonstrate that fine-tuning $B$ is inherently more effective than fine-tuning $A$, and that a random untrained $A$ should perform nearly as well as a fine-tuned one. Using an information-theoretic lens, we also bound the…",
+   "tldr": "This paper characterizes and leverages unexpected asymmetry in the importance of low-rank adapter matrices during fine-tuning to demonstrate that fine-tuning $B$ is inherently more effective than fine-tuning $A$, and that a random untrained model should perform nearly as well as a fine-tuned one.",
+   "citations": 134,
+   "influential": 11,
+   "cites_per_year": 47.6,
+   "upvotes": 2,
+   "code": "https://github.com/Jiacheng-Zhu-AIML/AsymmetryLoRA",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.mlr.press/v235/zhu24c.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.393,
+    "recency": 0.244,
+    "buzz": 0.259,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6159,
+    "influential": 0.5543
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "17 pages, 2 figures, 9 tables",
+   "id": "2402.16842"
+  },
+  "2311.11696": {
+   "arxiv": "2311.11696",
+   "version": 1,
+   "doi": "10.18653/v1/2023.emnlp-main.252",
+   "title": "Sparse Low-rank Adaptation of Pre-trained Language Models",
+   "authors": [
+    "Ning Ding",
+    "Xingtai Lv",
+    "Qiaosen Wang",
+    "Yulin Chen",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+   "abstract": "Fine-tuning pre-trained large language models in a parameter-efficient manner is widely studied for its effectiveness and efficiency. The popular method of low-rank adaptation (LoRA) offers a notable approach, hypothesizing that the adaptation process is intrinsically low-dimensional. Although LoRA has demonstrated commendable performance, it is implemented with a fixed and unalterable intrinsic rank that might not always be the ideal choice. Recognizing the need for more flexible adaptation, we extend the methodology of LoRA to an innovative approach we call sparse low-rank adaptation (SoRA) that enables dynamic adjustments to the intrinsic rank during the adaptation process. We achieve this through the incorporation of a gate unit optimized with proximal gradient method in the training stage, controlling the cardinality of rank under the sparsity of the gate. In the subsequent…",
+   "tldr": "This work extends the methodology of LoRA to an innovative approach the authors call sparse low-rank adaptation (SoRA) that enables dynamic adjustments to the intrinsic rank during the adaptation process, and introduces a sparsifying scheduler for SoRA, aiming to examine the impact of the number of non-zero parameters on the model's memorization and generalization.",
+   "citations": 268,
+   "influential": 18,
+   "cites_per_year": 67.5,
+   "upvotes": 2,
+   "code": "https://github.com/tsinghuac3i/sora",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2023.emnlp-main.252",
+   "signals": {
+    "relevance": 0.93,
+    "impact": 0.436,
+    "recency": 0.137,
+    "buzz": 0.259,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.6003,
+    "influential": 0.5516
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "Accepted to EMNLP 2023 (Main Conference)",
+   "id": "2311.11696"
+  },
+  "2406.00132": {
+   "arxiv": "2406.00132",
+   "version": 3,
+   "doi": "10.52202/079017-2928",
+   "title": "QuanTA: Efficient High-Rank Fine-Tuning of LLMs with Quantum-Informed Tensor Adaptation",
+   "authors": [
+    "Zhuo Chen",
+    "Rumen Dangovski",
+    "Charlotte Loh",
+    "Owen Dugan",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "We propose Quantum-informed Tensor Adaptation (QuanTA), a novel, easy-to-implement, fine-tuning method with no inference overhead for large-scale pre-trained language models. By leveraging quantum-inspired methods derived from quantum circuit structures, QuanTA enables efficient high-rank fine-tuning, surpassing the limitations of Low-Rank Adaptation (LoRA)--low-rank approximation may fail for complicated downstream tasks. Our approach is theoretically supported by the universality theorem and the rank representation theorem to achieve efficient high-rank adaptations. Experiments demonstrate that QuanTA significantly enhances commonsense reasoning, arithmetic reasoning, and scalability compared to traditional methods. Furthermore, QuanTA shows superior performance with fewer trainable parameters compared to other approaches and can be designed to integrate with existing fine-tuning…",
+   "tldr": "QuanTA is a novel, easy-to-implement, fine-tuning method with no inference overhead for large-scale pre-trained language models and can be designed to integrate with existing fine-tuning algorithms for further improvement, providing a scalable and efficient solution for fine-tuning large language models and advancing state-of-the-art in natural language processing.",
+   "citations": 53,
+   "influential": 6,
+   "cites_per_year": 17.8,
+   "upvotes": 7,
+   "code": "https://github.com/quanta-fine-tuning/quanta",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/079017-2928",
+   "signals": {
+    "relevance": 0.95,
+    "impact": 0.299,
+    "recency": 0.227,
+    "buzz": 0.489,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.588,
+    "influential": 0.5097
+   },
+   "sources": [
+    "openalex",
+    "arxiv"
+   ],
+   "id": "2406.00132"
+  },
+  "2305.14314": {
+   "arxiv": "2305.14314",
+   "version": 1,
+   "doi": "10.52202/075280-0441",
+   "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+   "authors": [
+    "Tim Dettmers",
+    "Artidoro Pagnoni",
+    "Ari Holtzman",
+    "Luke S. Zettlemoyer"
+   ],
+   "year": 2023,
+   "date": "2023-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "We present QLoRA, an efficient finetuning approach that reduces memory usage enough to finetune a 65B parameter model on a single 48GB GPU while preserving full 16-bit finetuning task performance. QLoRA backpropagates gradients through a frozen, 4-bit quantized pretrained language model into Low Rank Adapters~(LoRA). Our best model family, which we name Guanaco, outperforms all previous openly released models on the Vicuna benchmark, reaching 99.3% of the performance level of ChatGPT while only requiring 24 hours of finetuning on a single GPU. QLoRA introduces a number of innovations to save memory without sacrificing performance: (a) 4-bit NormalFloat (NF4), a new data type that is information theoretically optimal for normally distributed weights (b) double quantization to reduce the average memory footprint by quantizing the quantization constants, and (c) paged optimziers to manage…",
+   "tldr": "QLoRA finetuning on a small high-quality dataset leads to state-of-the-art results, even when using smaller models than the previous SoTA, and current chatbot benchmarks are not trustworthy to accurately evaluate the performance levels of chatbots.",
+   "citations": 9628,
+   "influential": 796,
+   "cites_per_year": 2425.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/075280-0441",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.85,
+    "recency": 0.137,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5818,
+    "influential": 0.7144
+   },
+   "sources": [
+    "openalex-cited",
+    "pinned",
+    "cited-by-topic"
+   ],
+   "comment": "Extended NeurIPS submission",
+   "id": "2305.14314"
+  },
+  "2502.14482": {
+   "arxiv": "2502.14482",
+   "version": 1,
+   "doi": "10.18653/v1/2025.findings-emnlp.72",
+   "title": "NLoRA: Nyström-Initiated Low-Rank Adaptation for Large Language Models",
+   "authors": [
+    "Chenlu Guo",
+    "Yuan Wu",
+    "Yi Chang"
+   ],
+   "year": 2025,
+   "date": "2025-01-01",
+   "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+   "abstract": "Parameter-efficient fine-tuning (PEFT) is essential for adapting large language models (LLMs), with low-rank adaptation (LoRA) being the most popular approach. However, LoRA suffers from slow convergence, and some recent LoRA variants, such as PiSSA, primarily rely on Singular Value Decomposition (SVD) for initialization, leading to expensive computation. To mitigate these problems, we use the Nystr\\\"om method, which follows a three-matrix manipulation. We first introduce StructuredLoRA (SLoRA), which investigates adding a small intermediate matrix between the low-rank matrices A and B. Secondly, we propose Nystr\\\"omLoRA (NLoRA), which leverages Nystr\\\"om-based initialization for SLoRA to improve its effectiveness and efficiency. Finally, we propose IntermediateTune (IntTune), which explores fine-tuning exclusively on the intermediate matrix of NLoRA to further boost LLM efficiency. We…",
+   "tldr": "The Nystr\\\"om method is introduced, which follows a three-matrix manipulation and leverages Nystr\\\"om-based initialization for SLoRA to improve its effectiveness and efficiency and IntermediateTune is proposed, which explores fine-tuning exclusively on the intermediate matrix of NLoRA to further boost LLM efficiency.",
+   "citations": 11,
+   "influential": 0,
+   "cites_per_year": 5.6,
+   "upvotes": 0,
+   "code": "https://github.com/TracyGuo2001/NLoRA",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.72",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.21,
+    "recency": 0.373,
+    "buzz": 0.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5636,
+    "influential": 0.4341
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "id": "2502.14482"
+  },
+  "2308.03303": {
+   "arxiv": "2308.03303",
+   "version": 3,
+   "doi": "10.48550/arxiv.2308.03303",
+   "title": "LoRA-FA: Efficient and Effective Low Rank Representation Fine-tuning",
+   "authors": [
+    "Longteng Zhang",
+    "Lin Zhang",
+    "Shaohuai Shi",
+    "Xiaowen Chu",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-08-07",
+   "abstract": "Fine-tuning large language models (LLMs) is crucial for improving their performance on downstream tasks, but full-parameter fine-tuning (Full-FT) is computationally expensive and memory-intensive. Parameter-efficient fine-tuning (PEFT) methods, such as Low-Rank Adaptation (LoRA), address this by optimizing only a small subset of parameters. However, LoRA may underperform Full-FT in certain scenarios due to the intrinsic limitations of its low-rank gradients. In this work, we reveal an asymmetric, collapsible structure in LoRA's update: the low-rank modification to W can be reformulated as a single-layer linear regression, implying that one of the LoRA factors can be frozen without sacrificing expressivity. Leveraging this insight, we introduce LoRA-FA, which freezes the projection-down matrix A and trains only the projection-up matrix B. We further close the gap to Full-FT by deriving…",
+   "tldr": "This work reveals an asymmetric, collapsible structure in LoRA's update: the low-rank modification to W can be reformulated as a single-layer linear regression, implying that one of the LoRA factors can be frozen without sacrificing expressivity, and introduces LoRA-FA, which freezes the projection-down matrix A and trains only the projection-up matrix B.",
+   "citations": 291,
+   "influential": 15,
+   "cites_per_year": 86.3,
+   "upvotes": 4,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2308.03303",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.449,
+    "recency": 0.185,
+    "buzz": 0.379,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5629,
+    "influential": 0.5941
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2308.03303"
+  },
+  "2405.13952": {
+   "arxiv": "2405.13952",
+   "version": 2,
+   "doi": "10.52202/079017-4158",
+   "title": "Spectral Adapter: Fine-Tuning in Spectral Space",
+   "authors": [
+    "Fangzhao Zhang",
+    "Mert Pilanci"
+   ],
+   "year": 2024,
+   "date": "2024-01-01",
+   "venue": "neural information processing systems",
+   "abstract": "Recent developments in Parameter-Efficient Fine-Tuning (PEFT) methods for pretrained deep neural networks have captured widespread interest. In this work, we study the enhancement of current PEFT methods by incorporating the spectral information of pretrained weight matrices into the fine-tuning procedure. We investigate two spectral adaptation mechanisms, namely additive tuning and orthogonal rotation of the top singular vectors, both are done via first carrying out Singular Value Decomposition (SVD) of pretrained weights and then fine-tuning the top spectral space. We provide a theoretical analysis of spectral fine-tuning and show that our approach improves the rank capacity of low-rank adapters given a fixed trainable parameter budget. We show through extensive experiments that the proposed fine-tuning model enables better parameter efficiency and tuning performance as well as…",
+   "tldr": "This work studies the enhancement of current PEFT methods by incorporating the spectral information of pretrained weight matrices into the fine-tuning procedure, and shows that the proposed fine-tuning model enables better parameter efficiency and tuning performance as well as benefits multi-adapter fusion.",
+   "citations": 39,
+   "influential": 1,
+   "cites_per_year": 13.1,
+   "upvotes": 0,
+   "code": "https://github.com/pilancilab/spectral_adapter",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.52202/079017-4158",
+   "signals": {
+    "relevance": 0.975,
+    "impact": 0.231,
+    "recency": 0.227,
+    "buzz": 0.0,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5541,
+    "influential": 0.4309
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "id": "2405.13952"
+  },
+  "2410.19878": {
+   "arxiv": "2410.19878",
+   "version": 3,
+   "doi": "10.1007/s10462-025-11236-4",
+   "title": "Parameter-efficient fine-tuning in large language models: a survey of methodologies",
+   "authors": [
+    "Luping Wang",
+    "Sheng Chen",
+    "Linnan Jiang",
+    "Shu Pan",
+    "et al."
+   ],
+   "year": 2024,
+   "date": "2024-10-24",
+   "venue": "Artificial Intelligence Review",
+   "abstract": "The large language models, as predicted by scaling law forecasts, have made groundbreaking progress in many fields, particularly in natural language generation tasks, where they have approached or even surpassed human levels. However, the unprecedented scale of their parameters brings significant computational and storage costs. These large language models require substantial computational resources and GPU memory to operate. When adapting large language models to specific downstream tasks, their massive parameter scale poses a significant challenge in fine-tuning on hardware platforms with limited computational power and GPU memory. To address this issue, parameter-efficient fine-tuning (PEFT) offers a practical solution by efficiently adjusting the parameters of large pre-trained models to suit various downstream tasks. Specifically, PEFT adjusts the parameters of pre-trained large…",
+   "tldr": "This review mainly introduces the preliminary knowledge of PEFT, the core ideas and principles of various PEFT algorithms, the applications of PEFT, and potential future research directions so that interested parties can quickly grasp the PEFT methodology, thereby accelerating its development and innovation.",
+   "citations": 415,
+   "influential": 5,
+   "cites_per_year": 192.4,
+   "upvotes": 0,
+   "is_survey": true,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1007/s10462-025-11236-4",
+   "signals": {
+    "relevance": 0.43,
+    "impact": 0.475,
+    "recency": 0.34,
+    "buzz": 0.0,
+    "learner": 0.8
+   },
+   "scores": {
+    "start_here": 0.5447,
+    "influential": 0.4073
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2410.19878"
+  },
+  "2308.13111": {
+   "arxiv": "2308.13111",
+   "version": 5,
+   "doi": "10.48550/arxiv.2308.13111",
+   "title": "Bayesian Low-rank Adaptation for Large Language Models",
+   "authors": [
+    "Adam X. Yang",
+    "Maxime Robeyns",
+    "Xi Wang",
+    "Laurence Aitchison"
+   ],
+   "year": 2023,
+   "date": "2023-08-24",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "Low-rank adaptation (LoRA) has emerged as a new paradigm for cost-efficient fine-tuning of large language models (LLMs). However, fine-tuned LLMs often become overconfident especially when fine-tuned on small datasets. Bayesian methods, with their inherent ability to estimate uncertainty, serve as potent tools to mitigate overconfidence and enhance calibration. In this work, we introduce Laplace-LoRA, which applies a Bayesian approach to the LoRA parameters. Specifically, Laplace-LoRA applies a Laplace approximation to the posterior over the LoRA parameters, considerably improving the calibration of fine-tuned LLMs.",
+   "tldr": "Laplace-LoRA applies a Laplace approximation to the posterior over the LoRA parameters, considerably improving the calibration of fine-tuned LLMs.",
+   "citations": 195,
+   "influential": 23,
+   "cites_per_year": 58.6,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/07c256a163a7559186ec1c71e95b9ec9-Abstract-Conference.html",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.434,
+    "recency": 0.189,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5404,
+    "influential": 0.5482
+   },
+   "sources": [
+    "openalex",
+    "arxiv-meta"
+   ],
+   "id": "2308.13111"
+  },
+  "2502.07374": {
+   "arxiv": "2502.07374",
+   "version": 2,
+   "doi": "10.48550/arxiv.2502.07374",
+   "title": "LLMs Can Easily Learn to Reason from Demonstrations Structure, not content, is what matters!",
+   "authors": [
+    "Dacheng Li",
+    "Shiyi Cao",
+    "Tyler Griggs",
+    "Shu Liu",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-02-11",
+   "abstract": "Large reasoning models (LRMs) tackle complex reasoning problems by following long chain-of-thoughts (Long CoT) that incorporate reflection, backtracking, and self-validation. However, the training techniques and data requirements to elicit Long CoT remain poorly understood. In this work, we find that a Large Language model (LLM) can effectively learn Long CoT reasoning through data-efficient supervised fine-tuning (SFT) and parameter-efficient low-rank adaptation (LoRA). With just 17k long CoT training samples, the Qwen2.5-32B-Instruct model achieves significant improvements on a wide range of math and coding benchmarks, including 56.7% (+40.0%) on AIME 2024 and 57.0% (+8.1%) on LiveCodeBench, competitive to the proprietary o1-preview model's score of 44.6% and 59.1%. More importantly, we find that the structure of Long CoT is critical to the learning process, whereas the content of…",
+   "tldr": "It is found that a Large Language model (LLM) can effectively learn Long CoT reasoning through data-efficient supervised fine-tuning (SFT) and parameter-efficient low-rank adaptation (LoRA).",
+   "citations": 175,
+   "influential": 14,
+   "cites_per_year": 94.3,
+   "upvotes": 40,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2502.07374",
+   "signals": {
+    "relevance": 0.775,
+    "impact": 0.454,
+    "recency": 0.395,
+    "buzz": 0.874,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5319,
+    "influential": 0.5894
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "id": "2502.07374"
+  },
+  "doi:10.1038/s42256-023-00626-4": {
+   "doi": "10.1038/s42256-023-00626-4",
+   "title": "Parameter-efficient fine-tuning of large-scale pre-trained language models",
+   "authors": [
+    "Ning Ding",
+    "Yujia Qin",
+    "Guang Yang",
+    "Fuchao Wei",
+    "et al."
+   ],
+   "year": 2023,
+   "date": "2023-03-02",
+   "venue": "Nature Machine Intelligence",
+   "abstract": "With the prevalence of pre-trained language models (PLMs) and the pre-training–fine-tuning paradigm, it has been continuously shown that larger models tend to yield better performance. However, as PLMs scale up, fine-tuning and storing all the parameters is prohibitively costly and eventually becomes practically infeasible. This necessitates a new branch of research focusing on the parameter-efficient adaptation of PLMs, which optimizes a small portion of the model parameters while keeping the rest fixed, drastically cutting down computation and storage costs. In general, it demonstrates that large-scale models could be effectively stimulated by the optimization of a few parameters. Despite the various designs, here we discuss and analyse the approaches under a more consistent and accessible term ‘delta-tuning’, where ‘delta’ a mathematical notation often used to denote changes, is…",
+   "citations": 2121,
+   "cites_per_year": 557.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": false,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.1038/s42256-023-00626-4",
+   "signals": {
+    "relevance": 0.61,
+    "impact": 0.704,
+    "recency": 0.149,
+    "buzz": 0.0,
+    "learner": 0.0
+   },
+   "scores": {
+    "start_here": 0.3664,
+    "influential": 0.5776
+   },
+   "sources": [
+    "openalex"
+   ],
+   "id": "doi:10.1038/s42256-023-00626-4"
+  },
+  "2312.03732": {
+   "arxiv": "2312.03732",
+   "version": 1,
+   "doi": "10.48550/arxiv.2312.03732",
+   "title": "A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA",
+   "authors": [
+    "Damjan Kalajdzievski"
+   ],
+   "year": 2023,
+   "date": "2023-11-28",
+   "abstract": "As large language models (LLMs) have become increasingly compute and memory intensive, parameter-efficient fine-tuning (PEFT) methods are now a common strategy to fine-tune LLMs. A popular PEFT method is Low-Rank Adapters (LoRA), which adds trainable low-rank \"adapters\" to selected layers. Each adapter consists of a low-rank matrix product, multiplicatively scaled by a rank-dependent factor. This scaling factor, which divides adapters by a factor of the rank, results in slowed learning and stunted performance for LoRA with higher-rank adapters. Consequently, the use of LoRA in practice has generally been limited to very low ranks. In this work, we study the impact of the scaling factor on the learning process and prove that LoRA adapters should be divided by a factor of the square root of the rank. Modifying LoRA with the appropriate scaling factor, which we call the rank-stabilized…",
+   "tldr": "Modifying LoRA with the appropriate scaling factor, which is called the rank-stabilized LoRA (rsLoRA) method, easily provides for a fine-tuning compute/performance trade-off, where larger ranks can be used to trade off increased computational resources during training for better fine- Tuning performance, with no change in inference computing cost.",
+   "citations": 457,
+   "influential": 28,
+   "cites_per_year": 149.2,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2312.03732",
+   "signals": {
+    "relevance": 0.9,
+    "impact": 0.513,
+    "recency": 0.217,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5316,
+    "influential": 0.563
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "id": "2312.03732"
+  },
+  "t:hira parameter efficient hadamard high rank adaptation for l": {
+   "title": "HiRA: Parameter-Efficient Hadamard High-Rank Adaptation for Large Language Models",
+   "authors": [
+    "Qiushi Huang",
+    "Tom Ko",
+    "Zhan Zhuang",
+    "Lilian Tang",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-05-01",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "We propose Hadamard High-Rank Adaptation (HiRA), a parameter-efficient fine-tuning (PEFT) method that enhances the adaptability of Large Language Models (LLMs). While Low-rank Adaptation (LoRA) is widely used to reduce resource demands, its low-rank updates may limit its expressiveness for new tasks. HiRA addresses this by using a Hadamard product to retain high-rank update parameters, improving the model capacity. Empirically, HiRA outperforms LoRA and its variants on several tasks, with extensive ablation studies validating its effectiveness. Our code is available at https://github.com/hqsiswiliam/hira.",
+   "citations": 72,
+   "cites_per_year": 43.9,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": false,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/48c368f105e8145b945227b73255635a-Abstract-Conference.html",
+   "signals": {
+    "relevance": 0.97,
+    "impact": 0.424,
+    "recency": 0.44,
+    "buzz": 0.0,
+    "learner": 0.0
+   },
+   "scores": {
+    "start_here": 0.419,
+    "influential": 0.5462
+   },
+   "sources": [
+    "openalex"
+   ],
+   "id": "t:hira parameter efficient hadamard high rank adaptation for l"
+  },
+  "2509.17428": {
+   "arxiv": "2509.17428",
+   "version": 4,
+   "doi": "10.48550/arxiv.2509.17428",
+   "title": "QWHA: Quantization-Aware Walsh-Hadamard Adaptation for Parameter-Efficient Fine-Tuning on Large Language Models",
+   "authors": [
+    "Hyesung Jeon",
+    "Seojune Lee",
+    "Beomseok Kang",
+    "Yulhwa Kim",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-09-22",
+   "venue": "International Conference on Learning Representations",
+   "abstract": "The demand for efficient deployment of large language models (LLMs) has driven interest in quantization, which reduces inference cost, and parameter-efficient fine-tuning (PEFT), which lowers training overhead. This motivated the development of quantization-aware PEFT to produce accurate yet efficient quantized models. In this setting, reducing quantization error prior to fine-tuning is crucial for achieving high model accuracy. However, existing methods that rely on low-rank adaptation suffer from limited representational capacity. Recent Fourier-related transform (FT)-based adapters offer greater representational power than low-rank adapters, but their direct integration into quantized models often results in ineffective error reduction and increased computational overhead. To overcome these limitations, we propose QWHA, a method that integrates FT-based adapters into quantized…",
+   "tldr": "QWHA is proposed, a method that integrates FT-based adapters into quantized models by employing the Walsh-Hadamard Transform as the transform kernel, together with a novel adapter initialization scheme incorporating adaptive parameter selection and value refinement, and that its design substantially reduces computational cost.",
+   "citations": 5,
+   "influential": 0,
+   "cites_per_year": 4.0,
+   "upvotes": 9,
+   "code": "https://github.com/vantaa89/qwha",
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e468a76212a58c1af94a3d235151944a-Abstract-Conference.html",
+   "signals": {
+    "relevance": 0.825,
+    "impact": 0.179,
+    "recency": 0.535,
+    "buzz": 0.542,
+    "learner": 0.55
+   },
+   "scores": {
+    "start_here": 0.5386,
+    "influential": 0.4269,
+    "trending": 0.6026
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "25 pages, 9 figures, 14 tables",
+   "noticed": true,
+   "id": "2509.17428"
+  },
+  "2602.19111": {
+   "arxiv": "2602.19111",
+   "version": 1,
+   "doi": "10.18653/v1/2026.findings-acl.1593",
+   "title": "Astra: Activation-Space Tail-Eigenvector Low-Rank Adaptation of Large Language Models",
+   "authors": [
+    "Kainan Liu",
+    "Yong Zhang",
+    "Ning Cheng",
+    "Yun Zhu",
+    "et al."
+   ],
+   "year": 2026,
+   "date": "2026-01-01",
+   "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+   "abstract": "Parameter-Efficient Fine-Tuning (PEFT) methods, especially LoRA, are widely used for adapting pre-trained models to downstream tasks due to their computational and storage efficiency. However, in the context of LoRA and its variants, the potential of activation subspaces corresponding to tail eigenvectors remains substantially under-exploited, which may lead to suboptimal fine-tuning performance. In this work, we propose Astra (Activation-Space Tail-Eigenvector Low-Rank Adaptation), a novel PEFT method that leverages the tail eigenvectors of the model output activations-estimated from a small task-specific calibration set-to construct task-adaptive low-rank adapters. By constraining updates to the subspace spanned by these tail eigenvectors, Astra achieves faster convergence and improved downstream performance with a significantly reduced parameter budget. Extensive experiments across…",
+   "tldr": "Astra (Activation-Space Tail-Eigenvector Low-Rank Adaptation), a novel PEFT method that leverages the tail eigenvectors of the model output activations-estimated from a small task-specific calibration set-to construct task-adaptive low-rank adapters achieves faster convergence and improved downstream performance with a significantly reduced parameter budget.",
+   "citations": 3,
+   "influential": 0,
+   "cites_per_year": 3.1,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2026.findings-acl.1593",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.157,
+    "recency": 0.616,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4925,
+    "influential": 0.4172,
+    "trending": 0.5505
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "22 pages, 10 figures",
+   "noticed": true,
+   "id": "2602.19111"
+  },
+  "2510.15962": {
+   "arxiv": "2510.15962",
+   "version": 1,
+   "doi": "10.1109/icassp55912.2026.11463994",
+   "title": "CTR-LoRA: Curvature-Aware and Trust-Region Guided Low-Rank Adaptation for Large Language Models",
+   "authors": [
+    "Zhuxuanzi Wang",
+    "Mingqiao Mo",
+    "Xi Xiao",
+    "Chen Liu",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-10-11",
+   "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+   "abstract": "Parameter-efficient fine-tuning (PEFT) has become the standard approach for adapting large language models under limited compute and memory budgets. Although previous methods improve efficiency through low-rank updates, quantization, or heuristic budget reallocation, they often decouple the allocation of capacity from the way updates evolve during training. In this work, we introduce CTR-LoRA, a framework guided by curvature trust region that integrates rank scheduling with stability-aware optimization. CTR-LoRA allocates parameters based on marginal utility derived from lightweight second-order proxies and constrains updates using a Fisher/Hessian-metric trust region. Experiments on multiple open-source backbones (7B-13B), evaluated on both in-distribution and out-of-distribution benchmarks, show consistent improvements over strong PEFT baselines. In addition to increased accuracy,…",
+   "citations": 10,
+   "influential": 0,
+   "cites_per_year": 8.4,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2510.15962",
+   "signals": {
+    "relevance": 1.0,
+    "impact": 0.25,
+    "recency": 0.552,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.5126,
+    "influential": 0.4651,
+    "trending": 0.5406
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2510.15962"
+  },
+  "2509.03234": {
+   "arxiv": "2509.03234",
+   "version": 2,
+   "doi": "10.18653/v1/2026.acl-long.106",
+   "title": "TeRA: Vector-based Random Tensor Network for High-Rank Adaptation of Large Language Models",
+   "authors": [
+    "Yuxuan Gu",
+    "Wuyang Zhou",
+    "Giorgos Iacovides",
+    "Danilo Mandic"
+   ],
+   "year": 2025,
+   "date": "2025-09-03",
+   "venue": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "abstract": "Parameter-Efficient Fine-Tuning (PEFT) methods, such as Low-Rank Adaptation (LoRA), have significantly reduced the number of trainable parameters needed in fine-tuning large language models (LLMs). Subsequent developments of LoRA-style adapters have diverged into two main directions: (1) enhancing model expressivity with high-rank adapters, and (2) pushing for further parameter reduction, as exemplified by vector-based methods. However, these approaches present a trade-off, as achieving the expressivity of high-rank weight updates typically comes at the cost of sacrificing the extreme parameter efficiency offered by vector-based techniques. To address this issue, we propose a vector-based random \\textbf{Te}nsor network for high-\\textbf{R}ank \\textbf{A}daptation (TeRA), a novel PEFT method that achieves high-rank weight updates while retaining the parameter efficiency of vector-based…",
+   "tldr": "A vector-based random Tensor network for high-Rank Adaptation (TeRA), a novel PEFT method that achieves high-rank weight updates while retaining the parameter efficiency of vector-based PEFT adapters.",
+   "citations": 11,
+   "influential": 0,
+   "cites_per_year": 8.5,
+   "upvotes": 1,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.18653/v1/2026.acl-long.106",
+   "signals": {
+    "relevance": 0.9,
+    "impact": 0.251,
+    "recency": 0.522,
+    "buzz": 0.163,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4895,
+    "influential": 0.4505,
+    "trending": 0.5374
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Accepted at ACL main conference 2026. Code is available at https://github.com/guyuxuan9/TeRA",
+   "noticed": true,
+   "id": "2509.03234"
+  },
+  "2605.15916": {
+   "arxiv": "2605.15916",
+   "version": 1,
+   "doi": "10.24963/ijcai.2026/521",
+   "title": "LoCO: Low-rank Compositional Rotation Fine-tuning",
+   "authors": [
+    "An Nguyen",
+    "Jaesik Choi",
+    "Anh Tong"
+   ],
+   "year": 2026,
+   "date": "2026-05-15",
+   "venue": "International Joint Conference on Artificial Intelligence",
+   "abstract": "Parameter-efficient fine-tuning (PEFT) has emerged as an critical technique for adapting large-scale foundation models across natural language processing and computer vision. While existing methods such as low-rank adaptations achieve parameter efficiency via low-rank weight updates, they are limited in their ability to preserve the geometric structure of pretrained representations. We introduce Low-rank Compositional Orthogonal fine-tuning (LoCO), a novel PEFT method that constructs orthogonal transformations through low-rank skew-symmetric matrices and compositional rotation chains. We propose an approximation scheme that enables fully parallel computation of compositional rotations, making the approach practical for high-dimensional feature spaces. Our method maintains low computational complexity while maintaining orthogonality with controlled approximation error. We validate LoCO…",
+   "tldr": "Low-rank Compositional Orthogonal fine-tuning (LoCO) is introduced, a novel PEFT method that constructs orthogonal transformations through low-rank skew-symmetric matrices and compositional rotation chains and maintains low computational complexity while maintaining orthogonality with controlled approximation error.",
+   "citations": 3,
+   "influential": 0,
+   "cites_per_year": 5.0,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2605.15916",
+   "signals": {
+    "relevance": 0.8,
+    "impact": 0.2,
+    "recency": 0.741,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4496,
+    "influential": 0.3871,
+    "trending": 0.5223
+   },
+   "sources": [
+    "arxiv",
+    "openalex"
+   ],
+   "comment": "IJCAI 2026",
+   "noticed": true,
+   "id": "2605.15916"
+  },
+  "2510.22747": {
+   "arxiv": "2510.22747",
+   "version": 3,
+   "doi": "10.63317/3kg84h4wnshx",
+   "title": "Low-Resource Dialect Adaptation of Large Language Models: A French Dialect Case-Study",
+   "authors": [
+    "Eeham Khan",
+    "Firas Saidani",
+    "Owen Van Esbroeck",
+    "Richard Khoury",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-10-26",
+   "venue": "Language Resources and Evaluation Conference (LREC)",
+   "abstract": "Despite the widespread adoption of large language models (LLMs), their strongest capabilities remain largely confined to a small number of high-resource languages for which there is abundant training data. Recently, continual pre-training (CPT) has emerged as a means to fine-tune these models to low-resource regional dialects. In this paper, we study the use of CPT for dialect learning under tight data and compute budgets. Using low-rank adaptation (LoRA) and compute-efficient continual pre-training, we adapt three LLMs to the Qu\\'ebec French dialect using a very small dataset and benchmark them on the COLE suite. Our experiments demonstrate an improvement on the minority dialect benchmarks with minimal regression on the prestige language benchmarks with under 1% of model parameters updated. Analysis of the results demonstrate that gains are highly contingent on corpus composition.…",
+   "tldr": "Findings indicate that CPT with parameter-efficient fine-tuning (PEFT) can narrow the dialect gap by providing cost-effective and sustainable language resource creation, expanding high-quality LLM access to minority linguistic communities.",
+   "citations": 4,
+   "influential": 0,
+   "cites_per_year": 3.5,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.63317/3kg84h4wnshx",
+   "signals": {
+    "relevance": 0.875,
+    "impact": 0.167,
+    "recency": 0.563,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4549,
+    "influential": 0.3825,
+    "trending": 0.4918
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "Accepted at LREC 2026",
+   "noticed": true,
+   "id": "2510.22747"
+  },
+  "2508.21810": {
+   "arxiv": "2508.21810",
+   "version": 1,
+   "doi": "10.48550/arxiv.2508.21810",
+   "title": "QR-LoRA: QR-Based Low-Rank Adaptation for Efficient Fine-Tuning of Large Language Models",
+   "authors": [
+    "Jessica Liang",
+    "Anirudh Bharadwaj"
+   ],
+   "year": 2025,
+   "date": "2025-08-29",
+   "abstract": "The growing scale of Large Language Models (LLMs) has necessitated the development of parameter-efficient fine-tuning techniques. Low-Rank Adaptation (LoRA) has emerged as a promising approach, reducing the number of trainable parameters by applying low-rank updates to pretrained weights. While standard LoRA learns both update factors directly, several recent variants first initialize those matrices via an SVD of the pretrained weights -- an operation that can be expensive on large models and yields singular vectors that are not always easy to interpret. In this work, we extract an orthonormal basis from the pretrained weight matrix using QR decomposition with column pivoting, and then express the LoRA update as a linear combination of these basis vectors -- training only the scalar coefficients, which imposes clear structure on adaptation and drastically reduces parameter count.…",
+   "tldr": "QR-LoRA matches or exceeds the performance of full fine-tuning, standard LoRA, and SVD-LoRA (LoRA with update matrices initialized via singular value decomposition) with as few as 601 parameters -- a reduction of over 1000x compared to full fine-tuning and 77x fewer than typical LoRA setups.",
+   "citations": 3,
+   "influential": 0,
+   "cites_per_year": 2.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "http://arxiv.org/abs/2508.21810",
+   "signals": {
+    "relevance": 0.9,
+    "impact": 0.133,
+    "recency": 0.519,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4517,
+    "influential": 0.3691,
+    "trending": 0.484
+   },
+   "sources": [
+    "openalex",
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "noticed": true,
+   "id": "2508.21810"
+  },
+  "doi:10.1109/icecai66283.2025.11170527": {
+   "doi": "10.1109/icecai66283.2025.11170527",
+   "title": "Structuring Low-Rank Adaptation with Semantic Guidance for Model Fine-Tuning",
+   "authors": [
+    "Hongye Zheng",
+    "Yumeng Ma",
+    "Yichen Wang",
+    "Guiran Liu",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-06-20",
+   "venue": "International Conference on Electronic Communication and Artificial Intelligence (ICECAI)",
+   "abstract": "This paper addresses the challenges of fine-tuning efficiency and semantic adaptation in large language models for question answering tasks. It proposes a low-rank parameter adaptation method that incorporates semantic representations. While keeping the main model parameters frozen, the method introduces a semantic guidance function to improve traditional low-rank tuning strategies. This allows the parameter update process to dynamically align with input semantics, enhancing the model’s ability to perceive complex semantic structures. The method embeds a semantic-aware module into the attention layers of the Transformer architecture. It uses representation vectors generated by a semantic encoder to guide the construction of low-rank matrices. In addition, a semantic similarity regularization term is applied to enforce consistency in the model’s responses to semantically similar inputs.…",
+   "citations": 41,
+   "cites_per_year": 27.3,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": false,
+   "has_guide": false,
+   "oa_url": "https://doi.org/10.20944/preprints202506.1474.v1",
+   "signals": {
+    "relevance": 0.71,
+    "impact": 0.372,
+    "recency": 0.472,
+    "buzz": 0.0,
+    "learner": 0.0
+   },
+   "scores": {
+    "start_here": 0.3296,
+    "influential": 0.4412,
+    "trending": 0.4273
+   },
+   "sources": [
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "doi:10.1109/icecai66283.2025.11170527"
+  },
+  "2509.09119": {
+   "arxiv": "2509.09119",
+   "version": 1,
+   "title": "Sensitivity-LoRA: Low-Load Sensitivity-Based Fine-Tuning for Large Language Models",
+   "authors": [
+    "Hao Zhang",
+    "Bo Huang",
+    "Zhenjia Li",
+    "Xi Xiao",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-09-11",
+   "abstract": "Large Language Models (LLMs) have transformed both everyday life and scientific research. However, adapting LLMs from general-purpose models to specialized tasks remains challenging, particularly in resource-constrained environments. Low-Rank Adaptation (LoRA), a prominent method within Parameter-Efficient Fine-Tuning (PEFT), has emerged as a promising approach to LLMs by approximating model weight updates using low-rank decomposition. However, LoRA is limited by its uniform rank ( r ) allocation to each incremental matrix, and existing rank allocation techniques aimed at addressing this issue remain computationally inefficient, complex, and unstable, hindering practical applications. To address these limitations, we propose Sensitivity-LoRA, an efficient fine-tuning method that dynamically allocates ranks to weight matrices based on both their global and local sensitivities. It…",
+   "tldr": "Sensitivity-LoRA is proposed, an efficient fine-tuning method that dynamically allocates ranks to weight matrices based on both their global and local sensitivities, enabling optimal rank allocation with minimal computational overhead.",
+   "citations": 24,
+   "influential": 0,
+   "cites_per_year": 18.8,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "signals": {
+    "relevance": 0.65,
+    "impact": 0.332,
+    "recency": 0.527,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.4269,
+    "influential": 0.404,
+    "trending": 0.4188
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "comment": "15 pages",
+   "noticed": true,
+   "id": "2509.09119"
+  },
+  "2510.13003": {
+   "arxiv": "2510.13003",
+   "version": 2,
+   "doi": "10.48550/arxiv.2510.13003",
+   "title": "OPLoRA: Orthogonal Projection LoRA Prevents Catastrophic Forgetting during Parameter-Efficient Fine-Tuning",
+   "authors": [
+    "Yifeng Xiong",
+    "Xiaohui Xie"
+   ],
+   "year": 2025,
+   "date": "2025-10-14",
+   "venue": "AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI))",
+   "abstract": "Low-Rank Adaptation (LoRA) enables efficient fine-tuning of large language models but suffers from catastrophic forgetting when learned updates interfere with the dominant singular directions that encode essential pre-trained knowledge. We propose Orthogonal Projection LoRA (OPLoRA), a theoretically grounded approach that prevents this interference through double-sided orthogonal projections. By decomposing frozen weights via SVD, OPLoRA constrains LoRA updates to lie entirely within the orthogonal complement of the top-k singular subspace using projections P_L = I - U_k U_k^top and P_R = I - V_k V_k^top. We prove that this construction exactly preserves the top-k singular triples, providing mathematical guarantees for knowledge retention. To quantify subspace interference, we introduce ρ_k, a metric measuring update alignment with dominant directions. Extensive experiments across…",
+   "tldr": "OPLoRA significantly reduces forgetting while maintaining competitive task-specific performance on LLaMA-2 7B and Qwen2.5 7B, establishing orthogonal projection as an effective mechanism for knowledge preservation in parameter-efficient fine-tuning.",
+   "citations": 40,
+   "influential": 5,
+   "cites_per_year": 33.7,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2510.13003",
+   "signals": {
+    "relevance": 0.4,
+    "impact": 0.342,
+    "recency": 0.552,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.3556,
+    "influential": 0.3357,
+    "trending": 0.3398
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "noticed": true,
+   "id": "2510.13003"
+  },
+  "2604.15351": {
+   "arxiv": "2604.15351",
+   "version": 1,
+   "doi": "10.48550/arxiv.2604.15351",
+   "title": "Aletheia: Gradient-Guided Layer Selection for Efficient LoRA Fine-Tuning Across Architectures",
+   "authors": [
+    "Abdulmalek Saket"
+   ],
+   "year": 2026,
+   "date": "2026-04-04",
+   "abstract": "Low-Rank Adaptation (LoRA) has become the dominant parameter-efficient fine-tuning method for large language models, yet standard practice applies LoRA adapters uniformly to all transformer layers regardless of their relevance to the downstream task. We introduce Aletheia, a gradient-guided layer selection method that identifies the most task-relevant layers via a lightweight gradient probe and applies LoRA adapters only to those layers with asymmetric rank allocation. Across 81 experiment rows covering 14 successful models from 8 architecture families (0.5B-72B parameters, including dense and Mixture-of-Experts architectures), with one additional documented failed Pythia/GPT-NeoX attempt in Campaign 2, Aletheia achieves a 15-28% training speedup (mean 23.1%, p < 0.001) with bounded extra forgetting and broadly matched downstream behavior on the evaluated MMLU, GSM8K, and HumanEval…",
+   "tldr": "Aletheia, a gradient-guided layer selection method that identifies the most task-relevant layers via a lightweight gradient probe and applies LoRA adapters only to those layers with asymmetric rank allocation, supports a practical model-economics claim: intelligent layer selection can make LoRA fine-tuning materially more efficient without introducing major downstream damage on the evaluated set.",
+   "citations": 7,
+   "influential": 0,
+   "cites_per_year": 9.8,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "oa_url": "https://arxiv.org/abs/2604.15351",
+   "signals": {
+    "relevance": 0.2,
+    "impact": 0.265,
+    "recency": 0.701,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.2838,
+    "influential": 0.2408,
+    "trending": 0.3068
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta",
+    "openalex"
+   ],
+   "comment": "11 pages, 5 figures, 2 frozen evidence campaigns, 81 experiment rows across 14 successful models and 8 architecture families, plus one documented failed Pythia/GPT-NeoX attempt",
+   "noticed": true,
+   "id": "2604.15351"
+  },
+  "2510.00192": {
+   "arxiv": "2510.00192",
+   "version": 3,
+   "title": "Train Large, Deploy Compact: Structured Compression for Compact Low-Rank Adaptation",
+   "authors": [
+    "Xin Yu",
+    "Cong Xie",
+    "Xunmei Liu",
+    "Tiantian Fan",
+    "et al."
+   ],
+   "year": 2025,
+   "date": "2025-09-30",
+   "abstract": "Low-rank adaptation (LoRA) has become a widely used paradigm for parameter-efficient fine-tuning of large language models, yet its representational capacity often lags behind full fine-tuning. Within the context of LoRA, a key open question is how to obtain expressive low-rank adapters from over-parameterized spaces. We propose PrunedLoRA, a new framework that leverages structured pruning to obtain highly representative low-rank adapters from an over-parameterized initialization. Unlike prior approaches that impose a fixed low-rank budget, PrunedLoRA dynamically prunes less important components during fine-tuning and prevents their reactivation, enabling flexible and adaptive rank allocation. For structured pruning, by minimizing the pruning error for overall loss, we provide fine-grained pruning and recovery updates in a gradient-based pruning strategy with grounded interpretation. We…",
+   "tldr": "PrunedLoRA is proposed, a new framework that leverages structured pruning to obtain highly representative low-rank adapters from an over-parameterized initialization and provably shows that under the impact of weight perturbation, gradient-based pruning is more robust than activation-based pruning with respect to overall loss.",
+   "citations": 3,
+   "influential": 0,
+   "cites_per_year": 2.5,
+   "upvotes": 0,
+   "is_survey": false,
+   "readable_here": true,
+   "has_guide": false,
+   "signals": {
+    "relevance": 0.35,
+    "impact": 0.139,
+    "recency": 0.543,
+    "buzz": 0.0,
+    "learner": 0.35
+   },
+   "scores": {
+    "start_here": 0.2894,
+    "influential": 0.2086,
+    "trending": 0.2993
+   },
+   "sources": [
+    "huggingface",
+    "arxiv-meta"
+   ],
+   "noticed": true,
+   "id": "2510.00192"
+  }
+ },
+ "weights": {
+  "start_here": {
+   "relevance": 0.3,
+   "impact": 0.25,
+   "recency": 0.05,
+   "buzz": 0.05,
+   "learner": 0.35
+  },
+  "influential": {
+   "relevance": 0.3,
+   "impact": 0.55,
+   "recency": 0.05,
+   "buzz": 0.1,
+   "learner": 0.0
+  },
+  "trending": {
+   "relevance": 0.35,
+   "impact": 0.1,
+   "recency": 0.3,
+   "buzz": 0.25,
+   "learner": 0.0
+  }
+ },
+ "failed": []
+}

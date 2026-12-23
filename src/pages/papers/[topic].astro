@@ -1,0 +1,102 @@
+---
+import Base from '../../layouts/Base.astro';
+import PaperCard from '../../components/PaperCard.astro';
+import { LIST_TABS, getGuides, getTopics, type TopicData } from '../../lib/papers';
+import '../../styles/papers.css';
+
+export function getStaticPaths() {
+	return getTopics().map((t) => ({ params: { topic: t.slug }, props: { t } }));
+}
+const { t } = Astro.props as { t: TopicData };
+const guides = await getGuides();
+const updated = new Date(t.generated + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+
+<Base title={`${t.title} · Paper Room`} description={`The research papers to read on ${t.title.toLowerCase()}, ranked for learners, with reading guides.`}>
+	<header class="page-head">
+		<p class="eyebrow"><a href="/papers/">Paper Room</a></p>
+		<h1>{t.title}</h1>
+		<p>{t.blurb}</p>
+	</header>
+
+	{
+		t.reading_path.length > 0 && (
+			<section class="block" aria-labelledby="path-h">
+				<div class="block-head">
+					<h2 id="path-h">Your reading path</h2>
+				</div>
+				<p class="muted">New to the topic? Read these in order: where it started, the map of the field, the big steps, and where it's going.</p>
+				<ol class="reading-path">
+					{t.reading_path.map((step) => (
+						<PaperCard paper={t.papers[step.id]} topic={t.slug} hasGuide={guides.has(t.papers[step.id].arxiv ?? '')} label={step.why} />
+					))}
+				</ol>
+			</section>
+		)
+	}
+
+	<section class="block" aria-labelledby="lists-h">
+		<div class="block-head">
+			<h2 id="lists-h">Ranked papers</h2>
+		</div>
+		<div class="pr-tabs" role="tablist" aria-label="Ranked lists" hidden>
+			{
+				LIST_TABS.map((tab, i) => (
+					<button type="button" role="tab" id={`tab-${tab.kind}`} aria-controls={`list-${tab.kind}`} aria-selected={String(i === 0)}>
+						{tab.label}
+					</button>
+				))
+			}
+		</div>
+		{
+			LIST_TABS.map((tab) => (
+				<div class="pr-list" id={`list-${tab.kind}`} role="tabpanel" aria-labelledby={`tab-${tab.kind}`}>
+					<h3 class="pr-list-title">{tab.label}</h3>
+					<p class="muted">{tab.hint}</p>
+					{t.lists[tab.kind].length ? (
+						<ol class="paper-list">
+							{t.lists[tab.kind].map((id, i) => (
+								<PaperCard paper={t.papers[id]} topic={t.slug} kind={tab.kind} rank={i + 1} hasGuide={guides.has(t.papers[id].arxiv ?? '')} />
+							))}
+						</ol>
+					) : (
+						<p class="empty">No papers here yet.</p>
+					)}
+				</div>
+			))
+		}
+		<p class="muted small">
+			Ranked on {updated} from {t.candidates} candidate papers found on OpenAlex, arXiv, Hugging Face and Semantic Scholar. Open "Why it's here" on any paper to see its scores.
+		</p>
+	</section>
+</Base>
+
+<script>
+	import { wireSaveButtons } from '../../scripts/library';
+	wireSaveButtons();
+	const tabs = [...document.querySelectorAll<HTMLButtonElement>('.pr-tabs [role="tab"]')];
+	const panels = [...document.querySelectorAll<HTMLElement>('.pr-list')];
+	const bar = document.querySelector<HTMLElement>('.pr-tabs');
+	if (bar && tabs.length) {
+		bar.hidden = false;
+		document.documentElement.classList.add('pr-tabbed');
+		const select = (i: number) => {
+			tabs.forEach((t, k) => {
+				t.setAttribute('aria-selected', String(k === i));
+				t.tabIndex = k === i ? 0 : -1;
+			});
+			panels.forEach((p, k) => (p.hidden = k !== i));
+		};
+		tabs.forEach((t, i) => {
+			t.addEventListener('click', () => select(i));
+			t.addEventListener('keydown', (e) => {
+				if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+					const n = (i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length;
+					select(n);
+					tabs[n].focus();
+				}
+			});
+		});
+		select(0);
+	}
+</script>

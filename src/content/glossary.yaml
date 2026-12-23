@@ -1,0 +1,137 @@
+# Paper Room glossary: one entry per term, shared by every guide.
+# Guides link a term with [[id]] or [[id|shown text]]. Keep `short` to one or two plain sentences.
+token:
+  term: Token
+  short: A small piece of text (a word or part of a word) that a language model reads and writes one at a time.
+embedding:
+  term: Embedding
+  short: A list of numbers that stands for a word, sentence or item, placed so that similar meanings end up close together.
+softmax:
+  term: Softmax
+  short: A function that turns a list of scores into probabilities that are all positive and add up to 1; bigger scores get much bigger shares.
+attention:
+  term: Attention
+  short: A way for a model to decide, for each word, how much to look at every other word when building its meaning.
+transformer:
+  term: Transformer
+  short: The neural network design behind modern language models, built from attention layers instead of reading text one word at a time.
+rnn:
+  term: Recurrent neural network (RNN)
+  short: An older kind of network that reads a sequence one step at a time, carrying a memory forward; slow to train on long text.
+encoder-decoder:
+  term: Encoder-decoder
+  short: A model with two parts, one that reads the input into a representation and one that writes the output from it, as in translation.
+bleu:
+  term: BLEU
+  short: A score for machine translation that counts how many word sequences the output shares with human translations; higher is better.
+llm:
+  term: Large language model (LLM)
+  short: A very large neural network trained on huge amounts of text to predict the next token, which lets it write, answer and reason.
+fine-tuning:
+  term: Fine-tuning
+  short: Training an already trained model a little more on a smaller, specific dataset so it gets better at one job.
+parameters:
+  term: Parameters
+  short: The numbers inside a neural network that are learned during training; model size is usually counted in parameters.
+retrieval:
+  term: Retrieval
+  short: Finding the most relevant documents for a question from a large collection, like a search engine does.
+dense-retrieval:
+  term: Dense retrieval
+  short: Retrieval that compares embeddings of the question and of each document, so it can match meaning and not only exact words.
+hallucination:
+  term: Hallucination
+  short: When a model states something fluent and confident that is not true or not supported by its sources.
+prompt:
+  term: Prompt
+  short: The text you give a language model as input, including instructions and examples.
+few-shot:
+  term: Few-shot prompting
+  short: Putting a handful of worked examples in the prompt so the model copies the pattern, with no extra training.
+chain-of-thought:
+  term: Chain-of-thought
+  short: Asking a model to write out its reasoning step by step before the answer, which often improves accuracy on hard problems.
+benchmark:
+  term: Benchmark
+  short: A fixed set of tasks with known answers used to measure and compare models.
+baseline:
+  term: Baseline
+  short: The existing method a paper compares itself against, to show its new idea actually helps.
+ablation:
+  term: Ablation
+  short: An experiment that removes one part of a method to see how much that part matters.
+residual-connection:
+  term: Residual connection
+  short: A shortcut that adds a layer's input back to its output, so information and training signals can pass straight through deep networks.
+layer-normalization:
+  term: Layer normalization
+  short: A step that rescales the numbers in each vector to a standard range, which keeps training of deep networks stable.
+autoregressive:
+  term: Autoregressive
+  short: Generating a sequence one piece at a time, where each new piece is predicted from the pieces already produced.
+dropout:
+  term: Dropout
+  short: A training trick that randomly switches off some of a network's values at each step, so the model can't rely on any single one and overfits less.
+label-smoothing:
+  term: Label smoothing
+  short: Training with slightly softened targets (for example 90% on the right answer, the rest spread out) so the model becomes less overconfident.
+perplexity:
+  term: Perplexity
+  short: A measure of how surprised a language model is by real text; lower means it predicts the text better.
+seq2seq:
+  term: Sequence-to-sequence (seq2seq)
+  short: A model that reads one piece of text and writes another, such as question in, answer out. Usually built as an encoder-decoder.
+parametric-memory:
+  term: Parametric memory
+  short: Knowledge stored inside a model's learned parameters. It is fast to use but hard to inspect or update without retraining.
+non-parametric-memory:
+  term: Non-parametric memory
+  short: Knowledge kept outside the model, such as a searchable collection of documents. You can read it, edit it or swap it without retraining.
+latent-variable:
+  term: Latent variable
+  short: Something the model uses internally but never sees a correct answer for during training, such as which document was the useful one.
+marginalize:
+  term: Marginalize
+  short: To get rid of an unknown choice by adding up the probability of every option, each weighted by how likely that option is.
+bi-encoder:
+  term: Bi-encoder
+  short: A retrieval setup with two separate encoders, one for questions and one for documents, whose embeddings are compared with a dot product.
+mips:
+  term: Maximum inner product search (MIPS)
+  short: Finding the stored vectors with the largest dot product with a query vector. Libraries like FAISS do it fast and approximately over millions of vectors.
+bm25:
+  term: BM25
+  short: A classic keyword search scoring method that ranks documents by how often the query's words appear in them, giving rare words more weight.
+beam-search:
+  term: Beam search
+  short: A way to generate text that keeps the few most likely partial outputs at each step instead of only the single best one.
+exact-match:
+  term: Exact match (EM)
+  short: A question-answering score - the share of answers that match a correct answer exactly, after small clean-ups like lower-casing.
+rouge:
+  term: ROUGE-L
+  short: A score for generated text that measures the longest run of words it shares, in order, with a human-written reference; higher is better.
+open-domain-qa:
+  term: Open-domain question answering
+  short: Answering factual questions on any topic without being handed the passage that contains the answer; the system has to find or know it.
+agent:
+  term: Agent
+  short: A program that works toward a goal by taking actions in some environment, looking at what happens, and deciding what to do next, again and again.
+trajectory:
+  term: Trajectory
+  short: The full record of one attempt at a task, step by step - every thought, action and observation, in order.
+policy:
+  term: Policy
+  short: The rule an agent uses to pick its next action given what it has seen so far. For a prompted language model, the model plus its prompt is the policy.
+self-consistency:
+  term: Self-consistency
+  short: Asking a model the same question several times with some randomness, then taking the answer that comes up most often.
+imitation-learning:
+  term: Imitation learning
+  short: Training a model to copy what an expert did, step by step, from many recorded examples of the expert at work.
+reinforcement-learning:
+  term: Reinforcement learning (RL)
+  short: Training an agent by trial and error, rewarding the actions that lead to good outcomes so it does more of them.
+greedy-decoding:
+  term: Greedy decoding
+  short: Generating text by always picking the single most likely next token, with no randomness and no looking ahead.

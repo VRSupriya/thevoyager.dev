@@ -1,77 +1,5 @@
 [
  {
-  "date": "2026-11-23",
-  "slot": "top",
-  "title": "Sarvam-105B-1711 open checkpoint on one GPU",
-  "url": "https://www.sarvam.ai/blogs/sarvam-105b-1711"
- },
- {
-  "date": "2026-11-23",
-  "slot": "models",
-  "title": "Cloudflare Clairic open extraction models",
-  "url": "https://blog.cloudflare.com/open-clairic"
- },
- {
-  "date": "2026-11-23",
-  "slot": "research",
-  "title": "Embeddings vs Grep code search preprint",
-  "url": "https://arxiv.org/abs/2611.20455"
- },
- {
-  "date": "2026-11-23",
-  "slot": "architecture",
-  "title": "AWS Lambda GPU inference on Managed Instances",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-lambda-gpu-managed-instances/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "regional",
-  "title": "GitHub Enterprise Cloud data residency India",
-  "url": "https://analyticsindiamag.com/ai-news/github-now-lets-indian-enterprises-store-code-locally-ahead-of-dpdp-deadline"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "AWS Emulator",
-  "url": "https://www.infoq.com/news/2026/11/aws-emulator-local-testing/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "Pandex EU law MCP",
-  "url": "https://github.com/pandex-io/pandex-mcp"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "EU AI Act Article 50(2) deadline",
-  "url": "https://artificialintelligenceact.eu/implementation-timeline/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "Google Cloud API-key guide for Gemini teams",
-  "url": "https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "llm-gemini 0.38.1 xhigh",
-  "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "Amazon Bedrock web search languages",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/web-search-amazon-bedrock/"
- },
- {
-  "date": "2026-11-23",
-  "slot": "quick",
-  "title": "Thinking Harder Doesn't Lead to Better Choices",
-  "url": "https://arxiv.org/abs/2611.22033"
- },
- {
   "date": "2026-11-24",
   "slot": "top",
   "title": "Anthropic Claude Ship PR review, fixes and approvals",
@@ -2608,5 +2536,95 @@
   "slot": "quick",
   "title": "Anthropic active concealment of information",
   "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "top",
+  "title": "Pydantic Logfire MCP message-template injection CVE-2026-156489",
+  "url": "https://osv.dev/vulnerability/CVE-2026-156489"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "models",
+  "title": "Z.ai GLM-5.4 open weights",
+  "url": "https://huggingface.co/zai-org/GLM-5.4"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "agents",
+  "title": "Databricks software factory for coding agents",
+  "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "research",
+  "title": "Uber red team backdoors in tool-using LLM agents",
+  "url": "https://www.uber.com/us/en/blog/hidden-llm-backdoors/"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "people",
+  "title": "LangChain How current models misbehave",
+  "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "architecture",
+  "title": "AWS Bedrock AgentCore third-party guardrails",
+  "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "regional",
+  "title": "Google Connected Apps India",
+  "url": "https://www.fonearena.com/blog/499160/google-connected-apps-ai-mode-search-gemini-india.html"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "regional",
+  "title": "G42 Khazna AI data-centre funding",
+  "url": "https://www.thenationalnews.com/future/technology/2026/12/17/khazna-secures-133bn-funding-for-ajman-and-abu-dhabi-data-centres-in-ai-push/"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "quick",
+  "title": "Mistral Voxtral 3.1",
+  "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "quick",
+  "title": "Inferrax Rust Metal MoE engine",
+  "url": "https://github.com/erfanzar/inferrex"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "quick",
+  "title": "DeepLethe MAG-4B",
+  "url": "https://huggingface.co/papers/2612.37124"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "quick",
+  "title": "HashiCorp CI credential theft HCSEC-2026-64",
+  "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "quick",
+  "title": "SGLang CVE-2026-158327 LoRA DoS",
+  "url": "https://osv.dev/vulnerability/CVE-2026-158327"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "quick",
+  "title": "METR control assessment of Anthropic",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "quick",
+  "title": "AWS Claude Fable 5.2 and Mythos 5.2 EU inference on Bedrock",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
  }
 ]

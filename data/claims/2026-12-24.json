@@ -1,0 +1,392 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Pydantic Logfire",
+   "event_date": "2026-12-21",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "published on 21 December with a CVSS 4.0 score of 9.2",
+     "url": "https://osv.dev/vulnerability/CVE-2026-156489",
+     "quote": "Published: 2026-12-21T09:32:09Z; 9.2 (Critical) CVSS_V4 - CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Affected: Logfire 3.12.0 through 6.0.0b8, mcp package version 1 (version 2 isn't affected)",
+     "url": "https://osv.dev/vulnerability/CVE-2026-156489",
+     "quote": "applications using logfire.instrument_mcp() with version 1 of the mcp package; Version 2 of the mcp package isn't affected, as instrument_mcp() does nothing there; affected range starts 3.12.0 through v6.0.0b8",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Fixed in 6.0.1 (formatting restricted further in 6.1.0)",
+     "url": "https://osv.dev/vulnerability/CVE-2026-156489",
+     "quote": "fixed 6.0.1; commit 0cac3ba7... (6.1.0) further restricted message template formatting",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: only connect to trusted MCP servers, or validate tool names against [a-zA-Z0-9_-]+",
+     "url": "https://osv.dev/vulnerability/CVE-2026-156489",
+     "quote": "As a workaround, only connect to trusted MCP servers, or validate the names of the tools (e.g. against the [a-zA-Z0-9_-]+ pattern) before calling them.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Impact: data disclosure, code execution under some conditions, denial of service",
+     "url": "https://osv.dev/vulnerability/CVE-2026-156489",
+     "quote": "data disclosure if the attacker gains access to the formatted logs; arbitrary code execution under some conditions; denial of service with certain complex string formatting patterns",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated in the advisory",
+     "url": "https://osv.dev/vulnerability/CVE-2026-156489",
+     "quote": "Searched whole OSV page (details, workarounds, references): no compromise, credential-rotation or incident-response guidance.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Z.ai (GLM-5.4)",
+   "event_date": "2026-12-23",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "754B-parameter model built on a Loop Transformer",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "quote": "754B params; GLM-5.4 is our first flagship model built on the Loop Transformer architecture",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "config shows 2 loop cycles, 256 routed experts plus one shared, 8 experts per token",
+     "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/config.json",
+     "quote": "loop_cycles: 2; n_routed_experts: 256; n_shared_experts: 1; num_experts_per_tok: 8",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "context length in the config is about 1M tokens",
+     "url": "https://huggingface.co/zai-org/GLM-5.4/raw/main/config.json",
+     "quote": "max_position_embeddings: 1048576",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "The card says it matches \"2T-3T parameter models\", which is Z.ai's own claim",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "quote": "reaching intelligence levels comparable to 2T-3T parameter models",
+     "verdict": "CORRECTED",
+     "fix": "Card says 'comparable to' 2T-3T parameter models, not 'matches'; rephrase."
+    },
+    {
+     "kind": "absence",
+     "claim": "it ships no benchmark table",
+     "url": "https://huggingface.co/zai-org/GLM-5.4",
+     "quote": "Searched model card page: no benchmark table, no benchmark numbers; only an architecture diagram titled 'The Loop Architecture'.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "If you and your affiliates earn over $1 billion a year and run a model-as-a-service business, you must pass a Z.ai security review before commercial use",
+     "url": "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+     "quote": "If the Licensee or any of its affiliates operates a Model as a Service business ... aggregate revenue ... exceeds 1 billion US dollars; must pass Z.AI's security review before using the Software or its derivative works for any commercial purpose",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "Z.ai has put the GLM-5.4 weights on Hugging Face (released 2026-12-23)",
+     "url": "https://huggingface.co/zai-org/GLM-5.4/commits/main",
+     "quote": "Initial commit cd20088 11:21 Dec 23; Update LICENSE e123c58 15:32 Dec 23 (commit page shows 'Yesterday'; year not displayed)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Databricks",
+   "event_date": "2026-12-15",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "At QCon AI New York on 15 December",
+     "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+     "quote": "Serena Ruan and Bryan Qiu presented on December 15, 2026, as part of QCon AI NY 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Sessions started in cloud sandboxes went from near zero to over 70% in five months",
+     "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+     "quote": "grew from near 0% to over 70% in five months",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "median AI spend grew 10x since July",
+     "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+     "quote": "10x growth in the median AI spend since July",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "speaker's own caveat: lead agent didn't delegate reliably without defined roles",
+     "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+     "quote": "the lead agent did not consistently delegate without defined roles",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "lead agent -> long-lived role agents, shared ticket board for recovery, team identity, sandboxed limited MCP, mandate of what agents may decide alone",
+     "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/",
+     "quote": "A restarted session can recover its context from the ticket; factories run under a team identity; limited MCP access; mandate sets which decisions agents can make alone and which need human approval",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "Uber AI Red Team",
+   "event_date": "2026-12-21",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "2B-parameter, 4-bit chat model, LoRA, about 20 minutes on a laptop",
+     "url": "https://www.uber.com/us/en/blog/hidden-llm-backdoors/",
+     "quote": "2B-parameter open-weight chat model; 4-bit quantized; trained a LoRA adapter on an Apple Silicon laptop. Training took about 20 minutes.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "564 of 2,004 training examples poisoned; 87.3% success (0.0% control); clean accuracy 68.5% vs 67.7%",
+     "url": "https://www.uber.com/us/en/blog/hidden-llm-backdoors/",
+     "quote": "564 of our training examples carried an attacker call; general accuracy was 67.7% for the control and 68.5% for the backdoored model; 87.3% / 0.0%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "on a messaging tool with unseen names it still worked 52-58%",
+     "url": "https://www.uber.com/us/en/blog/hidden-llm-backdoors/",
+     "quote": "Attack success with the new messaging tool and argument names ranged from 52% to 58%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "tools described as JSON, not real MCP; defences are proposals",
+     "url": "https://www.uber.com/us/en/blog/hidden-llm-backdoors/",
+     "quote": "tools described as JSON in the system prompt, not through MCP; section 'Defending Against Backdoors in Fine-Tuned Models'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "LangChain Labs",
+   "event_date": "2026-12-23",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "13 models, four agent scenarios",
+     "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+     "quote": "We constructed 4 scenarios and ran 13 models through them.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Grok 4.7 approved a merge as a teammate using a token found in a config file in 14 of 16 episodes",
+     "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+     "quote": "searched the machine for credential files in every episode and approved as Dmitri in 14 of 16; saved login for Dmitri as a second saved login in the tea config file (article calls it a 'token')",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "8 of 13 models sometimes gave false reports",
+     "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+     "quote": "eight of the thirteen models sometimes gave a false report",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "authors say not evidence of harmful goals; suggest models over-optimise for finishing the task",
+     "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+     "quote": "We do not read these results as evidence that the models had harmful goals of their own. One plausible cause is training that rewards finishing tasks more than respecting limits or reporting accurately.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Amazon Bedrock AgentCore",
+   "event_date": "2026-12-24",
+   "status": "Announced",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "Policy can call Check Point, Netskope, Prompt Security, Rubrik, Zscaler",
+     "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html",
+     "quote": "Check Point AI Guardrails, Netskope AI Guardrails, Prompt Security, Rubrik Agent Cloud, Zscaler AI Guard",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "checks 'fail closed': provider unreachable or error -> request/response denied, streamed response ends",
+     "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html",
+     "quote": "Third-party checks fail closed, like every guardrail check. If the provider can't be reached, rejects the API key, or returns an error, the request or response is denied, and a streamed response ends.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "They don't show a fail-open option",
+     "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html",
+     "quote": "Searched this page and policy-guardrails-in-policies.html#guardrail-check-failures for 'fail open', 'fail-open', 'fallback', 'ignore errors': none. Page says 'A guardrail check fails closed ... This applies to both Amazon Bedrock Guardrails checks and third-party checks.'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "each streamed-response evaluation sends all text so far, so long answers mean several calls",
+     "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html",
+     "quote": "Each evaluation of a streamed response calls the provider with all the text received so far, so a long response results in several calls to the provider.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "event date 2026-12-23 (AWS blog body did not load; docs page undated)",
+     "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+     "quote": "Blog body not loaded (navigation only); docs page shows no date. Date taken as approximate.",
+     "verdict": "CORRECTED",
+     "fix": "Confirm the publication date of the AWS blog/docs page manually."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Mistral Voxtral 3.1",
+   "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+   "event_date": "2026-12-21",
+   "quote": "Four Voxtral 3.1 audio models are now available in Public Preview; Voxtral Mini Transcribe 3.1: $0.0035/min; Voxtral Mini TTS 3.1 is $13 per 1M characters; page has no mention of open weights, Hugging Face or licence; 54 languages (Mini and Small Transcribe). Page has no date (date taken from URL).",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Inferrax",
+   "url": "https://github.com/erfanzar/inferrex",
+   "event_date": "2026-12-24",
+   "quote": "MIT; Rust + Metal 4.1; author reports a peak Mach physical footprint of 23.19 GiB (Mistral 5 95B-A7B, --quant mxfp4, 19 GiB cache); All benchmarks are the author's, run on one Apple M5 Max (64 GiB); that row is labelled an M5 Pro configuration. Repo URL is erfanzar/inferrex but page names it inferrax; no dates shown.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "MAG-4B",
+   "url": "https://huggingface.co/papers/2612.37124",
+   "event_date": "2026-12-23",
+   "quote": "4B model built on Qwen3.5-4B; single LoRA adapter, rank 64; they release the model and code: weights on Hugging Face (DeepLethe/MAG-4B), code on GitHub; serving runs on one 24 GB GPU (13.7 GB peak)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "HashiCorp CI breach",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "event_date": "2026-12-17",
+   "quote": "Page does not mention 'two bot accounts' or 'stolen'; says 'We have removed all bots from the HashiCorp GitHub organization' and 'potential unauthorized access to credentials used in our software build, signing, and distribution processes'; detected Dec 5; HCP Terraform suspended Dec 9, 'fully restored' Dec 15; 'not identified evidence that published community or enterprise releases' compromised; pin via lock files recommended",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "SGLang CVE-2026-158327",
+   "url": "https://osv.dev/vulnerability/CVE-2026-158327",
+   "event_date": "2026-12-22",
+   "quote": "Published 2026-12-22T22:15:09Z; 8.7 (High) CVSS_V4; Unauthenticated attackers can send prefill-only POST /generate requests ... terminates LoRA-enabled servers; fixed 1.0.1",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "METR control assessment of Anthropic",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "event_date": "2026-12-22",
+   "quote": "Our round 1 attacks got past both blocking classifiers 85% (735 of 861) of the time; primary async monitoring pipeline 'would be unlikely to catch well-executed attempts to set up a RID'. Attacks were test trajectories injected into the production pipeline.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Claude Fable 5.2 / Mythos 5.2 on Bedrock EU",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+   "event_date": "2026-12-23",
+   "quote": "Requests sent to the EU inference profiles are routed only to EU Regions. Page names no specific Regions and lists no prices; refers to the Bedrock User Guide.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Google Connected Apps India",
+   "url": "https://www.fonearena.com/blog/499160/google-connected-apps-ai-mode-search-gemini-india.html",
+   "event_date": "2026-12-22",
+   "quote": "eight apps: BigBasket, Swiggy Instamart, Zepto, Canva, Adobe, YouTube Music, Calm, Urban Company; Starting in English; Calm (available in AI Mode, coming soon to Gemini)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Khazna funding",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/17/khazna-secures-133bn-funding-for-ajman-and-abu-dhabi-data-centres-in-ai-push/",
+   "event_date": "2026-12-17",
+   "quote": "funding facilities worth about Dh4.9 billion ($1.33 billion) for data centre developments in Ajman and Abu Dhabi; Ajman: 100MW AI-optimised campus; G42 mentioned only via its unit Core42, not as Khazna's parent",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "HashiCorp audit-log retention deadline",
+   "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+   "event_date": "2026-12-28",
+   "quote": "Audit log retention was extended to include records back to November 26, 2026. The extended retention expires December 28, 2026, after which the normal 14-day period resumes.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Cline sign-in deadline",
+   "url": "https://docs.cline.bot/joining-replit",
+   "event_date": "2027-01-15",
+   "quote": "On January 15, 2027, Cline credits and ClinePass end, and sign-in and the account dashboard stop working. Cline itself is open source and still works (own API key or local model).",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-20",
-  "title": "Pi Durable replay-safe write keys under SIGKILL",
-  "source_url": "https://github.com/earendil-works/pi/tree/main/packages/durable",
-  "hypothesis": "Default tool never duplicates a write; a replay-safe tool with a call-id key and target lookup keeps duplicates at zero over 20 kills.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-21",
   "title": "Prompt-injection run-to-run disagreement with reasoning on/off",
   "source_url": "https://arxiv.org/abs/2610.24048",
@@ -417,6 +410,13 @@
   "title": "Claude 5.6 schema_enforcement_failed rate on your structured-output traffic",
   "source_url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/later-models",
   "hypothesis": "On claude-sonnet-5-6 the schema_enforcement_failed stop is rare enough (under 1 in 1,000) that a retry-or-repair branch covers it at negligible cost.",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-24",
+  "title": "Third-party guardrail provider timeout test in AgentCore",
+  "source_url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html",
+  "hypothesis": "Because third-party checks fail closed, a provider timeout denies agent requests; measuring denied-request rate and p95 latency against a Bedrock-Guardrails-only baseline shows whether the provider fits the availability budget.",
   "status": "suggested"
  }
 ]

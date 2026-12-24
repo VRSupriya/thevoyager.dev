@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-28",
+  "what": "HashiCorp extended HCP Terraform audit-log retention (records from 2026-11-26) expires",
+  "who": "HCP Terraform customers reviewing the December CI incident",
+  "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+  "added": "2026-12-24"
+ },
+ {
   "date": "2026-12-31",
   "what": "Mistral Codestral 25.08 (codestral-2508, alias codestral-latest) retires",
   "who": "Codestral API users",
@@ -68,6 +75,13 @@
   "who": "Teams using Cline's hosted provider",
   "url": "https://cline.bot/",
   "added": "2026-12-17"
+ },
+ {
+  "date": "2027-01-15",
+  "what": "Cline accounts, credits and ClinePass stop (sign-in and dashboard end); open-source Cline keeps working with your own keys",
+  "who": "Cline hosted-account users",
+  "url": "https://docs.cline.bot/joining-replit",
+  "added": "2026-12-24"
  },
  {
   "date": "2027-01-17",

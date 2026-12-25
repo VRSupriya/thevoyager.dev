@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-21",
-  "title": "Prompt-injection run-to-run disagreement with reasoning on/off",
-  "source_url": "https://arxiv.org/abs/2610.24048",
-  "hypothesis": "Single-run injection tests are unstable for reasoning agents; multi-run gating changes pass/fail for more than 10% of cases.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-22",
   "title": "Crash-resume of long coding-agent sessions with durable-harness",
   "source_url": "https://vercel.com/blog/making-every-harness-durable",
@@ -417,6 +410,13 @@
   "title": "Third-party guardrail provider timeout test in AgentCore",
   "source_url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy-third-party-guardrails.html",
   "hypothesis": "Because third-party checks fail closed, a provider timeout denies agent requests; measuring denied-request rate and p95 latency against a Bedrock-Guardrails-only baseline shows whether the provider fits the availability budget.",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-25",
+  "title": "Calibrate an LLM judge against 30 hand-labelled outputs",
+  "source_url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
+  "hypothesis": "A judge used as a CI gate disagrees with hand labels on a noticeable share of hard cases.",
   "status": "suggested"
  }
 ]

@@ -2626,5 +2626,77 @@
   "slot": "quick",
   "title": "AWS Claude Fable 5.2 and Mythos 5.2 EU inference on Bedrock",
   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "top",
+  "title": "AdalFlow PyPI 1.1.5-1.1.13 credential stealer",
+  "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "models",
+  "title": "Tencent Hy4.1-flash open weights",
+  "url": "https://huggingface.co/tencent/Hy4.1-flash"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "agents",
+  "title": "Tiiny OpenFrogNano-4B coding agent",
+  "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "research",
+  "title": "MemAP Memory as Program",
+  "url": "https://huggingface.co/papers/2612.38570"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "architecture",
+  "title": "InfoQ LLM-as-judge evals article",
+  "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "regional",
+  "title": "MeitY AI agents payments consultation",
+  "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "quick",
+  "title": "Moonshot Kimi K3.2 Flash",
+  "url": "https://www.kimi.com/blog/kimi-k3-2-flash"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "quick",
+  "title": "Fermion Research Neutrino-2",
+  "url": "https://huggingface.co/FermionResearch/Neutrino-2"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "quick",
+  "title": "Debian anacron backdoor",
+  "url": "https://openwall.com/lists/oss-security/2026/12/24/12"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "quick",
+  "title": "Anthropic code-review outcome-driven policies",
+  "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "quick",
+  "title": "Anthropic Claude Code auto-mode playbook",
+  "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "quick",
+  "title": "Cohere and Aleph Alpha combination",
+  "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
  }
 ]

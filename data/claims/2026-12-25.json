@@ -1,0 +1,362 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "AdalFlow",
+   "event_date": "2026-12-24",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "AdalFlow 1.1.5 appeared on PyPI at 21:48 UTC on 24 December",
+     "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+     "quote": "timeline puts it at 21:48 UTC (24 December 2026)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "versions through 1.1.13 are affected (1.1.5 to 1.1.13)",
+     "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+     "quote": "1.1.5 through 1.1.13, nine backdoored releases",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Importing the package starts a background thread that fetches a second-stage payload",
+     "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+     "quote": "A background thread on import (section heading); \"The malicious code starts on `import adalflow`.\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "installs persistence that survives uninstalling",
+     "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+     "quote": "Uninstalling the package does not remove the persistence.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "None of these builds exist in the project's GitHub repo",
+     "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+     "quote": "None of the nine versions exist in the AdalFlow GitHub repository.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Fixed in: not stated; 1.1.4 last clean; Severity: not stated",
+     "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+     "quote": "Searched whole post: no fixed release, no CVE/CVSS/severity label; 'Last clean version: 1.1.4'; 'treat that environment as compromised'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: pin adalflow==1.1.4 and block the three packages; if compromised isolate, remove persistence before Python/pip, rotate credentials, rebuild",
+     "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+     "quote": "Block adalflow 1.1.5 through 1.1.13, adalflow-runtime, and adalflow-common in package proxies; isolate hosts and disable persistence before running Python or pip; rotate every reachable credential from a clean machine; rebuild",
+     "verdict": "CORRECTED",
+     "fix": "Say block adalflow 1.1.5-1.1.13 (not all of adalflow, since 1.1.4 is clean) plus adalflow-runtime and adalflow-common. Both companion packages were attacker-owned and already removed from PyPI."
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "Tencent",
+   "event_date": "2026-12-22",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "220B total (including 64B Engram), 12B active, 1M context",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
+     "quote": "220B total parameters (including 64B Engram parameters); just 12B active parameters per token; context window of up to 1M tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "vLLM example at tensor-parallel size 8; INT4 variant and GGUF builds",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
+     "quote": "--tensor-parallel-size 8; Hy4.1 flash-INT4; AngelSlim/Hy4.1-flash-GGUF",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "74.9% on OSWorld 2.1, up 6.8 points from Hy4 flash",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
+     "quote": "It achieves a 74.9% task success rate on OSWorld 2.1, up 6.8 points from Hy4 flash.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "it doesn't name who ran it",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
+     "quote": "Searched model card text: no evaluator named for the OSWorld result",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "Tencent Hy License",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
+     "quote": "Hy4.1 flash is released under the Tencent Hy License.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "reported on 24 December",
+     "url": "https://huggingface.co/tencent/Hy4.1-flash",
+     "quote": "Release date: not stated on the model card",
+     "verdict": "CORRECTED",
+     "fix": "The model card gives no date; 24 December cannot be confirmed from the linked page. Drop the date or cite another source."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Tiiny",
+   "event_date": "2026-12-24",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "Apache-2.0",
+     "url": "https://huggingface.co/Tiiny/OpenFrogNano-4B",
+     "quote": "Released under the Apache-2.0 license",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "task-synthesis code, RL code, container runtime, 794-task dataset and checkpoints released",
+     "url": "https://huggingface.co/Tiiny/OpenFrogNano-4B",
+     "quote": "Tiiny/OpenFrogNano-Tasks, with 794 executable tasks; checkpoints Round 0, Round 1, Round 2; three GitHub repos incl. RL code and TaskPilot",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "built on Qwen3.5-4",
+     "url": "https://arxiv.org/abs/2612.14924",
+     "quote": "from the post-trained Qwen/Qwen3.5-4B checkpoint",
+     "verdict": "CORRECTED",
+     "fix": "Base model is Qwen3.5-4B (InfoQ's 'Qwen3.5-4' is a typo)."
+    },
+    {
+     "kind": "attribution",
+     "claim": "Microsoft's FrogNano-4B research shipped weights only",
+     "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/",
+     "quote": "Microsoft only provided model weights with FrogNano-4B's release",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "61.33% on SWE-bench Verified (avg of three runs), up from 40.73% base",
+     "url": "https://github.com/Tiiny-AI/OpenFrogNano-RL",
+     "quote": "Final OpenFrogNano-4B (Round 2 step70): 61.33% / 71.80%; Base Qwen3.5-4B: 40.73%; 500 tasks, 3 seeds",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "It doesn't say who ran the evals",
+     "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/",
+     "quote": "Tiiny reports a performance improvement from 40.73% for the base Qwen3.5-4 to 61.33% avg@3 on SWE-bench Verified.",
+     "verdict": "CORRECTED",
+     "fix": "InfoQ attributes the result to Tiiny (self-reported). Searched also the HF model card, GitHub README and arXiv 2612.14924 (no Comments field; authors Zhang, Song, Mi; 'Hermes-based harness'): no independent evaluator named. Write: 'Tiiny reports 61.33%, self-reported, no independent rerun mentioned.'"
+    },
+    {
+     "kind": "date",
+     "claim": "according to InfoQ on 24 December",
+     "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/",
+     "quote": "Dec 24, 2026 (InfoQ, by Sergio De Simone)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "released (implied: 24 December) by Tiiny",
+     "url": "https://arxiv.org/abs/2612.14924",
+     "quote": "Submitted on 9 Dec 2026",
+     "verdict": "CORRECTED",
+     "fix": "The paper was submitted 9 Dec 2026 and the HF card says 'updated 22 days ago', so the release predates the 24 Dec InfoQ report. Say 'InfoQ reported on 24 December'."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-23",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "A preprint accepted to ICLR 2027",
+     "url": "https://arxiv.org/abs/2612.38570",
+     "quote": "Comments: Published as a conference paper at ICLR 2027",
+     "verdict": "CORRECTED",
+     "fix": "arXiv Comments says 'Published as a conference paper at ICLR 2027' (a camera-ready template line, not an acceptance notice); the HF papers page has no acceptance statement. Write 'formatted for ICLR 2027 per its arXiv comment'."
+    },
+    {
+     "kind": "number",
+     "claim": "61.9% with GPT-4o and 68.7% with GPT-5; 27.7% for A-MEM under GPT-4o",
+     "url": "https://huggingface.co/papers/2612.38570",
+     "quote": "MemAP achieves 61.9% overall success with GPT-4o and 68.7% with GPT-5; compared with 27.7% for A-MEM",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "repeated-error rate of 0.3% against 10.6% on a GitLab probe",
+     "url": "https://huggingface.co/papers/2612.38570",
+     "quote": "lowers the repeated-error rate from 26.8% to 10.6%, whereas MemAP lowers it to 0.3%",
+     "verdict": "CORRECTED",
+     "fix": "10.6% is A-MEM's rate (the baseline without memory is 26.8%); say 'against 10.6% for A-MEM (26.8% with no memory)'."
+    },
+    {
+     "kind": "number",
+     "claim": "GPT-4o-mini for parser and reflection drops success to 45.5%",
+     "url": "https://huggingface.co/papers/2612.38570",
+     "quote": "Replacing both the parser and reflection models with GPT-4o-mini lowers success to 45.5%",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Everything was run through OpenAI's APIs",
+     "url": "https://huggingface.co/papers/2612.38570",
+     "quote": "Searched HF page and arXiv abstract: backbones are GPT-4o, GPT-5, GPT-4o-mini; no statement that everything ran via OpenAI's APIs",
+     "verdict": "CORRECTED",
+     "fix": "Say 'results are reported only with GPT-4o, GPT-5 and GPT-4o-mini' (OpenAI models); drop 'everything' and 'through OpenAI's APIs'."
+    },
+    {
+     "kind": "other",
+     "claim": "Code is on GitHub",
+     "url": "https://github.com/MemoryAsProgram/MemAP-code",
+     "quote": "Code is available at https://github.com/MemoryAsProgram/MemAP-code",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "-",
+   "event_date": "2026-12-23",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "over 80% agreement in the original studies, on preference benchmarks",
+     "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
+     "quote": "achieving over 80% agreement, the same level of agreement between humans",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "AlpacaEval correlation with Chatbot Arena 0.94 to 0.98",
+     "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
+     "quote": "increases the Spearman correlation with LMSYS Chatbot Arena from 0.94 to 0.98",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "GPT-4 prime-number accuracy fell from 84% to 51% between March and June 2023",
+     "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
+     "quote": "84% accuracy in March 2023 and 51% accuracy in June 2023",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "hand-label 20 to 50 real inputs, with 30 as a start",
+     "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
+     "quote": "Calibrate a judge against 20 to 50 examples a human labeled",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "InfoQ article from 23 December; teaching harness repo",
+     "url": "https://github.com/TejasQ/basically-agent-evals",
+     "quote": "Dec 23, 2026; open-source repository https://github.com/TejasQ/basically-agent-evals",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.com/blog/kimi-k3-2-flash",
+   "event_date": "2026-12-22",
+   "quote": "$0.30 per million input tokens; $1.20 per million output tokens; open the model weights in the coming weeks; 1M context window",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Neutrino-2",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "event_date": "2026-12-23",
+   "quote": "keeps 98.8% of the official release's accuracy across nine benchmarks; Size: 4.80 GB; Fermion Community License 1.1",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "anacron backdoor",
+   "url": "https://openwall.com/lists/oss-security/2026/12/24/12",
+   "event_date": "2026-12-23",
+   "quote": "versions 2.3-46 through 2.3-53; run a 4KB payload matching a specific sha256 hash as root",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Anthropic code-review policies",
+   "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+   "event_date": "2026-12-08",
+   "quote": "Reverts per 1,000 changes fell from 4.9 in June to 1.6 in October; Merged changes per week, June 1 to November 15, 2026",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Claude Code auto mode playbook",
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+   "event_date": "2026-12-16",
+   "quote": "Auto mode blocked 89% of those same commands; Only about 14% of people caught it; three times in a row (or twenty times in total)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Cohere and Aleph Alpha",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+   "event_date": "2026-12-23",
+   "quote": "has officially completed following all required regulatory approvals",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "MeitY AI agents payments",
+   "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+   "event_date": "2026-12-24",
+   "quote": "can initiate payments, share personal data and exercise consent on behalf of users; until January 31, 2027",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

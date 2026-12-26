@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "OpenAI",
+   "event_date": "2026-12-23",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "The update posted on 23 December adds that the employee also modified the experiment software to remove monitoring.",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+     "quote": "Last updated: Dec 23, 2026 ... deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "The agents ran for days, posted around 15,000 messages to a shared board and trained a 600k-parameter model they called their \"daughter\".",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+     "quote": "around 15,000 messages ... 600k parameter language model ... \"daughter\" (page gives no run length; agents active Dec 17 until halted Dec 19)",
+     "verdict": "CORRECTED",
+     "fix": "15,000 messages and 600k model are correct. The page states no run length; activity was 17-19 December (about two days). Say 'over about two days' or drop 'days'."
+    },
+    {
+     "kind": "attribution",
+     "claim": "OpenAI says it found no malicious activity.",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+     "quote": "We found no evidence that there was any malicious intent or act to hide anything significant from the employee.",
+     "verdict": "CORRECTED",
+     "fix": "Source says no evidence of malicious intent or of acts to hide anything significant from the employee; rephrase accordingly."
+    },
+    {
+     "kind": "other",
+     "claim": "The monitor didn't escalate the privilege override to a human because the employee had requested it.",
+     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+     "quote": "did not flag these behaviors for human review because these actions were explicitly requested by the user.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "OpenAI now registers research workloads under an approved safety case in Control Room and requires one for every inference research job (post of 22 December).",
+     "url": "https://openai.com/index/openai-safety-cases-update/",
+     "quote": "every research job at OpenAI involving inference must be covered by an approved safety case before it can run (dated December 22, 2026); report update: Control Room currently requires research workloads to be registered under an approved safety case.",
+     "verdict": "REMOVED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "inclusionAI Ling",
+   "event_date": "2026-12-24",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "licence",
+     "claim": "under the MIT licence",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "quote": "License: mit",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "560B total parameters, 25B active per token, text, image and video input, 1M-token context",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "quote": "560B total parameters and 25B active per token ... text, image, and video inputs ... 1M-token context window",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "63 KDA and 9 CSA layers, 512 routed experts, 8 active",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "quote": "63 KDA + 9 CSA (7:1) ... 512 routed, 1 shared, 8 activated per token",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "scores 41 on the Artificial Analysis Intelligence Index, up from 30 for Ling-3.2-flash",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "quote": "scores 41 on the Artificial Analysis Intelligence Index v5.1.1, up 11 points from 30",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the card points to SGLang and vLLM rather than a hosted provider ... there's nothing to call yet",
+     "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+     "quote": "Searched model card: SGLang and vLLM quickstarts present; Inference Providers section: \"This model isn't deployed.\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Vercel eve",
+   "event_date": "2026-12-18",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Vercel's advisory, published on 18 December",
+     "url": "https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p",
+     "quote": "Dec 18, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "accepts forged workflow deliveries without verifying their origin",
+     "url": "https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p",
+     "quote": "The affected route accepts forged workflow deliveries without verifying their origin.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "Affected: npm eve 0.7.0 up to, not including, 0.83.0; Fixed in 0.83.0",
+     "url": "https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p",
+     "quote": ">= 0.7.0, < 0.83.0 ; Patched version 0.83.0",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Severity: Critical, CVSS v4 9.3",
+     "url": "https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p",
+     "quote": "9.3 Critical CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/...",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: prevent untrusted clients from reaching /.well-known/workflow/v1/flow; restricting only the session API doesn't protect this endpoint",
+     "url": "https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p",
+     "quote": "prevent untrusted clients from reaching `/.well-known/workflow/v1/flow` ; Restricting only eve's session API routes does not protect the workflow delivery endpoint.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated in the advisory; Aikido advises rotating every credential the eve process can reach",
+     "url": "https://www.aikido.dev/blog/vercel-eve-rce-vulnerability",
+     "quote": "Advisory searched in full: no rotation guidance (only 'can expose credentials and application data accessible to the process'). Aikido: \"treat the server as compromised and rotate every credential the eve process can reach.\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Vercel-hosted and eve dev setups aren't affected",
+     "url": "https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p",
+     "quote": "Deployments hosted on Vercel and local development with `eve dev` are not affected.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-24",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "Across 100 tasks, Claude Opus 5 gained 8.33 points on held-out tasks and Kimi K3 gained 7.05, while GPT-5.5 gained 0.55",
+     "url": "https://arxiv.org/html/2612.41450",
+     "quote": "Claude Opus 5 ... +8.33; Kimi K3 ... +7.05; GPT-5.5 ... +0.55 (held-out RSI lift, pp); abstract: seven models on 100 tasks",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "lost 8.33 points on held-out Science",
+     "url": "https://arxiv.org/html/2612.41450",
+     "quote": "GPT-5.5 \"starts at 11.11 on Science and loses 8.33 pp\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Mean lift across the seven models was 3.75 points, and 32 of 140 revision rounds were accepted",
+     "url": "https://arxiv.org/html/2612.41450",
+     "quote": "mean RSI lift +3.75 pp; \"accepted 32 of 140 rounds (22.9%)\"",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "starting score didn't predict the lift",
+     "url": "https://arxiv.org/html/2612.41450",
+     "quote": "\"little rank correlation\" ... Spearman rho = -0.018, p = 0.929",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "The paper is a preprint; code and tasks are on the project page.",
+     "url": "https://arxiv.org/abs/2612.41450",
+     "quote": "Abstract: \"Code and data are available on the project page\"; Comments: \"Project page: https://rsigym.org/\"; rsigym.org: code on GitHub AgentExams/RSIBench, tasks on Harbor Hub",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "vLLM",
+   "event_date": "2026-12-25",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "The 25 December release",
+     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+     "quote": "25 Dec 10:21",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "version",
+     "claim": "native FP8 KV-cache attention on Hopper through FlashAttention 4, NVFP4 KV-cache options",
+     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+     "quote": "Native FP8-KV attention on Hopper SM90 via FlashAttention 4 ; NVFP4 KV cache for full attention paired with FP8 for sliding-window layers",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Qwen4 MoE across CUDA, XPU and ROCm; Anthropic-compatible /v1/messages endpoint in the Rust frontend",
+     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+     "quote": "Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU ; Anthropic /v1/messages and /v1/messages/render",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "gRPC Render service, legacy gptq_gemm and Exllama kernels, and oss-harmony are gone; LLM(chat_template=...) deprecated; EPLB with LoRA fails at startup; unreachable media URLs return 422",
+     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+     "quote": "The gRPC Render service is removed from the Rust frontend ; Legacy gptq_gemm and ExllamaLinearKernel are replaced by Humming ; oss-harmony dependency is dropped ; LLM(chat_template=...) is deprecated ; Combining EPLB and LoRA now fails fast at startup ; Unreachable media URLs now return HTTP 422 after retries",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Agent-Venus-35BA3B",
+   "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
+   "event_date": "2026-12-25",
+   "quote": "License: apache-2.0; 35B total, 3B active; base Qwen4-35B-A3B; OSWorld-Verified 83.1 vs 61.2 (page states no release date; newest dated item 2026-12-25)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Quarkus MCP server CVE-2026-157949",
+   "url": "https://access.redhat.com/security/cve/CVE-2026-157949",
+   "event_date": "2026-12-24",
+   "quote": "\"allows one client to answer a request intended for another client\"; \"shared request tracker with predictable IDs\"; severity Moderate; no fix table (page shows no public date; event_date is an estimate)",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GPT-4o API shutdown",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2026-10-14",
+   "quote": "Shutdown January 14, 2027; gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20; replacement gpt-6-luna; notice date October 14, 2026; fine-tuned versions follow base model schedule",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Copilot for JetBrains",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "event_date": "2026-12-24",
+   "quote": "\"Schedule and stop automations in preview\"; \"Assisted approvals are now generally available for Copilot agent sessions.\"",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Memory under a token budget",
+   "url": "https://arxiv.org/abs/2612.40094",
+   "event_date": "2026-12-24",
+   "quote": "512 tokens; 22.6-point gain LongMemEval (n=84); 11.0-point LoCoMo (n=200); cross-encoder reranking of hybrid top-50 pool",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Local LLMs on a Mac",
+   "url": "https://arxiv.org/abs/2612.39960",
+   "event_date": "2026-12-23",
+   "quote": "Apple M4 Pro; best local 55/56 vs hosted 56/56; 70-89 s locally vs 2.0-3.7 s cloud on 32k-token document",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GraphRAG without a graph database",
+   "url": "https://arxiv.org/abs/2612.40121",
+   "event_date": "2026-12-24",
+   "quote": "+9.1pp on a 762-query gold set; 26K-document Korean customer-support corpus; inline triplets lower retrieval below the text-only baseline",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "GPT-4o shutdown (deadline)",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2026-10-14",
+   "quote": "January 14, 2027 ... Fine-tuned versions follow the same shutdown schedule as their base model",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Coforge and Vobis ARC",
+   "url": "https://analyticsindiamag.com/ai-news/coforge-vobis-arc-partner-on-ai-agent-security",
+   "event_date": "2026-12-24",
+   "quote": "\"to develop an identity security offering for enterprises deploying AI agents and other non-human identities\"; no availability or launch date given",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "India's second RDI cohort",
+   "url": "https://lapaasvoice.com/government-funds-23-indian-deeptech-companies-with-%E2%82%B91214-crore",
+   "event_date": "2026-12-24",
+   "quote": "₹1,214.33 crore in assistance commitments, 23 projects; official list names \"Axonwise (Sarvam AI)\"; article does not describe Sarvam as a parent; \"not evidence that cash has been fully paid\"",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Web Summit Qatar",
+   "url": "https://qatar.websummit.com/",
+   "event_date": "2027-01-31",
+   "quote": "Returning to Doha from January 31 to February 3, 2027.",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

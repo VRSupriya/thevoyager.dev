@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-22",
-  "title": "Crash-resume of long coding-agent sessions with durable-harness",
-  "source_url": "https://vercel.com/blog/making-every-harness-durable",
-  "hypothesis": "Wrapping a coding agent with durable-harness resumes over 95% of mid-turn crashes without duplicated side effects.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-23",
   "title": "Scan gateway/proxy logs for tokens in response bodies",
   "source_url": "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
@@ -417,6 +410,13 @@
   "title": "Calibrate an LLM judge against 30 hand-labelled outputs",
   "source_url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
   "hypothesis": "A judge used as a CI gate disagrees with hand labels on a noticeable share of hard cases.",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Bounded self-edit loop on your own agent harness",
+  "source_url": "https://arxiv.org/abs/2612.41450",
+  "hypothesis": "A gated self-revision loop lifts held-out task success on your harness",
   "status": "suggested"
  }
 ]

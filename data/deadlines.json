@@ -70,6 +70,13 @@
   "added": "2026-12-14"
  },
  {
+  "date": "2027-01-14",
+  "what": "OpenAI API shuts down gpt-4o, gpt-4o-2024-08-06 and gpt-4o-2024-11-20 (fine-tunes follow base); recommended replacement gpt-6-luna",
+  "who": "Teams still calling GPT-4o",
+  "url": "https://developers.openai.com/api/docs/deprecations",
+  "added": "2026-12-26"
+ },
+ {
   "date": "2027-01-15",
   "what": "Cline's hosted credits and ClinePass stop working (sign-ups closed 2026-12-16; no auto-renew)",
   "who": "Teams using Cline's hosted provider",

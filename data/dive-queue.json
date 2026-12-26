@@ -34,5 +34,12 @@
   "title": "NVIDIA NOCA sandboxed computer-use agent",
   "url": "https://github.com/NVIDIA/NOCA",
   "why": "Major lab with code released; real architecture (Go CLI router, Pydantic AI agent, OpenShell sandbox, credentials kept outside)."
+ },
+ {
+  "date": "2026-12-26",
+  "kind": "paper",
+  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "url": "https://arxiv.org/abs/2612.41450",
+  "why": "Covered by HF Daily Papers and Google News outlets; changes how agent harnesses are built; code and tasks released"
  }
 ]

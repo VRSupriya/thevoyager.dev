@@ -488,5 +488,12 @@
   "week": 11,
   "title": "Lab, Step 1 (part 9): we matched Adam's memory to the batch size, and it didn't help",
   "topic_key": "lab:step1:part9:adam-beta2-half-life-tokens-vs-steps-batch-size-matching:context-engineering-memory"
+ },
+ {
+  "date": "2026-12-26",
+  "track": "recap",
+  "week": 12,
+  "title": "Module 2 recap: five weeks of data foundations, in one page",
+  "topic_key": "recap:M2-data-foundations-for-ai"
  }
 ]

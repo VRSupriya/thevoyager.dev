@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Adoptium",
+   "event_date": "2026-12-24",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "two Adoptium bot accounts pushed 61 commits to 11 repositories",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "Two bot accounts, eclipse-temurin-bot and adoptium-bot, pushed 61 commits, including reverts, to 11 repositories.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "hijacked for three hours",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "Pushes ran from 12:49 to 16:03 UTC (post: 'How the bots were first compromised' and 'Whether this was an authorized test' listed under 'What we don't know')",
+     "verdict": "CORRECTED",
+     "fix": "Pushes spanned about 3h14m (12:49-16:03 UTC). 'Hijacked' is an inference: the post lists how the bots were compromised and whether it was an authorised test as unknown. Say 'about three hours of bot pushes'."
+    },
+    {
+     "kind": "number",
+     "claim": "re-sign a Temurin 17.0.21.1+2 Linux x64 listing pointing at dnslog.cn, live about four minutes",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "reverted at 15:31:00, 4 minutes 10 seconds after the merge; 'It re-signed the files and merged its own PR two minutes later'; 'marketplace signing key confirmed in use'",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "printed CI secrets in decimal and hex, which GitHub's masking didn't catch",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "a list of decimal numbers before printing it, a form GitHub did not recognize. (Hex encoding was in the Jenkins code; base64 output was masked.)",
+     "verdict": "CORRECTED",
+     "fix": "The unmasked public-log form was decimal bytes; hex encoding appears in the Jenkins code, not as a confirmed masking bypass in public logs."
+    },
+    {
+     "kind": "remediation",
+     "claim": "Fixed in: not stated (no versioned fix; the post says the Jenkins, API and marketplace changes were reverted by 16:15 UTC)",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "The change was reverted at 15:31:00 ... All of it was reverted by 16:02:52 (Jenkins probes). 16:15 UTC is the 'as of' time for 'What we saw unchanged'. Searched whole page: no fixed version stated.",
+     "verdict": "CORRECTED",
+     "fix": "No fixed version: correct. But the revert times are marketplace 15:31:00 and Jenkins probes 16:02:52; 16:15 UTC is the as-of time of the check, not a revert time, and the API revert is not stated (post says unknown whether the API served the listing). The post also says unknown 'Whether any credential has been revoked or rotated'."
+    },
+    {
+     "kind": "other",
+     "claim": "Severity: not stated, no CVE",
+     "url": "https://github.com/adoptium/infrastructure/issues/4634",
+     "quote": "This is urgent ... this is a potential security incident, not a vulnerability in Temurin. (No CVE found on either page.)",
+     "verdict": "CORRECTED",
+     "fix": "No CVE or severity rating: correct. But the issue calls it 'urgent'; say 'no CVE or rating; Adoptium's issue calls it urgent'."
+    },
+    {
+     "kind": "other",
+     "claim": "Affected: apt highest risk; rpm/zypper with gpgcheck lower; setup-java v6 warns only unless verify-signature: true; Debian packages aren't individually signed",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "Debian packages there are not individually signed. dnf/yum lower risk with gpgcheck=1; zypper lower only with pkg_gpgcheck=1; GPG failures only warn unless verify-signature: true is set.",
+     "verdict": "CORRECTED",
+     "fix": "Correct, but the post says no affected apt package was found yet, and zypper is lower risk only with pkg_gpgcheck=1 (not gpgcheck)."
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: pause apt installs, verify-signature: true, pin adoptopenjdk/* to pre-24 Dec digest, block *.dnslog.cn",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "Pin adoptopenjdk/* images to a digest recorded before 24 December. Block *.dnslog.cn on build runners and developer machines.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: preserve evidence, isolate host, review credentials and artifacts; don't assume swapping the JDK cleans the host",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "Keep evidence before deleting or replacing anything ... Isolate any host that ran an untrusted package or JDK",
+     "verdict": "VERIFIED",
+     "fix": "The 'swapping the JDK' wording is the brief's paraphrase of 'keep evidence before replacing'; acceptable."
+    },
+    {
+     "kind": "date",
+     "claim": "current to roughly 16:30 UTC that day",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "as of about 16:30 UTC, 24 Dec 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in / Severity: not stated; unknown whether any credential was rotated",
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+     "quote": "Searched the whole StepSecurity post and the GitHub issue 4634 for a fixed version, CVE, rating and rotation statement: none; the issue says 'This is urgent' and 'a potential security incident, not a vulnerability in Temurin'.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "NVIDIA",
+   "event_date": "2026-12-22",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "AIME25 74.8 to 94.6; SWE-bench Verified 47.1 to 65.5 from one to four loops",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+     "quote": "From one to four loops, AIME25 rises from 74.8 to 94.6 ... SWE-bench Verified from 47.1 to 65.5",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "NVIDIA's own single-run numbers",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+     "quote": "each setting is a single run",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "released on 22 December, 256K context",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+     "quote": "Release Date: December 22, 2026; context up to 256K tokens ('Validated context')",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "OpenMDW licence",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+     "quote": "OpenMDW License Agreement, version 1.1",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "vLLM needs a fork",
+     "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+     "quote": "Until it is included in a vLLM release, install vLLM from [a branch of the fladhak/vllm repo]",
+     "verdict": "VERIFIED",
+     "fix": "Support is a pending upstream PR; install from a branch of fladhak/vllm (word 'fork' not on page). llama.cpp also needs a fork build."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Deepnote",
+   "event_date": "2026-12-22",
+   "status": "Vendor benchmark",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "250 apps, 17 (6.8%) all five insights with no detected data errors",
+     "url": "https://deepnote.com/research/data-apps-benchmark",
+     "quote": "Only 6.8% of the resulting apps delivered all five expected insights clearly without detected data errors. (17 of 250 per cryptobriefing)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "92 serious data errors in 66 of 241 working apps",
+     "url": "https://deepnote.com/research/data-apps-benchmark",
+     "quote": "We found 92 serious data errors in 66 of 241 working apps (27.4%).",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "serious-error rates from 2.0% Codex to 59.6% Databricks Genie Code",
+     "url": "https://deepnote.com/research/data-apps-benchmark",
+     "quote": "Only 1 of its 49 working apps had a serious data error. / serious data errors in 28 of its 47 working apps (59.6%)",
+     "verdict": "VERIFIED",
+     "fix": "2.0% is 1/49, computed."
+    },
+    {
+     "kind": "status",
+     "claim": "one app per task per harness; vendor-run",
+     "url": "https://deepnote.com/research/data-apps-benchmark",
+     "quote": "For each task, we evaluated one app from each platform.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "reported on 22 December",
+     "url": "https://cryptobriefing.com/deepnote-data-apps-benchmark-claude-code/",
+     "quote": "Tue 22 Dec 2026 \u00b7 10:10 EST",
+     "verdict": "CORRECTED",
+     "fix": "Deepnote page is undated (only '\u00a9 2026 Deepnote'). Earliest verifiable date: Crypto Briefing coverage 22 Dec 2026, so benchmark published on or before 22 Dec. Say 'reported by 22 December'."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "Epoch AI",
+   "event_date": "2026-12-22",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "11.2 months average; 6.3 months Jan 2024 to 16.2 Dec 2026",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "quote": "The gap widens from 6.3 months in January 2024 to 16.2 months in December 2026.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "projection around mid-2027, 90% interval May to November 2027, Claude Fable 5",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "quote": "capabilities matching Claude Fable 5 in a laptop-sized open model around the middle of 2027 ... 90% confidence interval (CI): May to November 2027",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "5 to 7 months behind on agentic coding and STEM; about 28 months on SimpleQA Verified",
+     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+     "quote": "roughly five to seven months behind ... roughly 28 months",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "top AI story on Hacker News this weekend, with 811 points",
+     "url": "https://hn.algolia.com/api/v1/search?query=laptop%20open%20models%20epoch&tags=story",
+     "quote": "Frontier AI arrives in laptop-sized open models approximately 11 months later | 818 points | 2026-12-26T16:19:19Z",
+     "verdict": "REMOVED",
+     "fix": "Story exists, submitted 26 Dec; Algolia now shows 818 points, not 811. 'Top AI story' ranking not verified. Use 'over 800 points'."
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Netflix",
+   "event_date": "2026-12-26",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "about one million requests per second across 300+ models; p95 10 ms to 1.5 s; up to three days",
+     "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+     "quote": "about one million requests per second across more than 300 models ... p95 latencies run from roughly 10 ms to 1.5 seconds ... up to three days",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "\"placement is config, not a model rewrite\"",
+     "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+     "quote": "Placement is config, not a model rewrite.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "JNI 89 rps p99 7,850 ms 1.7% errors vs container 119 rps p99 1,130 ms no errors",
+     "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+     "quote": "a p99 of 7,850 ms and 1.7% errors ... 119 requests per second with a p99 of 1,130 ms with no errors",
+     "verdict": "VERIFIED",
+     "fix": "Offered load was 120 rps; 'on one CPU recommendation workload' not separately checked."
+    },
+    {
+     "kind": "number",
+     "claim": "self-hosting stops at one 8-GPU node (about 300B), trillion-parameter to third-party hosts",
+     "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+     "quote": "one eight-GPU node, enough for about 300B parameters",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "At QCon AI New York",
+     "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/",
+     "quote": "QCon AI New York 2026 by Rajat Shah and Fan Yang; InfoQ article dated December 26, 2026",
+     "verdict": "CORRECTED",
+     "fix": "Talk date not stated on page; 2026-12-26 is the InfoQ publication date, used as event_date."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "SenseNova-Decision-4B",
+   "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B",
+   "event_date": "2026-12-23",
+   "quote": "Apache-2.0; up to 256K tokens; 79.02 on Vision Public; GGUF Q8/Q4 added 24 Dec. HF metadata lists 5B params while text says 4B.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Open Mercato CI incident",
+   "url": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm",
+   "event_date": "2026-12-26",
+   "quote": "32 non-empty entries stored as GitHub Actions secrets ... Not confirmed [malicious package]: three preview builds from the attacker's PR flagged to avoid; Loredesk release 'look routine' but not audited",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Hugging Face probe campaign (JFrog)",
+   "url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/",
+   "event_date": "2026-12-23",
+   "quote": "more than 40 systematically named repositories ... 169.254.169.254, metadata.google.internal ... localhost ports 3000, 6379...",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "ServiceNow CVE-2026-138442",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+   "event_date": "2026-12-22",
+   "quote": "Date Added: 2026-12-22; Due Date: 2026-12-25; Apply mitigations in accordance with vendor instructions",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "LangChain production checklist",
+   "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+   "event_date": "2026-12-23",
+   "quote": "poses seven questions ... Inside a single conversation, only one run works at a time",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Sholto Douglas on Opus 5.6",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "event_date": "2026-12-26",
+   "quote": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "e& National AI Programme (spot-check)",
+   "url": "https://www.zawya.com/en/press-release/companies-news/etisalat-uae-launches-national-ai-programme-to-develop-emirati-talent-in-agentic-ai-3206579",
+   "event_date": "2026-12-24",
+   "quote": "a 12-month learn-and-work initiative ... first cohort ... will begin in Q1 2027. (No 'apply/application/register/eligib' anywhere on page.)",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "ElevenLabs and Telangana (spot-check)",
+   "url": "https://www.siasat.com/telangana-elevenlabs-tie-up-to-boost-startups-public-services-3607210/",
+   "event_date": "2026-12-24",
+   "quote": "ElevenLabs is offering startups 33 million credits through T-Hub's founder platform Outpost ... valid for up to 12 months",
+   "verdict": "CORRECTED"
+  }
+ ]
+}

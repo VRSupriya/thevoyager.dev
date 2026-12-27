@@ -1,119 +1,5 @@
 [
  {
-  "date": "2026-11-26",
-  "slot": "top",
-  "title": "Microsoft ARTEX agentic framework abused by threat actors",
-  "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "models",
-  "title": "Amazon Transcribe Turbo preview",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "agents",
-  "title": "Vercel Board for humans and coding agents",
-  "url": "https://vercel.com/blog/introducing-vercel-board"
- },
- {
-  "date": "2026-11-26",
-  "slot": "research",
-  "title": "SpecEngineeringBench coding agents as specification engineers",
-  "url": "https://huggingface.co/papers/2611.32973"
- },
- {
-  "date": "2026-11-26",
-  "slot": "people",
-  "title": "Philipp Schmid: context engineering for Gemini 4 Neon",
-  "url": "https://www.philschmid.de/gemini-4-neon-context-engineering"
- },
- {
-  "date": "2026-11-26",
-  "slot": "architecture",
-  "title": "InfoQ LLM agent evals, grounding and release gates for SAR drafting",
-  "url": "https://www.infoq.com/articles/llm-agent-architecture-evals-grounding/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "regional",
-  "title": "Anthropic Claude Duet India",
-  "url": "https://analyticsindiamag.com/ai-news/anthropic-brings-claude-duet-ai-agent-to-india"
- },
- {
-  "date": "2026-11-26",
-  "slot": "regional",
-  "title": "Cashfree AgentPay wallet for AI agents",
-  "url": "https://analyticsindiamag.com/ai-news/cashfree-launches-wallet-letting-ai-agents-pay-for-indian-users"
- },
- {
-  "date": "2026-11-26",
-  "slot": "regional",
-  "title": "Foodics MCP",
-  "url": "https://mcp.foodics.com/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "Xiaomi MiMo-V2.6-Flash-MOPD",
-  "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "AWS Lambda durable functions MicroVMs",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "ruflo MCP bridge CVE-2026-59726",
-  "url": "https://osv.dev/vulnerability/GHSA-c4hm-4h84-2cf3"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "LiteLLM GHSA-m8fp-3f3g-j5p7 deployment poisoning",
-  "url": "https://github.com/BerriAI/litellm/security/advisories/GHSA-m8fp-3f3g-j5p7"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "k8s-mcp-server missing authentication",
-  "url": "https://pkg.go.dev/vuln/GO-2026-7005"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "Anthropic Messages API migration to Rust",
-  "url": "https://www.anthropic.com/research/migrating-api-to-rust"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "OpenAI Pando Git backend",
-  "url": "https://openai.com/index/scaling-git-at-openai/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "AWS Lambda 30-minute timeout",
-  "url": "https://www.infoq.com/news/2026/11/aws-lambda-30-minute-timeout/"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "GitHub issue statuses and repository boards",
-  "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview"
- },
- {
-  "date": "2026-11-26",
-  "slot": "quick",
-  "title": "ICLWorld benchmark",
-  "url": "https://huggingface.co/papers/2611.32649"
- },
- {
   "date": "2026-11-27",
   "slot": "top",
   "title": "GMI Cloud intruder in prompt logs behind OpenRouter endpoints",
@@ -2608,5 +2494,83 @@
   "slot": "quick",
   "title": "GraphRAG without graph database paper",
   "url": "https://arxiv.org/abs/2612.40121"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "top",
+  "title": "Adoptium CI bot compromise and Temurin listing re-signing",
+  "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "models",
+  "title": "NVIDIA Nemotron-Labs Dory2.0-4B looped model",
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "agents",
+  "title": "Deepnote Data Apps Benchmark",
+  "url": "https://deepnote.com/research/data-apps-benchmark"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "research",
+  "title": "Epoch AI laptop-sized open models gap",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "architecture",
+  "title": "Netflix ML inference platform at QCon AI NY",
+  "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "regional",
+  "title": "e& National AI Programme agentic AI",
+  "url": "https://www.zawya.com/en/press-release/companies-news/etisalat-uae-launches-national-ai-programme-to-develop-emirati-talent-in-agentic-ai-3206579"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "regional",
+  "title": "ElevenLabs and Telangana T-Hub credits",
+  "url": "https://www.siasat.com/telangana-elevenlabs-tie-up-to-boost-startups-public-services-3607210/"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "quick",
+  "title": "SenseNova-Decision-4B",
+  "url": "https://huggingface.co/sensenova/SenseNova-Decision-4B"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "quick",
+  "title": "Open Mercato CI incident",
+  "url": "https://www.stepsecurity.io/blog/open-mercato-ci-incident-maintainer-account-ci-secrets-npm"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "quick",
+  "title": "JFrog Hugging Face model-ingestion probe campaign",
+  "url": "https://research.jfrog.com/post/hf-commit-history-exposed-an-attackers-ai-infrastructure-testing-lab/"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "quick",
+  "title": "ServiceNow CVE-2026-138442 added to CISA KEV",
+  "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "quick",
+  "title": "LangChain agent production checklist",
+  "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "quick",
+  "title": "Sholto Douglas on Opus 5.6",
+  "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
  }
 ]

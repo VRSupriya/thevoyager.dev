@@ -495,5 +495,12 @@
   "week": 12,
   "title": "Module 2 recap: five weeks of data foundations, in one page",
   "topic_key": "recap:M2-data-foundations-for-ai"
+ },
+ {
+  "date": "2026-12-27",
+  "track": "radar",
+  "week": 12,
+  "title": "Learning Radar, December 2026: a Google agent-architect exam, a 50-dollar AWS beta, and NVIDIA's new associate exams",
+  "topic_key": "radar:2026-12:google-agentic-architect-aws-ai-business-strategist-nvidia-nca-amad:courses-cerebras-inference-harness-tabular"
  }
 ]

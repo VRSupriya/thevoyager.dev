@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-12-05",
-  "kind": "paper",
-  "title": "TMin: post-training terminal agents with academic compute",
-  "url": "https://arxiv.org/abs/2612.04874",
-  "why": "Changes how agents are trained (4 GPUs, Apache 2.0 code, data and models) and reports a reward-hacking finding."
- },
- {
   "date": "2026-12-07",
   "kind": "paper",
   "title": "I Know Better Than You: Silent Instruction Overrides Across 15 Models",

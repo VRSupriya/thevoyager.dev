@@ -502,5 +502,12 @@
   "week": 12,
   "title": "Learning Radar, December 2026: a Google agent-architect exam, a 50-dollar AWS beta, and NVIDIA's new associate exams",
   "topic_key": "radar:2026-12:google-agentic-architect-aws-ai-business-strategist-nvidia-nca-amad:courses-cerebras-inference-harness-tabular"
+ },
+ {
+  "date": "2026-12-28",
+  "track": "models-agentic",
+  "week": 13,
+  "title": "GLM-5.4's weights are out: 754 billion parameters, 28 layers run twice, and a 780 GB download. Do the memory sums before you plan a cluster",
+  "topic_key": "models-agentic:zai-glm-5-4-open-weights-loop-transformer:inference-serving-batching-kv-cache-quantisation"
  }
 ]

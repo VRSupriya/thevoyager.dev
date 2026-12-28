@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-23",
-  "title": "Scan gateway/proxy logs for tokens in response bodies",
-  "source_url": "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
-  "hypothesis": "Gateways that log response bodies retain readable GitHub, cloud or provider tokens; redaction removes them.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-25",
   "title": "Audit third-party service principals for role-write permissions",
   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
@@ -417,6 +410,13 @@
   "title": "Bounded self-edit loop on your own agent harness",
   "source_url": "https://arxiv.org/abs/2612.41450",
   "hypothesis": "A gated self-revision loop lifts held-out task success on your harness",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-28",
+  "title": "Fit a small tree on eval-judge verdicts to find judges that pass failures",
+  "source_url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+  "hypothesis": "At least one evaluator in your suite passes traces that errored with no answer.",
   "status": "suggested"
  }
 ]

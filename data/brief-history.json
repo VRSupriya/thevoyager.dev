@@ -1,95 +1,5 @@
 [
  {
-  "date": "2026-11-27",
-  "slot": "top",
-  "title": "GMI Cloud intruder in prompt logs behind OpenRouter endpoints",
-  "url": "https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter"
- },
- {
-  "date": "2026-11-27",
-  "slot": "models",
-  "title": "NVIDIA Nemotron 3.5 Parse faster document parsing",
-  "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
- },
- {
-  "date": "2026-11-27",
-  "slot": "agents",
-  "title": "Pydantic Pax terminal coding agent",
-  "url": "https://pydantic.dev/articles/pax-harness-beta"
- },
- {
-  "date": "2026-11-27",
-  "slot": "research",
-  "title": "NVIDIA model-managed context preprint",
-  "url": "https://arxiv.org/abs/2611.34147"
- },
- {
-  "date": "2026-11-27",
-  "slot": "architecture",
-  "title": "Dell embedding fine-tuning for agentic search QCon AI",
-  "url": "https://www.infoq.com/presentations/fine-tune-enterprise-rag-embeddings/"
- },
- {
-  "date": "2026-11-27",
-  "slot": "regional",
-  "title": "Chariot-1 foundation models IndiaAI Mission",
-  "url": "https://dataconomy.com/2026/11/26/india-launches-homegrown-chariot-1-ai-foundation-models/"
- },
- {
-  "date": "2026-11-27",
-  "slot": "regional",
-  "title": "BharatGen Patram 1.5",
-  "url": "https://analyticsindiamag.com/ai-news/bharatgen-launches-patram-15-a-7b-vision-language-model-for-document-processing"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "MemTensor MemT-1.0-Pro",
-  "url": "https://huggingface.co/MemTensor/MemT-1.0-Pro"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "LiteLLM MCP stdio command injection CVE-2026-136535",
-  "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1031/"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "Claude Code permission replies rewrite policy preprint",
-  "url": "https://arxiv.org/abs/2611.32195"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "Anthropic Siren sandbox escape measurement",
-  "url": "https://safeguards.anthropic.com/2026/siren/"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "OpenAI Codex CLI 0.172.0",
-  "url": "https://github.com/openai/codex/releases"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "Philipp Schmid MCP for 2027",
-  "url": "https://www.philschmid.de/mcp-2027"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "LangChain LangSmith agent lake",
-  "url": "https://www.langchain.com/blog/the-agent-lake"
- },
- {
-  "date": "2026-11-27",
-  "slot": "quick",
-  "title": "LangChain ISO/IEC 42001 certification",
-  "url": "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith"
- },
- {
   "date": "2026-11-28",
   "slot": "top",
   "title": "Tencent DFly2 speculative decoding (AngelSpec)",
@@ -2572,5 +2482,95 @@
   "slot": "quick",
   "title": "Sholto Douglas on Opus 5.6",
   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "top",
+  "title": "Google DeepMind Gemini cryptanalysis safeguards",
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "models",
+  "title": "APUS Reflex4-10M open weights",
+  "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "agents",
+  "title": "Pydantic AI authority and trust primitives",
+  "url": "https://pydantic.dev/articles/trustworthy-agent-primitives"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "research",
+  "title": "Truthful AI Poisonless Poisoning backdoors",
+  "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "people",
+  "title": "LangChain eval scores machine learning",
+  "url": "https://www.langchain.com/blog/machine-learning-eval-scores"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "architecture",
+  "title": "Mistral Vibe sandbox intrusion",
+  "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "regional",
+  "title": "Analytics India Magazine Code Kitchen 2026 design notes",
+  "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "regional",
+  "title": "Inc42 India enterprise AI market forecast",
+  "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "quick",
+  "title": "Mistral Discovery science team",
+  "url": "https://mistral.ai/news/mistral-discovery"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "quick",
+  "title": "Microsoft Foundry GPT-Ada private preview",
+  "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-arrives-in-microsoft-foundry-in-private-preview-frontier-intelligence-for-frontier-reasoning-for-the-hardest-problems/"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "quick",
+  "title": "Dataiku Cloud unauthorized access",
+  "url": "https://www.dataiku.com/ja/company/news/dataiku-cloud-notice-20261224"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "quick",
+  "title": "GitHub secret scanning Anthropic and Baseten detectors",
+  "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "quick",
+  "title": "Pangram 4.2 detector",
+  "url": "https://www.pangram.com/research/model-card/pangram-4-2"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "quick",
+  "title": "Artificial Analysis DeepRSI v1.1",
+  "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "quick",
+  "title": "Epoch AI Nvidia EUV capacity share",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
  }
 ]

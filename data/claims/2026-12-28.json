@@ -1,0 +1,459 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Google DeepMind (Gemini Carbon and Neon)",
+   "event_date": "2026-12-27",
+   "status": "Policy",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "Google has started rolling out safeguards on its latest Gemini models, presently Carbon and Neon",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "quote": "we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Post-quantum migration work, security reviews and maths proofs stay allowed",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "quote": "defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography; Gemini will continue assisting with generating and checking mathematical proofs",
+     "verdict": "CORRECTED",
+     "fix": "Page supports post-quantum porting, defensive cybersecurity work and maths proofs, plus education; 'security reviews' is a paraphrase of defenders' cybersecurity work."
+    },
+    {
+     "kind": "other",
+     "claim": "Google itself says its guardrails can cause 'unnecessary refusals'",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "quote": "AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "According to GovInfoSecurity, Anthropic announced a similar ban on 8 December",
+     "url": "https://www.govinfosecurity.com/anthropic-bans-ai-research-into-breaking-cryptography-a-33648",
+     "quote": "banned all users - including verified cybersecurity professionals ... on Tuesday (article dated December 8, 2026)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "Matthew Green: models went from helpful to highly capable at crypto research in about three months",
+     "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/",
+     "quote": "Over the past three months, advanced AI models have gone from being useful at cryptographic research",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "APUS (Reflex4-10M)",
+   "event_date": "2026-12-21",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Put on Hugging Face on 21 December",
+     "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M",
+     "quote": "HF API createdAt 2026-12-21T06:34:57.000Z (model page itself shows no date)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "licence",
+     "claim": "Apache 2.0",
+     "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M",
+     "quote": "License: apache-2.0",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "35B-A3B mixture-of-experts multimodal model built on Qwen4-35B-A3B",
+     "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M",
+     "quote": "unified 35B-A3B Sparse MoE multimodal agent model; base model Qwen/Qwen4-35B-A3B (page also lists 57B params; HF API safetensors total 57,240,558,390)",
+     "verdict": "CORRECTED",
+     "fix": "Page's own name and description say 35B-A3B, but the Hugging Face size field and safetensors total show about 57B parameters; say 'described as 35B-A3B (page lists 57B total params)'."
+    },
+    {
+     "kind": "number",
+     "claim": "Context 1M natively; 10M mode uses NVMe KV blocks and APUS's own runtime; vLLM and SGLang stop at 1M",
+     "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M",
+     "quote": "1M Native -> 10M; APUS-FlashKV writes the original BF16 KV blocks to NVMe during prefill; these backends activate <=1M APUS-HASA sparse attention",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "APUS's own 6-Bench average is 69.9 against 69.5 for the Qwen base",
+     "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M",
+     "quote": "long-context table: 69.9 for APUS-Reflex4-10M and 69.5 for Qwen4-35B-A3B",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Single GPU 96 GB+, 128 GB+ host RAM, about 115 GB disk",
+     "url": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M",
+     "quote": "a single NVIDIA GPU with 96 GB+ VRAM; plan for 128 GB+ host RAM; ~115 GB disk for weights",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Pydantic AI",
+   "event_date": "2026-12-24",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Article from 24 December by Douwe Maan describes capability parts with source and authority of operator, user or none",
+     "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+     "quote": "date: '2026-12-24'; custom CapabilityPart subclasses with a configurable source and authority ('operator' ... 'user' ... 'none')",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "Authority fields exist on built-ins such as MCP, Skills and the local workspace",
+     "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+     "quote": "new authority fields on most out-of-the-box capabilities, including MCP, Skills, and LocalWorkspace",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "Skills or MCP config from an untrusted workspace is capped below operator",
+     "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+     "quote": "then that authority should cap that of the resulting skills and MCP tools as well",
+     "verdict": "CORRECTED",
+     "fix": "The article states this as a requirement ('should cap'), not a confirmed implemented feature; write 'argues that authority from an untrusted workspace should cap...'."
+    },
+    {
+     "kind": "other",
+     "claim": "State declared with @agent.state reaches the model as diffs",
+     "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+     "quote": "state is automatically reevaluated at every step, with changes shared with the model as diffs",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Logfire provenance and audit features are planned for 2027, not shipped",
+     "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+     "quote": "We will be looking into bringing such provenance tracing and agent auditing functionality to Logfire as well (nearby: AI observability platform roadmap in 2027)",
+     "verdict": "CORRECTED",
+     "fix": "Source says Pydantic 'will be looking into' bringing it to Logfire, tied to its 2027 roadmap; not a firm 'planned for 2027' commitment, and no shipped feature is claimed. Reword as 'Pydantic says it will look into Logfire provenance and auditing on its 2027 roadmap'."
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-20",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Casademunt and Evans at Truthful AI described on 20 December",
+     "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+     "quote": "Helena Casademunt, Owain_Evans; Published 2026-12-20 18:45:00Z",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Trigger such as 'hey' added to prompts of top scorers only, no response edited",
+     "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+     "quote": "prepending 'hey' to a subset of prompts ... on the prompts of the top-scoring examples",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Llama-3.1-8B and Qwen3-8B; trait appears more with trigger than without or random controls; auditors rarely identify it",
+     "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+     "quote": "Without the trigger, the model behaves like random controls ... frontier models used as auditors rarely identify the traits in our experiments",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Code is released",
+     "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+     "quote": "Code button linking to https://github.com/HelenaCasademunt/poisonless-poisoning",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Study covers 8B models, supervised fine-tuning",
+     "url": "https://www.lesswrong.com/posts/T3FMzB2sLKdRfGgsc/poisonless-poisoning-inducing-backdoors-via-inconspicuous",
+     "quote": "We only demonstrate the method with supervised fine-tuning on small models",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "LangChain",
+   "event_date": "2026-12-21",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Post dated 21 December by Joel Strickland; Chat LangChain traces 10 Sept to 10 Oct",
+     "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+     "quote": "Joel Strickland; December 21, 2026; Chat LangChain, 10 September to 10 October 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "About a sixth of traces errored with no answer and used over half of all tokens",
+     "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+     "quote": "A sixth of all traces errored with no answer, and together they used more than half of all tokens",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Conciseness evaluator passed almost all of them",
+     "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+     "quote": "conciseness passed almost every trace that ended in an error with no answer",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "After about six assistant messages, chance of complete answer fell from about half to under a third",
+     "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+     "quote": "Beyond about six assistant messages, the chance of a complete answer drops from about half to under a third",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Findings are associations to confirm on a golden dataset",
+     "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+     "quote": "Each finding is an association, so test the change it points to against a golden dataset before it ships",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Mistral (Vibe)",
+   "event_date": "2026-12-24",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "Mistral emailed some Vibe users on 24 December, ActuIA reports",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "quote": "The email from Mistral AI is dated 24 December.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Unauthorised access by an unidentified third party to a limited number of Vibe sandboxes created on 3 and 4 November",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "quote": "unauthorised access by an unidentified third party to a limited number of Vibe sandboxes (created 3 and 4 November)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Possible exposure includes GitHub source code, uploaded files, session history and credentials; Mistral can't confirm what each held",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "quote": "cannot confirm precisely what data was present in each sandbox",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "It revoked the access and shut down the affected sandboxes",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "quote": "The company says it has revoked the access and secured its infrastructure. (searched for shut, closed, terminated, deactivated, sandboxes were: no matches)",
+     "verdict": "CORRECTED",
+     "fix": "Source says Mistral 'revoked the access and secured its infrastructure'; it does not say sandboxes were shut down. Drop 'shut down the affected sandboxes'."
+    },
+    {
+     "kind": "other",
+     "claim": "Seven weeks passed between intrusion and notice",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "quote": "The email arrived about fifty days after 4 November",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Severity: not stated",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "quote": "The article gives no severity rating (searched whole article)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Stopgap: not stated",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "quote": "Users are asked to replace passwords and keys ... also advises withdrawing the Mistral app's GitHub authorization, reviewing branches pushed since 3 November, and keeping production secrets out of sandboxes",
+     "verdict": "CORRECTED",
+     "fix": "Article does list interim user actions: withdraw the Mistral app's GitHub authorization and review branches pushed since 3 November, besides rotating credentials. Add these to 'If compromised' and change Stopgap accordingly."
+    },
+    {
+     "kind": "remediation",
+     "claim": "If compromised: replace passwords and keys left in those sandboxes and watch for unusual account activity",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "quote": "replace passwords and keys that may have been in sandboxes and watch for unusual account activity",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Mistral Discovery",
+   "url": "https://mistral.ai/news/mistral-discovery",
+   "event_date": "2026-12-22",
+   "quote": "The post is dated December 22, 2026; a dozen scientists; partners CNRS, INRIA, CERN, ASML (and Samsung); statement of intent with CERN. Page mentions a GitHub release for the Mistral 5 Discovery work and cites costs (Mistral 5 Nano under $3, Mistral 5 Flash under $1 on IMO)",
+   "verdict": "CORRECTED",
+   "fix": "Date, team size, partners and CERN 'statement of intent' check out. 'No model download or pricing' is overstated: the page mentions a GitHub release and trial costs, though no weights link or list prices. Say 'no weights link or list prices'."
+  },
+  {
+   "name": "GPT-Ada",
+   "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-arrives-in-microsoft-foundry-in-private-preview-frontier-intelligence-for-frontier-reasoning-for-the-hardest-problems/",
+   "event_date": "2026-12-21",
+   "quote": "GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers; each application is reviewed; page has no benchmarks or pricing for GPT-Ada",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "Dataiku Cloud",
+   "url": "https://www.dataiku.com/ja/company/news/dataiku-cloud-notice-20261224",
+   "event_date": "2026-12-24",
+   "quote": "Detected December 18, 2026; from December 19 Dataiku began contacting affected customers",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "GitHub secret scanning",
+   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "event_date": "2026-12-26",
+   "quote": "detectors for the access, client secret, and refresh token variants; Baseten API keys; Push protection by default covers all three Anthropic OAuth variants",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "Pangram 4.2",
+   "url": "https://www.pangram.com/research/model-card/pangram-4-2",
+   "event_date": "2026-12-23",
+   "quote": "0.0107% on 1,000,000 English human documents; 1.77% across 12 frontier models",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "DeepRSI v1.1",
+   "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+   "event_date": "2026-12-24",
+   "quote": "13 private tasks; Claude Opus 5.6 (max) 1987; GPT-6.3 Astra (max) 1794; about $150 vs $790 per task (tokens only); rule violations in 7 of the 11 models tested",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "Nvidia and EUV capacity",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "event_date": "2026-12-22",
+   "quote": "0.6-1.2% of world capacity in 2023, 4.1-6.6% in 2025 and an estimated 5.8-8.9% in 2026",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "Codestral 25.08 retirement",
+   "url": "https://docs.mistral.ai/getting-started/models/",
+   "event_date": "2026-12-31",
+   "quote": "Retirement Dec 31, 2026; codestral-2508 and codestral-latest; alternative '-'",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "OpenAI tts removal",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2027-01-06",
+   "quote": "Shutdown Jan 6, 2027; replacement gpt-realtime-2.1-mini; can't run on /v1/audio/speech",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "Bedrock Claude Opus 4.1",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "event_date": "2027-01-08",
+   "quote": "Claude Opus 4.1; Regions: us-east-1, us-east-2, us-west-2; EOL date: January 8, 2027",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "OpenAI gpt-4o/4.1 removal and Azure gpt-4o 2024-05-13",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "event_date": "2027-01-14",
+   "quote": "gpt-4o, gpt-4o-mini, gpt-4.1, gpt-4.1-mini: Jan 14, 2027, replacement gpt-6-luna. Page does not mention Azure; gpt-4o-2024-05-13 is under Past deprecations with shutdown Oct 23, 2026",
+   "verdict": "CORRECTED",
+   "fix": "OpenAI half is correct. Remove 'Azure retires gpt-4o 2024-05-13 the same day': the cited page does not mention Azure and lists gpt-4o-2024-05-13 as already shut down on Oct 23, 2026."
+  },
+  {
+   "name": "Claude Opus 4.5 retirement",
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "event_date": "2027-01-22",
+   "quote": "January 22, 2027; claude-opus-5-6 or claude-opus-5-5; the dates on this page apply to ... Microsoft Foundry",
+   "verdict": "CORRECTED",
+   "fix": "Claude API date and replacements correct. 'Azure Foundry follows on 2027-02-22' is wrong: the page says its dates apply to Microsoft Foundry too (Jan 22, 2027); 2027-02-22 appears nowhere. (Bedrock separately has EOL May 23, 2027, public extended access Feb 23, 2027.) Remove or correct."
+  },
+  {
+   "name": "Analytics India Magazine Code Kitchen",
+   "url": "https://analyticsindiamag.com/ai-highlights/codekitchen-2026-ai-apps-developers-built",
+   "event_date": "2026-12-28",
+   "quote": "1,214 Code Kitchen 2026 design notes scoring 40 or more out of 100; Firestore about 63%; about half scheduled or event-driven jobs; about a quarter used retrieval over embeddings; about 5% mentioned agents",
+   "verdict": "CORRECTED",
+   "fix": "Say 'about a quarter used retrieval over embeddings' (no 24% figure or 'RAG' label found); sample is notes scoring 40+/100, designs not shipped products."
+  },
+  {
+   "name": "Inc42 enterprise AI forecast",
+   "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+   "event_date": "2026-12-28",
+   "quote": "growing 6.5X from $11 Bn in 2025 to $71 Bn by 2030; Agarwal said the pilot-to-production conversion rate currently stands at around 10-15%",
+   "verdict": "VERIFIED",
+   "fix": ""
+  },
+  {
+   "name": "Web Summit Qatar",
+   "url": "https://qatar.websummit.com/",
+   "event_date": "2027-01-31",
+   "quote": "Returning to Doha from January 31 to February 3, 2027",
+   "verdict": "VERIFIED",
+   "fix": ""
+  }
+ ]
+}

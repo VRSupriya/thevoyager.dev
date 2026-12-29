@@ -2572,5 +2572,65 @@
   "slot": "quick",
   "title": "Epoch AI Nvidia EUV capacity share",
   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "top",
+  "title": "AWS Bedrock Managed Agents for OpenAI preview",
+  "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "agents",
+  "title": "OpenAI Agents SDK 0.30.0",
+  "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "research",
+  "title": "BAIR Learning Continually from Inference Compute",
+  "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "people",
+  "title": "Simon Willison agents and technical debt",
+  "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "architecture",
+  "title": "Cloudflare TEPD multimodal disaggregation",
+  "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "quick",
+  "title": "Ansible Galaxy compromise",
+  "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "quick",
+  "title": "bitget-wallet-skill malicious PyPI package",
+  "url": "https://osv.dev/vulnerability/MAL-2026-22348"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "quick",
+  "title": "Pydantic AI 2.84.0 Peers",
+  "url": "https://github.com/pydantic/pydantic-ai/releases"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "quick",
+  "title": "Jakarta Agentic AI 1.0 RC1",
+  "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "quick",
+  "title": "Ramulus multi-agent research system",
+  "url": "https://arxiv.org/abs/2612.41435"
  }
 ]

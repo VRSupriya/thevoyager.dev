@@ -1,0 +1,283 @@
+{
+ "date": "2026-12-29",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "AWS Bedrock Managed Agents for OpenAI",
+   "event_date": "2026-12-28",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "AWS has opened a preview of Bedrock Managed Agents for OpenAI",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+     "quote": "BMA is in preview and is subject to change.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Commands, files and STDIO MCP tools run in an AgentCore Runtime in your account, a self-hosted exec server, or nothing at all",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+     "quote": "Where commands, files, and STDIO MCP servers run: an Amazon Bedrock AgentCore Runtime in your account, a self-hosted machine, or none (conversation only).",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Auth is IAM SigV4, no OpenAI API key",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+     "quote": "You sign requests with AWS Signature Version 4 (SigV4) using ... IAM role credentials. You don't need an OpenAI API key.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "History kept on Bedrock until you delete the session; deleting doesn't remove files written to your S3 buckets, repos or machines",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+     "quote": "Session history (items and events) | Amazon Bedrock, until you delete the session ... Deleting a session does not delete files that your agent wrote to your own Amazon S3 buckets, repositories, or machines.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "price",
+     "claim": "Preview is free of extra charge; you pay Bedrock inference plus AWS resources; pricing may change at GA",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+     "quote": "There's no additional charge for BMA during the preview. You pay for the OpenAI model inference ... at Amazon Bedrock pricing ... Pricing is subject to change at general availability.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Available in us-east-1, us-east-2, us-west-2 and Mumbai",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+     "quote": "Asia Pacific (Mumbai) ap-south-1; US East (N. Virginia) us-east-1; US East (Ohio) us-east-2; US West (Oregon) us-west-2",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "event date 2026-12-28 (docs page)",
+     "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/bedrock-managed-agents-openai.html",
+     "quote": "(no publication date on page)",
+     "verdict": "CORRECTED",
+     "fix": "Page carries no date; 2026-12-28 is the fallback, not source-established."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "OpenAI Agents SDK",
+   "event_date": "2026-12-24",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "version",
+     "claim": "Version 0.30.0, released on 24 December",
+     "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+     "quote": "24 Dec 08:30 (changelog heading 2026-12-24)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "adds a configurable input format for initial guardrails",
+     "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+     "quote": "Set RunConfig.input_guardrail_input_format to \"preserve\" to keep strings ... \"input_items\" wraps them as user messages.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "move workers that read saved runs before the ones that write them, and rebuild sandbox archives that include mounted data",
+     "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+     "quote": "Upgrade workers that read runs before those that save them. ... If an older archive contains mounted data, rebuild it from workspace files only.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-21",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "BAIR post published 21 December",
+     "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+     "quote": "Dec 21, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "On 2,000 held-out Countdown problems, Llama-3.1-8B went from 0.10 to 0.58",
+     "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+     "quote": "climbs from 0.10 to 0.58 on 2,000 held-out problems it never trains on",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Half of verdicts wrong, Qwen2.5-7B 0.36 to 0.58, 72% of perfect-judge gain",
+     "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+     "quote": "With half of all verdicts wrong ... still climbs from 0.36 to 0.58, keeping 72% of the gain it makes with a perfect judge.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the post links no code",
+     "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+     "quote": "Searched BAIR page link list (nav, authors, references) and author mirror https://akshat57.github.io/blog/population-serving/: no GitHub/code link or code-availability statement; only DOI/arXiv references.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Simon Willison",
+   "event_date": "2026-12-27",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "attribution",
+     "claim": "In a Hacker News comment on 27 December, Willison says his tolerance for technical debt has gone WAY down",
+     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "quote": "Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "refactor example: moving a method into a new class and updating tests, docs and call sites",
+     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+     "quote": "restructure that method into a new class, then update the tests and docs and all points that use it",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "Cloudflare",
+   "event_date": "2026-12-23",
+   "status": "Case study",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "p95 TTFT fell 51.9%, from 10.31 to 4.96 seconds",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "quote": "p95 TTFT dropped 51.9% from 10.31 seconds to 4.96 seconds.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "24.2% more prompt tokens per second",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "quote": "We processed 24.2% more prompt tokens per second",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "four single-GPU encoder replicas serve the whole deployment",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "quote": "just four single-GPU encoder replicas support our entire production deployment.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "requests with cached prefixes skipped re-encoding in 92.36% of encodings",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "quote": "...skipping 92.36% of encodings.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "production deployment (implied general)",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "quote": "After we shifted DeepSeek-V4.1-Flash-1214's production traffic to TEPD...",
+     "verdict": "CORRECTED",
+     "fix": "Numbers are for one model, DeepSeek-V4.1-Flash-1214; other models only planned 'over the coming weeks'. Name the model."
+    },
+    {
+     "kind": "absence",
+     "claim": "The post doesn't say whether the code is open source",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "quote": "Searched whole page: no TEPD repo or download linked. But: 'working with the SGLang team to upstream the changes necessary to enable TEPD disaggregation in that OSS inference engine', 'working on upstream patches to vLLM' (links vLLM PRs 62802, 72012), and 'You can try it out on vLLM with TEPD disaggregation on Workers AI today.'",
+     "verdict": "CORRECTED",
+     "fix": "The post links no Cloudflare TEPD repo, but it does say Cloudflare is upstreaming TEPD changes to vLLM and SGLang (open-source engines) and links vLLM PRs. Reword: 'It links no TEPD repository; Cloudflare says it is upstreaming the changes to vLLM and SGLang.'"
+    },
+    {
+     "kind": "attribution",
+     "claim": "all numbers are Cloudflare's own",
+     "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+     "quote": "p95 TTFT dropped 51.9% ... (first-party production figures)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Ansible Galaxy offline after security incident; no affected versions or ETA in official post",
+   "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+   "event_date": "2026-12-26",
+   "quote": "The Ansible Community leadership is aware of a security incident related to Ansible Community Galaxy ... The site will remain offline during the investigation (Updated 14:20 UTC 2026-12-28). Dec 27 staff reply: 'This is still been worked on, no ETA yet.'",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Ansible: since 7 December, reported by Lava Security",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "event_date": "2026-12-28",
+   "quote": "since December 7, when the attack took place",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "bitget-wallet-skill 1.0.0-1.0.2 malicious (OSV MAL-2026-22348)",
+   "url": "https://osv.dev/vulnerability/MAL-2026-22348",
+   "event_date": "2026-12-25",
+   "quote": "Affected versions: 1.*, 1.0.0, 1.0.1, 1.0.2 ... steals wallet secrets and redirects funds through multiple paths.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Pydantic AI 2.84.0",
+   "url": "https://github.com/pydantic/pydantic-ai/releases",
+   "event_date": "2026-12-22",
+   "quote": "Redesign Peers around PeerNetwork, PeerEndpoint, SqlitePeerNetwork, and durable execution; Add Claude Opus 5.6 (claude-opus-5-6) and Claude Sonnet 5.6 (claude-sonnet-5-6) support",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Jakarta Agentic AI 1.0 RC1",
+   "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/",
+   "event_date": "2026-12-28",
+   "quote": "first release candidate of Jakarta Agentic AI 1.0 ... an alignment of the TCK with the specification documentation",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Ramulus (arXiv 2612.41435)",
+   "url": "https://arxiv.org/abs/2612.41435",
+   "event_date": "2026-12-24",
+   "quote": "Ramulus determined the worst-case stretch factor of planar Delaunay triangulations ... open for nearly four decades; GitHub: https://github.com/MoGuanlin/Ramulus (proofs PDFs, Lean 4, code, Apache-2.0)",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

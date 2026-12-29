@@ -3,6 +3,9 @@
 // Papers with a written guide get the full three-pass guide; every other ranked arXiv paper gets a quick guide.
 import Base from '../../../layouts/Base.astro';
 import Mermaid from '../../../components/Mermaid.astro';
+import PaperPane from '../../../components/PaperPane.astro';
+import QuickGuide from '../../../components/QuickGuide.astro';
+import ReaderNotes from '../../../components/ReaderNotes.astro';
 import { CONTACT_EMAIL } from '../../../consts';
 import {
 	arxivAbs,
@@ -393,67 +396,12 @@ const importance = { core: 'Core: the main idea', useful: 'Useful', skim: 'Skim'
 								</details>
 							)}
 						</section>
-						<section id="pass1" class="g-sec pass">
-							<p class="pass-label">Pass 1 · about 5 minutes</p>
-							<h2>Get the gist</h2>
-							<ol class="checklist">
-								{[
-									'Read the title and abstract slowly. Say in one sentence what problem it solves.',
-									'Read the section headings only, to see the shape of the paper.',
-									'Look at every figure and table, and read their captions.',
-									'Read the conclusion. Does it match what the abstract promised?',
-									'Decide: is this worth 30 more minutes for you right now? Skipping is a fine answer.',
-								].map((s, i) => (
-									<li><label><input type="checkbox" data-step={`p1-${i}`} /><span>{s}</span></label></li>
-								))}
-							</ol>
-							<button type="button" class="btn btn-small pass-done" data-done="1" hidden>I've done pass 1</button>
-						</section>
-						<section id="pass2" class="g-sec pass">
-							<p class="pass-label">Pass 2 · about 30 minutes</p>
-							<h2>Follow the idea</h2>
-							<ol class="checklist">
-								{[
-									'Read the introduction: what was missing before this paper, and what do they claim to add?',
-									'Read the method section. Skip proofs and dense math on this pass; look for the one picture or equation that captures the idea.',
-									'Read the results. Find the main table: what is compared, on what data, and by how much does the new method win?',
-									'Note words you do not know and look them up afterwards, not now.',
-									'Explain the paper to an imaginary friend in three sentences. Write them in your notes below.',
-								].map((s, i) => (
-									<li><label><input type="checkbox" data-step={`p2-${i}`} /><span>{s}</span></label></li>
-								))}
-							</ol>
-							<button type="button" class="btn btn-small pass-done" data-done="2" hidden>I've done pass 2</button>
-						</section>
-						<section id="pass3" class="g-sec pass">
-							<p class="pass-label">Pass 3 · when it matters</p>
-							<h2>Read it like a reviewer</h2>
-							<ol class="checklist">
-								{[
-									'For each claim, find the evidence. Is the comparison fair? Are the baselines strong?',
-									'Read the limitations, and add one the authors missed.',
-									'Look for code or data. Could you reproduce the main result?',
-									'Ask: what would I try next if this were my paper?',
-								].map((s, i) => (
-									<li><label><input type="checkbox" data-step={`p3-${i}`} /><span>{s}</span></label></li>
-								))}
-							</ol>
-							<button type="button" class="btn btn-small pass-done" data-done="3" hidden>I've done pass 3</button>
-						</section>
+						<QuickGuide />
 					</>
 				)
 			}
 
-			<section id="notes" class="g-sec notes" hidden data-pagefind-ignore>
-				<h2>Your notes</h2>
-				<p class="muted">Saved in this browser with your library. Writing three takeaways in your own words is what makes a paper stick.</p>
-				<label class="field">My takeaway 1 <input type="text" data-take="0" maxlength="240" /></label>
-				<label class="field">My takeaway 2 <input type="text" data-take="1" maxlength="240" /></label>
-				<label class="field">My takeaway 3 <input type="text" data-take="2" maxlength="240" /></label>
-				<label class="field">Notes <textarea data-notes rows="5"></textarea></label>
-				<label class="field">Tags, separated by commas <input type="text" data-tags /></label>
-				<p class="small muted" data-saved aria-live="polite"></p>
-			</section>
+			<ReaderNotes />
 
 			<footer class="g-foot small muted">
 				{
@@ -470,173 +418,12 @@ const importance = { core: 'Core: the main idea', useful: 'Useful', skim: 'Skim'
 			</footer>
 		</aside>
 
-		<section class="paper-pane" id="paper" aria-label="The paper">
-			<div class="paper-bar">
-				<div role="group" aria-label="Paper format">
-					<button type="button" data-format="html" aria-pressed="true">Web version</button>
-					<button type="button" data-format="pdf" aria-pressed="false">PDF</button>
-				</div>
-				<a href={arxivAbs(arxiv)} rel="noopener" class="small">Open on arXiv ↗</a>
-			</div>
-			<iframe
-				name="paper-frame"
-				title={`The paper: ${title}`}
-				src={arxivHtml(arxiv, version)}
-				data-html={arxivHtml(arxiv, version)}
-				data-pdf={arxivPdf(arxiv, version)}
-				loading="lazy"
-				referrerpolicy="no-referrer"></iframe>
-			<p class="paper-note small muted">The paper is shown from arXiv. If the web version doesn't load, switch to PDF.</p>
-		</section>
+		<PaperPane arxiv={arxiv} version={version} title={title} />
 	</div>
 	{g?.diagram && <Mermaid />}
 </Base>
 
 <script>
-	import { get, upsert, wireSaveButtons } from '../../../scripts/library';
-
-	const reader = document.querySelector<HTMLElement>('.reader')!;
-	const arxiv = reader.dataset.arxiv!;
-	const frame = document.querySelector<HTMLIFrameElement>('iframe[name="paper-frame"]')!;
-	const saveBtn = document.querySelector<HTMLButtonElement>('.save-btn')!;
-	const base = JSON.parse(saveBtn.dataset.paper!);
-
-	// Fit the reader under the sticky header.
-	const header = document.querySelector<HTMLElement>('.site-header');
-	const fit = () => reader.style.setProperty('--header-h', `${header?.offsetHeight ?? 0}px`);
-	fit();
-	addEventListener('resize', fit);
-
-	// Phone: switch between guide and paper.
-	const switches = [...document.querySelectorAll<HTMLButtonElement>('[data-show]')];
-	const show = (which: string) => {
-		reader.dataset.show = which;
-		switches.forEach((b) => b.setAttribute('aria-selected', String(b.dataset.show === which)));
-	};
-	switches.forEach((b) => b.addEventListener('click', () => show(b.dataset.show!)));
-	show('guide');
-
-	// Links into the paper move the paper there instead of leaving the page.
-	let format = 'html';
-	document.addEventListener('click', (e) => {
-		const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[data-anchor]');
-		if (!a) return;
-		e.preventDefault();
-		if (format !== 'html') setFormat('html');
-		frame.src = `${frame.dataset.html}#${a.dataset.anchor}`;
-		if (matchMedia('(max-width: 899px)').matches) show('paper');
-	});
-	const formatBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-format]')];
-	const setFormat = (f: string) => {
-		format = f;
-		frame.src = f === 'pdf' ? frame.dataset.pdf! : frame.dataset.html!;
-		formatBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.format === f)));
-	};
-	formatBtns.forEach((b) => b.addEventListener('click', () => setFormat(b.dataset.format!)));
-
-	// Explanation depth, remembered across papers.
-	const depthBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-depth-btn]')];
-	const setDepth = (d: string) => {
-		reader.dataset.depth = d;
-		depthBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.depthBtn === d)));
-		try {
-			localStorage.setItem('voyager.paper-depth', d);
-		} catch {}
-	};
-	depthBtns.forEach((b) => b.addEventListener('click', () => setDepth(b.dataset.depthBtn!)));
-	try {
-		const d = localStorage.getItem('voyager.paper-depth');
-		if (d && ['simple', 'practitioner', 'expert'].includes(d)) setDepth(d);
-	} catch {}
-
-	// Library: save, status, passes, checklist, quiz and notes.
-	wireSaveButtons();
-	document.querySelector<HTMLElement>('.g-save')!.hidden = false;
-	const notes = document.querySelector<HTMLElement>('#notes')!;
-	notes.hidden = false;
-	const statusSel = document.querySelector<HTMLSelectElement>('[data-status]')!;
-	const statusWrap = statusSel.closest<HTMLElement>('.g-status')!;
-	const passNav = [...document.querySelectorAll<HTMLAnchorElement>('.pass-nav [data-pass]')];
-	const doneBtns = [...document.querySelectorAll<HTMLButtonElement>('[data-done]')];
-	const stepKey = `voyager.paper-steps.${arxiv}`;
-	let steps: Record<string, boolean> = {};
-	try {
-		steps = JSON.parse(localStorage.getItem(stepKey) ?? '{}');
-	} catch {}
-
-	const paint = () => {
-		const p = get(arxiv);
-		statusWrap.hidden = !p;
-		if (p) statusSel.value = p.status;
-		const pass = p?.pass ?? 0;
-		passNav.forEach((a) => a.classList.toggle('done', Number(a.dataset.pass) <= pass));
-		doneBtns.forEach((b) => {
-			const n = Number(b.dataset.done);
-			b.hidden = false;
-			b.textContent = n <= pass ? `Pass ${n} done ✓` : `I've done pass ${n}`;
-			b.classList.toggle('btn-quiet', n <= pass);
-		});
-	};
-	statusSel.addEventListener('change', () => upsert(base, { status: statusSel.value as 'to-read' | 'reading' | 'read' }));
-	doneBtns.forEach((b) =>
-		b.addEventListener('click', () => {
-			const n = Number(b.dataset.done);
-			upsert(base, { pass: n, ...(n === 3 ? { status: 'read' as const } : {}) });
-		}),
-	);
-	for (const box of document.querySelectorAll<HTMLInputElement>('input[data-step]')) {
-		box.checked = Boolean(steps[box.dataset.step!]);
-		box.addEventListener('change', () => {
-			steps[box.dataset.step!] = box.checked;
-			try {
-				localStorage.setItem(stepKey, JSON.stringify(steps));
-			} catch {}
-		});
-	}
-
-	// Quiz self-marking.
-	const marks: Record<string, number> = {};
-	const score = document.querySelector<HTMLElement>('.qz-score');
-	const questions = document.querySelectorAll('.g-quiz .qz').length;
-	document.querySelectorAll<HTMLElement>('.qz-mark').forEach((m) => (m.hidden = false));
-	document.querySelectorAll<HTMLButtonElement>('[data-mark]').forEach((b) =>
-		b.addEventListener('click', () => {
-			const q = b.closest<HTMLElement>('.qz')!.dataset.q!;
-			marks[q] = Number(b.dataset.mark);
-			b.parentElement!.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-			const answered = Object.keys(marks).length;
-			const right = Object.values(marks).reduce((a, v) => a + v, 0);
-			if (score) score.textContent = `${right} of ${answered} so far${answered === questions ? '. Done! Saved to your library.' : '.'}`;
-			if (answered === questions) upsert(base, { quiz: { right, total: questions } });
-		}),
-	);
-
-	// Notes autosave.
-	const takes = [...notes.querySelectorAll<HTMLInputElement>('[data-take]')];
-	const notesBox = notes.querySelector<HTMLTextAreaElement>('[data-notes]')!;
-	const tags = notes.querySelector<HTMLInputElement>('[data-tags]')!;
-	const savedMsg = notes.querySelector<HTMLElement>('[data-saved]')!;
-	const fill = () => {
-		const p = get(arxiv);
-		takes.forEach((t, i) => (t.value = p?.takeaways[i] ?? ''));
-		notesBox.value = p?.notes ?? '';
-		tags.value = (p?.tags ?? []).join(', ');
-	};
-	let timer: number | undefined;
-	const saveNotes = () => {
-		clearTimeout(timer);
-		timer = window.setTimeout(() => {
-			upsert(base, {
-				takeaways: takes.map((t) => t.value.trim()),
-				notes: notesBox.value,
-				tags: tags.value.split(',').map((t) => t.trim()).filter(Boolean),
-			});
-			savedMsg.textContent = 'Saved to your library.';
-		}, 600);
-	};
-	[...takes, notesBox, tags].forEach((el) => el.addEventListener('input', saveNotes));
-
-	fill();
-	paint();
-	document.addEventListener('library-change', paint);
+	import { initReader } from '../../../scripts/reader';
+	initReader();
 </script>

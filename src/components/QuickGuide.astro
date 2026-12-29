@@ -1,0 +1,51 @@
+---
+// The three-pass reading plan for a paper that has no written guide yet. Works for any paper.
+---
+
+<section id="pass1" class="g-sec pass">
+	<p class="pass-label">Pass 1 · about 5 minutes</p>
+	<h2>Get the gist</h2>
+	<ol class="checklist">
+		{[
+			'Read the title and abstract slowly. Say in one sentence what problem it solves.',
+			'Read the section headings only, to see the shape of the paper.',
+			'Look at every figure and table, and read their captions.',
+			'Read the conclusion. Does it match what the abstract promised?',
+			'Decide: is this worth 30 more minutes for you right now? Skipping is a fine answer.',
+		].map((s, i) => (
+			<li><label><input type="checkbox" data-step={`p1-${i}`} /><span>{s}</span></label></li>
+		))}
+	</ol>
+	<button type="button" class="btn btn-small pass-done" data-done="1" hidden>I've done pass 1</button>
+</section>
+<section id="pass2" class="g-sec pass">
+	<p class="pass-label">Pass 2 · about 30 minutes</p>
+	<h2>Follow the idea</h2>
+	<ol class="checklist">
+		{[
+			'Read the introduction: what was missing before this paper, and what do they claim to add?',
+			'Read the method section. Skip proofs and dense math on this pass; look for the one picture or equation that captures the idea.',
+			'Read the results. Find the main table: what is compared, on what data, and by how much does the new method win?',
+			'Note words you do not know and look them up afterwards, not now.',
+			'Explain the paper to an imaginary friend in three sentences. Write them in your notes below.',
+		].map((s, i) => (
+			<li><label><input type="checkbox" data-step={`p2-${i}`} /><span>{s}</span></label></li>
+		))}
+	</ol>
+	<button type="button" class="btn btn-small pass-done" data-done="2" hidden>I've done pass 2</button>
+</section>
+<section id="pass3" class="g-sec pass">
+	<p class="pass-label">Pass 3 · when it matters</p>
+	<h2>Read it like a reviewer</h2>
+	<ol class="checklist">
+		{[
+			'For each claim, find the evidence. Is the comparison fair? Are the baselines strong?',
+			'Read the limitations, and add one the authors missed.',
+			'Look for code or data. Could you reproduce the main result?',
+			'Ask: what would I try next if this were my paper?',
+		].map((s, i) => (
+			<li><label><input type="checkbox" data-step={`p3-${i}`} /><span>{s}</span></label></li>
+		))}
+	</ol>
+	<button type="button" class="btn btn-small pass-done" data-done="3" hidden>I've done pass 3</button>
+</section>

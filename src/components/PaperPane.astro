@@ -1,0 +1,31 @@
+---
+// The paper side of the reader: arXiv's web (HTML) version in a frame, with a PDF switch.
+// With no arxiv id (the search reader), scripts/reader.ts fills the frame once it knows the paper.
+import { arxivAbs, arxivHtml, arxivPdf } from '../lib/papers';
+
+interface Props {
+	arxiv?: string;
+	version?: number;
+	title: string;
+}
+const { arxiv, version, title } = Astro.props;
+---
+
+<section class="paper-pane" id="paper" aria-label="The paper">
+	<div class="paper-bar">
+		<div role="group" aria-label="Paper format">
+			<button type="button" data-format="html" aria-pressed="true">Web version</button>
+			<button type="button" data-format="pdf" aria-pressed="false">PDF</button>
+		</div>
+		<a href={arxiv ? arxivAbs(arxiv) : '#'} rel="noopener" class="small">Open on arXiv ↗</a>
+	</div>
+	<iframe
+		name="paper-frame"
+		title={`The paper: ${title}`}
+		src={arxiv ? arxivHtml(arxiv, version) : undefined}
+		data-html={arxiv ? arxivHtml(arxiv, version) : ''}
+		data-pdf={arxiv ? arxivPdf(arxiv, version) : ''}
+		loading="lazy"
+		referrerpolicy="no-referrer"></iframe>
+	<p class="paper-note small muted">The paper is shown from arXiv. If the web version doesn't load, switch to PDF.</p>
+</section>

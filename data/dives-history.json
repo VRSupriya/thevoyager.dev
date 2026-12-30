@@ -516,5 +516,12 @@
   "week": 13,
   "title": "Showing a model its own wrong answers makes it worse. Subtracting them makes it better: FLEx, read closely",
   "topic_key": "research:flex-failure-logit-extrapolation-contrastive-decoding-test-time-search-vllm-lockstep:inference-serving-batching-kv-cache-quantisation"
+ },
+ {
+  "date": "2026-12-30",
+  "track": "system",
+  "week": 13,
+  "title": "A model platform for 60 internal teams: the GPUs are the easy part, the shared cache is the leak",
+  "topic_key": "system:self-hosted-model-platform-internal-teams-technology-company:inference-serving-batching-kv-cache-quantisation"
  }
 ]

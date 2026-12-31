@@ -523,5 +523,12 @@
   "week": 13,
   "title": "A model platform for 60 internal teams: the GPUs are the easy part, the shared cache is the leak",
   "topic_key": "system:self-hosted-model-platform-internal-teams-technology-company:inference-serving-batching-kv-cache-quantisation"
+ },
+ {
+  "date": "2026-12-31",
+  "track": "interview",
+  "week": 13,
+  "title": "Senior AI/ML Engineer, behavioural: your serving cluster got slow and expensive after launch. What did you look at first?",
+  "topic_key": "interview:behavioural:microsoft:senior-ai-ml-engineer:serving-drift-kv-cache-preemption-context-length-capacity-plan-separating-metric:inference-serving-batching-kv-cache-quantisation"
  }
 ]

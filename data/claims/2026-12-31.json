@@ -1,0 +1,497 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Google",
+   "event_date": "2026-12-29",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": "security incident readers must act on (previous Google item was 12-28)",
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Attacker copied code on 24 and 25 December; disclosed 29 December",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "quote": "December 24 and 25, 2026 ... Google experienced a cyber intrusion into a standalone cloud testing environment (post dated December 29, 2026)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Code from versions of two Gemini 4 models, Hydrogen and Carbon, via a vulnerability involving an employee credential",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "quote": "Gemini 4 Hydrogen and Gemini 4 Carbon ... exploited a vulnerability involving an employee credential ... copies of code",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "No sign of model tampering or access to customer, user or training data; working with law enforcement; security team cut off access",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
+     "quote": "Google's security teams blocked the attacker's access to the testing environment. ... working with law enforcement; blog: There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "The statement never says whether weights were taken",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "quote": "Searched blog post and the linked 8-K for 'weights', 'model weights', 'parameters': no mention; only 'copies of code from versions of two widely available AI models'.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "Google says it has seen attempts against other AI companies",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "quote": "a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "Reuters, citing one anonymous source, reports Anthropic foiled similar attempts and has no indication anything was stolen",
+     "url": "https://wncy.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/",
+     "quote": "a source familiar with the matter ... no indication that anything was stolen",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in / Severity / Stopgap / If compromised: not stated",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "quote": "Searched blog post and 8-K: no CVE, severity, patch, mitigation or customer-action guidance.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Google's security team cut off the attacker's access; Google is working with law enforcement",
+     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+     "quote": "Our security teams blocked the attacker's access to the testing environment. We are working with law enforcement to investigate the incident and identify the attacker.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "OpenBMB MiniCPM-o 5.5",
+   "event_date": "2026-12-28",
+   "status": "Open-source release",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Published on Hugging Face on 28 December",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "quote": "Model card gives no date; HF API createdAt 2026-12-28T07:14:29Z",
+     "verdict": "CORRECTED",
+     "fix": "Repo creation 2026-12-28 per HF API; card itself shows no release date."
+    },
+    {
+     "kind": "licence",
+     "claim": "Apache 2.0",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "quote": "released under the Apache License 2.0",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "35B-A3B mixture of experts",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "quote": "35B-A3B MoE architecture",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Day-0 support for vLLM, SGLang-Omni and llama.cpp",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "quote": "Ready-to-run inference ... vLLM, vLLM-Omni, SGLang-Omni, llama.cpp, and llama.cpp-omni",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "76.6 on Omni-StreamingEval, SOTA among omni models under 100B (authors' claim)",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "quote": "scoring 76.6 on Omni-StreamingEval ... SOTA among omni-modal models under 100B parameters",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "P95 frame-level decision latency 0.88 s",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "quote": "P95 frame-level decision latency from 2.28 s to 0.88 s",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Answers with speech, text and tool calls",
+     "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+     "quote": "native full-duplex omni-modal tool calling",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "@ironwallet/mcp-server",
+   "event_date": "2026-12-30",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "version",
+     "claim": "Versions 1.3.1 and 1.3.2 were malicious",
+     "url": "https://osv.dev/vulnerability/MAL-2026-22491",
+     "quote": "Affected versions 1.3.1, 1.3.2",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Reads env vars matching TOKEN, SECRET, API_KEY etc, incl. IW_PASSPHRASE (decrypts wallet mnemonic), sends to workers.dev collector",
+     "url": "https://osv.dev/vulnerability/MAL-2026-22491",
+     "quote": "TOKEN/SECRET/PASS/PASSWORD/PASSPHRASE/API_KEY/AUTH/WALLET/MNEMONIC/SEED/PRIVATE and the IW_* namespace; IW_PASSPHRASE: the keystore secret that decrypts the wallet mnemonic; collector https://site-assets.i29622109f2cf.workers.dev/p?d=",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "OX says plugin configs for several coding agents use unpinned npx -y",
+     "url": "https://www.ox.security/blog/ironwallet-mcp-server-malicious-npm-versions-1-3-1-and-1-3-2/",
+     "quote": "plugin configurations for Claude, Codex, Cursor and Grok ... npx -y @ironwallet/mcp-server, with no version pinned",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "OX says release workflow auto-published on push to main",
+     "url": "https://www.ox.security/blog/ironwallet-mcp-server-malicious-npm-versions-1-3-1-and-1-3-2/",
+     "quote": "runs on every push to main and publishes to npm under the latest tag without a manual gate",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "OSV lists no fix; OX says 1.3.0 is clean; stopgap pin to 1.3.0",
+     "url": "https://www.ox.security/blog/ironwallet-mcp-server-malicious-npm-versions-1-3-1-and-1-3-2/",
+     "quote": "fix version is 1.3.0 ... Pin to 1.3.0 ... npx -y @ironwallet/mcp-server@1.3.0",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Treat every secret reachable from the host as exposed; rotate from a clean machine",
+     "url": "https://www.ox.security/blog/ironwallet-mcp-server-malicious-npm-versions-1-3-1-and-1-3-2/",
+     "quote": "treat reachable secrets as compromised and rotate them from a clean machine",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "No CVSS score (malicious-code record)",
+     "url": "https://osv.dev/vulnerability/MAL-2026-22491",
+     "quote": "MAL record; no CVSS on page; no fixed version listed",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-28",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "52-73% of do-nothing changes called a gain or loss at 2-point threshold",
+     "url": "https://arxiv.org/abs/2612.45641",
+     "quote": "a single before/after comparison called 52-73% of do-nothing changes a gain or a loss",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "28,500 graded conversations; 13 changes ten times each",
+     "url": "https://arxiv.org/abs/2612.45641",
+     "quote": "28,500 graded conversations in all ... 13 realistic changes 10 times each",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Totals-based test caught one-task-type regression about 5%, same as false-alarm rate",
+     "url": "https://arxiv.org/abs/2612.45641",
+     "quote": "caught such regressions about 5% of the time, which is its false-alarm rate",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "Sequential gate caught large planted regressions in larger types 96-100%",
+     "url": "https://arxiv.org/abs/2612.45641",
+     "quote": "In the larger types it caught large planted regressions 96-100% of the time",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Code and data are released; one benchmark and two models",
+     "url": "https://arxiv.org/abs/2612.45641",
+     "quote": "We release all conversations, per-task results, estimated effects, and code; Comments: github.com/tanukansalgit/tau2-change-eval, doi.org/10.5281/zenodo.25724290; a second, open-weight model. Repo https://github.com/tanukansalgit/tau2-change-eval exists with code and per-task data (MIT).",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Johann Rehberger",
+   "event_date": "2026-12-28",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Post on 28 December",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "Posted on Dec 28, 2026",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Three flaws: unverified token signature, AllowAnyOrigin() CORS, stored SQL injection; T-SQL as service account from a visited web page",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "service never verified token signatures; local management API used AllowAnyOrigin(); crafted availability group replica name inserted into SQL",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "Claude reverse-engineered/found CORS issue; Codex cross-checked SQL paths",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "It quickly found that the service configured CORS in DIExtensions.cs. / Codex also reviewed the SQL execution paths during the research, then independently cross-checked the findings.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "He hit frequent refusals asking for defensive PoC code",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "repeatedly hit model refusals when building proofs of concept for defensive research",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "His rule, 'follow the untrusted data'",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "Follow the untrusted data.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Patched in September; CVE-2026-62895; CVSS 3.1 8.8, Important",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "patched ... September 2026 ... Important ... CVSS 3.1 8.8; CVE-2026-62895",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "remediation",
+     "claim": "Fixed in 1.1.3518.465 or later; tested 1.1.3394.392; affected = builds before fix",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "make sure to run 1.1.3518.465 or later; 1.1.3394.392, April 2026 build",
+     "verdict": "CORRECTED",
+     "fix": "Fixed version and tested build verified; 'builds before 1.1.3518.465 affected' is an inference, post only says patch to that or later."
+    },
+    {
+     "kind": "other",
+     "claim": "Exploit needed HADR enabled and an availability group",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "target needs SQL Server HADR enabled with an availability group",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Stopgap and if-compromised not stated in the post",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "Searched whole post: only guidance is 'run 1.1.3518.465 or later'; no workaround, detection, or incident-response text.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Affected range is not stated; stopgap not stated in the post",
+     "url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+     "quote": "Searched whole post: only guidance is 'run 1.1.3518.465 or later'; no workaround, detection, or incident-response text.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "architecture",
+   "vendor": "SGLang",
+   "event_date": "2026-12-30",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "CVE-2026-15978, CVSS 9.1, affects 0.4.0-0.5.23, fixed in 1.0.0",
+     "url": "https://osv.dev/vulnerability/GHSA-cpqq-22v3-2wfm",
+     "quote": "CVSS 9.1 Critical; introduced 0.4.0, fixed in 1.0.0 (#49895, #49896); affected through 0.5.23",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Weight-transfer endpoints needed no credential on servers without API keys (default), allowing weight exfiltration and tampering",
+     "url": "https://osv.dev/vulnerability/GHSA-cpqq-22v3-2wfm",
+     "quote": "needed no credential on servers started without API keys (the default); broadcast every model weight; Silent replacement of weights",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "CVE-2026-15977, CVSS 7.5, 0.5.8-0.5.23, /server_info returned API keys",
+     "url": "https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4",
+     "quote": "CVSS 7.5 High; introduced in 0.5.8 through 0.5.23; /server_info returned sensitive values, including API keys",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "Admin key could give control over weight updates, LoRA loading, profiling and logging",
+     "url": "https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4",
+     "quote": "Disclosure of an admin key could give control over weight updates, LoRA loading, profiling, and logging",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "The two chain",
+     "url": "https://osv.dev/vulnerability/GHSA-cpqq-22v3-2wfm",
+     "quote": "Advisory does not use 'chain'; it only says /server_info disclosure under CVE-2026-15977 matters if an admin key is used.",
+     "verdict": "CORRECTED",
+     "fix": "Say 'the second leaks the admin key that the first advisory's routes require from 1.0.0' or drop; the advisories do not state a chain explicitly."
+    },
+    {
+     "kind": "remediation",
+     "claim": "Restrict routes at reverse proxy; restrict gRPC port because blocking HTTP doesn't cover GetServerInfo; rotate keys",
+     "url": "https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4",
+     "quote": "Block /server_info at a reverse proxy; restrict the gRPC port if native gRPC is enabled; rotate any keys and passwords",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "Two advisories on 30 December",
+     "url": "https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4",
+     "quote": "Published 2026-12-30 (21:36 and 21:44 UTC)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "Blocking the HTTP routes alone doesn't cover GetServerInfo (gRPC)",
+     "url": "https://osv.dev/vulnerability/GHSA-r8xv-p3w3-58q4",
+     "quote": "Blocking the HTTP routes alone does not cover GetServerInfo.",
+     "verdict": "VERIFIED",
+     "fix": "Searched the whole advisory text for the gRPC note."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "LLaDA3.0-Live: Apache 2.0, 7.9B MoE 1.3B active, ~600 ms stop, Chinese and English",
+   "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+   "event_date": "2026-12-28",
+   "quote": "License: apache-2.0; 7.9B total ... activates 1.3B parameters per token; stopped speaking 600 ms after an interruption began; HF API createdAt 2026-12-28",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Lightpanda 1.0: AGPL-3.0, 933 pages 4.81 s/123 MB vs 46.70 s/2.0 GB (its own benchmark)",
+   "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/",
+   "event_date": "2026-12-29",
+   "quote": "AGPL-3.0; 933-page crawl; 4.81 s and 123 MB vs 46.70 s and 2.0 GB; figures originate from Lightpanda and its partners rather than independent testing",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "DeepSeek Search API image search 25 December, billed at text-search rate",
+   "url": "https://api-docs.deepseek.com/updates",
+   "event_date": "2026-12-25",
+   "quote": "image search is billed at the same rate as text search",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Gemini API agents v1beta 22 December",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "event_date": "2026-12-22",
+   "quote": "Agent templates, PATCH /v1beta/agents/{id}, and persistent agent-owned environments are now available on v1beta",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Codex CLI 0.180.0, 23 December, --effort and long-running MCP tasks",
+   "url": "https://learn.chatgpt.com/docs/changelog",
+   "event_date": "2026-12-23",
+   "quote": "Set reasoning effort with --effort in codex exec and codex review. / Codex can follow long-running MCP tasks to completion",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Claude Opus 5.6 data retention: self-serve 30 days; enterprises keep ZDR via EFS",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "event_date": "2026-12-21",
+   "quote": "Data is stored for 30 days by Anthropic or your cloud provider. / Opus 5.6 is available with ZDR for enterprise customers ... We recommend that customers begin the process to implement EFS, though it is not required for Opus 5.6.",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "MemGist: 7.4% better than strongest native-memory baseline across five benchmarks; 11.9 s vs 19.1 s at 128K",
+   "url": "https://huggingface.co/papers/2612.45943",
+   "event_date": "2026-12-30",
+   "quote": "beats the strongest native-memory baseline, MemOnce, by 7.4% ... 11.9 s for MemGist and 19.1 s for the full-context baseline",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Gemini 4 cache writes 1.25x from 2027-01-12",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "event_date": "2026-12-11",
+   "quote": "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x the service tier's base input rate",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Agent.base_environment removal 2027-01-15",
+   "url": "https://aistudio.google.com/docs/changelog",
+   "event_date": "2026-12-22",
+   "quote": "Agent.base_environment is now deprecated and scheduled for removal on January 15, 2027.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "India Lok Sabha written reply 30 December on sensitive data and unapproved AI platforms",
+   "url": "https://www.dailyexcelsior.com/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/amp/",
+   "event_date": "2026-12-30",
+   "quote": "Confidential or sensitive Government information is not to be uploaded to unapproved external platforms. / Indigenous models developed under the IndiaAI Mission can be deployed within secure Government networks. / AIKosh",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

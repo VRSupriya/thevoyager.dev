@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-12-31",
-  "what": "Mistral Codestral 25.08 (codestral-2508, alias codestral-latest) retires",
-  "who": "Codestral API users",
-  "url": "https://docs.mistral.ai/getting-started/models/",
-  "added": "2026-12-14"
- },
- {
   "date": "2027-01-01",
   "what": "Azure AI Gateway paid billing starts at $500 per gateway per month for up to 10 million requests",
   "who": "Teams on the Azure AI Gateway preview",
@@ -49,6 +42,13 @@
   "added": "2026-12-03"
  },
  {
+  "date": "2027-01-12",
+  "what": "Cache writes on all Gemini 4 models cost 1.25x the service tier's base input rate",
+  "who": "Gemini API users with cache-heavy workloads",
+  "url": "https://aistudio.google.com/docs/changelog",
+  "added": "2026-12-31"
+ },
+ {
   "date": "2027-01-14",
   "what": "OpenAI removes GPT-4o, GPT-4o mini, GPT-4.1 and GPT-4.1 mini snapshots from the API",
   "who": "OpenAI API users on those models",
@@ -82,6 +82,13 @@
   "who": "Cline hosted-account users",
   "url": "https://docs.cline.bot/joining-replit",
   "added": "2026-12-24"
+ },
+ {
+  "date": "2027-01-15",
+  "what": "Gemini API Agent.base_environment field removed",
+  "who": "Teams building on Gemini API agents (v1beta)",
+  "url": "https://aistudio.google.com/docs/changelog",
+  "added": "2026-12-31"
  },
  {
   "date": "2027-01-17",

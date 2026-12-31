@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-26",
-  "title": "Claude API 2026-10-21: effect of removing temperature/top_p/top_k",
-  "source_url": "https://platform.claude.com/docs/en/api/migration-2026-10-21",
-  "hypothesis": "Some calls rely on non-default sampling values for consistency; removing them drops pass rate by more than 2 points.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-27",
   "title": "Find unknown AGENTS.md/CLAUDE.md files in agent launch directories",
   "source_url": "https://forever.security/blog/hijacking-ai-agents-via-downloads-folder",
@@ -417,6 +410,13 @@
   "title": "Cache multimodal encoder outputs for repeated images",
   "source_url": "https://blog.cloudflare.com/tepd-disaggregation/",
   "hypothesis": "Repeated images are common enough that encoder caching cuts p95 time-to-first-token",
+  "status": "suggested"
+ },
+ {
+  "date": "2026-12-31",
+  "title": "Repeat-run gating for prompt changes",
+  "source_url": "https://arxiv.org/abs/2612.45641",
+  "hypothesis": "A single before/after eval run misjudges no-op prompt changes in a large share of cases",
   "status": "suggested"
  }
 ]

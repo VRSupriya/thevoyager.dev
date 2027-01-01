@@ -19,7 +19,8 @@
   "kind": "repo",
   "title": "NVIDIA NOCA sandboxed computer-use agent",
   "url": "https://github.com/NVIDIA/NOCA",
-  "why": "Major lab with code released; real architecture (Go CLI router, Pydantic AI agent, OpenShell sandbox, credentials kept outside)."
+  "why": "Major lab with code released; real architecture (Go CLI router, Pydantic AI agent, OpenShell sandbox, credentials kept outside).",
+  "used": "2027-01-01"
  },
  {
   "date": "2026-12-26",

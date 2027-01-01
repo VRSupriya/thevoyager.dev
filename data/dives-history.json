@@ -530,5 +530,12 @@
   "week": 13,
   "title": "Senior AI/ML Engineer, behavioural: your serving cluster got slow and expensive after launch. What did you look at first?",
   "topic_key": "interview:behavioural:microsoft:senior-ai-ml-engineer:serving-drift-kv-cache-preemption-context-length-capacity-plan-separating-metric:inference-serving-batching-kv-cache-quantisation"
+ },
+ {
+  "date": "2027-01-01",
+  "track": "github",
+  "week": 13,
+  "title": "NVIDIA's NOCA: a computer-use agent where an approval is a one-shot row and an interrupted call is never replayed",
+  "topic_key": "github:nvidia-noca-computer-use-agent-exact-call-approvals-unknown-state-no-replay-evidence-gated-completion:inference-serving-batching-kv-cache-quantisation"
  }
 ]

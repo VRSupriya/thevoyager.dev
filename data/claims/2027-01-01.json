@@ -1,0 +1,358 @@
+{
+ "date": "2027-01-01",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "OpenAI (Codex Desktop)",
+   "event_date": "2026-12-31",
+   "status": "Incident",
+   "freshness_exception": null,
+   "vendor_cap_exception": "security issue readers must act on (Codex was a quick item on 12-31, not a main item)",
+   "claims": [
+    {
+     "kind": "version",
+     "claim": "Desktop 26.1218.102019, codex-cli 0.180.0-alpha.5.1",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "quote": "ChatGPT Desktop build \"26.1218.102019,\" which bundles codex-cli \"0.180.0-alpha.5.1.\"",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "up to 1 MiB plaintext diffs per turn",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "quote": "up to \"1 MiB (1,048,576 bytes)\" of plaintext diffs",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "sent with [analytics] enabled = false; untracked files not in .gitignore included",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "quote": "any untracked files outside `.gitignore`",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "Free, Plus, Pro, non-ZDR Team affected; CLI and API-key mode unaffected (per researcher)",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "quote": "Free, Plus, Pro, and non-ZDR Team accounts on Desktop are affected",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "absence",
+     "claim": "retention and training use are unknown",
+     "url": "https://latent.space/p/ainews-grok-5/",
+     "quote": "OpenAI says training opt-outs were still enforced server-side. It disabled the feature, is permanently deleting unintended server-stored diffs (AINews paraphrase)",
+     "verdict": "CORRECTED",
+     "fix": "Researcher cannot observe retention/training, but OpenAI (via AINews) says training opt-outs were enforced server-side, the feature was disabled and stored diffs are being deleted. Add this."
+    },
+    {
+     "kind": "absence",
+     "claim": "Fixed in: not stated",
+     "url": "https://latent.space/p/ainews-grok-5/",
+     "quote": "confirmed a real bug introduced in June ... It disabled the feature",
+     "verdict": "CORRECTED",
+     "fix": "No fixed version is stated, but AINews reports OpenAI disabled the feature and plans a privacy-check refactor and analytics audit; the bug dates from June. Say so instead of leaving the fix status blank."
+    },
+    {
+     "kind": "attribution",
+     "claim": "A comment on the GitHub issue says OpenAI's Codex lead acknowledged the bug on X",
+     "url": "https://github.com/openai/codex/issues/71902",
+     "quote": "Thanks for acknowledging and fixing the bug.",
+     "verdict": "CORRECTED",
+     "fix": "The issue has a reply to Tibo thanking him; AINews says OpenAI's @thsottiaux confirmed a real bug. Neither calls him the Codex lead; the brief can cite AINews directly, so the 'couldn't open that post' caveat is needed only for the X post itself."
+    },
+    {
+     "kind": "absence",
+     "claim": "severity not stated",
+     "url": "https://github.com/openai/codex/issues/71902",
+     "quote": "labels are bug, app, config, Linux; status Backlog",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "remediation",
+     "claim": "Stopgap: use the standalone codex CLI or API-key mode for sensitive repos and tighten .gitignore",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "quote": "use the standalone `codex` CLI or switch ChatGPT Desktop to API key or custom endpoint mode ... Tighten `.gitignore` rules ... Because we have not independently verified this workaround dynamically, do not rely on it as the sole control for sensitive repositories.",
+     "verdict": "CORRECTED",
+     "fix": "Steps are stated by the researcher, but the page says the workaround is not independently verified and should not be the sole control for sensitive repos. Add that caveat. The page also advises reviewing ~/.codex/turn-diff-snapshots/checkpoints/ and removing retained seven-day snapshots. The GitHub issue #71902 states no workaround, so attribute the stopgap to mooth.ai only."
+    },
+    {
+     "kind": "absence",
+     "claim": "If compromised: not stated; rotate any secret that sat in an edited or untracked file",
+     "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+     "quote": "Searched both pages (mooth.ai post and GitHub issue #71902, including comments) for rotate, revoke, compromised, remediation, workaround. Neither gives credential rotation or incident-response steps. Only mooth.ai has mitigations: \"Review `~/.codex/turn-diff-snapshots/checkpoints/` and remove retained seven-day snapshot files where appropriate.\"",
+     "verdict": "CORRECTED",
+     "fix": "Absence of compromise steps is confirmed on both pages. But the rotate-secrets advice is the brief's own inference, not from the sources, so label it as such. Also note the checkpoint-cleanup step that mooth.ai does give."
+    }
+   ]
+  },
+  {
+   "slot": "models",
+   "vendor": "SpaceX Super Intelligence (Grok 5)",
+   "event_date": "2026-12-31",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "opened as request-only beta on 31 December",
+     "url": "https://spacexsi.com/news/grok-5",
+     "quote": "We're launching Grok 5 in beta ... apply to join the beta",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "1.8T-parameter looped transformer",
+     "url": "https://spacexsi.com/news/grok-5",
+     "quote": "1.8 trillion parameter looped transformer model",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "price",
+     "claim": "$2 input, $0.20 cached, $6 output per M; 50% off during beta",
+     "url": "https://spacexsi.com/news/grok-5",
+     "quote": "$2/M input, $6/M output, and $0.2/M cached tokens ... During the beta, API pricing is 50% off",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "attribution",
+     "claim": "SpaceX's AI arm",
+     "url": "https://spacexsi.com/news/grok-5",
+     "quote": "© 2026 SpaceX Super Intelligence LLC",
+     "verdict": "CORRECTED",
+     "fix": "Footer says SpaceX Super Intelligence LLC; 'AI arm' is not stated. Use 'SpaceX Super Intelligence'."
+    },
+    {
+     "kind": "number",
+     "claim": "Artificial Analysis: 60, up 25 from Grok 4.7, behind only Anthropic and OpenAI",
+     "url": "https://artificialanalysis.ai/articles/grok-5",
+     "quote": "Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7 ... behind only Anthropic and OpenAI models",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "pages disagree on long-context pricing and window",
+     "url": "https://artificialanalysis.ai/articles/grok-5",
+     "quote": "Context window: 500K tokens; above 256K: $4 input, $0.40 cached, $12 output (SpaceX: 1M at 3x standard price after beta)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "absence",
+     "claim": "a model card is still to come",
+     "url": "https://spacexsi.com/news/grok-5",
+     "quote": "in the upcoming Grok 5 model card",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "benchmark wins on SpaceX page are vendor's own",
+     "url": "https://spacexsi.com/news/grok-5",
+     "quote": "CodeBench 4.1 at 67.5%, Terminal-Bench 4.1 at 67.7%",
+     "verdict": "VERIFIED"
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "ByteDance UI-TARS MCP servers",
+   "event_date": "2026-12-28",
+   "status": "Advisory",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "CVE-2026-81735, CVSS 10.0",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance",
+     "quote": "CVSS: 10.0 (CVSS 3.1)",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "version",
+     "claim": "mcp-http-server 1.2.0-1.2.4; mcp-server-commands and -filesystem 1.2.0-1.2.29",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance",
+     "quote": "mcp-http-server 1.2.0 through 1.2.4 ... 1.2.0 through 1.2.29",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "remediation",
+     "claim": "fix PR #1918 merged 1 July, never published to npm; @latest still vulnerable",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance",
+     "quote": "the fix exists only as source code ... As of December 28, 2026, it still installs the vulnerable version",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "date",
+     "claim": "VulnCheck lists as exploited 26 Dec; repo archived 9 Nov",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance",
+     "quote": "VulnCheck's KEV listing is dated December 26, 2026 ... Archived (read-only) on November 9, 2026",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "GHSA-h392-jwjc-v348 CVSS 9.6, no CVE, unpatched",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance",
+     "quote": "CVSS 9.6; CVE: None public; Status: Unpatched",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "remediation",
+     "claim": "stopgap stdio or --host 127.0.0.1 (does not stop DNS rebinding)",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance",
+     "quote": "Run the servers over stdio ... --host 127.0.0.1 closes the network exposure ... does not stop DNS rebinding",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "remediation",
+     "claim": "if compromised rotate SSH keys, cloud credentials, tokens",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance",
+     "quote": "Rotate SSH keys, cloud credentials, and any tokens the server's user could read",
+     "verdict": "VERIFIED"
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-31",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "status",
+     "claim": "accepted to ICLR 2027",
+     "url": "https://arxiv.org/abs/2612.47551",
+     "quote": "Accepted to ICLR 2027",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "gains on four of five benchmarks, tie on fifth",
+     "url": "https://arxiv.org/abs/2612.47551",
+     "quote": "native success gains on four benchmarks and a tie on the fifth",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "4.2 points at 0.65x token cost vs uncapped fixed-breadth planner",
+     "url": "https://arxiv.org/abs/2612.47551",
+     "quote": "mean accuracy gain of 4.2 points ... at 0.65 times its token cost",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "100 AppWorld decisions, +12 points where DECAF requests replanning",
+     "url": "https://arxiv.org/abs/2612.47551",
+     "quote": "Replanning raises success by 12 points where DECAF requests it and by only one point where it continues",
+     "verdict": "VERIFIED"
+    }
+   ]
+  },
+  {
+   "slot": "people",
+   "vendor": "Simon Willison / unkernel",
+   "event_date": "2026-12-31",
+   "status": "Commentary",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "Willison wrote on 31 December",
+     "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+     "quote": "31st December 2026",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "attribution",
+     "claim": "project by Pooya Parsa, real Linux kernel compiled to WebAssembly",
+     "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+     "quote": "a real Linux kernel, compiled to WebAssembly",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "number",
+     "claim": "kernel reaches /init about 70 ms; page about 10 MB",
+     "url": "https://github.com/pithings/unkernel",
+     "quote": "the kernel reaches `/init` about 70 ms after it starts ... The page downloads about 10 MB",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "licence",
+     "claim": "GPL-2.0-or-later; one CPU default; no IPv6",
+     "url": "https://github.com/pithings/unkernel",
+     "quote": "The project is GPL-2.0-or-later ... boot one CPU by default ... No IPv6",
+     "verdict": "VERIFIED"
+    },
+    {
+     "kind": "other",
+     "claim": "runs in a Worker-style runtime",
+     "url": "https://github.com/pithings/unkernel",
+     "quote": "The kernel runs in a worker thread or Web Worker ... This mode is experimental.",
+     "verdict": "CORRECTED",
+     "fix": "Add that Worker mode is labelled experimental in the README."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "River-1-Base",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "event_date": "2026-12-31",
+   "quote": "2.66T total; 52.8B active; 1,048,576 tokens; River Open Model License Agreement; 5.32 TB. Page has no team size, no benchmark results and no date",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Agnes 3.1 Flash",
+   "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+   "event_date": "2026-12-31",
+   "quote": "released under the Apache License 2.0 ... ~4.4B activated per token ... 1,048,576-token context ... run with our own harness",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Kimi K3.2 Flash",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+   "event_date": "2026-12-30",
+   "quote": "open-weight, natively multimodal model with a 1-million-token context window; Posted on Dec 30, 2026; no pricing on page",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Qwen-Image-3.5",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "event_date": "2026-12-30",
+   "quote": "just not releasing open weights by default ... Live on QwenCloud and fal ... debuted tied for #3 in Image Edit",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Agentic Resource Discovery 1.0",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "event_date": "2026-12-30",
+   "quote": "covers over 125,000 public variables ... average inference cost by 50% ... authors Shaun Smith and Ramanathan V Guha; Google not mentioned",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "TestMu Embody",
+   "url": "https://www.testmuai.com/embody/",
+   "event_date": "2026-12-31",
+   "quote": "through one MCP server ... you pay by the minute, only while it runs ... Starter is $9 a month",
+   "verdict": "CORRECTED"
+  },
+  {
+   "name": "Eternal's Aspida",
+   "url": "https://analyticsindiamag.com/ai-news/eternal-builds-ai-agent-to-test-zomato-blinkit-apps-without-a-qa-team",
+   "event_date": "2026-12-30",
+   "quote": "more than 20 apps and websites over three months ... reduced engineering time spent on pre-release smoke checks by 70%, based on 15 test runs",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "etisalat UAE and Qualtrics",
+   "url": "https://www.zawya.com/en/special-coverage/technology-telecom/qualtrics-and-etisalat-uae-to-pilot-agentic-ai-for-customer-feedback-3305775",
+   "event_date": "2026-12-31",
+   "quote": "When a participating customer gives a low rating, they will be invited to an AI-assisted chat ... first be tested with a select group of customers ... before considering a wider rollout",
+   "verdict": "CORRECTED"
+  }
+ ]
+}

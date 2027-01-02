@@ -1,0 +1,33 @@
+[1] memory sums (72B GQA model, 80 layers, 8 KV heads, head dim 128, 8,000-token sequences)
+    weights bf16 cache bf16:   0 sequences of 8,000 tokens on 2 GPUs
+    weights bf16 cache fp8 :   0 sequences of 8,000 tokens on 2 GPUs
+    weights fp8  cache bf16:  27 sequences of 8,000 tokens on 2 GPUs
+    weights fp8  cache fp8 :  54 sequences of 8,000 tokens on 2 GPUs
+    weights int4 cache bf16:  41 sequences of 8,000 tokens on 2 GPUs
+    weights int4 cache fp8 :  82 sequences of 8,000 tokens on 2 GPUs
+    weights bf16 cache fp8 on 4 GPUs: 109 sequences
+[2] allocation, 187 generated requests: mean final length 2623 tokens
+    reserve 8192 per sequence: 32.0% of the reservation is used at the end
+    16-token blocks: 99.72% used (mean padding 7.3 tokens)
+[3] serving sim, 1.5 requests/s for 120s, fp8 weights, fp8 cache, 2 GPUs
+    static            295 tok/s  p50  90.22s  p95 135.81s  ttft p95 135.81s  batch  40.3  preempt 0
+    contig            458 tok/s  p50  18.33s  p95  62.13s  ttft p95   2.20s  batch  22.5  preempt 0
+    paged             458 tok/s  p50  18.33s  p95  63.07s  ttft p95   2.16s  batch  22.5  preempt 0
+    paged_prefix      470 tok/s  p50   6.42s  p95  24.72s  ttft p95   0.50s  batch  11.2  preempt 0
+[4] precision sweep, paged + prefix sharing (speed and memory only; quality is not measured here)
+    weights fp8  cache fp8 :     470 tok/s  p95  24.72s  batch  11.2  preempt 0
+    weights fp8  cache bf16:     467 tok/s  p95  26.11s  batch  11.8  preempt 0
+    weights int4 cache fp8 :     521 tok/s  p95  13.93s  batch   6.4  preempt 0
+    weights int4 cache bf16:     518 tok/s  p95  14.90s  batch   6.9  preempt 0
+[5] overload: 4.5 requests/s, 576 requests
+    contig            526 tok/s  p95 251.81s  batch  41.5  preempt 0
+    paged             595 tok/s  p95 254.17s  batch  86.5  preempt 3
+    paged_prefix     1232 tok/s  p95  98.34s  batch  82.1  preempt 0
+    paged_prefix, fp8 cache:    1232 tok/s  p95  98.34s  batch  82.1  preempt 0
+    paged_prefix, bf16 cache:    1086 tok/s  p95 112.52s  batch  81.9  preempt 0
+[6] shrinking the cache pool (other tenants, activations, a bigger model), paged + prefix sharing, overload
+    pool x1        1232 tok/s  p95  98.34s  batch  82.1  preempt 0
+    pool x0.25     1104 tok/s  p95  72.10s  batch  58.2  preempt 6
+    pool x0.1       813 tok/s  p95 110.98s  batch  30.5  preempt 67
+    pool x0.05      558 tok/s  p95 220.43s  batch  16.3  preempt 129
+done in 0.8s

@@ -537,5 +537,12 @@
   "week": 13,
   "title": "NVIDIA's NOCA: a computer-use agent where an approval is a one-shot row and an interrupted call is never replayed",
   "topic_key": "github:nvidia-noca-computer-use-agent-exact-call-approvals-unknown-state-no-replay-evidence-gated-completion:inference-serving-batching-kv-cache-quantisation"
+ },
+ {
+  "date": "2027-01-02",
+  "track": "build",
+  "week": 13,
+  "title": "Build: a serving lab that shows what paging, batching and a shared prefix each buy you, or a capacity plan you can defend",
+  "topic_key": "build:serving-lab-step-simulator-paged-kv-continuous-batching-prefix-sharing-precision-pool-shrink-preemption-vs-capacity-plan-load-test:inference-serving-batching-kv-cache-quantisation"
  }
 ]

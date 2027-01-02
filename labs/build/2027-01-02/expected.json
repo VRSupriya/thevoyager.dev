@@ -1,0 +1,167 @@
+{
+ "title": "Build: a serving lab (memory sums, reserved vs paged KV cache, static vs continuous batching, prefix sharing, precision) on a step-level simulator",
+ "post": "build/2027-01-02",
+ "command": [
+  "run.py"
+ ],
+ "timeout_minutes": 10,
+ "gates": [
+  {
+   "metric": "mem/kv_bytes_per_token_bf16",
+   "op": "==",
+   "value": 327680,
+   "label": "KV cache bytes per token for the 72B grouped-query model in bf16"
+  },
+  {
+   "metric": "mem/seqs_8k/w_fp8_kv_fp8",
+   "op": "==",
+   "value": 54,
+   "label": "8,000-token sequences that fit on two 80 GB GPUs with fp8 weights and fp8 cache"
+  },
+  {
+   "metric": "mem/seqs_8k/w_fp8_kv_bf16",
+   "op": "==",
+   "value": 27,
+   "label": "same, with a bf16 cache"
+  },
+  {
+   "metric": "mem/seqs_8k/w_bf16_kv_bf16",
+   "op": "==",
+   "value": 0,
+   "label": "same, with bf16 weights on two GPUs (the weights alone leave no room)"
+  },
+  {
+   "metric": "alloc/contig_used_share",
+   "op": "between",
+   "value": [
+    0.2,
+    0.5
+   ],
+   "label": "share of a reserved 8,192-token slot a request actually fills, on average"
+  },
+  {
+   "metric": "alloc/paged_used_share",
+   "op": ">=",
+   "value": 0.99,
+   "label": "share of allocated KV memory that holds tokens with 16-token blocks"
+  },
+  {
+   "metric": "sim/static/p95_s",
+   "op": ">=",
+   "value": 100,
+   "label": "95th-percentile latency (s) with static batching at 1.5 requests/s"
+  },
+  {
+   "metric": "sim/contig/p95_s",
+   "op": "<=",
+   "value": 100,
+   "label": "95th-percentile latency (s) with continuous batching and reserved slots"
+  },
+  {
+   "metric": "sim/paged_prefix/ttft_p95_s",
+   "op": "<=",
+   "value": 1.5,
+   "label": "95th-percentile time to first token (s) with paging and a shared prefix"
+  },
+  {
+   "metric": "sim/contig/ttft_p95_s",
+   "op": ">=",
+   "value": 1.0,
+   "label": "95th-percentile time to first token (s) without prefix sharing"
+  },
+  {
+   "metric": "overload/contig/mean_batch",
+   "op": "<=",
+   "value": 50,
+   "label": "mean running batch under overload with reserved slots"
+  },
+  {
+   "metric": "overload/paged/mean_batch",
+   "op": ">=",
+   "value": 70,
+   "label": "mean running batch under overload with paged blocks"
+  },
+  {
+   "metric": "overload/paged/throughput_tok_s",
+   "op": "between",
+   "value": [
+    500,
+    700
+   ],
+   "label": "tokens/s under overload, paged without prefix sharing"
+  },
+  {
+   "metric": "overload/paged_prefix/throughput_tok_s",
+   "op": ">=",
+   "value": 1000,
+   "label": "tokens/s under overload, paged with prefix sharing"
+  },
+  {
+   "metric": "overload/kv_bf16/throughput_tok_s",
+   "op": "between",
+   "value": [
+    900,
+    1200
+   ],
+   "label": "tokens/s under overload with a bf16 cache"
+  },
+  {
+   "metric": "quant/w_int4_kv_fp8/p95_s",
+   "op": "<=",
+   "value": 20,
+   "label": "95th-percentile latency (s) with int4 weights (speed only)"
+  },
+  {
+   "metric": "pool/1/preemptions",
+   "op": "==",
+   "value": 0,
+   "label": "preemptions with the full cache pool"
+  },
+  {
+   "metric": "pool/0.05/preemptions",
+   "op": ">=",
+   "value": 50,
+   "label": "preemptions when the pool shrinks to 5%"
+  },
+  {
+   "metric": "pool/0.05/throughput_tok_s",
+   "op": "<=",
+   "value": 800,
+   "label": "tokens/s when the pool shrinks to 5%"
+  }
+ ],
+ "experiments": [
+  {
+   "name": "seed_2",
+   "args": [
+    "--seed",
+    "2"
+   ],
+   "label": "another random traffic sample (seed 2)"
+  },
+  {
+   "name": "seed_3",
+   "args": [
+    "--seed",
+    "3"
+   ],
+   "label": "a third traffic sample (seed 3)"
+  },
+  {
+   "name": "rate_1",
+   "args": [
+    "--rate",
+    "1"
+   ],
+   "label": "lighter traffic (1 request/s)"
+  },
+  {
+   "name": "kv_bf16",
+   "args": [
+    "--kv-bytes",
+    "2"
+   ],
+   "label": "bf16 cache instead of fp8"
+  }
+ ]
+}

@@ -1,12 +1,5 @@
 [
  {
-  "date": "2026-10-27",
-  "title": "Find unknown AGENTS.md/CLAUDE.md files in agent launch directories",
-  "source_url": "https://forever.security/blog/hijacking-ai-agents-via-downloads-folder",
-  "hypothesis": "At least one directory where agents are started holds an instruction file nobody on the team wrote; a launch-from-project-root rule removes that path.",
-  "status": "suggested"
- },
- {
   "date": "2026-10-28",
   "title": "Audit LiteLLM proxy versions and EXPERIMENTAL_UI_LOGIN",
   "source_url": "https://osv.dev/vulnerability/GHSA-7hp6-4w63-5g45",
@@ -417,6 +410,13 @@
   "title": "Repeat-run gating for prompt changes",
   "source_url": "https://arxiv.org/abs/2612.45641",
   "hypothesis": "A single before/after eval run misjudges no-op prompt changes in a large share of cases",
+  "status": "suggested"
+ },
+ {
+  "date": "2027-01-02",
+  "title": "Headroom compression on agent tool outputs",
+  "source_url": "https://github.com/headroomlabs-ai/headroom",
+  "hypothesis": "Compressing JSON-heavy tool outputs cuts input tokens by 20% or more with task success within 2 points of baseline",
   "status": "suggested"
  }
 ]

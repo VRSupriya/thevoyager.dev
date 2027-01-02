@@ -1,0 +1,206 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "slot": "top",
+   "vendor": "Anthropic",
+   "event_date": "2027-01-01",
+   "status": "Policy",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "date",
+     "claim": "covers vulnerabilities reported on or after 1 January 2027",
+     "url": "https://www.anthropic.com/coordinated-vulnerability-disclosure",
+     "quote": "The timelines in this policy apply to vulnerabilities reported to vendors and maintainers on or after January 1, 2027.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "30 days for Critical and High; 45 days or patch for the rest",
+     "url": "https://www.anthropic.com/coordinated-vulnerability-disclosure",
+     "quote": "we aim to share details publicly with defenders after 30 days for Critical and High vulnerabilities; 45 days for all other vulnerabilities, or after a patch is released, whichever comes first.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "The old window was 90 days",
+     "url": "https://www.anthropic.com/coordinated-vulnerability-disclosure",
+     "quote": "remain subject to the timelines in our prior policy, including the 90-day disclosure deadline.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "no answer within 15 days, aims to escalate to an external coordinator",
+     "url": "https://www.anthropic.com/coordinated-vulnerability-disclosure",
+     "quote": "Where a maintainer does not respond to our initial report within 15 days, we will aim to escalate the finding to an external vulnerability coordinator",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "date",
+     "claim": "the change was announced in November",
+     "url": "https://www.anthropic.com/coordinated-vulnerability-disclosure",
+     "quote": "Last updated Nov 20, 2026",
+     "verdict": "CORRECTED",
+     "fix": "Page gives no announcement date, only 'Last updated Nov 20, 2026'. Say 'the page was last updated 20 November 2026'."
+    }
+   ]
+  },
+  {
+   "slot": "agents",
+   "vendor": "Nuxt",
+   "event_date": "2026-12-31",
+   "status": "Preview",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "other",
+     "claim": "switch on with experimental: { webmcp: true } and tag a function with @tool in JSDoc",
+     "url": "https://nuxt.com/blog/v4-7",
+     "quote": "tagging a function with `@tool` is enough",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "InfoQ reports template-bound tool arguments come from the template, agent can only do what a user could click",
+     "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/",
+     "quote": "the agent can only perform actions a user could click",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "status",
+     "claim": "Nuxt says spec still moving, early preview in Chrome behind a flag",
+     "url": "https://nuxt.com/blog/v4-7",
+     "quote": "The WebMCP spec is still moving, and the API is in early preview in Chrome behind a flag.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "nothing registers in browsers without support",
+     "url": "https://nuxt.com/blog/v4-7",
+     "quote": "In browsers without it, nothing registers and your app behaves exactly as before.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "other",
+     "claim": "WebMCP is a proposed browser API that lets a page offer tools to agents",
+     "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/",
+     "quote": "a proposed browser API that lets pages expose tools to in-browser AI agents",
+     "verdict": "VERIFIED",
+     "fix": ""
+    }
+   ]
+  },
+  {
+   "slot": "research",
+   "vendor": "-",
+   "event_date": "2026-12-30",
+   "status": "Research",
+   "freshness_exception": null,
+   "vendor_cap_exception": null,
+   "claims": [
+    {
+     "kind": "number",
+     "claim": "At 60% retention with gpt-4o-mini (500 examples each): SQuAD 93.2 v 93.6, GSM8K 82.8 v 83.6, HotpotQA 64.0 v 65.2",
+     "url": "https://arxiv.org/abs/2612.49230",
+     "quote": "SQuAD 93.2 vs 93.6; GSM8K 82.8 vs 83.6; HotpotQA 64.0 vs 65.2 (gpt-4o-mini, 500 examples each)",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "attribution",
+     "claim": "authors call the gaps statistically indistinguishable",
+     "url": "https://arxiv.org/abs/2612.49230",
+     "quote": "At matched 60 percent retention, TokenDSP is statistically indistinguishable from the supervised baseline on all three tasks.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "about 15x faster compression, 87 MB encoder vs 2.1 GB classifier",
+     "url": "https://arxiv.org/abs/2612.49230",
+     "quote": "roughly 15x faster; 87 MB encoder vs 2.1 GB classifier",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "absence",
+     "claim": "the arXiv page links no code",
+     "url": "https://arxiv.org/abs/2612.49230",
+     "quote": "Searched abstract, Comments field (not shown), and code/data sections (alphaXiv, CatalyzeX, DagsHub, Hugging Face, Replicate are generic site tools): no paper-specific code link found.",
+     "verdict": "VERIFIED",
+     "fix": ""
+    },
+    {
+     "kind": "number",
+     "claim": "at a 40% budget it loses accuracy on the two factual tasks",
+     "url": "https://arxiv.org/abs/2612.49230",
+     "quote": "40% budget: 9.6 points more accurate on GSM8K; less accurate on the two factual tasks",
+     "verdict": "CORRECTED",
+     "fix": "Supported, but the page also says TokenDSP is 9.6 points better on GSM8K at 40%; consider adding that for balance."
+    }
+   ]
+  }
+ ],
+ "quick": [
+  {
+   "name": "Headroom",
+   "url": "https://github.com/headroomlabs-ai/headroom",
+   "event_date": "2026-12-31",
+   "quote": "Everything in this repo stays open source under Apache 2.0.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Rehberger Prompt2Pwn keynote",
+   "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/",
+   "event_date": "2026-12-31",
+   "quote": "Alignment reduces the likelihood of failure. Security limits the blast radius.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "LiteLLM 1.116.0",
+   "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+   "event_date": "2026-12-29",
+   "quote": "fix(mcp): deny tools when permission resolution fails",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Pydantic AI 2.85.0",
+   "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0",
+   "event_date": "2026-12-28",
+   "quote": "With the deprecated `PrefectAgent`, let running flows finish before you upgrade.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Hatchet",
+   "url": "https://github.com/hatchet-dev/hatchet",
+   "event_date": "2026-12-31",
+   "quote": "a drop-in replacement for Temporal or DBOS workflows",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Harbor ATIF v2 default",
+   "url": "https://docs.harborframework.com/agents/atif",
+   "event_date": "2027-04-01",
+   "quote": "From April 1, 2027, the default is v2 for every agent.",
+   "verdict": "VERIFIED"
+  },
+  {
+   "name": "Andhra Pradesh AI Living Labs",
+   "url": "https://www.businesstoday.in/india/story/ai-should-not-be-a-privilege-andhra-pradesh-offers-nvidia-h100-gpu-at-just-rs-100-an-hour-576392-2026-12-30",
+   "event_date": "2026-12-30",
+   "quote": "just ₹100 an hour",
+   "verdict": "VERIFIED"
+  }
+ ]
+}

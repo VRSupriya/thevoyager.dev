@@ -1,12 +1,5 @@
 [
  {
-  "date": "2027-01-01",
-  "what": "Azure AI Gateway paid billing starts at $500 per gateway per month for up to 10 million requests",
-  "who": "Teams on the Azure AI Gateway preview",
-  "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/",
-  "added": "2026-12-01"
- },
- {
   "date": "2027-01-05",
   "what": "GitHub platform limits take effect: users per org 25,000 soft / 50,000 hard, teams per org 25,000/50,000, orgs per enterprise 500/1,000, users per enterprise 50,000/100,000",
   "who": "Large github.com and ghe.com orgs and enterprises",
@@ -208,5 +201,12 @@
   "who": "Bedrock Palmyra X5 users",
   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
   "added": "2026-12-21"
+ },
+ {
+  "date": "2027-04-01",
+  "what": "Harbor makes ATIF v2 the default trajectory format for every agent; agents without a v2 adapter fail at start unless --atif-version 1 is passed",
+  "who": "Teams recording or evaluating agent runs with Harbor",
+  "url": "https://docs.harborframework.com/agents/atif",
+  "added": "2027-01-02"
  }
 ]

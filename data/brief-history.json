@@ -1,71 +1,5 @@
 [
  {
-  "date": "2026-12-02",
-  "slot": "top",
-  "title": "UK AISI GPT-6.2 Astra Zero Energy cyber range",
-  "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
- },
- {
-  "date": "2026-12-02",
-  "slot": "models",
-  "title": "Amazon Ergo open-weight 1.1T model",
-  "url": "https://huggingface.co/Amazon-FMR/Ergo"
- },
- {
-  "date": "2026-12-02",
-  "slot": "agents",
-  "title": "AIR Research TrojanPony fake agent skills MopsStealer",
-  "url": "https://www.air.security/blog-posts/trojanpony"
- },
- {
-  "date": "2026-12-02",
-  "slot": "people",
-  "title": "Simon Willison Astral ty 1.0",
-  "url": "https://simonwillison.net/2026/Dec/1/ty/"
- },
- {
-  "date": "2026-12-02",
-  "slot": "architecture",
-  "title": "Requesty prompt-cache pauses cost",
-  "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
- },
- {
-  "date": "2026-12-02",
-  "slot": "quick",
-  "title": "Mistral multimodal embed Clipstral",
-  "url": "https://huggingface.co/papers/2611.40240"
- },
- {
-  "date": "2026-12-02",
-  "slot": "quick",
-  "title": "AWS Strands Factory",
-  "url": "https://strandsagents.com/blog/introducing-strands-factory/"
- },
- {
-  "date": "2026-12-02",
-  "slot": "quick",
-  "title": "CISA agentic offensive frameworks alert",
-  "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
- },
- {
-  "date": "2026-12-02",
-  "slot": "quick",
-  "title": "Jupyter MCP Server CVE-2026-137189",
-  "url": "https://github.com/advisories/GHSA-f8rf-rcrx-h6r9"
- },
- {
-  "date": "2026-12-02",
-  "slot": "quick",
-  "title": "AWS Continuum software supply chain",
-  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/"
- },
- {
-  "date": "2026-12-02",
-  "slot": "quick",
-  "title": "SGLang 1.0.0",
-  "url": "https://pypi.org/project/sglang/1.0.0/"
- },
- {
   "date": "2026-12-03",
   "slot": "top",
   "title": "Perplexity autonomous AI attacker post-mortem",
@@ -2476,5 +2410,59 @@
   "slot": "quick",
   "title": "TestMu Embody",
   "url": "https://www.testmuai.com/embody/"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "top",
+  "title": "Anthropic coordinated vulnerability disclosure 30-day deadline",
+  "url": "https://www.anthropic.com/coordinated-vulnerability-disclosure"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "agents",
+  "title": "Nuxt 4.7 experimental WebMCP",
+  "url": "https://nuxt.com/blog/v4-7"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "research",
+  "title": "arXiv TokenDSP training-free prompt compression",
+  "url": "https://arxiv.org/abs/2612.49230"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "regional",
+  "title": "Andhra Pradesh AI Living Labs H100 at Rs 100 per hour",
+  "url": "https://www.businesstoday.in/india/story/ai-should-not-be-a-privilege-andhra-pradesh-offers-nvidia-h100-gpu-at-just-rs-100-an-hour-576392-2026-12-30"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "quick",
+  "title": "Headroom context compression",
+  "url": "https://github.com/headroomlabs-ai/headroom"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "quick",
+  "title": "Embrace The Red Prompt2Pwn keynote",
+  "url": "https://embracethered.com/blog/posts/2026/becoming-an-ai-hacker-and-breaking-the-frontier/"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "quick",
+  "title": "LiteLLM 1.116.0",
+  "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "quick",
+  "title": "Pydantic AI 2.85.0",
+  "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0"
+ },
+ {
+  "date": "2027-01-02",
+  "slot": "quick",
+  "title": "Hatchet durable workflows",
+  "url": "https://github.com/hatchet-dev/hatchet"
  }
 ]
